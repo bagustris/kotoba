@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kotoba-v42';
+const CACHE_VERSION = 'kotoba-v43';
 
 const CORE_ASSETS = [
   '.',
