@@ -359,5 +359,1190 @@
     "tags": [
       "5000"
     ]
+  },
+  {
+    "word": "勉強します",
+    "reading": "べんきょうします",
+    "meaning": "Study",
+    "context": "classroom",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "聞きます",
+    "reading": "ききます",
+    "meaning": "Hear, listen",
+    "context": "classroom",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "読みます",
+    "reading": "よみます",
+    "meaning": "Read",
+    "context": "classroom",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "書きます",
+    "reading": "かきます",
+    "meaning": "Write",
+    "context": "classroom",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "教えます",
+    "reading": "おしえます",
+    "meaning": "Teach",
+    "context": "classroom",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "習います",
+    "reading": "ならいます",
+    "meaning": "Learn",
+    "context": "classroom",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はさみ",
+    "reading": "はさみ",
+    "meaning": "Scissors",
+    "context": "classroom",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "わかります",
+    "reading": "わかります",
+    "meaning": "Understand",
+    "context": "classroom",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "字",
+    "reading": "じ",
+    "meaning": "Letter, Character",
+    "context": "classroom",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "研究します",
+    "reading": "けんきょうします",
+    "meaning": "do Research",
+    "context": "classroom",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "専門",
+    "reading": "せんもん",
+    "meaning": "Speciality",
+    "context": "classroom",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "問題",
+    "reading": "もんだい",
+    "meaning": "Question, Problem, Trouble",
+    "context": "classroom",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "答え",
+    "reading": "こたえ",
+    "meaning": "Answer",
+    "context": "classroom",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "見学します",
+    "reading": "けんがくします",
+    "meaning": "Visit some place for Study",
+    "context": "classroom",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "保育園",
+    "reading": "ほいくえん",
+    "meaning": "Nursery school",
+    "context": "classroom",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "学校に入ります",
+    "reading": "がっこうにはいります",
+    "meaning": "Enter school",
+    "context": "classroom",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大学院",
+    "reading": "だいがくいん",
+    "meaning": "Post graduate school",
+    "context": "classroom",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "学校を出ます",
+    "reading": "がっこうをでます",
+    "meaning": "Graduate from school",
+    "context": "classroom",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "開きます",
+    "reading": "ひらきます",
+    "meaning": "Set up [a class], open, hold",
+    "context": "classroom",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaning": "Lecture",
+    "context": "classroom",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "机の周り",
+    "reading": "つくえのまわり",
+    "meaning": "Around",
+    "context": "classroom",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "受けます",
+    "reading": "うけます",
+    "meaning": "Take (an examination)",
+    "context": "classroom",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "入学します",
+    "reading": "にゅうがくします",
+    "meaning": "Enter (a university)",
+    "context": "classroom",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "卒業します",
+    "reading": "そつぎょうします",
+    "meaning": "Graduate from (a university)",
+    "context": "classroom",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "作文",
+    "reading": "さくぶん",
+    "meaning": "Essay, composition",
+    "context": "classroom",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉じます",
+    "reading": "とじます",
+    "meaning": "close (a book, eyes; formal)",
+    "context": "classroom",
+    "frequencyRank": 66,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "薬学",
+    "reading": "やくがく",
+    "meaning": "Pharmacology",
+    "context": "classroom",
+    "frequencyRank": 67,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "生化学",
+    "reading": "せいかがく",
+    "meaning": "Biochemistry",
+    "context": "classroom",
+    "frequencyRank": 68,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "生物学",
+    "reading": "せいぶつがく",
+    "meaning": "Biology",
+    "context": "classroom",
+    "frequencyRank": 69,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "農学",
+    "reading": "のうがく",
+    "meaning": "Agriculture",
+    "context": "classroom",
+    "frequencyRank": 70,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "土木工学",
+    "reading": "どうぼくこうがく",
+    "meaning": "Civil engineering",
+    "context": "classroom",
+    "frequencyRank": 71,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電子工学",
+    "reading": "でんしこうがく",
+    "meaning": "Electronics",
+    "context": "classroom",
+    "frequencyRank": 72,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電気工学",
+    "reading": "でんきこうがく",
+    "meaning": "Electrical engineering",
+    "context": "classroom",
+    "frequencyRank": 73,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "遺伝子工学",
+    "reading": "いでんしこうがく",
+    "meaning": "Genetic Engineering",
+    "context": "classroom",
+    "frequencyRank": 74,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "建築学",
+    "reading": "けんちくがく",
+    "meaning": "Architecture",
+    "context": "classroom",
+    "frequencyRank": 75,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "環境科学",
+    "reading": "かんきょうかがく",
+    "meaning": "Environmental Science",
+    "context": "classroom",
+    "frequencyRank": 76,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "国際関係学",
+    "reading": "こくさいかんけいがく",
+    "meaning": "International relations",
+    "context": "classroom",
+    "frequencyRank": 77,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "法律学",
+    "reading": "ほうりつがく",
+    "meaning": "Law (academic field, jurisprudence)",
+    "context": "classroom",
+    "frequencyRank": 78,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "経営学",
+    "reading": "けいえいがく",
+    "meaning": "Business administration",
+    "context": "classroom",
+    "frequencyRank": 79,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "社会学",
+    "reading": "しゃかいがく",
+    "meaning": "Sociology",
+    "context": "classroom",
+    "frequencyRank": 80,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "言語学",
+    "reading": "げんごがく",
+    "meaning": "Linguistics",
+    "context": "classroom",
+    "frequencyRank": 81,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "心理学",
+    "reading": "しんりがく",
+    "meaning": "Psychology",
+    "context": "classroom",
+    "frequencyRank": 82,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "哲学",
+    "reading": "てつがく",
+    "meaning": "Philosophy",
+    "context": "classroom",
+    "frequencyRank": 83,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "宗教学",
+    "reading": "しゅうきょうがく",
+    "meaning": "Theology",
+    "context": "classroom",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "失敗します",
+    "reading": "しっぱいします",
+    "meaning": "Fail (an examination）",
+    "context": "classroom",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "合格します",
+    "reading": "ごうかくします",
+    "meaning": "Pass (an examination, ます form)",
+    "context": "classroom",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "meaning": "Study room, Laboratory",
+    "context": "classroom",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "五年生",
+    "reading": "ごねんせい",
+    "meaning": "Fifth Grade, Fifth year",
+    "context": "classroom",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "答えます",
+    "reading": "こたえます",
+    "meaning": "Answer (a question)",
+    "context": "classroom",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "数えます",
+    "reading": "かぞえます",
+    "meaning": "Count",
+    "context": "classroom",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "単位",
+    "reading": "たんい",
+    "meaning": "Unit, Credit (in school)",
+    "context": "classroom",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "面積",
+    "reading": "めんせき",
+    "meaning": "Area",
+    "context": "classroom",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "体積",
+    "reading": "たいせき",
+    "meaning": "Capacity, volume (of a 3D object)",
+    "context": "classroom",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "容積",
+    "reading": "ようせき",
+    "meaning": "capacity, volume (container capacity)",
+    "context": "classroom",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "計算",
+    "reading": "けいさん",
+    "meaning": "Calculation",
+    "context": "classroom",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "たす",
+    "reading": "たす",
+    "meaning": "Plus (math operator)",
+    "context": "classroom",
+    "frequencyRank": 96,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ひく",
+    "reading": "ひく",
+    "meaning": "Minus (math operator)",
+    "context": "classroom",
+    "frequencyRank": 97,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "わる",
+    "reading": "わる",
+    "meaning": "Divide (math operator, dictionary form)",
+    "context": "classroom",
+    "frequencyRank": 98,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "は",
+    "reading": "は",
+    "meaning": "Equal (math operator)",
+    "context": "classroom",
+    "frequencyRank": 99,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "直線",
+    "reading": "ちょくせん",
+    "meaning": "Straight line",
+    "context": "classroom",
+    "frequencyRank": 100,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "曲線",
+    "reading": "きょくせん",
+    "meaning": "Curved line",
+    "context": "classroom",
+    "frequencyRank": 101,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "点線",
+    "reading": "てんせん",
+    "meaning": "Dotted line",
+    "context": "classroom",
+    "frequencyRank": 102,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "円（丸）",
+    "reading": "えん（まる）",
+    "meaning": "Circle (○ symbol, geometric)",
+    "context": "classroom",
+    "frequencyRank": 103,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "三角（形）",
+    "reading": "さんかく（けい）",
+    "meaning": "Triangle",
+    "context": "classroom",
+    "frequencyRank": 104,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "四角（形）",
+    "reading": "しかく（けい）",
+    "meaning": "Square",
+    "context": "classroom",
+    "frequencyRank": 105,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "計算します",
+    "reading": "けいさんします",
+    "meaning": "Calculate (ます form)",
+    "context": "classroom",
+    "frequencyRank": 106,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "教育",
+    "reading": "きょういく",
+    "meaning": "Education",
+    "context": "classroom",
+    "frequencyRank": 107,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "算盤",
+    "reading": "そろばん",
+    "meaning": "Abacus (Counting Frame)",
+    "context": "classroom",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "鉛筆削り",
+    "reading": "えんぴつけずり",
+    "meaning": "Pencil Sharpener",
+    "context": "classroom",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～倍",
+    "reading": "～ばい",
+    "meaning": "～Times",
+    "context": "classroom",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "点",
+    "reading": "てん",
+    "meaning": "Point, score",
+    "context": "classroom",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "実験",
+    "reading": "じっけん",
+    "meaning": "Experiment",
+    "context": "classroom",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "文学",
+    "reading": "ぶんがく",
+    "meaning": "Literature",
+    "context": "classroom",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "博士",
+    "reading": "はかせ",
+    "meaning": "Doctor",
+    "context": "classroom",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "調べ",
+    "reading": "しらべ",
+    "meaning": "Survey, Research",
+    "context": "classroom",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "塾",
+    "reading": "じゅく",
+    "meaning": "Cram school",
+    "context": "classroom",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～年～組",
+    "reading": "～ねん～くみ",
+    "meaning": "Class ~ of ~th grade",
+    "context": "classroom",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "講師",
+    "reading": "こうし",
+    "meaning": "Lecturer",
+    "context": "classroom",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "付けます、「丸を」",
+    "reading": "つけます、「まるを」",
+    "meaning": "Attach, Put on, Draw or Mark (a circle)",
+    "context": "classroom",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "割ります",
+    "reading": "わります",
+    "meaning": "divide (math operator, ます form)",
+    "context": "classroom",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "答えります",
+    "reading": "こたえります",
+    "meaning": "To answer",
+    "context": "classroom",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "質問します",
+    "reading": "しつもんします",
+    "meaning": "To ask a question",
+    "context": "classroom",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "足します",
+    "reading": "たします",
+    "meaning": "To add",
+    "context": "classroom",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通学します",
+    "reading": "つうがくします",
+    "meaning": "To go to school",
+    "context": "classroom",
+    "frequencyRank": 124,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "世界地図",
+    "reading": "せかいちず",
+    "meaning": "world map",
+    "context": "classroom",
+    "frequencyRank": 125,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学部",
+    "reading": "がくぶ",
+    "meaning": "academic department",
+    "context": "classroom",
+    "frequencyRank": 126,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "見学会",
+    "reading": "けんがくかい",
+    "meaning": "observation tour",
+    "context": "classroom",
+    "frequencyRank": 127,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "授業料",
+    "reading": "じゅぎょうりょう",
+    "meaning": "tuition fee",
+    "context": "classroom",
+    "frequencyRank": 128,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入学試験を受ける",
+    "reading": "にゅうがくしけんをうける",
+    "meaning": "take an entrance examination",
+    "context": "classroom",
+    "frequencyRank": 129,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "合格する",
+    "reading": "ごうかくする",
+    "meaning": "pass (an examination, dictionary form)",
+    "context": "classroom",
+    "frequencyRank": 130,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "進学する",
+    "reading": "しんがくする",
+    "meaning": "proceed to higher education",
+    "context": "classroom",
+    "frequencyRank": 131,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "専攻する",
+    "reading": "せんこうする",
+    "meaning": "specialize in, major in",
+    "context": "classroom",
+    "frequencyRank": 132,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "通学する",
+    "reading": "つうがくする",
+    "meaning": "commute to school",
+    "context": "classroom",
+    "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "願書",
+    "reading": "がんしょ",
+    "meaning": "application",
+    "context": "classroom",
+    "frequencyRank": 134,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "受験する",
+    "reading": "じゅけんする",
+    "meaning": "take an examination",
+    "context": "classroom",
+    "frequencyRank": 135,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "スピーチする",
+    "reading": "スピーチする",
+    "meaning": "give a speech",
+    "context": "classroom",
+    "frequencyRank": 136,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "質問する",
+    "reading": "しつもんする",
+    "meaning": "ask a question",
+    "context": "classroom",
+    "frequencyRank": 137,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "100点",
+    "reading": "ひゃくてん",
+    "meaning": "100 points",
+    "context": "classroom",
+    "frequencyRank": 138,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "100点を取る",
+    "reading": "ひゃくてんをとる",
+    "meaning": "get 100 points",
+    "context": "classroom",
+    "frequencyRank": 139,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出席する",
+    "reading": "しゅっせきする",
+    "meaning": "attend (be present)",
+    "context": "classroom",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "配る",
+    "reading": "くばる",
+    "meaning": "distribute",
+    "context": "classroom",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "学ぶ",
+    "reading": "まなぶ",
+    "meaning": "learn, study",
+    "context": "classroom",
+    "frequencyRank": 142,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "研究する",
+    "reading": "けんきゅうする",
+    "meaning": "research",
+    "context": "classroom",
+    "frequencyRank": 143,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出席率",
+    "reading": "しゅっせきりつ",
+    "meaning": "attendance rate",
+    "context": "classroom",
+    "frequencyRank": 144,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "計算する",
+    "reading": "けいさんする",
+    "meaning": "calculate (dictionary form)",
+    "context": "classroom",
+    "frequencyRank": 145,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "数学",
+    "reading": "すうがく",
+    "meaning": "mathematics, math",
+    "context": "classroom",
+    "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "宿題をやる",
+    "reading": "しゅくだいをやる",
+    "meaning": "do my homework",
+    "context": "classroom",
+    "frequencyRank": 147,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発表する",
+    "reading": "はっぴょうする",
+    "meaning": "announce (present/reveal, e.g. results)",
+    "context": "classroom",
+    "frequencyRank": 148,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "奨学金",
+    "reading": "しょうがくきん",
+    "meaning": "scholarship",
+    "context": "classroom",
+    "frequencyRank": 149,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ランドセル",
+    "reading": "ランドセル",
+    "meaning": "satchel, school backpack for elementary school",
+    "context": "classroom",
+    "frequencyRank": 150,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "英会話",
+    "reading": "えいかいわ",
+    "meaning": "English conversation",
+    "context": "classroom",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グラフ",
+    "reading": "グラフ",
+    "meaning": "graph",
+    "context": "classroom",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "テーマ",
+    "reading": "テーマ",
+    "meaning": "theme, topic, subject matter (from the German word thema)",
+    "context": "classroom",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "研究が進む",
+    "reading": "けんきゅうがすすむ",
+    "meaning": "“The research moves forward.”",
+    "context": "classroom",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "欠席する",
+    "reading": "けっせきする",
+    "meaning": "be absent, not attend",
+    "context": "classroom",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "結果",
+    "reading": "けっか",
+    "meaning": "results",
+    "context": "classroom",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

@@ -1184,5 +1184,678 @@
     "meaning": "to follow the rules",
     "context": "life-events",
     "frequencyRank": 142
+  },
+  {
+    "word": "祝祭日",
+    "reading": "しゅくさいじつ",
+    "meaning": "National holidays",
+    "context": "life-events",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "元日",
+    "reading": "がんじつ",
+    "meaning": "New Year's Day (Jan 1st)",
+    "context": "life-events",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "建国記念の日",
+    "reading": "きんこくきねんひ",
+    "meaning": "National Foundation day",
+    "context": "life-events",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "春分の日",
+    "reading": "しゅんぶんのひ",
+    "meaning": "Vernal Equinox day",
+    "context": "life-events",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "昭和の日",
+    "reading": "しょうわのひ",
+    "meaning": "Showa day",
+    "context": "life-events",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "憲法記念日",
+    "reading": "けんぽうきねんび",
+    "meaning": "Constitution Memorial Day",
+    "context": "life-events",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "緑の日",
+    "reading": "みどりのひ",
+    "meaning": "Greenery day",
+    "context": "life-events",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子供の日",
+    "reading": "こどものひ",
+    "meaning": "Children's day",
+    "context": "life-events",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "海の日",
+    "reading": "うみのひ",
+    "meaning": "Marine day",
+    "context": "life-events",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "敬老の日",
+    "reading": "けいろうのひ",
+    "meaning": "Respect-for-the-aged Day",
+    "context": "life-events",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "秋分の日",
+    "reading": "しゅうぶんのひ",
+    "meaning": "Autumnal Equinox",
+    "context": "life-events",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "体育の日",
+    "reading": "たいいくのひ",
+    "meaning": "Health and Sports day",
+    "context": "life-events",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "文化の日",
+    "reading": "ぶんかのひ",
+    "meaning": "Culture day",
+    "context": "life-events",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "勤労感謝の日",
+    "reading": "きんろうかんしゃのひ",
+    "meaning": "Labor thanks giving day",
+    "context": "life-events",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "天皇誕生日",
+    "reading": "てんのうたんじょうび",
+    "meaning": "The emperor's Birthday",
+    "context": "life-events",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お祭り",
+    "reading": "おまつり",
+    "meaning": "Festival",
+    "context": "life-events",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "結婚します",
+    "reading": "けっこんします",
+    "meaning": "Get married",
+    "context": "life-events",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "着物",
+    "reading": "きもの",
+    "meaning": "Kimono",
+    "context": "life-events",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "生まれます",
+    "reading": "うまれます",
+    "meaning": "Be born",
+    "context": "life-events",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おめでとうございます",
+    "reading": "おめでとうございます",
+    "meaning": "Congratulations",
+    "context": "life-events",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "正月",
+    "reading": "しょうがつ",
+    "meaning": "New Year's Day (the New Year season)",
+    "context": "life-events",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "入学祝い",
+    "reading": "にゅうがくいわい",
+    "meaning": "Admission gift",
+    "context": "life-events",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "卒魚祝い",
+    "reading": "そつぎょいわい",
+    "meaning": "Graduation gift",
+    "context": "life-events",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "結婚祝い",
+    "reading": "けっこんいわい",
+    "meaning": "Wedding gift",
+    "context": "life-events",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出産祝い",
+    "reading": "しゅっさんいわい",
+    "meaning": "Birth gift",
+    "context": "life-events",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お中元",
+    "reading": "おちゅげん",
+    "meaning": "Gift to person you have respect",
+    "context": "life-events",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子どもが生まれます",
+    "reading": "こどもがうまれます",
+    "meaning": "Have a child",
+    "context": "life-events",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "離婚します",
+    "reading": "りこんします",
+    "meaning": "Divorce",
+    "context": "life-events",
+    "frequencyRank": 170,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "再婚します",
+    "reading": "さいこんします",
+    "meaning": "Marry again",
+    "context": "life-events",
+    "frequencyRank": 171,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "死にます",
+    "reading": "しにます",
+    "meaning": "Die",
+    "context": "life-events",
+    "frequencyRank": 172,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運動会",
+    "reading": "うんどうかい",
+    "meaning": "Athletic meeting",
+    "context": "life-events",
+    "frequencyRank": 173,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "花火",
+    "reading": "はなび",
+    "meaning": "Fireworks",
+    "context": "life-events",
+    "frequencyRank": 174,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "始まります",
+    "reading": "はじまります",
+    "meaning": "[a ceremony] begin, start",
+    "context": "life-events",
+    "frequencyRank": 175,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "連休",
+    "reading": "れんきゅう",
+    "meaning": "Consecutive holiday",
+    "context": "life-events",
+    "frequencyRank": 176,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "結婚式",
+    "reading": "けっこんしき",
+    "meaning": "Wedding ceremony",
+    "context": "life-events",
+    "frequencyRank": 177,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "亡くなります",
+    "reading": "なくなります",
+    "meaning": "Pass away, die",
+    "context": "life-events",
+    "frequencyRank": 178,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "悲しみ",
+    "reading": "かなしみ",
+    "meaning": "Sorrow, sadness",
+    "context": "life-events",
+    "frequencyRank": 179,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お月見",
+    "reading": "おつきみ",
+    "meaning": "The moon viewing festival",
+    "context": "life-events",
+    "frequencyRank": 180,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お見合い",
+    "reading": "おみあい",
+    "meaning": "Interview prior to marriage",
+    "context": "life-events",
+    "frequencyRank": 181,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "縁起が悪い",
+    "reading": "えんぎがわるい",
+    "meaning": "Unluckily, Ill-omened",
+    "context": "life-events",
+    "frequencyRank": 182,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "meaning": "Gift, Present",
+    "context": "life-events",
+    "frequencyRank": 183,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "婚約します",
+    "reading": "こんやくします",
+    "meaning": "Be engaged",
+    "context": "life-events",
+    "frequencyRank": 184,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会場",
+    "reading": "かいじょう",
+    "meaning": "Meeting place, hall",
+    "context": "life-events",
+    "frequencyRank": 185,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "年末",
+    "reading": "ねんまつ",
+    "meaning": "end of year",
+    "context": "life-events",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お団子",
+    "reading": "おだんご",
+    "meaning": "rice dumpling",
+    "context": "life-events",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "月を見る",
+    "reading": "つきをみる",
+    "meaning": "see the moon",
+    "context": "life-events",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おせち料理",
+    "reading": "おせちりょうり",
+    "meaning": "traditional New Year’s food (primarily food eaten to celebrate the New Year)",
+    "context": "life-events",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "行事",
+    "reading": "ぎょうじ",
+    "meaning": "event, occasion",
+    "context": "life-events",
+    "frequencyRank": 190,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大みそか",
+    "reading": "おおみそか",
+    "meaning": "new year’s eve",
+    "context": "life-events",
+    "frequencyRank": 191,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お盆",
+    "reading": "おぼん",
+    "meaning": "obon festival",
+    "context": "life-events",
+    "frequencyRank": 192,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "七五三",
+    "reading": "しちごさん",
+    "meaning": "Seven-Five-Three Festival (Festival celebrating the growth of children for boys when they are three and five years old and for girls when they are three and seven years old)",
+    "context": "life-events",
+    "frequencyRank": 193,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "節分",
+    "reading": "せつぶん",
+    "meaning": "Traditional end of winter (Held the day before the traditional beginning of spring (around February 3). On the evening of this day, beans are thrown around the house to ward off evil)",
+    "context": "life-events",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "土用の丑の日",
+    "reading": "どようのうしのひ",
+    "meaning": "Midsummer Day of the Ox",
+    "context": "life-events",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ひなまつり",
+    "reading": "ひなまつり",
+    "meaning": "Doll Festival (Festival held on March 3 for celebrating the growth of young girls)",
+    "context": "life-events",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "新年",
+    "reading": "しんねん",
+    "meaning": "New Year’s Day",
+    "context": "life-events",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お赤飯",
+    "reading": "おせきはん",
+    "meaning": "festive red rice",
+    "context": "life-events",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "先祖",
+    "reading": "せんぞ",
+    "meaning": "ancestor",
+    "context": "life-events",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "山車",
+    "reading": "だし",
+    "meaning": "parade float",
+    "context": "life-events",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "新しい年",
+    "reading": "あたらしいとし",
+    "meaning": "a new year, the coming year",
+    "context": "life-events",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "年賀状",
+    "reading": "ねんがじょう",
+    "meaning": "New Year’s greeting card",
+    "context": "life-events",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "祈る",
+    "reading": "いのる",
+    "meaning": "pray",
+    "context": "life-events",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お祝いする",
+    "reading": "おいわいする",
+    "meaning": "celebrate",
+    "context": "life-events",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "５円玉",
+    "reading": "ごえんだま",
+    "meaning": "five yen coin",
+    "context": "life-events",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鬼",
+    "reading": "おに",
+    "meaning": "demon, devil",
+    "context": "life-events",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "提灯",
+    "reading": "ちょうちん",
+    "meaning": "paper lantern",
+    "context": "life-events",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハロウィン",
+    "reading": "ハロウィン",
+    "meaning": "Halloween",
+    "context": "life-events",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

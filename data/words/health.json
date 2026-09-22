@@ -1554,5 +1554,624 @@
     "tags": [
       "5000"
     ]
+  },
+  {
+    "word": "眼鏡",
+    "reading": "めがね",
+    "meaning": "Glasses",
+    "context": "health",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "吸います",
+    "reading": "すいます",
+    "meaning": "Smoke (inhale, ます form)",
+    "context": "health",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "元気",
+    "reading": "げんき",
+    "meaning": "Healthy, Cheerful",
+    "context": "health",
+    "frequencyRank": 194,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "調子がいい",
+    "reading": "ちょうしがいい",
+    "meaning": "Be in Good condition",
+    "context": "health",
+    "frequencyRank": 195,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "調子",
+    "reading": "ちょうし",
+    "meaning": "Condition",
+    "context": "health",
+    "frequencyRank": 196,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気分がいい",
+    "reading": "きぶんがいい",
+    "meaning": "Feel well",
+    "context": "health",
+    "frequencyRank": 197,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "走ります",
+    "reading": "はしります",
+    "meaning": "Run, Drive down the road",
+    "context": "health",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "太っている",
+    "reading": "ふっている",
+    "meaning": "Fat",
+    "context": "health",
+    "frequencyRank": 199,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やせている",
+    "reading": "やせている",
+    "meaning": "Thin",
+    "context": "health",
+    "frequencyRank": 200,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運動します",
+    "reading": "うんどうします",
+    "meaning": "Take exercise (ます form)",
+    "context": "health",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "無理をします",
+    "reading": "むりをします",
+    "meaning": "Work more than one's capacity",
+    "context": "health",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ゆっくりします",
+    "reading": "ゆっくりします",
+    "meaning": "Take one's time",
+    "context": "health",
+    "frequencyRank": 203,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "太ります",
+    "reading": "ふとります",
+    "meaning": "Get fat",
+    "context": "health",
+    "frequencyRank": 204,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やせます",
+    "reading": "やせます",
+    "meaning": "Get slim, loose weight",
+    "context": "health",
+    "frequencyRank": 205,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "規則正しい生活をする",
+    "reading": "きそくただしいせいかつをする",
+    "meaning": "Lead a well regulated life",
+    "context": "health",
+    "frequencyRank": 206,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "早寝、早起きをする",
+    "reading": "はやね、はやおきをする",
+    "meaning": "Keep early hours",
+    "context": "health",
+    "frequencyRank": 207,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運動する",
+    "reading": "うんどうする",
+    "meaning": "take exercise (dictionary form)",
+    "context": "health",
+    "frequencyRank": 208,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よく歩く",
+    "reading": "よくあるく",
+    "meaning": "Walk a lot",
+    "context": "health",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "好き嫌いがない",
+    "reading": "すききらいがない",
+    "meaning": "Have no particular likes and dislikes",
+    "context": "health",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "栄養のバランスを考えて食べる",
+    "reading": "えいようのバランスをかんがえてたべる",
+    "meaning": "Have a balanced diet",
+    "context": "health",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "健康診断を受ける",
+    "reading": "けんこうしんだんをうける",
+    "meaning": "Have health checks",
+    "context": "health",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夜更かしをする",
+    "reading": "よふかしをする",
+    "meaning": "Sit up late",
+    "context": "health",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あまり運動しない",
+    "reading": "あまりうんどうしない",
+    "meaning": "Take little exercises",
+    "context": "health",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "好き嫌いがある",
+    "reading": "すききらいがある",
+    "meaning": "Have many likes and dislikes",
+    "context": "health",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よくインスウタント食品を食べる",
+    "reading": "よくインスウタントしょくひんをたべる",
+    "meaning": "Often eat instant foods",
+    "context": "health",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "外食が多い",
+    "reading": "がいしょくがおおい",
+    "meaning": "Often eat out",
+    "context": "health",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "たばこを吸う",
+    "reading": "たばこをすう",
+    "meaning": "smoke (a cigarette, dictionary form)",
+    "context": "health",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よくお酒を飲む",
+    "reading": "よくおさけをのむ",
+    "meaning": "Drink a lot",
+    "context": "health",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "炭水化物",
+    "reading": "たんすいかぶつ",
+    "meaning": "Carbohydrates",
+    "context": "health",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "脂肪",
+    "reading": "しぼう",
+    "meaning": "Fat, oil",
+    "context": "health",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "たんばく質",
+    "reading": "たんばくしつ",
+    "meaning": "Protein",
+    "context": "health",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "汗",
+    "reading": "あせ",
+    "meaning": "Perspiration (Sweat)",
+    "context": "health",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "測ります",
+    "reading": "はかります",
+    "meaning": "Measure, Weigh",
+    "context": "health",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "meaning": "Strong, Healthy",
+    "context": "health",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "長生きします",
+    "reading": "ながいきします",
+    "meaning": "Live long",
+    "context": "health",
+    "frequencyRank": 226,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "平均寿命",
+    "reading": "へいきんじゅみょう",
+    "meaning": "Average life span",
+    "context": "health",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "のどが渇きます",
+    "reading": "のどがかわきます",
+    "meaning": "Thirsty",
+    "context": "health",
+    "frequencyRank": 228,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "疲れ",
+    "reading": "つかれ",
+    "meaning": "fatigue, tiredness",
+    "context": "health",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "取れる",
+    "reading": "とれる",
+    "meaning": "relieve, break free from",
+    "context": "health",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "パンパン",
+    "reading": "パンパン",
+    "meaning": "tense, full (state where it feels as if your muscles are being stretched tightly)",
+    "context": "health",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "栄養",
+    "reading": "えいよう",
+    "meaning": "nutrition",
+    "context": "health",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "カロリー",
+    "reading": "カロリー",
+    "meaning": "calorie",
+    "context": "health",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ストレス",
+    "reading": "ストレス",
+    "meaning": "stress",
+    "context": "health",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "体脂肪",
+    "reading": "たいしぼう",
+    "meaning": "body fat",
+    "context": "health",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ネックストレッチャー",
+    "reading": "ネックストレッチャー",
+    "meaning": "neck brace, neck collar",
+    "context": "health",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バランス",
+    "reading": "バランス",
+    "meaning": "balance",
+    "context": "health",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ビタミン",
+    "reading": "ビタミン",
+    "meaning": "vitamin C",
+    "context": "health",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ヘルスケア",
+    "reading": "ヘルスケア",
+    "meaning": "healthcare, fitness",
+    "context": "health",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マッサージ器",
+    "reading": "マッサージき",
+    "meaning": "massage machine",
+    "context": "health",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "運動不足",
+    "reading": "うんどうぶそく",
+    "meaning": "lack of exercise",
+    "context": "health",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "こる",
+    "reading": "こる",
+    "meaning": "become stiff",
+    "context": "health",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たまる",
+    "reading": "たまる",
+    "meaning": "build up",
+    "context": "health",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "疲れを取る",
+    "reading": "つかれをとる",
+    "meaning": "relieve one’s fatigue",
+    "context": "health",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "眠る",
+    "reading": "ねむる",
+    "meaning": "sleep (dictionary form)",
+    "context": "health",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "測る",
+    "reading": "はかる",
+    "meaning": "measure",
+    "context": "health",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "太る",
+    "reading": "ふとる",
+    "meaning": "gain weight, get fat",
+    "context": "health",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "痩せる",
+    "reading": "やせる",
+    "meaning": "lose weight, become thin",
+    "context": "health",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "冷える",
+    "reading": "ひえる",
+    "meaning": "chill, get cold",
+    "context": "health",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "長生きする",
+    "reading": "ながいきする",
+    "meaning": "live a long life",
+    "context": "health",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不安",
+    "reading": "ふあん",
+    "meaning": "unease",
+    "context": "health",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

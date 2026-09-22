@@ -299,5 +299,360 @@
     "meaning": "coin locker",
     "context": "station",
     "frequencyRank": 40
+  },
+  {
+    "word": "地下鉄",
+    "reading": "ちかてつ",
+    "meaning": "Subway",
+    "context": "station",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "止めます",
+    "reading": "とめます",
+    "meaning": "Stop, Park",
+    "context": "station",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "切符売り場",
+    "reading": "きっぷうりば",
+    "meaning": "Ticket office, ticket area",
+    "context": "station",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "自動券売機",
+    "reading": "じどうけんばいき",
+    "meaning": "Ticket machine",
+    "context": "station",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "改札口",
+    "reading": "かいさつぐち",
+    "meaning": "Ticket barrier",
+    "context": "station",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "東口",
+    "reading": "ひがしぐち",
+    "meaning": "East exit",
+    "context": "station",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "西口",
+    "reading": "にしぐち",
+    "meaning": "West exit",
+    "context": "station",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "南口",
+    "reading": "みなみぐち",
+    "meaning": "South exit",
+    "context": "station",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中央口",
+    "reading": "ちゅうおうぐち",
+    "meaning": "Central exit",
+    "context": "station",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "売店",
+    "reading": "ばいてん",
+    "meaning": "Kiosk",
+    "context": "station",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "片道",
+    "reading": "かたみち",
+    "meaning": "One way (trip)",
+    "context": "station",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "往復",
+    "reading": "おうふく",
+    "meaning": "Round trip",
+    "context": "station",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "乗ります",
+    "reading": "のります",
+    "meaning": "Ride, get on",
+    "context": "station",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "乗り換えます",
+    "reading": "のりかえます",
+    "meaning": "Change (Trains)",
+    "context": "station",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "踏切",
+    "reading": "ふみきり",
+    "meaning": "Railroad crossing",
+    "context": "station",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "着きます",
+    "reading": "つきます",
+    "meaning": "Arrive",
+    "context": "station",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中央線",
+    "reading": "ちゅうおうせん",
+    "meaning": "Train line",
+    "context": "station",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "西荻窪駅",
+    "reading": "にしおぎくぼえき",
+    "meaning": "Nearest Station",
+    "context": "station",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "込みます",
+    "reading": "こみます",
+    "meaning": "[a road] Get crowded",
+    "context": "station",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すきます",
+    "reading": "すきます",
+    "meaning": "[a road] Get empty",
+    "context": "station",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "網棚",
+    "reading": "あみだな",
+    "meaning": "Rack",
+    "context": "station",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaning": "Locomotive",
+    "context": "station",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "汽船",
+    "reading": "きせん",
+    "meaning": "Steam boat",
+    "context": "station",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出ます「バスが」",
+    "reading": "でます「バスが」",
+    "meaning": "Leave, depart (a bus)",
+    "context": "station",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "下車します",
+    "reading": "げしゃします",
+    "meaning": "To get off",
+    "context": "station",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "バスが出る",
+    "reading": "バスがでる",
+    "meaning": "(They) run a bus service.",
+    "context": "station",
+    "frequencyRank": 66,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "新宿行き",
+    "reading": "しんじゅくいき",
+    "meaning": "bound for Shinjuku",
+    "context": "station",
+    "frequencyRank": 67,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "線路",
+    "reading": "せんろ",
+    "meaning": "(train, subway) line",
+    "context": "station",
+    "frequencyRank": 68,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "乗り過ごす",
+    "reading": "のりすごす",
+    "meaning": "miss one’s stop",
+    "context": "station",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "駅を出る",
+    "reading": "えきをでる",
+    "meaning": "leave a station",
+    "context": "station",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "終点",
+    "reading": "しゅうてん",
+    "meaning": "final stop",
+    "context": "station",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アナウンスする",
+    "reading": "アナウンスする",
+    "meaning": "Announce (broadcast/public announcement)",
+    "context": "station",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "席がなくなる",
+    "reading": "せきがなくなる",
+    "meaning": "“There are no more seats left.”",
+    "context": "station",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "駅員さん",
+    "reading": "えきいんさん",
+    "meaning": "station attendant",
+    "context": "station",
+    "frequencyRank": 74,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "向かう",
+    "reading": "むかう",
+    "meaning": "leave for, face (a certain direction)",
+    "context": "station",
+    "frequencyRank": 75,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

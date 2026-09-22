@@ -4791,5 +4791,351 @@
     "meaning": "to understand",
     "translation": "If you look at the map, you'll understand the way.",
     "context": "outings"
+  },
+  {
+    "sentence": "船の時間は、どうやって調べたらいいですか？",
+    "target": "船",
+    "reading": "ふね",
+    "fullReading": "ふねのじかんは、どうやってしらべたらいいですか？",
+    "meaning": "Ship",
+    "translation": "How can I find out the ship's schedule?",
+    "context": "outings"
+  },
+  {
+    "sentence": "私は写真を撮ります。",
+    "target": "撮ります",
+    "reading": "とります",
+    "fullReading": "わたしはしゃしんをとります。",
+    "meaning": "Take (a photograph)",
+    "translation": "I take a photo.",
+    "context": "outings"
+  },
+  {
+    "sentence": "お花見に行きませんか？",
+    "target": "お花見",
+    "reading": "おはなみ",
+    "fullReading": "お花見に行きませんか？",
+    "meaning": "Cherry blossom viewing",
+    "translation": "Why don't we go and see the cherry blossoms?",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "約束を破らないでよ。",
+    "target": "約束",
+    "reading": "やくそく",
+    "fullReading": "約束を破らないでよ。",
+    "meaning": "Appointment, promise",
+    "translation": "Don't go back on your promise.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "猫は年に２・３回ほど発情期を迎えます。",
+    "target": "迎えます",
+    "reading": "むかえます",
+    "fullReading": "猫は年に２・３回ほど発情期を迎えます。",
+    "meaning": "Go to meet, Welcome",
+    "translation": "Cats go into heat two or three times a year.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その植物園は薔薇の花が満開だった。",
+    "target": "植物園",
+    "reading": "しょくぶつえん",
+    "fullReading": "その植物園は薔薇の花が満開だった。",
+    "meaning": "Botanical Garden",
+    "translation": "The roses were in full bloom in the botanical garden.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今から出かけます。",
+    "target": "出かけます",
+    "reading": "でかけます",
+    "fullReading": "いまからでかけます。",
+    "meaning": "Go out",
+    "translation": "I'm going out now.",
+    "context": "outings"
+  },
+  {
+    "sentence": "おおみそかには電車は終夜運転します。",
+    "target": "運転します",
+    "reading": "うんてんします",
+    "fullReading": "おおみそかには電車は終夜運転します。",
+    "meaning": "Driving",
+    "translation": "On New Year's Eve, the trains will run all night.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "牛が牧場で草を食べている。",
+    "target": "牧場",
+    "reading": "ぼくじょう",
+    "fullReading": "牛が牧場で草を食べている。",
+    "meaning": "Ranch, stock farm",
+    "translation": "Cows are eating grass in the meadow.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ワシントン市の友人宅に泊まります。",
+    "target": "泊まります",
+    "reading": "とまります",
+    "fullReading": "ワシントン市の友人宅に泊まります。",
+    "meaning": "Stay (at a hotel)",
+    "translation": "I'm staying at my friend's house in Washington City.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "レジまでご案内します。",
+    "target": "案内します",
+    "reading": "あんないします",
+    "fullReading": "レジまでごあんないします。",
+    "meaning": "Show around, show the way",
+    "translation": "I'll guide you to the cash register.",
+    "context": "outings"
+  },
+  {
+    "sentence": "丘の上から町がよく見えます。",
+    "target": "見えます",
+    "reading": "みえます",
+    "fullReading": "おかのうえからまちがよくみえます。",
+    "meaning": "[a mountain] can be seen",
+    "translation": "You can see the town well from the top of the hill.",
+    "context": "outings"
+  },
+  {
+    "sentence": "公園で景色の絵を描く。",
+    "target": "景色",
+    "reading": "けしき",
+    "fullReading": "こうえんでけしきのえをかく。",
+    "meaning": "Scenery, view",
+    "translation": "I draw a picture of the scenery in the park.",
+    "context": "outings"
+  },
+  {
+    "sentence": "観光案内書をもらえますか。",
+    "target": "案内書",
+    "reading": "あんないしょ",
+    "fullReading": "観光案内書をもらえますか。",
+    "meaning": "Guide book",
+    "translation": "Would you give me some travel brochures from your country?",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この温泉には、家族風呂などの入浴施設があります。",
+    "target": "温泉",
+    "reading": "おんせん",
+    "fullReading": "このおんせんには、かぞくぶろなどのにゅうよくしせつがあります。",
+    "meaning": "Hot spring, spa",
+    "translation": "This hot spring has bathing facilities such as family baths.",
+    "context": "outings"
+  },
+  {
+    "sentence": "夜行バスが運休になっちゃったから友達んちに泊めてもらうことにした。",
+    "target": "夜行バス",
+    "reading": "やこうバス",
+    "fullReading": "夜行バスが運休になっちゃったから友達んちに泊めてもらうことにした。",
+    "meaning": "Night bus",
+    "translation": "The night bus service was suspended, so I decided to spend the night at my friend's house.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "外国人旅行者には免税の特権がある。",
+    "target": "旅行者",
+    "reading": "りょこうしゃ",
+    "fullReading": "外国人旅行者には免税の特権がある。",
+    "meaning": "Travel agency",
+    "translation": "We give foreign tourists the privilege of tax exemption.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "まもなくお会いできることを楽しみにしています。",
+    "target": "楽しみにしています",
+    "reading": "たのしみにしています",
+    "fullReading": "まもなくお会いできることを楽しみにしています。",
+    "meaning": "Be looking forward to, be expecting",
+    "translation": "I am looking forward to seeing you soon.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "明日天気なら外出します。",
+    "target": "外出します",
+    "reading": "がいしゅします",
+    "fullReading": "明日天気なら外出します。",
+    "meaning": "To go out",
+    "translation": "I will go out if it is fine tomorrow.",
+    "context": "outings",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "冬休みに沖縄へ旅行します。",
+    "target": "旅行します",
+    "reading": "りょこうします",
+    "fullReading": "ふゆやすみにおきなわへりょこうします。",
+    "meaning": "To travel",
+    "translation": "I'll travel to Okinawa during winter break.",
+    "context": "outings"
+  },
+  {
+    "sentence": "彼女は背中にリュックサックを背おっている。",
+    "fullReading": "彼女は背中にリュックサックを背おっている。",
+    "translation": "She is carrying a backpack on her back.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "リュックサック",
+    "reading": "リュックサック",
+    "meaning": "rucksack, backpack",
+    "context": "outings"
+  },
+  {
+    "sentence": "タクシー乗り場は、あちらです。",
+    "fullReading": "たくしーのりばは、あちらです。",
+    "translation": "The taxi stand is over there.",
+    "target": "タクシー",
+    "reading": "タクシー",
+    "meaning": "taxi",
+    "context": "outings"
+  },
+  {
+    "sentence": "６人宿泊させて欲しい。",
+    "fullReading": "６人宿泊させて欲しい。",
+    "translation": "We need accommodation for six.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "宿泊",
+    "reading": "しゅくはく",
+    "meaning": "lodging",
+    "context": "outings"
+  },
+  {
+    "sentence": "朝食時間帯はご利用できません。",
+    "fullReading": "ちょうしょくじかんたいはごりようできません。",
+    "translation": "Not valid during breakfast hours.",
+    "target": "朝食",
+    "reading": "ちょうしょく",
+    "meaning": "breakfast",
+    "context": "outings"
+  },
+  {
+    "sentence": "夕食に魚を焼く。",
+    "fullReading": "ゆうしょくにさかなをやく。",
+    "translation": "I grill fish for dinner.",
+    "target": "夕食",
+    "reading": "ゆうしょく",
+    "meaning": "dinner",
+    "context": "outings"
+  },
+  {
+    "sentence": "鯨はプランクトンと小魚を餌にしている。",
+    "fullReading": "鯨はプランクトンと小魚を餌にしている。",
+    "translation": "Whales feed on plankton and small fish.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "プラン",
+    "reading": "プラン",
+    "meaning": "plan",
+    "context": "outings"
+  },
+  {
+    "sentence": "イルカは哺乳類の一種です。",
+    "fullReading": "イルカは哺乳類の一種です。",
+    "translation": "A dolphin is a kind of mammal.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "イルカ",
+    "reading": "いるか",
+    "meaning": "dolphin",
+    "context": "outings"
+  },
+  {
+    "sentence": "生活ガイドブックは、外国語の翻訳があります。",
+    "fullReading": "せいかつガイドブックは、がいこくごのほんやくがあります。",
+    "translation": "The living guidebook has foreign language translations.",
+    "target": "ガイドブック",
+    "reading": "ガイドブック",
+    "meaning": "guidebook",
+    "context": "outings"
+  },
+  {
+    "sentence": "シングルルームを予約したいのですが。",
+    "fullReading": "シングルルームを予約したいのですが。",
+    "translation": "I'd like to reserve a single room.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "シングル",
+    "reading": "シングル",
+    "meaning": "single",
+    "context": "outings"
+  },
+  {
+    "sentence": "ツインの部屋にエキストラベッドを入れてください。",
+    "fullReading": "ツインの部屋にエキストラベッドを入れてください。",
+    "translation": "I'd like a twin with an extra bed.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ツイン",
+    "reading": "ツイン",
+    "meaning": "twin",
+    "context": "outings"
+  },
+  {
+    "sentence": "姉は有名なホテルでフロントの仕事をしています。",
+    "fullReading": "あねはゆうめいなホテルでフロントのしごとをしています。",
+    "translation": "My older sister works at the front desk of a famous hotel.",
+    "target": "フロント",
+    "reading": "フロント",
+    "meaning": "front desk",
+    "context": "outings"
+  },
+  {
+    "sentence": "お化け屋敷に行くの。夜寝られなくなっちゃうよ。",
+    "fullReading": "お化け屋敷に行くの。夜寝られなくなっちゃうよ。",
+    "translation": "The haunted house? I won't be able to sleep at night.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "お化け屋敷",
+    "reading": "おばけやしき",
+    "meaning": "haunted house",
+    "context": "outings"
+  },
+  {
+    "sentence": "戦前、ヨーロッパへ行きました。",
+    "fullReading": "戦前、ヨーロッパへ行きました。",
+    "translation": "I went to Europe before the war.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ヨーロッパ",
+    "reading": "ヨーロッパ",
+    "meaning": "Europe",
+    "context": "outings"
+  },
+  {
+    "sentence": "宇宙船は月を回る軌道を外れている。",
+    "fullReading": "宇宙船は月を回る軌道を外れている。",
+    "translation": "The spaceship is out of orbit around the moon.",
+    "target": "回る",
+    "reading": "まわる",
+    "meaning": "go around",
+    "context": "outings"
   }
 ]

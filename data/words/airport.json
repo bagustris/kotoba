@@ -296,5 +296,149 @@
     "meaning": "arrival lobby",
     "context": "airport",
     "frequencyRank": 40
+  },
+  {
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "meaning": "Airplane",
+    "context": "airport",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "荷物",
+    "reading": "にもつ",
+    "meaning": "Baggage, Parcel",
+    "context": "airport",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning": "Airport",
+    "context": "airport",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "入国管理局",
+    "reading": "にゅうこくかんりきょく",
+    "meaning": "Immigration bureau (full term)",
+    "context": "airport",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "要ります",
+    "reading": "いります",
+    "meaning": "Need, Require (a passport)",
+    "context": "airport",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出発します",
+    "reading": "しゅっぱつします",
+    "meaning": "Depart",
+    "context": "airport",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "到着します",
+    "reading": "とうちゃくします",
+    "meaning": "Arrive (formal)",
+    "context": "airport",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～便",
+    "reading": "～びん",
+    "meaning": "Flight, Flight number",
+    "context": "airport",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「荷物が」落ちます",
+    "reading": "「にもつが」おちます",
+    "meaning": "[baggage] fall down",
+    "context": "airport",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "入管",
+    "reading": "にゅうかん",
+    "meaning": "immigration bureau (abbreviation)",
+    "context": "airport",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "再入国ビザ",
+    "reading": "さいにゅうこくビザ",
+    "meaning": "Re-entry visa",
+    "context": "airport",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "帰国します",
+    "reading": "きこくします",
+    "meaning": "To return to one's country",
+    "context": "airport",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "meaning": "suitcase",
+    "context": "airport",
+    "frequencyRank": 53,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "預かる",
+    "reading": "あずかる",
+    "meaning": "leave (something, someone) in someone’s care, check in (baggage)",
+    "context": "airport",
+    "frequencyRank": 54,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

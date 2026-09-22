@@ -970,5 +970,317 @@
     "meaning": "hospital evaluation",
     "translation": "The hospital underwent an evaluation by a third-party organization.",
     "context": "hospital"
+  },
+  {
+    "sentence": "今日歯医者へ行きました。",
+    "target": "歯医者",
+    "reading": "はいしゃ",
+    "fullReading": "今日歯医者へ行きました。",
+    "meaning": "Dentist, Dentist's",
+    "translation": "Today I went to the dentist's.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "看護婦は白衣を着ている。",
+    "target": "看護婦",
+    "reading": "かんごふ",
+    "fullReading": "看護婦は白衣を着ている。",
+    "meaning": "Nurse",
+    "translation": "The nurse is dressed in white.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "空腹でおなかがぺしゃんこだ。",
+    "target": "おなか",
+    "reading": "おなか",
+    "fullReading": "空腹でおなかがぺしゃんこだ。",
+    "meaning": "Stomach",
+    "translation": "My stomach is clenched with hunger.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "かぜをひくと、せきが出るのは普通です。",
+    "target": "かぜ",
+    "reading": "かぜ",
+    "fullReading": "かぜをひくと、せきがでるのはふつうです。",
+    "meaning": "Cold, Flu",
+    "translation": "It's normal to have a cough when you catch a cold.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "先生が「どうしましたか？」と聞きました。",
+    "target": "どうしましたか",
+    "reading": "どうしましたか",
+    "fullReading": "せんせいが「どうしましたか？」とききました。",
+    "meaning": "What Seems to be the problem?",
+    "translation": "The doctor asked, 'What's wrong?'",
+    "context": "hospital"
+  },
+  {
+    "sentence": "朝から頭が痛いです。",
+    "target": "頭が痛い",
+    "reading": "あたまがいたい",
+    "fullReading": "あさからあたまがいたいです。",
+    "meaning": "have a Headache",
+    "translation": "My head has hurt since this morning.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "おなかが痛いんです。胃腸薬をください。",
+    "target": "おなかが痛い",
+    "reading": "おなかが痛い",
+    "fullReading": "おなかが痛いんです。胃腸薬をください。",
+    "meaning": "have a Stomachache",
+    "translation": "My stomach hurts. Can I have some stomach medicine?",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "昨日から歯が痛いです。",
+    "target": "歯が痛い",
+    "reading": "はがいたい",
+    "fullReading": "きのうからはがいたいです。",
+    "meaning": "have a Toothache",
+    "translation": "My tooth has been hurting since yesterday.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "せきが出るので、マスクをしています。",
+    "target": "せきが出る",
+    "reading": "せきがでる",
+    "fullReading": "せきがでるので、マスクをしています。",
+    "meaning": "have a Cough",
+    "translation": "I'm wearing a mask because I have a cough.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "最近食欲がないんです。",
+    "target": "食欲がない",
+    "reading": "しょくよくがない",
+    "fullReading": "最近食欲がないんです。",
+    "meaning": "have No Appetite",
+    "translation": "Recently I have had no appetite.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "熱はないのに、体がだるいです。",
+    "target": "体がだるい",
+    "reading": "からだがだるい",
+    "fullReading": "ねつはないのに、からだがだるいです。",
+    "meaning": "feel Weary",
+    "translation": "I don't have a fever, but my body feels sluggish.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "盲腸のようですね。",
+    "target": "盲腸",
+    "reading": "むちょう",
+    "fullReading": "盲腸のようですね。",
+    "meaning": "Appendicitis",
+    "translation": "I believe you have appendicitis.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ぎっくり腰なんです。",
+    "target": "ぎっくり腰",
+    "reading": "ぎっくりごし",
+    "fullReading": "ぎっくり腰なんです。",
+    "meaning": "Slipped Disk",
+    "translation": "I have a strained back.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "転んで足を骨折し、外科に通っています。",
+    "target": "骨折",
+    "reading": "こつせつ",
+    "fullReading": "ころんであしをおって、げかにかよっています。",
+    "meaning": "Bone Fracture",
+    "translation": "I fell and broke my leg; I go to the surgery department.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "私は大変気分が悪い。ゲロをはきたいです。",
+    "target": "気分が悪い",
+    "reading": "きぶんがわるい",
+    "fullReading": "私は大変気分が悪い。ゲロをはきたいです。",
+    "meaning": "Feel ill",
+    "translation": "I feel very sick. I want to throw up.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "自然に治りますよ。",
+    "target": "治ります",
+    "reading": "なおります",
+    "fullReading": "自然に治りますよ。",
+    "meaning": "Recover from, get well",
+    "translation": "It'll cure itself naturally.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このお祭りは、朝から晩まで続きます。",
+    "target": "続きます",
+    "reading": "つづきます",
+    "fullReading": "このおまつりは、あさからばんまでつづきます。",
+    "meaning": "Continue (high temperature)",
+    "translation": "This festival continues from morning to night.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "そんな薄着ではかぜをひきますよ。",
+    "target": "ひきます",
+    "reading": "ひきます",
+    "fullReading": "そんな薄着ではかぜをひきますよ。",
+    "meaning": "Catch (a cold)",
+    "translation": "You'll catch cold in such thin clothing.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女は重い病気にかかっている。",
+    "target": "重い病気",
+    "reading": "おもいびょうき",
+    "fullReading": "彼女は重い病気にかかっている。",
+    "meaning": "Serious illness",
+    "translation": "She's suffering from a serious disease.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "看護婦は体温計で彼の体温を計った。",
+    "target": "体温計",
+    "reading": "たいおんけい",
+    "fullReading": "看護婦は体温計で彼の体温を計った。",
+    "meaning": "(Clinical) Thermometer",
+    "translation": "The nurse took his temperature with a thermometer.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は医学部の教授だ。",
+    "target": "医学",
+    "reading": "いがく",
+    "fullReading": "彼は医学部の教授だ。",
+    "meaning": "Medicine",
+    "translation": "He is a professor of the medical department.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "脳波をとります。",
+    "target": "脳",
+    "reading": "のう",
+    "fullReading": "脳波をとります。",
+    "meaning": "Brain",
+    "translation": "I'll take your EEG.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼には精神障害が有る。",
+    "target": "障害",
+    "reading": "しょうがい",
+    "fullReading": "彼には精神障害が有る。",
+    "meaning": "Handicap, Defect",
+    "translation": "He is mentally handicapped.",
+    "context": "hospital",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "せきをすると、胸が痛みます。",
+    "target": "痛みます",
+    "reading": "いたみます",
+    "fullReading": "せきをすると、むねがいたみます。",
+    "meaning": "To ache",
+    "translation": "My chest hurts when I cough.",
+    "context": "hospital"
+  },
+  {
+    "sentence": "彼は歯科医師です。",
+    "fullReading": "彼は歯科医師です。",
+    "translation": "He is a dentist.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "歯科",
+    "reading": "しか",
+    "meaning": "dentist",
+    "context": "hospital"
+  },
+  {
+    "sentence": "実際はそんなことあるわけないが、釘を刺すにはちょうどよさそうだ。",
+    "fullReading": "実際はそんなことあるわけないが、釘を刺すにはちょうどよさそうだ。",
+    "translation": "There's no way something like that would really happen, but it seemed just right to drive the point home.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "刺す",
+    "reading": "さす",
+    "meaning": "bite, sting, stick with",
+    "context": "hospital"
+  },
+  {
+    "sentence": "２時間毎に局部を湿布しなさい。",
+    "fullReading": "２時間毎に局部を湿布しなさい。",
+    "translation": "Apply a compress to the affected part every two hours.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "湿布",
+    "reading": "しっぷ",
+    "meaning": "cold (hot) compress",
+    "context": "hospital"
+  },
+  {
+    "sentence": "私の息子はいつもバスに乗ると酔うの。",
+    "fullReading": "私の息子はいつもバスに乗ると酔うの。",
+    "translation": "My son always gets sick when he rides a bus.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "酔う",
+    "reading": "よう",
+    "meaning": "get drunk, feel sick (at the stomach)",
+    "context": "hospital"
+  },
+  {
+    "sentence": "今何時だと思ってるんだ？こんな時間に音楽をガンガンかけたら近所迷惑なのがわからないのか。",
+    "fullReading": "今何時だと思ってるんだ？こんな時間に音楽をガンガンかけたら近所迷惑なのがわからないのか。",
+    "translation": "Just what time do you think it is? You're bothering everyone in the neighborhood blasting your music this late, you know that?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ガンガン",
+    "reading": "ガンガン",
+    "meaning": "pounding, throbbing (state where it feels as if the pain in your head is making a loud sound)",
+    "context": "hospital"
+  },
+  {
+    "sentence": "飲み過ぎて、なんか足元がフラフラする。",
+    "fullReading": "飲み過ぎて、なんか足元がフラフラする。",
+    "translation": "I drank too much and the ground seemed to spin under my feet.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "フラフラ",
+    "reading": "ふらふら",
+    "meaning": "groggy, dizzy, woozy (state where you cannot gather any energy, are weary, or your body is unsteady)",
+    "context": "hospital"
   }
 ]

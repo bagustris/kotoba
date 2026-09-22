@@ -1803,5 +1803,370 @@
     "meaning": "to follow the rules",
     "translation": "It's important to follow the rules when participating in a festival.",
     "context": "life-events"
+  },
+  {
+    "sentence": "元日に神社へ参拝する日本人は多い。",
+    "target": "元日",
+    "reading": "がんじつ",
+    "fullReading": "元日に神社へ参拝する日本人は多い。",
+    "meaning": "New year's day",
+    "translation": "On New Year's Day many Japanese go to the shrine to worship.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "建国記念の日（2月11日）:建国をしのび、国を愛する心を養う。",
+    "target": "建国記念の日",
+    "reading": "きんこくきねんひ",
+    "fullReading": "建国記念の日（2月11日）:建国をしのび、国を愛する心を養う。",
+    "meaning": "National Foundation day",
+    "translation": "National Foundation Day (February 11): day for commemorating the founding of the nation and for fostering patriotic feelings.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "春分の日を境に昼が夜より長くなり、生物はかなり生気に満ちてきます。",
+    "target": "春分の日",
+    "reading": "しゅんぶんのひ",
+    "fullReading": "春分の日を境に昼が夜より長くなり、生物はかなり生気に満ちてきます。",
+    "meaning": "Vernal Equinox day",
+    "translation": "From the spring equinox the days become longer than the nights, and living creatures are becoming full of life.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "憲法記念日は、憲法の基本的精神である、国民主権、基本的人権の尊重、平和主義を再確認するための日です。",
+    "target": "憲法記念日",
+    "reading": "けんぽうきねんび",
+    "fullReading": "憲法記念日は、憲法の基本的精神である、国民主権、基本的人権の尊重、平和主義を再確認するための日です。",
+    "meaning": "Constitution Memorial Day",
+    "translation": "This is the day on which the Constitution's fundamental spirit, the sovereignty of the people, respect for fundamental human rights, and pacifism, are all reaffirmed.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "敬老の日には祖父母を訪ねて孝行します。",
+    "target": "敬老の日",
+    "reading": "けいろうのひ",
+    "fullReading": "敬老の日には祖父母を訪ねて孝行します。",
+    "meaning": "Respect-for-the-aged Day",
+    "translation": "On the Respect-for-Senior-Citizens Day, we visit our grandparents and do nice things for them.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "秋分の日は、今年は金曜日に当たります。",
+    "target": "秋分の日",
+    "reading": "しゅうぶんのひ",
+    "fullReading": "秋分の日は、今年は金曜日に当たります。",
+    "meaning": "Autumnal Equinox",
+    "translation": "Autumn Equinox Day falls on Friday this year.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私たちは体育の日に好天を期待している。",
+    "target": "体育の日",
+    "reading": "たいいくのひ",
+    "fullReading": "私たちは体育の日に好天を期待している。",
+    "meaning": "Health and Sports day",
+    "translation": "We are banking on fine weather for the sports day.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今年の文化の日は月曜にあたる。",
+    "target": "文化の日",
+    "reading": "ぶんかのひ",
+    "fullReading": "今年の文化の日は月曜にあたる。",
+    "meaning": "Culture day",
+    "translation": "Culture Day falls on Monday this year.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "天皇誕生日が日曜日と重なった。",
+    "target": "天皇誕生日",
+    "reading": "てんのうたんじょうび",
+    "fullReading": "天皇誕生日が日曜日と重なった。",
+    "meaning": "The emperor's Birthday",
+    "translation": "The Emperor's Birthday fell on Sunday.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "レバランは、断食明けのお祭りです。",
+    "target": "お祭り",
+    "reading": "おまつり",
+    "fullReading": "ればらんは、だんじきあけのおまつりです。",
+    "meaning": "Festival",
+    "translation": "Lebaran is a festival after fasting.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "間もなく彼らは結婚します。",
+    "target": "結婚します",
+    "reading": "けっこんします",
+    "fullReading": "間もなく彼らは結婚します。",
+    "meaning": "Get married",
+    "translation": "It won't be long before they get married.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お正月には、大人も着物を着ます。",
+    "target": "着物",
+    "reading": "きもの",
+    "fullReading": "おしょうがつには、おとなもきものをきます。",
+    "meaning": "Kimono",
+    "translation": "For New Year, adults wear kimono too.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "ご結婚、おめでとうございます。",
+    "target": "おめでとうございます",
+    "reading": "おめでとうございます",
+    "fullReading": "ごけっこん、おめでとうございます。",
+    "meaning": "Congratulations",
+    "translation": "Congratulations on your wedding.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "お正月には、大人も着物を着ます。",
+    "target": "正月",
+    "reading": "しょうがつ",
+    "fullReading": "おしょうがつには、おとなもきものをきます。",
+    "meaning": "New year's Day",
+    "translation": "For New Year, adults wear kimono too.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "私の結婚祝いに何くれる？",
+    "target": "結婚祝い",
+    "reading": "けっこんいわい",
+    "fullReading": "私の結婚祝いに何くれる？",
+    "meaning": "Wedding gift",
+    "translation": "What will you give me at my wedding?",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今日は学校の運動会なんだよ。",
+    "target": "運動会",
+    "reading": "うんどうかい",
+    "fullReading": "今日は学校の運動会なんだよ。",
+    "meaning": "Athletic meeting",
+    "translation": "Today is our school field day.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "花火の音に、びっくりした。",
+    "target": "花火",
+    "reading": "はなび",
+    "fullReading": "はなびのおとに、びっくりした。",
+    "meaning": "Fireworks",
+    "translation": "I was surprised by the sound of the fireworks.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "もうすぐ会議が始まります。",
+    "target": "始まります",
+    "reading": "はじまります",
+    "fullReading": "もうすぐかいぎがはじまります。",
+    "meaning": "[a ceremony] begin, start",
+    "translation": "The meeting will start soon.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "彼は「飛び石」連休を利用して郷里を訪れた。",
+    "target": "連休",
+    "reading": "れんきゅう",
+    "fullReading": "彼は「飛び石」連休を利用して郷里を訪れた。",
+    "meaning": "Consecutive holiday",
+    "translation": "He availed himself of the 'off-and-on' holidays to visit his native country.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "結婚式の予算を決めた。",
+    "target": "結婚式",
+    "reading": "けっこんしき",
+    "fullReading": "けっこんしきのよさんをきめた。",
+    "meaning": "Wedding ceremony",
+    "translation": "We decided on the budget for the wedding.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "喜びの反意語は悲しみです。",
+    "target": "悲しみ",
+    "reading": "かなしみ",
+    "fullReading": "喜びの反意語は悲しみです。",
+    "meaning": "Sorrow, sadness",
+    "translation": "Delight is the opposite of sorrow.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女は贈り物を紙に包んだ。",
+    "target": "贈り物",
+    "reading": "おくりもの",
+    "fullReading": "彼女は贈り物を紙に包んだ。",
+    "meaning": "Gift, Present",
+    "translation": "She wrapped the present in paper.",
+    "context": "life-events",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "会場での飲食は禁止です。",
+    "target": "会場",
+    "reading": "かいじょう",
+    "fullReading": "かいじょうでのいんしょくはきんしです。",
+    "meaning": "Meeting place, hall",
+    "translation": "Eating and drinking are prohibited at the venue.",
+    "context": "life-events"
+  },
+  {
+    "sentence": "この証明書は令和5年末まで有効です。",
+    "fullReading": "この証明書は令和5年末まで有効です。",
+    "translation": "This certificate is valid until the end of 2023.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "年末",
+    "reading": "ねんまつ",
+    "meaning": "end of year",
+    "context": "life-events"
+  },
+  {
+    "sentence": "ジェーンは奥さんが彼女の為に作ったおせち料理を食べました。",
+    "fullReading": "ジェーンは奥さんが彼女の為に作ったおせち料理を食べました。",
+    "translation": "Jean ate the osechi cooking his wife cooked for herself.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "おせち料理",
+    "reading": "おせちりょうり",
+    "meaning": "traditional New Year’s food (primarily food eaten to celebrate the New Year)",
+    "context": "life-events"
+  },
+  {
+    "sentence": "この行事は、どんなふうに行われるんですか？",
+    "fullReading": "このぎょうじは、どんなふうにおこなわれるんですか？",
+    "translation": "How is this event carried out?",
+    "target": "行事",
+    "reading": "ぎょうじ",
+    "meaning": "event, occasion",
+    "context": "life-events"
+  },
+  {
+    "sentence": "お盆が近づいてきた。",
+    "fullReading": "お盆が近づいてきた。",
+    "translation": "The Bon Festival is near at hand.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "お盆",
+    "reading": "おぼん",
+    "meaning": "obon festival",
+    "context": "life-events"
+  },
+  {
+    "sentence": "今年は娘の七五三だ。",
+    "fullReading": "今年は娘の七五三だ。",
+    "translation": "Our daughter will be in the Shichi-Go-San festival this year.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "七五三",
+    "reading": "しちごさん",
+    "meaning": "Seven-Five-Three Festival (Festival celebrating the growth of children for boys when they are three and five years old and for girls when they are three and seven years old)",
+    "context": "life-events"
+  },
+  {
+    "sentence": "節分には、二つの季節を分けるという意味があります。",
+    "fullReading": "節分には、二つの季節を分けるという意味があります。",
+    "translation": "Setsubun means \"the day between two seasons.\"",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "節分",
+    "reading": "せつぶん",
+    "meaning": "Traditional end of winter (Held the day before the traditional beginning of spring (around February 3). On the evening of this day, beans are thrown around the house to ward off evil)",
+    "context": "life-events"
+  },
+  {
+    "sentence": "新年会はとても楽しかった。",
+    "fullReading": "新年会はとても楽しかった。",
+    "translation": "We had a very good time at a New Year's party.",
+    "target": "新年",
+    "reading": "しんねん",
+    "meaning": "New Year’s Day",
+    "context": "life-events"
+  },
+  {
+    "sentence": "この先祖伝来の家宝は君の物だ。",
+    "fullReading": "この先祖伝来の家宝は君の物だ。",
+    "translation": "This heirloom shall be yours.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "先祖",
+    "reading": "せんぞ",
+    "meaning": "ancestor",
+    "context": "life-events"
+  },
+  {
+    "sentence": "新しい年金制度が実施されることになっている日より前に、彼は退職する。",
+    "fullReading": "新しい年金制度が実施されることになっている日より前に、彼は退職する。",
+    "translation": "He retires before the new pension scheme is due to come into effect.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "新しい年",
+    "reading": "あたらしいとし",
+    "meaning": "a new year, the coming year",
+    "context": "life-events"
+  },
+  {
+    "sentence": "もう年賀状を全部書いてしまったのですか。",
+    "fullReading": "もう年賀状を全部書いてしまったのですか。",
+    "translation": "Have you written all the New Year's cards already?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "年賀状",
+    "reading": "ねんがじょう",
+    "meaning": "New Year’s greeting card",
+    "context": "life-events"
+  },
+  {
+    "sentence": "勝ち抜いていけるよう幸運を祈るよ。",
+    "fullReading": "勝ち抜いていけるよう幸運を祈るよ。",
+    "translation": "Best of luck in your tournament.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "祈る",
+    "reading": "いのる",
+    "meaning": "pray",
+    "context": "life-events"
+  },
+  {
+    "sentence": "鬼に金棒。",
+    "fullReading": "鬼に金棒。",
+    "translation": "Fortune is the rod of the weak, and the staff of the brave.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "鬼",
+    "reading": "おに",
+    "meaning": "demon, devil",
+    "context": "life-events"
   }
 ]

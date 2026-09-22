@@ -1721,5 +1721,136 @@
     "meaning": "a day of the week",
     "translation": "What day of the week is the Japanese class?",
     "context": "japanese-study"
+  },
+  {
+    "sentence": "友だちに漢字の読み方を教えるのが好きです。",
+    "target": "読み方",
+    "reading": "よみかた",
+    "fullReading": "ともだちにかんじのよみかたをおしえるのがすきです。",
+    "meaning": "Way of reading",
+    "translation": "I like teaching my friends how to read kanji.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "留学生は毎日日本語学校で四時間勉強します。",
+    "target": "留学生",
+    "reading": "りょうがくせい",
+    "fullReading": "りゅうがくせいはまいにちにほんごがっこうでよじかんべんきょうします。",
+    "meaning": "Foreign Student",
+    "translation": "International students study at a Japanese-language school four hours a day.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "単語をカテゴリーごとに分けて覚えます。",
+    "target": "覚えます",
+    "reading": "おばえます",
+    "fullReading": "たんごをカテゴリーごとにわけておぼえます。",
+    "meaning": "Memorize",
+    "translation": "I memorize words by sorting them into categories.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "彼のことばを信じることにしました。",
+    "target": "ことば",
+    "reading": "ことば",
+    "fullReading": "かれのことばをしんじることにしました。",
+    "meaning": "Word, Language",
+    "translation": "I decided to believe his words.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "授業の前に単語を復習します。",
+    "target": "復習します",
+    "reading": "ふくしゅうします",
+    "fullReading": "じゅぎょうのまえにたんごをふくしゅうします。",
+    "meaning": "Review one's lesson",
+    "translation": "I review the vocabulary before class.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "「転石苔を生ぜず」はことわざである。",
+    "target": "ことわざ",
+    "reading": "ことわざ",
+    "fullReading": "「転石苔を生ぜず」はことわざである。",
+    "meaning": "Proverb",
+    "translation": "\"A rolling stone gathers no moss\" is a saying.",
+    "context": "japanese-study",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼の卒業論文は私のと関係がある。",
+    "target": "論文",
+    "reading": "ろんぶん",
+    "fullReading": "彼の卒業論文は私のと関係がある。",
+    "meaning": "Thesis, Academic paper",
+    "translation": "His thesis is related to mine.",
+    "context": "japanese-study",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は苛立たしい表現で答えた。",
+    "target": "表現",
+    "reading": "ひょうげん",
+    "fullReading": "彼は苛立たしい表現で答えた。",
+    "meaning": "Expression",
+    "translation": "He answered with a look of annoyance.",
+    "context": "japanese-study",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "体に鞭を打つトレーニングも、正しい知識なしでは無理が生じます。",
+    "target": "知識",
+    "reading": "ちしき",
+    "fullReading": "からだにむちをうつトレーニングも、ただしいちしきなしではむりがしょうじます。",
+    "meaning": "Knowledge",
+    "translation": "Even hard-driving training without proper knowledge leads to harm.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "中国語のような声調言語はどう学習しますか？",
+    "target": "学習します",
+    "reading": "がくしゅうします",
+    "fullReading": "中国語のような声調言語はどう学習しますか？",
+    "meaning": "To learn",
+    "translation": "How do you learn a tonal language like Chinese?",
+    "context": "japanese-study",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "昨年は日本語能力試験Ｎ3を受験したんだ。",
+    "fullReading": "昨年は日本語能力試験Ｎ3を受験したんだ。",
+    "translation": "Last year, I sat for the Level N3 Japanese Language Proficiency Test examination.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "日本語能力試験",
+    "reading": "にほんごのうりょくしけん",
+    "meaning": "Japanese Language Proficiency Test",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "日本語には敬語があります。",
+    "fullReading": "日本語には敬語があります。",
+    "translation": "The Japanese language has honorific expressions.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "敬語",
+    "reading": "けいご",
+    "meaning": "respectful language",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "あなたの姓はどう発音するのですか。",
+    "fullReading": "あなたの姓はどう発音するのですか。",
+    "translation": "How do you pronounce your last name?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "発音する",
+    "reading": "はつおんする",
+    "meaning": "pronounce",
+    "context": "japanese-study"
   }
 ]

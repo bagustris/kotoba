@@ -2630,5 +2630,801 @@
     "context": "cooking",
     "source": "irodori2-l4",
     "note": "reconstructed"
+  },
+  {
+    "sentence": "自分で食器を片付けるのはめんどくさいです。",
+    "target": "食器",
+    "reading": "しょっき",
+    "fullReading": "じぶんでしょっきをかたづけるのはめんどくさいです。",
+    "meaning": "Kitchenware",
+    "translation": "It's bothersome to clean up the dishes myself.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "秋は果物がおいしいですよね。",
+    "target": "果物",
+    "reading": "くだもの",
+    "fullReading": "あきはくだものがおいしいですよね。",
+    "meaning": "Fruit",
+    "translation": "Fruits are delicious in fall, aren't they?",
+    "context": "cooking"
+  },
+  {
+    "sentence": "瓜のつるに茄子はならぬ。",
+    "target": "茄子",
+    "reading": "なす",
+    "fullReading": "瓜のつるに茄子はならぬ。",
+    "meaning": "Egg plant",
+    "translation": "You don't get eggplants from a gourd vine.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "「ほうれん草食べないの？」「後で食べる」",
+    "target": "ほうれん草",
+    "reading": "ほうれんそう",
+    "fullReading": "「ほうれん草食べないの？」「後で食べる」",
+    "meaning": "Spinach",
+    "translation": "\"Aren't you going to eat the spinach?\" \"I'll eat it later.\"",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大根は拍子木に切る。",
+    "target": "大根",
+    "reading": "だいこん",
+    "fullReading": "大根は拍子木に切る。",
+    "meaning": "Japanese radish",
+    "translation": "Cut the daikon into long sticks.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大根は人参より高いかもしれない。",
+    "target": "人参",
+    "reading": "にんじん",
+    "fullReading": "大根は人参より高いかもしれない。",
+    "meaning": "Carrot",
+    "translation": "Daikon might be more expensive than the carrots.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "苺は今がシーズンだ。",
+    "target": "苺",
+    "reading": "いちご",
+    "fullReading": "苺は今がシーズンだ。",
+    "meaning": "Strawberry",
+    "translation": "Strawberries are in season now.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "トムは桃の苗木を植えました。",
+    "target": "桃",
+    "reading": "もも",
+    "fullReading": "トムは桃の苗木を植えました。",
+    "meaning": "Peach",
+    "translation": "Tom planted a peach tree.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は赤葡萄酒を一杯飲んだ。",
+    "target": "葡萄",
+    "reading": "ぶどう",
+    "fullReading": "彼は赤葡萄酒を一杯飲んだ。",
+    "meaning": "Grape",
+    "translation": "He drank a glass of red wine.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "男の子たちが、私の柿の木になっている熟した実を全部持ち去ってしまった。",
+    "target": "柿",
+    "reading": "かき",
+    "fullReading": "男の子たちが、私の柿の木になっている熟した実を全部持ち去ってしまった。",
+    "meaning": "Persimmon",
+    "translation": "Some boys made away with all the ripe fruits on my persimmon tree.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "理髪店で髪を切ります。",
+    "target": "切ります",
+    "reading": "きります",
+    "fullReading": "りはつてんでかみをきります。",
+    "meaning": "Cut, Slice",
+    "translation": "Get a haircut at a barbershop.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "この食べ物、ちょっとまずそうですね…。",
+    "target": "食べ物",
+    "reading": "たべもの",
+    "fullReading": "このたべもの、ちょっとまずそうですね…。",
+    "meaning": "Food",
+    "translation": "This food looks a little unappetizing, doesn't it?",
+    "context": "cooking"
+  },
+  {
+    "sentence": "この水は少し塩辛い。",
+    "target": "塩辛い",
+    "reading": "しおからい",
+    "fullReading": "この水は少し塩辛い。",
+    "meaning": "Salty (taste)",
+    "translation": "This water is a little salty.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私はりんごの甘酸っぱい味が好きだ。",
+    "target": "酸っぱい",
+    "reading": "すっぱい",
+    "fullReading": "私はりんごの甘酸っぱい味が好きだ。",
+    "meaning": "Sour (taste)",
+    "translation": "I like the sweet-tart taste of apples.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "頭上の空は濃い水色だった。",
+    "target": "濃い",
+    "reading": "こい",
+    "fullReading": "頭上の空は濃い水色だった。",
+    "meaning": "Thick, strong (in taste)",
+    "translation": "The sky above was a deep blue.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このスープは少し味が薄いです。",
+    "target": "薄い",
+    "reading": "うすい",
+    "fullReading": "このスープはすこしあじがうすいです。",
+    "meaning": "Thin, weak (in taste)",
+    "translation": "This soup tastes a little bland.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "兄は調理師を目指して専門学校に通っています。",
+    "target": "調理師",
+    "reading": "ちょうりし",
+    "fullReading": "あにはちょうりしをめざしてせんもんがっこうにかよっています。",
+    "meaning": "Cook",
+    "translation": "My older brother attends culinary school, aiming to become a chef.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "明日はお弁当を持って行く。",
+    "target": "弁当",
+    "reading": "べんと",
+    "fullReading": "あしたはおべんとうをもっていく。",
+    "meaning": "Lunch Box",
+    "translation": "Tomorrow I will take a bento with me.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "これらのオレンジは腐っている。",
+    "target": "腐っている",
+    "reading": "くさっている",
+    "fullReading": "これらのオレンジは腐っている。",
+    "meaning": "Rotten",
+    "translation": "These oranges have gone bad.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "わぁ、たまねぎ味のベーグルだ。",
+    "target": "たまねぎ",
+    "reading": "たまねぎ",
+    "fullReading": "わぁ、たまねぎ味のベーグルだ。",
+    "meaning": "Onion",
+    "translation": "Oh, onion bagels.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ふたをして始めは強火、沸騰したら中火にして約７分間煮ます。",
+    "target": "煮ます",
+    "reading": "にます",
+    "fullReading": "ふたをして始めは強火、沸騰したら中火にして約７分間煮ます。",
+    "meaning": "Cook, boil",
+    "translation": "Put the lid on and start at high flame, when it boils set to medium flame and boil for about seven minutes.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "炊飯器でご飯を炊きます。",
+    "target": "炊きます",
+    "reading": "たきます",
+    "fullReading": "すいはんきでごはんをたきます。",
+    "meaning": "To cook rice",
+    "translation": "I cook rice in the rice cooker.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "あの店では台所用品を商っている。",
+    "target": "台所用品",
+    "reading": "だいどころようひん",
+    "fullReading": "あの店では台所用品を商っている。",
+    "meaning": "Cookware & Kitchen Utensils",
+    "translation": "At this shop, they deal in kitchen utensils.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "びんやかんは、中身が見える袋に入れてください。",
+    "target": "やかん",
+    "reading": "やかん",
+    "fullReading": "びんやかんは、なかみがみえるふくろにいれてください。",
+    "meaning": "Kettle",
+    "translation": "Please put bottles and cans in a bag where you can see the contents.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "このふたは固くて取れないよ。",
+    "target": "ふた",
+    "reading": "ふた",
+    "fullReading": "このふたは固くて取れないよ。",
+    "meaning": "Lid",
+    "translation": "This lid is too tight for me to open.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "鯉がおたまじゃくしを食べるって知ってた？",
+    "target": "おたま",
+    "reading": "おたま",
+    "fullReading": "鯉がおたまじゃくしを食べるって知ってた？",
+    "meaning": "Ladle",
+    "translation": "Did you know that carp eat tadpoles?",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "まな板が生臭いです。",
+    "target": "まな板",
+    "reading": "まないた",
+    "fullReading": "まな板が生臭いです。",
+    "meaning": "Cutting board",
+    "translation": "The chopping board smells fishy.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "包丁で指を切ってしまいました。",
+    "target": "包丁",
+    "reading": "ほうちょう",
+    "fullReading": "ほうちょうでゆびをきってしまいました。",
+    "meaning": "Kitchen knife",
+    "translation": "I accidentally cut my finger with a kitchen knife.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "マユコはふきんでテーブルをふいた。",
+    "target": "ふきん",
+    "reading": "ふきん",
+    "fullReading": "マユコはふきんでテーブルをふいた。",
+    "meaning": "Kitchen towel",
+    "translation": "Mayuko wiped a table with a cloth.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は時々はさみを缶切りとして使う。",
+    "target": "缶切り",
+    "reading": "かんきり",
+    "fullReading": "私は時々はさみを缶切りとして使う。",
+    "meaning": "Can opener",
+    "translation": "I sometimes use scissors as a can opener.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "俺様はニャンコでござるぞ。",
+    "target": "ざる",
+    "reading": "ざる",
+    "fullReading": "俺様はニャンコでござるぞ。",
+    "meaning": "Colander",
+    "translation": "I'm a kitty cat.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "部屋の換気扇を回すとドアの隙間から冷たい風が入り込んでくる。",
+    "target": "換気扇",
+    "reading": "かんきせん",
+    "fullReading": "部屋の換気扇を回すとドアの隙間から冷たい風が入り込んでくる。",
+    "meaning": "Ventilation fan",
+    "translation": "When I turn the fan on in the room, a cool breeze comes in from under the door.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このお菓子、どのぐらいもちますか?",
+    "target": "いも",
+    "reading": "いも",
+    "fullReading": "このおかし、どのぐらいもちますか?",
+    "meaning": "Potatoes",
+    "translation": "How long will these sweets keep?",
+    "context": "cooking"
+  },
+  {
+    "sentence": "あなたの国では海草を食べますか。",
+    "target": "海草",
+    "reading": "かいそう",
+    "fullReading": "あなたの国では海草を食べますか。",
+    "meaning": "Seaweed",
+    "translation": "Do you eat seaweed in your country?",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この料理、小麦を使ってますか?",
+    "target": "麦",
+    "reading": "むぎ",
+    "fullReading": "このりょうり、こむぎをつかってますか?",
+    "meaning": "Barely, wheat",
+    "translation": "Does this dish use wheat?",
+    "context": "cooking"
+  },
+  {
+    "sentence": "ポットでお湯を沸かします。",
+    "target": "沸かします",
+    "reading": "わかします",
+    "fullReading": "ポットでおゆをわかします。",
+    "meaning": "To boil, Ferment, uproar, breed",
+    "translation": "I boil water in the hot water dispenser.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "薬缶のお湯が沸いている。",
+    "target": "薬缶",
+    "reading": "やかん",
+    "fullReading": "薬缶のお湯が沸いている。",
+    "meaning": "Kettle",
+    "translation": "The kettle is boiling.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は時々はさみを缶切りとして使う。",
+    "target": "缶切",
+    "reading": "かんきり",
+    "fullReading": "私は時々はさみを缶切りとして使う。",
+    "meaning": "Can opener",
+    "translation": "I sometimes use scissors as a can opener.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "なしはこの工場で缶詰にされます。",
+    "target": "缶詰",
+    "reading": "かんづめ",
+    "fullReading": "なしはこの工場で缶詰にされます。",
+    "meaning": "Canned food, Tinned Food",
+    "translation": "Nashi are tinned in this factory.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "鍋にフタをかぶせます。",
+    "target": "鍋",
+    "reading": "なべ",
+    "fullReading": "なべにフタをかぶせます。",
+    "meaning": "Pan, pot",
+    "translation": "Put the lid on the pot.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "食品売り場のレジ袋は有料です。",
+    "target": "食品",
+    "reading": "しょくひん",
+    "fullReading": "しょくひんうりばのレジぶくろはゆうりょうです。",
+    "meaning": "Food",
+    "translation": "There's a charge for disposable plastic shopping bags at the food department.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "魚は不味い。",
+    "target": "不味い",
+    "reading": "まずい",
+    "fullReading": "魚は不味い。",
+    "meaning": "Unpleasant, unappetising",
+    "translation": "The fish doesn't taste good.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "機内食は和食を選びました。",
+    "target": "和食",
+    "reading": "わしょく",
+    "fullReading": "きないしょくはわしょくをえらびました。",
+    "meaning": "Japanese dish",
+    "translation": "I chose the Japanese option for the in-flight meal.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "私は洋食はあまり好きではない。",
+    "target": "洋食",
+    "reading": "ようしょく",
+    "fullReading": "私は洋食はあまり好きではない。",
+    "meaning": "Western dish",
+    "translation": "I don't care for foreign food.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:いいにおい。いただきます。",
+    "target": "におい",
+    "reading": "におい",
+    "fullReading": "B:いいにおい。いただきます。",
+    "meaning": "Smell",
+    "translation": "B: It smells good. Let's eat.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "野菜はよく水を切ってから料理します。",
+    "target": "料理します",
+    "reading": "りょうりします",
+    "fullReading": "やさいはよくみずをきってからりょうりします。",
+    "meaning": "To cook",
+    "translation": "I drain the water well from vegetables before cooking.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "フライパンに油を引き火にかけ、生姜とニンニクをさっと炒めます。トマトソース・醤油・パプリカソースを加え、塩コショウをして味を調えます。",
+    "target": "炒めます",
+    "reading": "いためます",
+    "fullReading": "フライパンに油を引き火にかけ、生姜とニンニクをさっと炒めます。トマトソース・醤油・パプリカソースを加え、塩コショウをして味を調えます。",
+    "meaning": "To Shallow fry",
+    "translation": "Heat some oil in a pan and fry some ginger and garlic for a few seconds. Then add tomato sauce, soy sauce and pimiento sauce. Add salt and pepper to taste.",
+    "context": "cooking",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "メキシコと言えば、やっぱタコスでしょ。",
+    "fullReading": "メキシコと言えば、やっぱタコスでしょ。",
+    "translation": "Mention Mexico, and tacos come to mind.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "タコ",
+    "reading": "たこ",
+    "meaning": "octopus",
+    "context": "cooking"
+  },
+  {
+    "sentence": "私は寿司を注文し、ジョンはてんぷらを注文した。",
+    "fullReading": "私は寿司を注文し、ジョンはてんぷらを注文した。",
+    "translation": "I ordered sushi, and John tempura.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "てんぷら",
+    "reading": "てんぷら",
+    "meaning": "tempura (battered and deep-fried vegetables and seafood)",
+    "context": "cooking"
+  },
+  {
+    "sentence": "新鮮なカニとかウニとか食べられますよ。",
+    "fullReading": "しんせんなかにとかうにとかたべられますよ。",
+    "translation": "You can eat fresh crabs and sea urchins.",
+    "target": "ウニ",
+    "reading": "うに",
+    "meaning": "sea urchin",
+    "context": "cooking"
+  },
+  {
+    "sentence": "彼は庭でジャガイモを採取した。",
+    "fullReading": "彼は庭でジャガイモを採取した。",
+    "translation": "He harvested the potatoes in his garden.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ジャガイモ",
+    "reading": "じゃがいも",
+    "meaning": "potato",
+    "context": "cooking"
+  },
+  {
+    "sentence": "塩漬けキャベツを細かく切る。",
+    "fullReading": "塩漬けキャベツを細かく切る。",
+    "translation": "Chop the pickled cabbage finely.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "キャベツ",
+    "reading": "キャベツ",
+    "meaning": "cabbage",
+    "context": "cooking"
+  },
+  {
+    "sentence": "タマネギだけは食べれないの。",
+    "fullReading": "タマネギだけは食べれないの。",
+    "translation": "I can eat anything but onions.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "タマネギ",
+    "reading": "たまねぎ",
+    "meaning": "onion",
+    "context": "cooking"
+  },
+  {
+    "sentence": "ニンジンやカブは食用根菜です。",
+    "fullReading": "ニンジンやカブは食用根菜です。",
+    "translation": "Carrots and turnips are edible roots.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ニンジン",
+    "reading": "にんじん",
+    "meaning": "carrot",
+    "context": "cooking"
+  },
+  {
+    "sentence": "タマネギだけは食べれないの。",
+    "fullReading": "タマネギだけは食べれないの。",
+    "translation": "I can eat anything but onions.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ネギ",
+    "reading": "ねぎ",
+    "meaning": "green onion",
+    "context": "cooking"
+  },
+  {
+    "sentence": "そのチョコレートバニラクリームラテ、革そうですね。",
+    "fullReading": "そのちょこれーとばにらくりーむらて、かわそうですね。",
+    "translation": "That chocolate vanilla cream latte looks sweet.",
+    "target": "クリーム",
+    "reading": "クリーム",
+    "meaning": "cream",
+    "context": "cooking"
+  },
+  {
+    "sentence": "フライパンに油を引き火にかけ、生姜とニンニクをさっと炒めます。トマトソース・醤油・パプリカソースを加え、塩コショウをして味を調えます。",
+    "fullReading": "フライパンに油を引き火にかけ、生姜とニンニクをさっと炒めます。トマトソース・醤油・パプリカソースを加え、塩コショウをして味を調えます。",
+    "translation": "Heat some oil in a pan and fry some ginger and garlic for a few seconds. Then add tomato sauce, soy sauce and pimiento sauce. Add salt and pepper to taste.",
+    "target": "コショウ",
+    "reading": "こしょう",
+    "meaning": "black pepper",
+    "context": "cooking"
+  },
+  {
+    "sentence": "たれは、ポン酢とごまだれがあります。",
+    "fullReading": "たれは、ポンずとごまだれがあります。",
+    "translation": "For the dipping sauce, there's ponzu vinegar and sesame sauce.",
+    "target": "酢",
+    "reading": "す",
+    "meaning": "vinegar",
+    "context": "cooking"
+  },
+  {
+    "sentence": "ピーナツバターとゼリーのをください。",
+    "fullReading": "ピーナツバターとゼリーのをください。",
+    "translation": "Peanut butter and jelly, please.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ゼリー",
+    "reading": "ゼリー",
+    "meaning": "jello, gelatin",
+    "context": "cooking"
+  },
+  {
+    "sentence": "ここ、結構パスタがいけるのよ。あとピザも。",
+    "fullReading": "ここ、結構パスタがいけるのよ。あとピザも。",
+    "translation": "The pasta here's pretty good. And the pizza too.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "パスタ",
+    "reading": "パスタ",
+    "meaning": "pasta",
+    "context": "cooking"
+  },
+  {
+    "sentence": "彼は砂糖の代わりにハチミツを使う。",
+    "fullReading": "彼は砂糖の代わりにハチミツを使う。",
+    "translation": "He uses honey instead of sugar.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ハチミツ",
+    "reading": "はちみつ",
+    "meaning": "honey",
+    "context": "cooking"
+  },
+  {
+    "sentence": "花火の音に、びっくりした。",
+    "fullReading": "はなびのおとに、びっくりした。",
+    "translation": "I was surprised by the sound of the fireworks.",
+    "target": "火",
+    "reading": "ひ",
+    "meaning": "heat",
+    "context": "cooking"
+  },
+  {
+    "sentence": "野菜をいためるときは、強火がいいです。",
+    "fullReading": "やさいをいためるときは、つよびがいいです。",
+    "translation": "When stir-frying vegetables, high heat is good.",
+    "target": "強火",
+    "reading": "つよび",
+    "meaning": "strong heat",
+    "context": "cooking"
+  },
+  {
+    "sentence": "野菜を弱火で煮ると、やわらかくなります。",
+    "fullReading": "やさいをよわびでにると、やわらかくなります。",
+    "translation": "If you simmer the vegetables on low heat, they become soft.",
+    "target": "弱火",
+    "reading": "よわび",
+    "meaning": "low heat",
+    "context": "cooking"
+  },
+  {
+    "sentence": "懐かしい１２小節のブルース。",
+    "fullReading": "懐かしい１２小節のブルース。",
+    "translation": "There go the twelve bars blues.",
+    "target": "ルー",
+    "reading": "ルー",
+    "meaning": "roux, thickening agent for soup or sauce",
+    "context": "cooking"
+  },
+  {
+    "sentence": "水は摂氏100度で沸騰する。",
+    "fullReading": "水は摂氏100度で沸騰する。",
+    "translation": "Water boils at 100 degrees Celsius.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "沸騰する",
+    "reading": "ふっとうする",
+    "meaning": "bring to a boil",
+    "context": "cooking"
+  },
+  {
+    "sentence": "休みの日には、祖母の作る肉じゃがが一番大好きです。",
+    "fullReading": "やすみのひには、そぼのつくるにくじゃががいちばんだいすきです。",
+    "translation": "On days off, nothing beats grandma's nikujaga - I love it most.",
+    "target": "肉じゃが",
+    "reading": "にくじゃが",
+    "meaning": "(simmered) meat and potatoes",
+    "context": "cooking"
+  },
+  {
+    "sentence": "クレンザーでオーブンの汚れが落ちた。",
+    "fullReading": "クレンザーでオーブンの汚れが落ちた。",
+    "translation": "The cleanser removed the dirt from the oven.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "オーブン",
+    "reading": "オーブン",
+    "meaning": "oven",
+    "context": "cooking"
+  },
+  {
+    "sentence": "灼熱の太陽で体が焦げるほどだった。",
+    "fullReading": "灼熱の太陽で体が焦げるほどだった。",
+    "translation": "The scorching sun grilled us.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "焦げる",
+    "reading": "こげる",
+    "meaning": "get burned",
+    "context": "cooking"
+  },
+  {
+    "sentence": "アレックスは、「クルミ」や、「紙」や、「とうもろこし」のような物の名前を言うことができる。",
+    "fullReading": "アレックスは、「クルミ」や、「紙」や、「とうもろこし」のような物の名前を言うことができる。",
+    "translation": "Alex names objects, like \"walnut,\" \"paper\" and \"corn\".",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "クルミ",
+    "reading": "くるみ",
+    "meaning": "walnut",
+    "context": "cooking"
+  },
+  {
+    "sentence": "ふれあいコーナーで、中国ゴマを回す体験ができます。",
+    "fullReading": "ふれあいこーなーで、ちゅうごくごまをまわすたいけんができます。",
+    "translation": "At the community corner, you can experience spinning a diabolo.",
+    "target": "ゴマ",
+    "reading": "ごま",
+    "meaning": "sesame",
+    "context": "cooking"
+  },
+  {
+    "sentence": "アイスクリームを３つください。",
+    "fullReading": "アイスクリームを３つください。",
+    "translation": "Give me three ice creams, please.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "アイスクリーム",
+    "reading": "アイスクリーム",
+    "meaning": "ice cream",
+    "context": "cooking"
+  },
+  {
+    "sentence": "インスタントラーメン博物館で、自分のカップラーメンを作りました。",
+    "fullReading": "いんすたんとらーめんはくぶつかんで、じぶんのかっぷらーめんをつくりました。",
+    "translation": "I made my own cup of instant noodles at the Instant Noodles Museum.",
+    "target": "インスタント",
+    "reading": "インスタント",
+    "meaning": "instant",
+    "context": "cooking"
+  },
+  {
+    "sentence": "冷たい氷に触ると、手が痛くなります。",
+    "fullReading": "つめたいこおりにさわると、てがいたくなります。",
+    "translation": "If you touch cold ice, your hands start to hurt.",
+    "target": "氷",
+    "reading": "こおり",
+    "meaning": "ice",
+    "context": "cooking"
+  },
+  {
+    "sentence": "サラダにドレッシングをかける。",
+    "fullReading": "サラダにドレッシングをかける。",
+    "translation": "Pour dressing over the salad.",
+    "target": "ドレッシング",
+    "reading": "ドレッシング",
+    "meaning": "dressing",
+    "context": "cooking"
+  },
+  {
+    "sentence": "私はオレンジよりグレープフルーツのほうが好きだな。",
+    "fullReading": "私はオレンジよりグレープフルーツのほうが好きだな。",
+    "translation": "I prefer grapefruits to oranges.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "グレープフルーツ",
+    "reading": "グレープフルーツ",
+    "meaning": "grapefruit",
+    "context": "cooking"
+  },
+  {
+    "sentence": "スイカは今が出盛りだ。",
+    "fullReading": "スイカは今が出盛りだ。",
+    "translation": "Watermelons are in season now.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "スイカ",
+    "reading": "すいか",
+    "meaning": "watermelon",
+    "context": "cooking"
+  },
+  {
+    "sentence": "お口直しにミカンをどうぞ。",
+    "fullReading": "お口直しにミカンをどうぞ。",
+    "translation": "Have a satsuma for dessert.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ミカン",
+    "reading": "みかん",
+    "meaning": "tangerine",
+    "context": "cooking"
   }
 ]

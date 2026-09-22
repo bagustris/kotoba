@@ -731,5 +731,1069 @@
     "meaning": "\"Please treat me favorably\" (humble)",
     "context": "workplace",
     "frequencyRank": 85
+  },
+  {
+    "word": "会社員",
+    "reading": "かいしゃいん",
+    "meaning": "Company Employee",
+    "context": "workplace",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "社員",
+    "reading": "しゃいん",
+    "meaning": "Employee",
+    "context": "workplace",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "銀行員",
+    "reading": "ぎんこういん",
+    "meaning": "Bank employee",
+    "context": "workplace",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "研究者",
+    "reading": "けんきゅうしゃ",
+    "meaning": "Researcher, Scholar",
+    "context": "workplace",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "手帳",
+    "reading": "てちょう",
+    "meaning": "Pocket notebook",
+    "context": "workplace",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "名刺",
+    "reading": "めいし",
+    "meaning": "Business card",
+    "context": "workplace",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning": "Office",
+    "context": "workplace",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning": "Conference room",
+    "context": "workplace",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "働きます",
+    "reading": "はたらきます",
+    "meaning": "Work",
+    "context": "workplace",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "休みます",
+    "reading": "やすみます",
+    "meaning": "Take rest, Take a holiday",
+    "context": "workplace",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "休み",
+    "reading": "やすみ",
+    "meaning": "Rest, Holiday, a day off",
+    "context": "workplace",
+    "frequencyRank": 96,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning": "Lunch break",
+    "context": "workplace",
+    "frequencyRank": 97,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お仕事",
+    "reading": "おしごと",
+    "meaning": "Work, business",
+    "context": "workplace",
+    "frequencyRank": 98,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "手伝います",
+    "reading": "てつだいます",
+    "meaning": "Help (with a task)",
+    "context": "workplace",
+    "frequencyRank": 99,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "製品",
+    "reading": "せいひｎ",
+    "meaning": "Products",
+    "context": "workplace",
+    "frequencyRank": 100,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "公務員",
+    "reading": "こうむいん",
+    "meaning": "Civil Servant",
+    "context": "workplace",
+    "frequencyRank": 101,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "弁護士",
+    "reading": "べんごし",
+    "meaning": "Lawyer",
+    "context": "workplace",
+    "frequencyRank": 102,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "meaning": "Driver",
+    "context": "workplace",
+    "frequencyRank": 103,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "警察官",
+    "reading": "けいさつかん",
+    "meaning": "police (officer)",
+    "context": "workplace",
+    "frequencyRank": 104,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "外交官",
+    "reading": "がいこうかん",
+    "meaning": "Diplomat",
+    "context": "workplace",
+    "frequencyRank": 105,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "政治家",
+    "reading": "せいじか",
+    "meaning": "Politician",
+    "context": "workplace",
+    "frequencyRank": 106,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "作家",
+    "reading": "さっか",
+    "meaning": "Author",
+    "context": "workplace",
+    "frequencyRank": 107,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "音楽家",
+    "reading": "おんがくか",
+    "meaning": "Musician",
+    "context": "workplace",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "建築家",
+    "reading": "けんちくか",
+    "meaning": "Architect",
+    "context": "workplace",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やめます",
+    "reading": "やめます",
+    "meaning": "Quit or retire from, stop, give up",
+    "context": "workplace",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "残業します",
+    "reading": "ざんぎょうします",
+    "meaning": "Work overtime",
+    "context": "workplace",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出張します",
+    "reading": "しゅっちょうします",
+    "meaning": "Go on a business trip (ます form)",
+    "context": "workplace",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning": "Section Chief",
+    "context": "workplace",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning": "Department Chief",
+    "context": "workplace",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "機械",
+    "reading": "きかい",
+    "meaning": "Machine",
+    "context": "workplace",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "転勤",
+    "reading": "てんきん",
+    "meaning": "Transfer",
+    "context": "workplace",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "就職します",
+    "reading": "しゅうしょくします",
+    "meaning": "Get a job",
+    "context": "workplace",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "し事をやめます",
+    "reading": "しごとをやめます",
+    "meaning": "Retire",
+    "context": "workplace",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "meaning": "Newspaper publishing company",
+    "context": "workplace",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通います",
+    "reading": "かよいます",
+    "meaning": "Go to and from [university]",
+    "context": "workplace",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "給料",
+    "reading": "きゅうりょう",
+    "meaning": "Salary",
+    "context": "workplace",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "まとめます",
+    "reading": "まとめます",
+    "meaning": "Put ~ together, Put ~ in shape, sum up",
+    "context": "workplace",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ご苦労様",
+    "reading": "ごくろうさま",
+    "meaning": "Thank you for your hard work (to a subordinate)",
+    "context": "workplace",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "休憩します",
+    "reading": "きゅうけいします",
+    "meaning": "Take a break, take a rest",
+    "context": "workplace",
+    "frequencyRank": 124,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "本社",
+    "reading": "ほんしゃ",
+    "meaning": "Head office",
+    "context": "workplace",
+    "frequencyRank": 125,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "支店",
+    "reading": "してん",
+    "meaning": "Branch office",
+    "context": "workplace",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "働きすき",
+    "reading": "はたらきすき",
+    "meaning": "Working too much",
+    "context": "workplace",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "外します",
+    "reading": "はずします",
+    "meaning": "Be away",
+    "context": "workplace",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "打ちます（ワープロを）",
+    "reading": "うちます（ワープロを）",
+    "meaning": "Type (in a word processor)",
+    "context": "workplace",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運びます",
+    "reading": "はこびます",
+    "meaning": "Carry, Transport",
+    "context": "workplace",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "行います",
+    "reading": "おこないます",
+    "meaning": "Hold, Carry out, Practice",
+    "context": "workplace",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "輸出します",
+    "reading": "ゆしゅつします",
+    "meaning": "Export (ます form)",
+    "context": "workplace",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "設計します",
+    "reading": "せっけいします",
+    "meaning": "Design, plan (ます form)",
+    "context": "workplace",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "原料",
+    "reading": "げんりょう",
+    "meaning": "Raw material",
+    "context": "workplace",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "meaning": "Technology",
+    "context": "workplace",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "入れます「電源を～」",
+    "reading": "いれます「でんげんを」",
+    "meaning": "Turn on [the power switch]",
+    "context": "workplace",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "切ります「電源を～」",
+    "reading": "きります「でんげんを」",
+    "meaning": "Turn off [the power switch]",
+    "context": "workplace",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "回覧",
+    "reading": "かいらん",
+    "meaning": "Circular, Sending round",
+    "context": "workplace",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "遅刻します",
+    "reading": "ちこくします",
+    "meaning": "Be late, Come late",
+    "context": "workplace",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "早退します",
+    "reading": "そうたいします",
+    "meaning": "Leave earlier than usual (work or school)",
+    "context": "workplace",
+    "frequencyRank": 140,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "忘年会",
+    "reading": "ぼうねんかい",
+    "meaning": "Year-end Party",
+    "context": "workplace",
+    "frequencyRank": 141,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "新年会",
+    "reading": "しんねんかい",
+    "meaning": "New Year's Party",
+    "context": "workplace",
+    "frequencyRank": 142,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "綴じる",
+    "reading": "とじる",
+    "meaning": "Staple, to bind",
+    "context": "workplace",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "挟みます",
+    "reading": "はさみます",
+    "meaning": "To bind, To clip",
+    "context": "workplace",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "留めります",
+    "reading": "とめります",
+    "meaning": "To pin",
+    "context": "workplace",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "張ります",
+    "reading": "はります",
+    "meaning": "To stick, to paste",
+    "context": "workplace",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "糊",
+    "reading": "のり",
+    "meaning": "Paste, Glue",
+    "context": "workplace",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "収入",
+    "reading": "しゅうにゅう",
+    "meaning": "Income",
+    "context": "workplace",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "係り",
+    "reading": "かかり",
+    "meaning": "Person in charge",
+    "context": "workplace",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "営業",
+    "reading": "えいぎょう",
+    "meaning": "Business, Sales",
+    "context": "workplace",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "代わりをします",
+    "reading": "かわりをします",
+    "meaning": "Be a substitute, be a replacement",
+    "context": "workplace",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "勤めます「会社に」",
+    "reading": "つとめます「かいしゃに」",
+    "meaning": "Work (for a company)",
+    "context": "workplace",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "meaning": "Trade",
+    "context": "workplace",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "協力します",
+    "reading": "きょうりょくします",
+    "meaning": "Cooperate",
+    "context": "workplace",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "仕事を止めます",
+    "reading": "しごとをやめます",
+    "meaning": "Retire from job",
+    "context": "workplace",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出荷します",
+    "reading": "しゅっかします",
+    "meaning": "To ship goods",
+    "context": "workplace",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "研修します",
+    "reading": "けんしゅうします",
+    "meaning": "To study and train",
+    "context": "workplace",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "経営します",
+    "reading": "けいえいします",
+    "meaning": "To manage",
+    "context": "workplace",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "輸入します",
+    "reading": "ゆにゅうします",
+    "meaning": "Import (ます form)",
+    "context": "workplace",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "募集する",
+    "reading": "ぼしゅうする",
+    "meaning": "recruit, put out a call for",
+    "context": "workplace",
+    "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ビジネス",
+    "reading": "ビジネス",
+    "meaning": "business",
+    "context": "workplace",
+    "frequencyRank": 161,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "自分の店を開く",
+    "reading": "じぶんのみせをひらく",
+    "meaning": "open your own store",
+    "context": "workplace",
+    "frequencyRank": 162,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "辞める",
+    "reading": "やめる",
+    "meaning": "stop, quit",
+    "context": "workplace",
+    "frequencyRank": 163,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "就職する",
+    "reading": "しゅうしょくする",
+    "meaning": "find a job",
+    "context": "workplace",
+    "frequencyRank": 164,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "事務室",
+    "reading": "じむしつ",
+    "meaning": "office (room within a building)",
+    "context": "workplace",
+    "frequencyRank": 165,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "デザイナー",
+    "reading": "デザイナー",
+    "meaning": "designer",
+    "context": "workplace",
+    "frequencyRank": 166,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "経営する",
+    "reading": "けいえいする",
+    "meaning": "manage (a business)",
+    "context": "workplace",
+    "frequencyRank": 167,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アルバイト先",
+    "reading": "アルバイトさき",
+    "meaning": "part-time workplace",
+    "context": "workplace",
+    "frequencyRank": 168,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シフト",
+    "reading": "シフト",
+    "meaning": "shift",
+    "context": "workplace",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイムカード",
+    "reading": "タイムカード",
+    "meaning": "time card",
+    "context": "workplace",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マニュアル",
+    "reading": "マニュアル",
+    "meaning": "manual",
+    "context": "workplace",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイムカードを押す",
+    "reading": "タイムカードをおす",
+    "meaning": "punch a time card",
+    "context": "workplace",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "代わる",
+    "reading": "かわる",
+    "meaning": "replace",
+    "context": "workplace",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アルバイトを代わる",
+    "reading": "アルバイトをかわる",
+    "meaning": "replace someone’s shift",
+    "context": "workplace",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "休憩する",
+    "reading": "きゅうけいする",
+    "meaning": "take a break",
+    "context": "workplace",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "係",
+    "reading": "かかり",
+    "meaning": "person in charge (short form)",
+    "context": "workplace",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "設計する",
+    "reading": "せっけいする",
+    "meaning": "design, plan (dictionary form)",
+    "context": "workplace",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発明する",
+    "reading": "はつめいする",
+    "meaning": "invent (dictionary form)",
+    "context": "workplace",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "記者",
+    "reading": "きしゃ",
+    "meaning": "journalist, reporter",
+    "context": "workplace",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "出張する",
+    "reading": "しゅっちょうする",
+    "meaning": "go on a business trip (dictionary form)",
+    "context": "workplace",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "管理する",
+    "reading": "かんりする",
+    "meaning": "manage, administer",
+    "context": "workplace",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "漫画家",
+    "reading": "まんがか",
+    "meaning": "cartoonist",
+    "context": "workplace",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～部",
+    "reading": "～ぶ",
+    "meaning": "~ department, ~ section",
+    "context": "workplace",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "支援する",
+    "reading": "しえんする",
+    "meaning": "support",
+    "context": "workplace",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取り組む",
+    "reading": "とりくむ",
+    "meaning": "deal with, engage in, work on",
+    "context": "workplace",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "輸入する",
+    "reading": "ゆにゅうする",
+    "meaning": "import (dictionary form)",
+    "context": "workplace",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "円高",
+    "reading": "えんだか",
+    "meaning": "strong yen, yen appreciation",
+    "context": "workplace",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "円安",
+    "reading": "えんやす",
+    "meaning": "weak yen, yen depreciation",
+    "context": "workplace",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "輸出する",
+    "reading": "ゆしゅつする",
+    "meaning": "export (dictionary form)",
+    "context": "workplace",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

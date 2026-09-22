@@ -100,14 +100,67 @@
     "labelEn": "Environment & Disaster Prep"
   },
   {
-    "id": "core-vocabulary",
-    "label": "基礎語彙",
-    "labelEn": "Core Vocabulary"
+    "id": "people-pronouns",
+    "label": "人称・呼び方",
+    "labelEn": "People & Forms of Address"
+  },
+  {
+    "id": "numbers-counters",
+    "label": "数・数え方",
+    "labelEn": "Numbers & Counting"
+  },
+  {
+    "id": "calendar-time",
+    "label": "暦と時間",
+    "labelEn": "Calendar & Time"
+  },
+  {
+    "id": "question-grammar",
+    "label": "疑問詞と文法表現",
+    "labelEn": "Question Words & Grammar Patterns"
+  },
+  {
+    "id": "descriptive-qualities",
+    "label": "様子・性質",
+    "labelEn": "Qualities & Descriptions"
+  },
+  {
+    "id": "emotions-reactions",
+    "label": "気持ち",
+    "labelEn": "Feelings & Reactions"
+  },
+  {
+    "id": "daily-actions",
+    "label": "基本動作",
+    "labelEn": "Everyday Actions"
+  },
+  {
+    "id": "nature-world",
+    "label": "自然と社会",
+    "labelEn": "Nature & Society"
+  },
+  {
+    "id": "directions-position",
+    "label": "位置と方向",
+    "labelEn": "Position & Direction"
+  },
+  {
+    "id": "everyday-objects",
+    "label": "身の回りの物",
+    "labelEn": "Everyday Objects"
+  },
+  {
+    "id": "everyday-expressions",
+    "label": "あいづちとつなぎ言葉",
+    "labelEn": "Interjections & Connectors"
   },
   {
     "id": "particle",
     "label": "助詞",
     "labelEn": "Particles",
-    "modes": ["meaning", "fillblank"]
+    "modes": [
+      "meaning",
+      "fillblank"
+    ]
   }
 ]

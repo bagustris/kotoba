@@ -2633,5 +2633,337 @@
     "meaning": "topic",
     "translation": "Recently, healthy eating habits have become a hot topic.",
     "context": "health"
+  },
+  {
+    "sentence": "私の眼鏡はどこ？",
+    "target": "眼鏡",
+    "reading": "めがね",
+    "fullReading": "私の眼鏡はどこ？",
+    "meaning": "Glasses",
+    "translation": "Where are my glasses?",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "煙草を吸いますか。",
+    "target": "吸います",
+    "reading": "すいます",
+    "fullReading": "煙草を吸いますか。",
+    "meaning": "Smoke",
+    "translation": "Do you smoke?",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "それでは、お元気で。",
+    "target": "元気",
+    "reading": "げんき",
+    "fullReading": "それでは、おげんきで。",
+    "meaning": "Healthy, Cheerful",
+    "translation": "Well then, take care.",
+    "context": "health"
+  },
+  {
+    "sentence": "あのカーディーラーはこの中古のトヨタが調子がいいなどと、まんまと一杯くわせやがった。",
+    "target": "調子がいい",
+    "reading": "ちょうしがいい",
+    "fullReading": "あのカーディーラーはこの中古のトヨタが調子がいいなどと、まんまと一杯くわせやがった。",
+    "meaning": "Be in Good condition",
+    "translation": "That car dealer gave me a bum steer when he told me this used Toyota was in good condition.",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "最近、胃の調子が悪いんです。",
+    "target": "調子",
+    "reading": "ちょうし",
+    "fullReading": "さいきん、いのちょうしがわるいんです。",
+    "meaning": "Condition",
+    "translation": "Recently, my stomach doesn't feel good.",
+    "context": "health"
+  },
+  {
+    "sentence": "雨なので今日は体育館の中を走ります。",
+    "target": "走ります",
+    "reading": "はしります",
+    "fullReading": "あめなのできょうはたいいくかんのなかをはしります。",
+    "meaning": "Run, Drive down the road",
+    "translation": "Since it's raining, today we'll run inside the gym.",
+    "context": "health"
+  },
+  {
+    "sentence": "彼は太っているくせに声は細い。",
+    "target": "太っている",
+    "reading": "ふっている",
+    "fullReading": "彼は太っているくせに声は細い。",
+    "meaning": "Fat",
+    "translation": "His voice is thin even though he is fat.",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "A:健康のためにできるだけ運動するようにしています。",
+    "target": "運動する",
+    "reading": "うんどうする",
+    "fullReading": "A:けんこうのためにできるだけうんどうするようにしています。",
+    "meaning": "Take exercise",
+    "translation": "A: I try to exercise as much as I can to stay fit.",
+    "context": "health"
+  },
+  {
+    "sentence": "毎年、健康診断を受けるようにしています。",
+    "target": "健康診断を受ける",
+    "reading": "けんこうしんだんをうける",
+    "fullReading": "まいとし、けんこうしんだんをうけるようにしています。",
+    "meaning": "Have health checks",
+    "translation": "I make a point of getting a health checkup every year.",
+    "context": "health"
+  },
+  {
+    "sentence": "たばこを吸う人はここに来てください。",
+    "target": "たばこを吸う",
+    "reading": "たばこをすう",
+    "fullReading": "たばこをすうひとはここにきてください。",
+    "meaning": "Smoke",
+    "translation": "People who smoke, please come here.",
+    "context": "health"
+  },
+  {
+    "sentence": "複雑炭水化物って何か知ってますか。",
+    "target": "炭水化物",
+    "reading": "たんすいかぶつ",
+    "fullReading": "複雑炭水化物って何か知ってますか。",
+    "meaning": "Carbohydrates",
+    "translation": "Do you know anything about complex carbohydrates?",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あたし、低脂肪乳ね。",
+    "target": "脂肪",
+    "reading": "しぼう",
+    "fullReading": "あたし、低脂肪乳ね。",
+    "meaning": "Fat, oil",
+    "translation": "Low-fat milk for me.",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大汗をかいた。",
+    "target": "汗",
+    "reading": "あせ",
+    "fullReading": "大汗をかいた。",
+    "meaning": "Perspiration (Sweat)",
+    "translation": "They sweated gallons.",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "腕にカフを巻いて、血圧を測ります。",
+    "target": "測ります",
+    "reading": "はかります",
+    "fullReading": "うでにカフをまいて、けつあつをはかります。",
+    "meaning": "Measure, Weigh",
+    "translation": "We'll wrap the cuff around your arm and take your blood pressure.",
+    "context": "health"
+  },
+  {
+    "sentence": "遅れても大丈夫です。",
+    "target": "丈夫",
+    "reading": "じょうぶ",
+    "fullReading": "おくれてもだいじょうぶです。",
+    "meaning": "Strong, Healthy",
+    "translation": "It's fine even if you're late.",
+    "context": "health"
+  },
+  {
+    "sentence": "最近の研究によれば、日本人の平均寿命はまだ伸びているそうだ。",
+    "target": "平均寿命",
+    "reading": "へいきんじゅみょう",
+    "fullReading": "最近の研究によれば、日本人の平均寿命はまだ伸びているそうだ。",
+    "meaning": "Average life span",
+    "translation": "According to a recent study, the average life span of the Japanese is still increasing.",
+    "context": "health",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "仕事は疲れます。",
+    "fullReading": "しごとはつかれます。",
+    "translation": "The work is tiring.",
+    "target": "疲れ",
+    "reading": "つかれ",
+    "meaning": "fatigue, tiredness",
+    "context": "health"
+  },
+  {
+    "sentence": "最悪でも平均点は取れるだろう。",
+    "fullReading": "最悪でも平均点は取れるだろう。",
+    "translation": "At worst, I will get an average mark.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "取れる",
+    "reading": "とれる",
+    "meaning": "relieve, break free from",
+    "context": "health"
+  },
+  {
+    "sentence": "トムは水風船をパンパンにした。",
+    "fullReading": "トムは水風船をパンパンにした。",
+    "translation": "Tom filled the water balloon.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "パンパン",
+    "reading": "パンパン",
+    "meaning": "tense, full (state where it feels as if your muscles are being stretched tightly)",
+    "context": "health"
+  },
+  {
+    "sentence": "人工栄養で育てています。",
+    "fullReading": "人工栄養で育てています。",
+    "translation": "I'm bottle-feeding my baby.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "栄養",
+    "reading": "えいよう",
+    "meaning": "nutrition",
+    "context": "health"
+  },
+  {
+    "sentence": "和菓子は洋菓子よりカロリーが低い。",
+    "fullReading": "和菓子は洋菓子よりカロリーが低い。",
+    "translation": "Japanese sweets are lower in calories than Western sweets.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "カロリー",
+    "reading": "カロリー",
+    "meaning": "calorie",
+    "context": "health"
+  },
+  {
+    "sentence": "ヨガはストレス軽減に役立つ。",
+    "fullReading": "ヨガはストレス軽減に役立つ。",
+    "translation": "Yoga can help lower stress.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ストレス",
+    "reading": "ストレス",
+    "meaning": "stress",
+    "context": "health"
+  },
+  {
+    "sentence": "トムの体脂肪率は7%だ。",
+    "fullReading": "トムの体脂肪率は7%だ。",
+    "translation": "Tom has 7% body fat.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "体脂肪",
+    "reading": "たいしぼう",
+    "meaning": "body fat",
+    "context": "health"
+  },
+  {
+    "sentence": "鞍馬は、力よりもバランス感覚が必要です。",
+    "fullReading": "鞍馬は、力よりもバランス感覚が必要です。",
+    "translation": "The pommel horse requires more balance than strength.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "バランス",
+    "reading": "バランス",
+    "meaning": "balance",
+    "context": "health"
+  },
+  {
+    "sentence": "ビタミン剤売り場はどこですか。",
+    "fullReading": "ビタミン剤売り場はどこですか。",
+    "translation": "Where's the aisle for vitamins?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ビタミン",
+    "reading": "ビタミン",
+    "meaning": "vitamin C",
+    "context": "health"
+  },
+  {
+    "sentence": "やがて起こる事件はその前に影を投げる。",
+    "fullReading": "やがて起こる事件はその前に影を投げる。",
+    "translation": "Coming events cast their shadows before.",
+    "target": "こる",
+    "reading": "こる",
+    "meaning": "become stiff",
+    "context": "health"
+  },
+  {
+    "sentence": "そんなことが本当でたまるか。",
+    "fullReading": "そんなことが本当でたまるか。",
+    "translation": "I'll be damned if it's true.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "たまる",
+    "reading": "たまる",
+    "meaning": "build up",
+    "context": "health"
+  },
+  {
+    "sentence": "無色の緑の概念が激しく眠る。",
+    "fullReading": "無色の緑の概念が激しく眠る。",
+    "translation": "Colorless green ideas sleep furiously.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "眠る",
+    "reading": "ねむる",
+    "meaning": "sleep",
+    "context": "health"
+  },
+  {
+    "sentence": "馬の斤量を測る。",
+    "fullReading": "馬の斤量を測る。",
+    "translation": "I will measure the weight of the horse.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "測る",
+    "reading": "はかる",
+    "meaning": "measure",
+    "context": "health"
+  },
+  {
+    "sentence": "朝夕は冷えるので服装などに注意したい。",
+    "fullReading": "朝夕は冷えるので服装などに注意したい。",
+    "translation": "It gets cold in the mornings and evenings, so I want to take care how I dress.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "冷える",
+    "reading": "ひえる",
+    "meaning": "chill, get cold",
+    "context": "health"
+  },
+  {
+    "sentence": "妻は夫より長生きするものだ。",
+    "fullReading": "妻は夫より長生きするものだ。",
+    "translation": "Wives usually outlive husbands.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "長生きする",
+    "reading": "ながいきする",
+    "meaning": "live a long life",
+    "context": "health"
+  },
+  {
+    "sentence": "その知らせで彼の不安が増した。",
+    "fullReading": "その知らせで彼の不安が増した。",
+    "translation": "The news added to his anxiety.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "不安",
+    "reading": "ふあん",
+    "meaning": "unease",
+    "context": "health"
   }
 ]

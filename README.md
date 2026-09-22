@@ -146,9 +146,11 @@ Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
   vocabulary of the same two contexts additionally draws on Lesson 1's
   sub-topics (新しい一歩: job hunting and meeting people) via its official
   English translation list (`resource/7024084_list_English.pdf`). The same
-  PDF also supplies the rest of this book's vocabulary, now merged into the
-  `core-vocabulary` context (originally its own `dekiru-nihongo` context;
-  entries are still tagged `dekiru-nihongo` via the word `tags` field);
+  PDF also supplies the rest of this book's vocabulary, now distributed
+  across the situational and concept contexts by meaning (originally its own
+  `dekiru-nihongo` context, later folded into a single oversized
+  `core-vocabulary` context; entries are still tagged `dekiru-nihongo` via
+  the word `tags` field);
 - [IRODORI online course / いろどり 生活の日本語](https://www.irodori.jpf.go.jp/) —
   The Japan Foundation Japanese-Language Institute, Urawa. A second,
   higher-level lesson set (distinct lesson numbering from the Lesson 1–18
@@ -167,9 +169,10 @@ Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
   the extracted words, not copied from any textbook.
 - [Minna no Nihongo vocabulary lists](https://github.com/bagustris/minna-no-nihongo)
   — imports missing vocabulary from its general-vocabulary, verb, and
-  adjective CSVs, now merged into the `core-vocabulary` context (originally
-  its own `minna-no-nihongo` context; entries are still tagged
-  `minna-no-nihongo` via the word `tags` field). Its examples reuse existing
+  adjective CSVs, now distributed across the situational and concept
+  contexts by meaning (originally its own `minna-no-nihongo` context, later
+  folded into a single oversized `core-vocabulary` context; entries are
+  still tagged `minna-no-nihongo` via the word `tags` field). Its examples reuse existing
   kotoba sentences first, then literal matches from the
   [JED](https://github.com/bagustris/jed) sentence data. JED's Tatoeba
   sentences are licensed CC BY 2.0 FR; see that repository's `CREDITS.md`

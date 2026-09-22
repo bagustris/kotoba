@@ -844,5 +844,534 @@
     "meaning": "Is that all right?",
     "context": "restaurant",
     "frequencyRank": 108
+  },
+  {
+    "word": "食堂",
+    "reading": "しょくどう",
+    "meaning": "Dining hall",
+    "context": "restaurant",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "食べます",
+    "reading": "たべます",
+    "meaning": "Eat",
+    "context": "restaurant",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "飲みます",
+    "reading": "のみます",
+    "meaning": "Drink",
+    "context": "restaurant",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ごはん",
+    "reading": "ごはん",
+    "meaning": "Meal",
+    "context": "restaurant",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "昼ごはん",
+    "reading": "ひるごはん",
+    "meaning": "Lunch",
+    "context": "restaurant",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はし",
+    "reading": "はし",
+    "meaning": "Chopsticks",
+    "context": "restaurant",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いかがですか",
+    "reading": "いかがですか",
+    "meaning": "Would you like to have [something]?",
+    "context": "restaurant",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いただきます",
+    "reading": "いただきます",
+    "meaning": "Thank you; said before eating or drinking",
+    "context": "restaurant",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "meaning": "Coffee Shop",
+    "context": "restaurant",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "牛どん",
+    "reading": "ぎゅうどん",
+    "meaning": "a bowl of rice with beef",
+    "context": "restaurant",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "野菜いため",
+    "reading": "やさいいため",
+    "meaning": "Sauteed vegetables",
+    "context": "restaurant",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "漬物",
+    "reading": "つけもの",
+    "meaning": "Pickles",
+    "context": "restaurant",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "みそ汁",
+    "reading": "みそしる",
+    "meaning": "Miso Soup",
+    "context": "restaurant",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "うどん",
+    "reading": "うどん",
+    "meaning": "Japanese noodles",
+    "context": "restaurant",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "入ります",
+    "reading": "はいります",
+    "meaning": "Enter (a coffee shop)",
+    "context": "restaurant",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出ます",
+    "reading": "でます",
+    "meaning": "Go out (of a coffee shop)",
+    "context": "restaurant",
+    "frequencyRank": 124,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "食事します",
+    "reading": "しょくじします",
+    "meaning": "Have a meal, Dine",
+    "context": "restaurant",
+    "frequencyRank": 125,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おなかがすきました",
+    "reading": "おなかがすきました",
+    "meaning": "(I'm) Hungry",
+    "context": "restaurant",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おなかがいっばいです",
+    "reading": "おなかがいっばいです",
+    "meaning": "(I'm) Full",
+    "context": "restaurant",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "のどがかわきました",
+    "reading": "のどがかわきました",
+    "meaning": "(I'm) Thirsty",
+    "context": "restaurant",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "別々に",
+    "reading": "べつべつに",
+    "meaning": "Separately",
+    "context": "restaurant",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お釣り",
+    "reading": "おつり",
+    "meaning": "Change",
+    "context": "restaurant",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "払います",
+    "reading": "はらいます",
+    "meaning": "Pay",
+    "context": "restaurant",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "予約します",
+    "reading": "よやくします",
+    "meaning": "Reserve, Book",
+    "context": "restaurant",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ごちそうさま",
+    "reading": "ごちそうさま",
+    "meaning": "That was delicious",
+    "context": "restaurant",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いれます",
+    "reading": "いれます",
+    "meaning": "Make (coffee)",
+    "context": "restaurant",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "かみます",
+    "reading": "かみます",
+    "meaning": "Chew, bite",
+    "context": "restaurant",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お客",
+    "reading": "おきゃく",
+    "meaning": "Visitor, guest, customer, client",
+    "context": "restaurant",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "予約席",
+    "reading": "よやくせき",
+    "meaning": "Reserved seat",
+    "context": "restaurant",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "召し上がります",
+    "reading": "めしあがります",
+    "meaning": "Eat, Drink (respectful)",
+    "context": "restaurant",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "灰皿",
+    "reading": "はいざら",
+    "meaning": "Ashtray (for smoking)",
+    "context": "restaurant",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お刺身",
+    "reading": "おさしみ",
+    "meaning": "sashimi (thinly sliced, raw seafood)",
+    "context": "restaurant",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おかわり",
+    "reading": "おかわり",
+    "meaning": "refill, second helping",
+    "context": "restaurant",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "親子丼",
+    "reading": "おやこどん",
+    "meaning": "oyako-don (bowl of rice topped with boiled chicken and eggs)",
+    "context": "restaurant",
+    "frequencyRank": 142,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "牛丼",
+    "reading": "ぎゅうどん",
+    "meaning": "gyu-don (bowl of rice topped with seasoned beef)",
+    "context": "restaurant",
+    "frequencyRank": 143,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning": "Sandwich",
+    "context": "restaurant",
+    "frequencyRank": 144,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "セット",
+    "reading": "セット",
+    "meaning": "set",
+    "context": "restaurant",
+    "frequencyRank": 145,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ドリンクバー",
+    "reading": "ドリンクバー",
+    "meaning": "self-service drink area in a restaurant",
+    "context": "restaurant",
+    "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飲み放題",
+    "reading": "のみほうだい",
+    "meaning": "all-you-can-drink",
+    "context": "restaurant",
+    "frequencyRank": 147,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "もう一杯",
+    "reading": "もういっぱい",
+    "meaning": "one more cup / glass",
+    "context": "restaurant",
+    "frequencyRank": 148,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "この料理は味が薄い",
+    "reading": "このりょうりはあじがうすい",
+    "meaning": "“This cooking has a weak flavor.”",
+    "context": "restaurant",
+    "frequencyRank": 149,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "meaning": "eat, drink (respectful language)",
+    "context": "restaurant",
+    "frequencyRank": 150,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "調理場",
+    "reading": "ちょうりば",
+    "meaning": "cooking place, kitchen (of a restaurant)",
+    "context": "restaurant",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご自由に",
+    "reading": "ごじゆうに",
+    "meaning": "Please feel free",
+    "context": "restaurant",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かむ",
+    "reading": "かむ",
+    "meaning": "chew",
+    "context": "restaurant",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning": "taste good, delicious",
+    "context": "restaurant",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お待たせ",
+    "reading": "おまたせ",
+    "meaning": "“Sorry to keep you waiting”",
+    "context": "restaurant",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食事代",
+    "reading": "しょくじだい",
+    "meaning": "dining expenses",
+    "context": "restaurant",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "外食する",
+    "reading": "がいしょくする",
+    "meaning": "dine out, eat out",
+    "context": "restaurant",
+    "frequencyRank": 157,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "残す",
+    "reading": "のこす",
+    "meaning": "leave, save",
+    "context": "restaurant",
+    "frequencyRank": 158,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ごちそう",
+    "reading": "ごちそう",
+    "meaning": "big meal, feast",
+    "context": "restaurant",
+    "frequencyRank": 159,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "食べ放題",
+    "reading": "たべほうだい",
+    "meaning": "all-you-can-eat",
+    "context": "restaurant",
+    "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

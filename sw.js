@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kotoba-v43';
+const CACHE_VERSION = 'kotoba-v44';
 
 const CORE_ASSETS = [
   '.',
@@ -69,8 +69,28 @@ const CORE_ASSETS = [
   'data/sentences/errands.json',
   'data/words/disaster-prep.json',
   'data/sentences/disaster-prep.json',
-  'data/words/core-vocabulary.json',
-  'data/sentences/core-vocabulary.json',
+  'data/words/people-pronouns.json',
+  'data/sentences/people-pronouns.json',
+  'data/words/numbers-counters.json',
+  'data/sentences/numbers-counters.json',
+  'data/words/calendar-time.json',
+  'data/sentences/calendar-time.json',
+  'data/words/question-grammar.json',
+  'data/sentences/question-grammar.json',
+  'data/words/descriptive-qualities.json',
+  'data/sentences/descriptive-qualities.json',
+  'data/words/emotions-reactions.json',
+  'data/sentences/emotions-reactions.json',
+  'data/words/daily-actions.json',
+  'data/sentences/daily-actions.json',
+  'data/words/nature-world.json',
+  'data/sentences/nature-world.json',
+  'data/words/directions-position.json',
+  'data/sentences/directions-position.json',
+  'data/words/everyday-objects.json',
+  'data/sentences/everyday-objects.json',
+  'data/words/everyday-expressions.json',
+  'data/sentences/everyday-expressions.json',
   'data/words/particle.json',
   'data/sentences/particle.json',
 ];

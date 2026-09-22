@@ -9,6 +9,19 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [2026.09.22]
+
+### Changed
+- Split the oversized `core-vocabulary` context (2,071 words, ~440KB) into
+  its 20 situational contexts by meaning, plus 11 new concept contexts for
+  vocabulary that isn't tied to any place or situation: `people-pronouns`,
+  `numbers-counters`, `calendar-time`, `question-grammar`,
+  `descriptive-qualities`, `emotions-reactions`, `daily-actions`,
+  `nature-world`, `directions-position`, `everyday-objects`, and
+  `everyday-expressions`. Word/reading/meaning, `frequencyRank` (renumbered
+  per context), `tags` (book provenance preserved), and paired example
+  sentences all moved together; no words were dropped.
+
 ## [2026.09.07]
 
 ### Fixed

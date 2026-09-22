@@ -1222,5 +1222,737 @@
     "meaning": "while ～ (e.g. while on leave)",
     "context": "work-communication",
     "frequencyRank": 147
+  },
+  {
+    "word": "お問い合わせの番号",
+    "reading": "おといあわせのばんごう",
+    "meaning": "The number being inquired about",
+    "context": "work-communication",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "送ります",
+    "reading": "おくります",
+    "meaning": "Send",
+    "context": "work-communication",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "かけます",
+    "reading": "かけます",
+    "meaning": "Make (a telephone call)",
+    "context": "work-communication",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電話します",
+    "reading": "でんわします",
+    "meaning": "Phone",
+    "context": "work-communication",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "説明します",
+    "reading": "せつめいします",
+    "meaning": "Explain",
+    "context": "work-communication",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "連絡します",
+    "reading": "れんらくします",
+    "meaning": "Contact",
+    "context": "work-communication",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お先にどうぞ",
+    "reading": "おさきにどうぞ",
+    "meaning": "After you, Go ahead please",
+    "context": "work-communication",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "知らせます",
+    "reading": "しらせます",
+    "meaning": "To inform",
+    "context": "work-communication",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "相談します",
+    "reading": "そうだんします",
+    "meaning": "Consult, discuss",
+    "context": "work-communication",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "予定",
+    "reading": "よてい",
+    "meaning": "Plan, Schedule",
+    "context": "work-communication",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "予定表",
+    "reading": "よていひょう",
+    "meaning": "Schedule (written timetable)",
+    "context": "work-communication",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出席します",
+    "reading": "しゅっせきします",
+    "meaning": "Attend (a meeting)",
+    "context": "work-communication",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "伝えます",
+    "reading": "つたえます",
+    "meaning": "Convey (a message)",
+    "context": "work-communication",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "急用",
+    "reading": "きゅうよう",
+    "meaning": "Urgent business",
+    "context": "work-communication",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お先に「失礼します」",
+    "reading": "おさきに「しつれいします」",
+    "meaning": "Excuse me [for leaving before you]",
+    "context": "work-communication",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お疲れ様でした",
+    "reading": "おつかれさまでした",
+    "meaning": "thank you for your hard work (neutral/polite)",
+    "context": "work-communication",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "伺います",
+    "reading": "うかがいます",
+    "meaning": "I'm coming",
+    "context": "work-communication",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "返事",
+    "reading": "へんじ",
+    "meaning": "Reply",
+    "context": "work-communication",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "どうでしょうか",
+    "reading": "どうでしょうか",
+    "meaning": "How is~? (polite way of どうですか。)",
+    "context": "work-communication",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "調査",
+    "reading": "ちょうさ",
+    "meaning": "Investigation, Survey",
+    "context": "work-communication",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "「輸出が」増えます",
+    "reading": "「ゆしゅつが」ふえます",
+    "meaning": "Increase (exports）",
+    "context": "work-communication",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「輸出が」減ります",
+    "reading": "「ゆしゅつが」へります",
+    "meaning": "Decrease (exports)",
+    "context": "work-communication",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaning": "Polite, Courteous, Careful",
+    "context": "work-communication",
+    "frequencyRank": 170,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "間違い電話",
+    "reading": "まちがいでんわ",
+    "meaning": "Wrong telephone number",
+    "context": "work-communication",
+    "frequencyRank": 171,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "以上です",
+    "reading": "いじょうです",
+    "meaning": "That's all",
+    "context": "work-communication",
+    "frequencyRank": 172,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "回答",
+    "reading": "かいとう",
+    "meaning": "Answer, Reply",
+    "context": "work-communication",
+    "frequencyRank": 173,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "今いいでしょうか",
+    "reading": "いまいいでしょうか",
+    "meaning": "May I bother you now？",
+    "context": "work-communication",
+    "frequencyRank": 174,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どちら様でしょうか",
+    "reading": "どちらさまでしょうか",
+    "meaning": "Who is this, please?",
+    "context": "work-communication",
+    "frequencyRank": 175,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "手に入ります「情報が～」",
+    "reading": "てにはいります「じょうほうが～」",
+    "meaning": "Come in, reach (information)",
+    "context": "work-communication",
+    "frequencyRank": 176,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "賛成",
+    "reading": "さんせい",
+    "meaning": "Approval, Agreement",
+    "context": "work-communication",
+    "frequencyRank": 177,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "反対",
+    "reading": "たんたい",
+    "meaning": "Objection, opposition",
+    "context": "work-communication",
+    "frequencyRank": 178,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お忙しいですか",
+    "reading": "おいそがしいですか",
+    "meaning": "Are you busy?",
+    "context": "work-communication",
+    "frequencyRank": 179,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おっしゃいます",
+    "reading": "おっしゃいます",
+    "meaning": "Say (respectful)",
+    "context": "work-communication",
+    "frequencyRank": 180,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "なさいます",
+    "reading": "なさいます",
+    "meaning": "Do (respectful)",
+    "context": "work-communication",
+    "frequencyRank": 181,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ご覧にあります",
+    "reading": "ごらんにあります",
+    "meaning": "See, Look at (respectful)",
+    "context": "work-communication",
+    "frequencyRank": 182,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ご存知です",
+    "reading": "ごぞんじです",
+    "meaning": "Know (respectful)",
+    "context": "work-communication",
+    "frequencyRank": 183,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "失礼いたします",
+    "reading": "しつれいいたします",
+    "meaning": "Good bye (humble of しつれいします）",
+    "context": "work-communication",
+    "frequencyRank": 184,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お持ちです",
+    "reading": "おもちです",
+    "meaning": "Have (respectful of もっています)",
+    "context": "work-communication",
+    "frequencyRank": 185,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "参ります",
+    "reading": "まいります",
+    "meaning": "Go, come (humble)",
+    "context": "work-communication",
+    "frequencyRank": 186,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おります",
+    "reading": "おります",
+    "meaning": "Be (humble)",
+    "context": "work-communication",
+    "frequencyRank": 187,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "申します",
+    "reading": "もうします",
+    "meaning": "Say (humble)",
+    "context": "work-communication",
+    "frequencyRank": 188,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いたします",
+    "reading": "いたします",
+    "meaning": "Do (humble)",
+    "context": "work-communication",
+    "frequencyRank": 189,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "拝見します",
+    "reading": "はいけんします",
+    "meaning": "See (humble)",
+    "context": "work-communication",
+    "frequencyRank": 190,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "存じます",
+    "reading": "ぞんじます",
+    "meaning": "Know (humble)",
+    "context": "work-communication",
+    "frequencyRank": 191,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お目にかかります",
+    "reading": "おめにかかります",
+    "meaning": "Meet (humble)",
+    "context": "work-communication",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ございます",
+    "reading": "ございます",
+    "meaning": "Be (polite of あります)",
+    "context": "work-communication",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ひとことよろしいでしょうか",
+    "reading": "ひとことよろしいでしょうか",
+    "meaning": "May I say a word?",
+    "context": "work-communication",
+    "frequencyRank": 194,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "拝啓",
+    "reading": "はいけい",
+    "meaning": "Dear ~",
+    "context": "work-communication",
+    "frequencyRank": 195,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "敬具",
+    "reading": "けいぐ",
+    "meaning": "Sincerely Yours",
+    "context": "work-communication",
+    "frequencyRank": 196,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中止します",
+    "reading": "ちゅうしします",
+    "meaning": "To cancel, to stop",
+    "context": "work-communication",
+    "frequencyRank": 197,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "強調します",
+    "reading": "きょうちょうします",
+    "meaning": "To emphasize",
+    "context": "work-communication",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "訪問します",
+    "reading": "ほうもんします",
+    "meaning": "To visit",
+    "context": "work-communication",
+    "frequencyRank": 199,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "返答します",
+    "reading": "へんとうします",
+    "meaning": "To reply",
+    "context": "work-communication",
+    "frequencyRank": 200,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉会します",
+    "reading": "へいかいします",
+    "meaning": "To close a meeting",
+    "context": "work-communication",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "開会します",
+    "reading": "かいかいします",
+    "meaning": "To open a meeting",
+    "context": "work-communication",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よろしくお願いいたします",
+    "reading": "よろしくおねがいいたします",
+    "meaning": "“I am looking forward to knowing you”",
+    "context": "work-communication",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "説明会",
+    "reading": "せつめいかい",
+    "meaning": "explanatory meeting",
+    "context": "work-communication",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "翻訳する",
+    "reading": "ほんやくする",
+    "meaning": "translate (dictionary form)",
+    "context": "work-communication",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "通訳する",
+    "reading": "つうやくする",
+    "meaning": "interpret (translate orally)",
+    "context": "work-communication",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コピーする",
+    "reading": "コピーする",
+    "meaning": "make a photocopy",
+    "context": "work-communication",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning": "know (respectful language)",
+    "context": "work-communication",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning": "come, go, be (respectful language)",
+    "context": "work-communication",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning": "say (respectful language)",
+    "context": "work-communication",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご覧になる",
+    "reading": "ごらんになる",
+    "meaning": "look at, see (respectful language)",
+    "context": "work-communication",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なさる",
+    "reading": "なさる",
+    "meaning": "do (respectful language)",
+    "context": "work-communication",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "都合",
+    "reading": "つごう",
+    "meaning": "schedule (availability, convenience)",
+    "context": "work-communication",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "断る",
+    "reading": "ことわる",
+    "meaning": "turn down, deny",
+    "context": "work-communication",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "こちらのいすにおかけください",
+    "reading": "こちらのいすにおかけください",
+    "meaning": "“Please have a seat here.”",
+    "context": "work-communication",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "申し訳ないんですが",
+    "reading": "もうしわけないんですが",
+    "meaning": "I am sorry, but ...",
+    "context": "work-communication",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "インタビューする",
+    "reading": "インタビューする",
+    "meaning": "interview",
+    "context": "work-communication",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アドバイスする",
+    "reading": "アドバイスする",
+    "meaning": "give advice, advise",
+    "context": "work-communication",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アンケートする",
+    "reading": "アンケートする",
+    "meaning": "take a survey",
+    "context": "work-communication",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

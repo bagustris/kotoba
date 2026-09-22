@@ -801,5 +801,511 @@
     "tags": [
       "5000"
     ]
+  },
+  {
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning": "Dentist, Dentist's",
+    "context": "hospital",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaning": "Nurse",
+    "context": "hospital",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "おなか",
+    "reading": "おなか",
+    "meaning": "Stomach",
+    "context": "hospital",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "かぜ",
+    "reading": "かぜ",
+    "meaning": "Cold, Flu",
+    "context": "hospital",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "どうしましたか",
+    "reading": "どうしましたか",
+    "meaning": "What Seems to be the problem?",
+    "context": "hospital",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "頭が痛い",
+    "reading": "あたまがいたい",
+    "meaning": "have a Headache",
+    "context": "hospital",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おなかが痛い",
+    "reading": "おなかが痛い",
+    "meaning": "have a Stomachache",
+    "context": "hospital",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歯が痛い",
+    "reading": "はがいたい",
+    "meaning": "have a Toothache",
+    "context": "hospital",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "せきが出る",
+    "reading": "せきがでる",
+    "meaning": "Have a cough (lit. \"cough comes out\")",
+    "context": "hospital",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "鼻水が出る",
+    "reading": "はなみずがでる",
+    "meaning": "have a Runny Nose",
+    "context": "hospital",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "血が出る",
+    "reading": "ちがでる",
+    "meaning": "Bleed",
+    "context": "hospital",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寒気がする",
+    "reading": "さむけがする",
+    "meaning": "feel a Chill",
+    "context": "hospital",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "下痢をする",
+    "reading": "げりをすり",
+    "meaning": "have Diarrhea",
+    "context": "hospital",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "便秘をする",
+    "reading": "べんびをする",
+    "meaning": "be Constipated",
+    "context": "hospital",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "けがをする",
+    "reading": "けがをする",
+    "meaning": "Get injured (dictionary form)",
+    "context": "hospital",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やけどをする",
+    "reading": "やけどをする",
+    "meaning": "Get burnt (dictionary form)",
+    "context": "hospital",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "食欲がない",
+    "reading": "しょくよくがない",
+    "meaning": "have No Appetite",
+    "context": "hospital",
+    "frequencyRank": 124,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "体がだるい",
+    "reading": "からだがだるい",
+    "meaning": "feel Weary",
+    "context": "hospital",
+    "frequencyRank": 125,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "盲腸",
+    "reading": "むちょう",
+    "meaning": "Appendicitis",
+    "context": "hospital",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ぎっくり腰",
+    "reading": "ぎっくりごし",
+    "meaning": "Slipped Disk",
+    "context": "hospital",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ねんぎ",
+    "reading": "ねんぎ",
+    "meaning": "Sprain",
+    "context": "hospital",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "骨折",
+    "reading": "こつせつ",
+    "meaning": "Bone Fracture",
+    "context": "hospital",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "めまいがする",
+    "reading": "めまいがする",
+    "meaning": "feel Dizzy",
+    "context": "hospital",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "気分が悪い",
+    "reading": "きぶんがわるい",
+    "meaning": "Feel ill",
+    "context": "hospital",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "倒れます",
+    "reading": "たおれます",
+    "meaning": "Fall down",
+    "context": "hospital",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "治ります",
+    "reading": "なおります",
+    "meaning": "Recover from, get well",
+    "context": "hospital",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "続きます",
+    "reading": "つづきます",
+    "meaning": "Continue (high temperature)",
+    "context": "hospital",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ひきます",
+    "reading": "ひきます",
+    "meaning": "Catch (a cold)",
+    "context": "hospital",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やけどをします",
+    "reading": "やけどをします",
+    "meaning": "Get burnt (ます form)",
+    "context": "hospital",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "けがをします",
+    "reading": "けがをします",
+    "meaning": "Get injured (ます form)",
+    "context": "hospital",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "せきをします",
+    "reading": "せきをします",
+    "meaning": "have a cough (ます form)",
+    "context": "hospital",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "重い病気",
+    "reading": "おもいびょうき",
+    "meaning": "Serious illness",
+    "context": "hospital",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "入院します",
+    "reading": "にゅういんします",
+    "meaning": "Enter Hospital",
+    "context": "hospital",
+    "frequencyRank": 140,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "退院します",
+    "reading": "たいいんします",
+    "meaning": "Leave Hospital",
+    "context": "hospital",
+    "frequencyRank": 141,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "体温計",
+    "reading": "たいおんけい",
+    "meaning": "(Clinical) Thermometer",
+    "context": "hospital",
+    "frequencyRank": 142,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "医学",
+    "reading": "いがく",
+    "meaning": "Medicine",
+    "context": "hospital",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "脳",
+    "reading": "のう",
+    "meaning": "Brain",
+    "context": "hospital",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "出します「熱を」",
+    "reading": "だします「ねつを」",
+    "meaning": "Run (a fever)",
+    "context": "hospital",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "障害",
+    "reading": "しょうがい",
+    "meaning": "Handicap, Defect",
+    "context": "hospital",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "治します",
+    "reading": "なおします",
+    "meaning": "To cure",
+    "context": "hospital",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "痛みます",
+    "reading": "いたみます",
+    "meaning": "To ache",
+    "context": "hospital",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歯科",
+    "reading": "しか",
+    "meaning": "dentist",
+    "context": "hospital",
+    "frequencyRank": 149,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "退院する",
+    "reading": "たいいんする",
+    "meaning": "leave the hospital, be discharged",
+    "context": "hospital",
+    "frequencyRank": 150,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "刺す",
+    "reading": "さす",
+    "meaning": "bite, sting, stick with",
+    "context": "hospital",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "湿布",
+    "reading": "しっぷ",
+    "meaning": "cold (hot) compress",
+    "context": "hospital",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "酔う",
+    "reading": "よう",
+    "meaning": "get drunk, feel sick (at the stomach)",
+    "context": "hospital",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ガンガン",
+    "reading": "ガンガン",
+    "meaning": "pounding, throbbing (state where it feels as if the pain in your head is making a loud sound)",
+    "context": "hospital",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フラフラ",
+    "reading": "ふらふら",
+    "meaning": "groggy, dizzy, woozy (state where you cannot gather any energy, are weary, or your body is unsteady)",
+    "context": "hospital",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ムカムカ",
+    "reading": "ムカムカ",
+    "meaning": "nauseous, queasy (state where you feel like you are going to vomit due to overeating, overdrinking, or another cause)",
+    "context": "hospital",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "温度計",
+    "reading": "おんどけい",
+    "meaning": "thermometer",
+    "context": "hospital",
+    "frequencyRank": 157,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

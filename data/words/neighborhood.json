@@ -2267,5 +2267,1099 @@
     "meaning": "Can you lower the price?",
     "context": "neighborhood",
     "frequencyRank": 274
+  },
+  {
+    "word": "地下",
+    "reading": "ちか",
+    "meaning": "Basement",
+    "context": "neighborhood",
+    "frequencyRank": 275,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning": "Food (groceries/provisions)",
+    "context": "neighborhood",
+    "frequencyRank": 276,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "化粧品",
+    "reading": "けしょうひん",
+    "meaning": "Cosmetics",
+    "context": "neighborhood",
+    "frequencyRank": 277,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紳士服",
+    "reading": "しんしふく",
+    "meaning": "Men's wear",
+    "context": "neighborhood",
+    "frequencyRank": 278,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電気製品",
+    "reading": "でんきせいひん",
+    "meaning": "Electrical Appliances",
+    "context": "neighborhood",
+    "frequencyRank": 279,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子ども服",
+    "reading": "こどもふく",
+    "meaning": "Children's clothes",
+    "context": "neighborhood",
+    "frequencyRank": 280,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "文房具",
+    "reading": "ぶんぼうぐ",
+    "meaning": "Stationary; writing accessories",
+    "context": "neighborhood",
+    "frequencyRank": 281,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スポーツ用品",
+    "reading": "スポーツようひん",
+    "meaning": "Sporting goods",
+    "context": "neighborhood",
+    "frequencyRank": 282,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "屋上",
+    "reading": "おくじょ",
+    "meaning": "Roof (rooftop terrace)",
+    "context": "neighborhood",
+    "frequencyRank": 283,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "買います",
+    "reading": "かいます",
+    "meaning": "Buy",
+    "context": "neighborhood",
+    "frequencyRank": 284,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "本屋",
+    "reading": "ほんや",
+    "meaning": "Book Shop",
+    "context": "neighborhood",
+    "frequencyRank": 285,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "県",
+    "reading": "けん",
+    "meaning": "Prefecture",
+    "context": "neighborhood",
+    "frequencyRank": 286,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "隣",
+    "reading": "となり",
+    "meaning": "Next, next door",
+    "context": "neighborhood",
+    "frequencyRank": 287,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "近く",
+    "reading": "ちかく",
+    "meaning": "Near, vicinity",
+    "context": "neighborhood",
+    "frequencyRank": 288,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "買い物します",
+    "reading": "かいものします",
+    "meaning": "Do shopping",
+    "context": "neighborhood",
+    "frequencyRank": 289,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "教会",
+    "reading": "きょうかい",
+    "meaning": "Christian Church",
+    "context": "neighborhood",
+    "frequencyRank": 290,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "幼稚園",
+    "reading": "ようちえん",
+    "meaning": "Kindergarten",
+    "context": "neighborhood",
+    "frequencyRank": 291,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "肉や",
+    "reading": "にくや",
+    "meaning": "Butcher's Shop",
+    "context": "neighborhood",
+    "frequencyRank": 292,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "魚屋",
+    "reading": "さかなや",
+    "meaning": "Fishmonger's",
+    "context": "neighborhood",
+    "frequencyRank": 293,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "酒屋",
+    "reading": "さかや",
+    "meaning": "Liquor Shop",
+    "context": "neighborhood",
+    "frequencyRank": 294,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "八百屋",
+    "reading": "やおや",
+    "meaning": "Vegetable Shop",
+    "context": "neighborhood",
+    "frequencyRank": 295,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "曲がります",
+    "reading": "まがります",
+    "meaning": "Turn to a direction",
+    "context": "neighborhood",
+    "frequencyRank": 296,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "売ります",
+    "reading": "うります",
+    "meaning": "Sell",
+    "context": "neighborhood",
+    "frequencyRank": 297,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "｢お｣寺",
+    "reading": "おてら",
+    "meaning": "Buddhist Temple",
+    "context": "neighborhood",
+    "frequencyRank": 298,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning": "Transportation, Traffic",
+    "context": "neighborhood",
+    "frequencyRank": 299,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "渡ります",
+    "reading": "わたります",
+    "meaning": "Cross, pass [a bridge]",
+    "context": "neighborhood",
+    "frequencyRank": 300,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歩道",
+    "reading": "ほどう",
+    "meaning": "Sidewalk",
+    "context": "neighborhood",
+    "frequencyRank": 301,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "車道",
+    "reading": "しゃどう",
+    "meaning": "Road",
+    "context": "neighborhood",
+    "frequencyRank": 302,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "高速道路",
+    "reading": "こうそくどうろ",
+    "meaning": "Expressway, motorway",
+    "context": "neighborhood",
+    "frequencyRank": 303,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "通り",
+    "reading": "とおり",
+    "meaning": "Street",
+    "context": "neighborhood",
+    "frequencyRank": 304,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "歩道橋",
+    "reading": "ほどうきょう",
+    "meaning": "Pedestrian bridge",
+    "context": "neighborhood",
+    "frequencyRank": 305,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "坂",
+    "reading": "さか",
+    "meaning": "Slope",
+    "context": "neighborhood",
+    "frequencyRank": 306,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "止まれ",
+    "reading": "とまれ",
+    "meaning": "Stop",
+    "context": "neighborhood",
+    "frequencyRank": 307,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "進入禁止",
+    "reading": "しんにゅうきんし",
+    "meaning": "No entry",
+    "context": "neighborhood",
+    "frequencyRank": 308,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一方通行",
+    "reading": "いっぽうつうこう",
+    "meaning": "one way (traffic, street sign)",
+    "context": "neighborhood",
+    "frequencyRank": 309,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駐車禁止",
+    "reading": "ちゅうしゃきんし",
+    "meaning": "No parking",
+    "context": "neighborhood",
+    "frequencyRank": 310,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "右折禁止",
+    "reading": "うせつきんｋし",
+    "meaning": "No turning right",
+    "context": "neighborhood",
+    "frequencyRank": 311,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "自動販売機",
+    "reading": "じどうはんばいき",
+    "meaning": "Vending Machine",
+    "context": "neighborhood",
+    "frequencyRank": 312,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning": "Goods",
+    "context": "neighborhood",
+    "frequencyRank": 313,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "池",
+    "reading": "いけ",
+    "meaning": "Pond",
+    "context": "neighborhood",
+    "frequencyRank": 314,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "工事中",
+    "reading": "こうじちゅう",
+    "meaning": "Under construction",
+    "context": "neighborhood",
+    "frequencyRank": 315,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "標識",
+    "reading": "ひょうしき",
+    "meaning": "Signs",
+    "context": "neighborhood",
+    "frequencyRank": 316,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "村",
+    "reading": "むら",
+    "meaning": "Village",
+    "context": "neighborhood",
+    "frequencyRank": 317,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "港",
+    "reading": "みなと",
+    "meaning": "Harbor, port",
+    "context": "neighborhood",
+    "frequencyRank": 318,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "警官",
+    "reading": "けいかん",
+    "meaning": "Policeman",
+    "context": "neighborhood",
+    "frequencyRank": 319,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "騒音",
+    "reading": "そうおん",
+    "meaning": "Noise",
+    "context": "neighborhood",
+    "frequencyRank": 320,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通ります",
+    "reading": "とおります",
+    "meaning": "Pass (along a street)",
+    "context": "neighborhood",
+    "frequencyRank": 321,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "洋服",
+    "reading": "ようふく",
+    "meaning": "Western clothes",
+    "context": "neighborhood",
+    "frequencyRank": 322,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "模様",
+    "reading": "もよう",
+    "meaning": "Pattern, Figure, Design",
+    "context": "neighborhood",
+    "frequencyRank": 323,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "縦じま",
+    "reading": "たてじま",
+    "meaning": "Vertical Stripes",
+    "context": "neighborhood",
+    "frequencyRank": 324,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "横じま",
+    "reading": "よこじま",
+    "meaning": "Horizontal Strips",
+    "context": "neighborhood",
+    "frequencyRank": 325,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "水玉",
+    "reading": "みずたま",
+    "meaning": "Polka-dot",
+    "context": "neighborhood",
+    "frequencyRank": 326,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "花柄",
+    "reading": "はながら",
+    "meaning": "Floral (flower) Print",
+    "context": "neighborhood",
+    "frequencyRank": 327,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "無地",
+    "reading": "むじ",
+    "meaning": "Plain",
+    "context": "neighborhood",
+    "frequencyRank": 328,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "取り替えます",
+    "reading": "とりかえます",
+    "meaning": "Exchange",
+    "context": "neighborhood",
+    "frequencyRank": 329,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "靴下",
+    "reading": "くつした",
+    "meaning": "Socks, Stockings",
+    "context": "neighborhood",
+    "frequencyRank": 330,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「値段が」上がります",
+    "reading": "「ねだんが」あがります",
+    "meaning": "Rise (prices)",
+    "context": "neighborhood",
+    "frequencyRank": 331,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「値段が」下がります",
+    "reading": "「ねだんが」さがります",
+    "meaning": "Fall (Prices)",
+    "context": "neighborhood",
+    "frequencyRank": 332,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうなさいますか",
+    "reading": "どうなさいますか",
+    "meaning": "What can I do for you?",
+    "context": "neighborhood",
+    "frequencyRank": 333,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どういうふうになさいますか",
+    "reading": "どういうふうになさいますか",
+    "meaning": "How would you like it done?",
+    "context": "neighborhood",
+    "frequencyRank": 334,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～みたいにしてください",
+    "reading": "～みたいにしてください",
+    "meaning": "Do it like~.",
+    "context": "neighborhood",
+    "frequencyRank": 335,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これでよろしいでしょうか",
+    "reading": "これでよろしいでしょうか",
+    "meaning": "Would this be alright?",
+    "context": "neighborhood",
+    "frequencyRank": 336,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "剃る「髭、顔を～」",
+    "reading": "そる「ひげ、かおを～」",
+    "meaning": "Shave [Moustache, Face]",
+    "context": "neighborhood",
+    "frequencyRank": 337,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "耳が見えるくらいに切ってください",
+    "reading": "みみがみえるくらいにきってください",
+    "meaning": "Please cut it so that you can see my ears",
+    "context": "neighborhood",
+    "frequencyRank": 338,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "肩にかかるくらいにきってください",
+    "reading": "かたにかかるくらいにきってください",
+    "meaning": "Please cut it to shoulder length",
+    "context": "neighborhood",
+    "frequencyRank": 339,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "眉が隠れるくらいにきってください",
+    "reading": "眉が隠れるくらいにきってください",
+    "meaning": "Please cut it so that my eyebrows are covered",
+    "context": "neighborhood",
+    "frequencyRank": 340,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "１センチくらいきってください",
+    "reading": "１センチくらいきってください",
+    "meaning": "Please cut it about one centimeter",
+    "context": "neighborhood",
+    "frequencyRank": 341,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "この写真みたいに切ってください",
+    "reading": "このしゃしんみたいにきってください",
+    "meaning": "Please cut it so that it looks like this photograph",
+    "context": "neighborhood",
+    "frequencyRank": 342,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おかっぱ",
+    "reading": "おかっぱ",
+    "meaning": "Bobbed Hair",
+    "context": "neighborhood",
+    "frequencyRank": 343,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "三つ編み",
+    "reading": "みつあみ",
+    "meaning": "Braids",
+    "context": "neighborhood",
+    "frequencyRank": 344,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "丸刈り",
+    "reading": "まるがり",
+    "meaning": "Close-cropped cut",
+    "context": "neighborhood",
+    "frequencyRank": 345,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "長髪",
+    "reading": "ちょうはつ",
+    "meaning": "Long hair",
+    "context": "neighborhood",
+    "frequencyRank": 346,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "保証書",
+    "reading": "ほしょうしょ",
+    "meaning": "Guarantee",
+    "context": "neighborhood",
+    "frequencyRank": 347,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「～円」札",
+    "reading": "「～えん」さつ",
+    "meaning": "[~Yen] note, bill",
+    "context": "neighborhood",
+    "frequencyRank": 348,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人口",
+    "reading": "じんこう",
+    "meaning": "Population",
+    "context": "neighborhood",
+    "frequencyRank": 349,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "郊外",
+    "reading": "こうがい",
+    "meaning": "Suburbs",
+    "context": "neighborhood",
+    "frequencyRank": 350,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "右折します",
+    "reading": "うせつします",
+    "meaning": "To turn right",
+    "context": "neighborhood",
+    "frequencyRank": 351,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "左折します",
+    "reading": "させつします",
+    "meaning": "To turn left",
+    "context": "neighborhood",
+    "frequencyRank": 352,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉店します",
+    "reading": "へいてんします",
+    "meaning": "To close a store",
+    "context": "neighborhood",
+    "frequencyRank": 353,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "開店します",
+    "reading": "かいてんします",
+    "meaning": "To open a store",
+    "context": "neighborhood",
+    "frequencyRank": 354,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "腕時計",
+    "reading": "うでどけい",
+    "meaning": "wristwatch",
+    "context": "neighborhood",
+    "frequencyRank": 355,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ジーンズ",
+    "reading": "ジーンズ",
+    "meaning": "jeans",
+    "context": "neighborhood",
+    "frequencyRank": 356,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サイズ",
+    "reading": "サイズ",
+    "meaning": "size",
+    "context": "neighborhood",
+    "frequencyRank": 357,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ヒール",
+    "reading": "ヒール",
+    "meaning": "(high) heels",
+    "context": "neighborhood",
+    "frequencyRank": 358,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ファスナー",
+    "reading": "ファスナー",
+    "meaning": "fastener",
+    "context": "neighborhood",
+    "frequencyRank": 359,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "もっと大きいかばんがほしい",
+    "reading": "もっとおおきいかばんがほしい",
+    "meaning": "“I want a larger bag”",
+    "context": "neighborhood",
+    "frequencyRank": 360,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "定休日",
+    "reading": "ていきゅうび",
+    "meaning": "regular holiday",
+    "context": "neighborhood",
+    "frequencyRank": 361,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "期間限定",
+    "reading": "きかんげんてい",
+    "meaning": "limited period",
+    "context": "neighborhood",
+    "frequencyRank": 362,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイムサービス",
+    "reading": "タイムサービス",
+    "meaning": "limited time offer",
+    "context": "neighborhood",
+    "frequencyRank": 363,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "半額",
+    "reading": "はんがく",
+    "meaning": "half-price",
+    "context": "neighborhood",
+    "frequencyRank": 364,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フロアガイド",
+    "reading": "フロアガイド",
+    "meaning": "floor guide",
+    "context": "neighborhood",
+    "frequencyRank": 365,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "割引券",
+    "reading": "わりびきけん",
+    "meaning": "discount ticket",
+    "context": "neighborhood",
+    "frequencyRank": 366,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "割引する",
+    "reading": "わりびきする",
+    "meaning": "discount",
+    "context": "neighborhood",
+    "frequencyRank": 367,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "市民",
+    "reading": "しみん",
+    "meaning": "citizen",
+    "context": "neighborhood",
+    "frequencyRank": 368,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～階建て",
+    "reading": "～かいだて",
+    "meaning": "building with ~ floors",
+    "context": "neighborhood",
+    "frequencyRank": 369,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "駐車する",
+    "reading": "ちゅうしゃする",
+    "meaning": "park (a vehicle)",
+    "context": "neighborhood",
+    "frequencyRank": 370,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どの辺",
+    "reading": "どのへん",
+    "meaning": "whereabouts",
+    "context": "neighborhood",
+    "frequencyRank": 371,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ショッピングセンター",
+    "reading": "ショッピングセンター",
+    "meaning": "shopping center, mall",
+    "context": "neighborhood",
+    "frequencyRank": 372,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "街",
+    "reading": "まち",
+    "meaning": "town",
+    "context": "neighborhood",
+    "frequencyRank": 373,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "近所のおじいさん",
+    "reading": "きんじょのおじいさん",
+    "meaning": "an old man in the neighbourhood",
+    "context": "neighborhood",
+    "frequencyRank": 374,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "近所のおばあさん",
+    "reading": "きんじょのおばあさん",
+    "meaning": "an old woman in the neighbourhood",
+    "context": "neighborhood",
+    "frequencyRank": 375,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発売する",
+    "reading": "はつばいする",
+    "meaning": "sell (release for sale, dictionary form)",
+    "context": "neighborhood",
+    "frequencyRank": 376,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "近所の子ども",
+    "reading": "きんじょのこども",
+    "meaning": "neighborhood child",
+    "context": "neighborhood",
+    "frequencyRank": 377,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "地域",
+    "reading": "ちいき",
+    "meaning": "region, area, zone, locality",
+    "context": "neighborhood",
+    "frequencyRank": 378,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "招き猫",
+    "reading": "まねきねこ",
+    "meaning": "Welcoming cat (Statue of a cat with its front paw beckoning customers that is used as a decoration for storefronts and other locations)",
+    "context": "neighborhood",
+    "frequencyRank": 379,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "値段が下がる",
+    "reading": "ねだんがさがる",
+    "meaning": "the price drops",
+    "context": "neighborhood",
+    "frequencyRank": 380,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ポスター",
+    "reading": "ポスター",
+    "meaning": "poster",
+    "context": "neighborhood",
+    "frequencyRank": 381,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

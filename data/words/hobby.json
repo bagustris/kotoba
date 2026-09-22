@@ -740,5 +740,1061 @@
     "meaning": "people from ~",
     "context": "hobby",
     "frequencyRank": 82
+  },
+  {
+    "word": "下手",
+    "reading": "へた",
+    "meaning": "Bad at",
+    "context": "hobby",
+    "frequencyRank": 83,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "絵",
+    "reading": "え",
+    "meaning": "Picture, Drawing",
+    "context": "hobby",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "民謡",
+    "reading": "みんよう",
+    "meaning": "Folk music",
+    "context": "hobby",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "演歌",
+    "reading": "えんか",
+    "meaning": "Traditional Japanese popular songs",
+    "context": "hobby",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "喜劇",
+    "reading": "きげき",
+    "meaning": "Comedy film",
+    "context": "hobby",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "卓球",
+    "reading": "たっきゅう",
+    "meaning": "Ping Pong",
+    "context": "hobby",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "相撲",
+    "reading": "すもう",
+    "meaning": "Sumo",
+    "context": "hobby",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "meaning": "Judo",
+    "context": "hobby",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "剣道",
+    "reading": "けんどう",
+    "meaning": "Japanese Fencing",
+    "context": "hobby",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "水泳",
+    "reading": "すいえい",
+    "meaning": "Swimming",
+    "context": "hobby",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "遊びます",
+    "reading": "あそびます",
+    "meaning": "Enjoy oneself",
+    "context": "hobby",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "泳ぎます",
+    "reading": "およぎます",
+    "meaning": "Swim",
+    "context": "hobby",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "散歩します",
+    "reading": "さんぽします",
+    "meaning": "Take a walk",
+    "context": "hobby",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "美術",
+    "reading": "びじゅつ",
+    "meaning": "Fine arts",
+    "context": "hobby",
+    "frequencyRank": 96,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "弾きます",
+    "reading": "ひきます",
+    "meaning": "Play (instrument or piano)",
+    "context": "hobby",
+    "frequencyRank": 97,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歌います",
+    "reading": "うたいます",
+    "meaning": "Sing",
+    "context": "hobby",
+    "frequencyRank": 98,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "集めます",
+    "reading": "あつめます",
+    "meaning": "Collect, Gather",
+    "context": "hobby",
+    "frequencyRank": 99,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning": "Hobby",
+    "context": "hobby",
+    "frequencyRank": 100,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "登る",
+    "reading": "のぼる",
+    "meaning": "Climb",
+    "context": "hobby",
+    "frequencyRank": 101,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もぐる",
+    "reading": "もぐる",
+    "meaning": "Dive",
+    "context": "hobby",
+    "frequencyRank": 102,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "飛び込む",
+    "reading": "とびこむ",
+    "meaning": "Dive in to",
+    "context": "hobby",
+    "frequencyRank": 103,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "逆立ちする",
+    "reading": "さかだちする",
+    "meaning": "Stand upside down",
+    "context": "hobby",
+    "frequencyRank": 104,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ける",
+    "reading": "ける",
+    "meaning": "Kick",
+    "context": "hobby",
+    "frequencyRank": 105,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "投げる",
+    "reading": "なげる",
+    "meaning": "Throw (dictionary form)",
+    "context": "hobby",
+    "frequencyRank": 106,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "登ります",
+    "reading": "のぼります",
+    "meaning": "Climb (a mountain)",
+    "context": "hobby",
+    "frequencyRank": 107,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "練習します",
+    "reading": "れんしゅうします",
+    "meaning": "Practice",
+    "context": "hobby",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "勝ちます",
+    "reading": "かちます",
+    "meaning": "Win",
+    "context": "hobby",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "負けます",
+    "reading": "まけます",
+    "meaning": "Loose",
+    "context": "hobby",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "飼います",
+    "reading": "かいます",
+    "meaning": "Keep a pet, raise an animal",
+    "context": "hobby",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "漫画",
+    "reading": "まんが",
+    "meaning": "Cartoon, comicstrip",
+    "context": "hobby",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "主人公",
+    "reading": "しゅじんこう",
+    "meaning": "Hero, Heroine",
+    "context": "hobby",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "現像",
+    "reading": "げんぞう",
+    "meaning": "Developing [a picture]",
+    "context": "hobby",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "焼き増し",
+    "reading": "やきまし",
+    "meaning": "Extra print [a picture]",
+    "context": "hobby",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "引き伸ばし",
+    "reading": "ひきのばし",
+    "meaning": "Enlargement [a picture]",
+    "context": "hobby",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "写真現像",
+    "reading": "しゃしんげんぞう",
+    "meaning": "Photo developing",
+    "context": "hobby",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "踊ります",
+    "reading": "おどります",
+    "meaning": "Dance",
+    "context": "hobby",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "小説",
+    "reading": "しょうせつ",
+    "meaning": "Novel (book)",
+    "context": "hobby",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "小説家",
+    "reading": "しょうせつか",
+    "meaning": "Novelist",
+    "context": "hobby",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "芸術",
+    "reading": "げいじゅつ",
+    "meaning": "Arts",
+    "context": "hobby",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "星占い",
+    "reading": "ほしうらない",
+    "meaning": "Horoscope",
+    "context": "hobby",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "牡牛座",
+    "reading": "おうしざ",
+    "meaning": "Taurus",
+    "context": "hobby",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宝くじ",
+    "reading": "たからくじ",
+    "meaning": "Lottery",
+    "context": "hobby",
+    "frequencyRank": 124,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "当たります",
+    "reading": "あたります",
+    "meaning": "Win (a lottery)",
+    "context": "hobby",
+    "frequencyRank": 125,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "投げます",
+    "reading": "なげます",
+    "meaning": "Throw (ます form)",
+    "context": "hobby",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "茶道",
+    "reading": "さどう",
+    "meaning": "Tea ceremony",
+    "context": "hobby",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お茶をたてます",
+    "reading": "おちゃをたてます",
+    "meaning": "Make green tea",
+    "context": "hobby",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "山登り",
+    "reading": "やまのぼり",
+    "meaning": "Mountain climbing (casual)",
+    "context": "hobby",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出ます（試合に）",
+    "reading": "でます（しあいに）",
+    "meaning": "Participate (in a game)",
+    "context": "hobby",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "彫ります",
+    "reading": "ほります",
+    "meaning": "Engrave, carve",
+    "context": "hobby",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "わくわくします",
+    "reading": "わくわくします",
+    "meaning": "Be excited",
+    "context": "hobby",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大会",
+    "reading": "たいかい",
+    "meaning": "Mass meeting, convention",
+    "context": "hobby",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaning": "Interest",
+    "context": "hobby",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "会員",
+    "reading": "かいいん",
+    "meaning": "Member",
+    "context": "hobby",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～位",
+    "reading": "～い",
+    "meaning": "～th (rank)",
+    "context": "hobby",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "優勝します",
+    "reading": "ゆうしょうします",
+    "meaning": "Win the championship",
+    "context": "hobby",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "競走します",
+    "reading": "きょうそうします",
+    "meaning": "Race",
+    "context": "hobby",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "芸",
+    "reading": "げい",
+    "meaning": "Performance, trick",
+    "context": "hobby",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "受賞します",
+    "reading": "じゅしょうします",
+    "meaning": "Be awarded a prize",
+    "context": "hobby",
+    "frequencyRank": 140,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "作曲",
+    "reading": "さっきょく",
+    "meaning": "Composition (music)",
+    "context": "hobby",
+    "frequencyRank": 141,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "活動",
+    "reading": "かつどう",
+    "meaning": "Activity",
+    "context": "hobby",
+    "frequencyRank": 142,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "撮ります「ビデオに」",
+    "reading": "とります「ビデオに」",
+    "meaning": "Record (on video)",
+    "context": "hobby",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "賞金",
+    "reading": "しょうきん",
+    "meaning": "Prize money",
+    "context": "hobby",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "応援する",
+    "reading": "おうえんする",
+    "meaning": "encourage, cheer on",
+    "context": "hobby",
+    "frequencyRank": 145,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サイクリングする",
+    "reading": "サイクリングする",
+    "meaning": "do cycling",
+    "context": "hobby",
+    "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サークル",
+    "reading": "サークル",
+    "meaning": "club, group",
+    "context": "hobby",
+    "frequencyRank": 147,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "デッサンする",
+    "reading": "デッサンする",
+    "meaning": "produce a drawing",
+    "context": "hobby",
+    "frequencyRank": 148,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "三味線",
+    "reading": "しゃみせん",
+    "meaning": "shamisen (three-stringed Japanese musical instrument)",
+    "context": "hobby",
+    "frequencyRank": 149,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "サッカー場",
+    "reading": "サッカーじょう",
+    "meaning": "soccer field",
+    "context": "hobby",
+    "frequencyRank": 150,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ラケット",
+    "reading": "ラケット",
+    "meaning": "racket",
+    "context": "hobby",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カヌー",
+    "reading": "カヌー",
+    "meaning": "canoe",
+    "context": "hobby",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "乗馬",
+    "reading": "じょうば",
+    "meaning": "horseback riding",
+    "context": "hobby",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "スノーボード",
+    "reading": "スノーボード",
+    "meaning": "snowboard",
+    "context": "hobby",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "登山",
+    "reading": "とざん",
+    "meaning": "mountain climbing (formal noun)",
+    "context": "hobby",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キャンプする",
+    "reading": "キャンプする",
+    "meaning": "camp",
+    "context": "hobby",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ミステリー",
+    "reading": "ミステリー",
+    "meaning": "Mystery",
+    "context": "hobby",
+    "frequencyRank": 157,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "捕る",
+    "reading": "とる",
+    "meaning": "catch (physically capture, e.g. an animal)",
+    "context": "hobby",
+    "frequencyRank": 158,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "スニーカー",
+    "reading": "スニーカー",
+    "meaning": "sneakers",
+    "context": "hobby",
+    "frequencyRank": 159,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "滑る",
+    "reading": "すべる",
+    "meaning": "slide",
+    "context": "hobby",
+    "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ライブ",
+    "reading": "ライブ",
+    "meaning": "live (concert, broadcast)",
+    "context": "hobby",
+    "frequencyRank": 161,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ロック",
+    "reading": "ロック",
+    "meaning": "rock",
+    "context": "hobby",
+    "frequencyRank": 162,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "撮影する",
+    "reading": "さつえいする",
+    "meaning": "take a picture, record video",
+    "context": "hobby",
+    "frequencyRank": 163,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コンサートが開かれる",
+    "reading": "コンサートがひらかれる",
+    "meaning": "hold a concert",
+    "context": "hobby",
+    "frequencyRank": 164,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "興味を持つ",
+    "reading": "きょうみをもつ",
+    "meaning": "have an interest",
+    "context": "hobby",
+    "frequencyRank": 165,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "打つ",
+    "reading": "うつ",
+    "meaning": "hit",
+    "context": "hobby",
+    "frequencyRank": 166,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "シュートする",
+    "reading": "シュートする",
+    "meaning": "shoot",
+    "context": "hobby",
+    "frequencyRank": 167,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入会金",
+    "reading": "にゅうかいきん",
+    "meaning": "admission fee",
+    "context": "hobby",
+    "frequencyRank": 168,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入会する",
+    "reading": "にゅうかいする",
+    "meaning": "join, become a member of a group",
+    "context": "hobby",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キャラクター",
+    "reading": "キャラクター",
+    "meaning": "(fictional) character, personality",
+    "context": "hobby",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "釣る",
+    "reading": "つる",
+    "meaning": "fish",
+    "context": "hobby",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ゲームセンター",
+    "reading": "ゲームセンター",
+    "meaning": "game center",
+    "context": "hobby",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コーチ",
+    "reading": "コーチ",
+    "meaning": "coach",
+    "context": "hobby",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "習い事",
+    "reading": "ならいごと",
+    "meaning": "lessons (violin lessons, ballet lessons, etc.)",
+    "context": "hobby",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発表会",
+    "reading": "はっぴょうかい",
+    "meaning": "presentation / recital",
+    "context": "hobby",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "活動する",
+    "reading": "かつどうする",
+    "meaning": "be active, operate",
+    "context": "hobby",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ヒットする",
+    "reading": "ヒットする",
+    "meaning": "be a hit",
+    "context": "hobby",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "放送する",
+    "reading": "ほうそうする",
+    "meaning": "broadcast, air",
+    "context": "hobby",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "連載する",
+    "reading": "れんさいする",
+    "meaning": "appear serially (in a publication)",
+    "context": "hobby",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "遊び",
+    "reading": "あそび",
+    "meaning": "game, play",
+    "context": "hobby",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "空手",
+    "reading": "からて",
+    "meaning": "karate",
+    "context": "hobby",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "将棋",
+    "reading": "しょうぎ",
+    "meaning": "shogi (Japanese chess)",
+    "context": "hobby",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "チェス",
+    "reading": "チェス",
+    "meaning": "chess",
+    "context": "hobby",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "テコンドー",
+    "reading": "テコンドー",
+    "meaning": "tae kwon do",
+    "context": "hobby",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "レコード",
+    "reading": "レコード",
+    "meaning": "record",
+    "context": "hobby",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

@@ -1553,5 +1553,785 @@
     "meaning": "we have been waiting for you",
     "context": "errands",
     "frequencyRank": 196
+  },
+  {
+    "word": "警察署",
+    "reading": "けいさつしょ",
+    "meaning": "Police (station)",
+    "context": "errands",
+    "frequencyRank": 197,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電話番号案内",
+    "reading": "でんわばんごうあんない",
+    "meaning": "Directory assistance services",
+    "context": "errands",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "細かいお金",
+    "reading": "こまかいおかね",
+    "meaning": "Small Change",
+    "context": "errands",
+    "frequencyRank": 199,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "切手",
+    "reading": "きって",
+    "meaning": "Postage Stamp",
+    "context": "errands",
+    "frequencyRank": 200,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はがき",
+    "reading": "はがき",
+    "meaning": "Post Card",
+    "context": "errands",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "速達",
+    "reading": "そくたつ",
+    "meaning": "Special delivery",
+    "context": "errands",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "書留",
+    "reading": "かきとめ",
+    "meaning": "Registered mail",
+    "context": "errands",
+    "frequencyRank": 203,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "航空便",
+    "reading": "こうくうびん",
+    "meaning": "Airmail",
+    "context": "errands",
+    "frequencyRank": 204,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "船便",
+    "reading": "ふなびん",
+    "meaning": "Seamail",
+    "context": "errands",
+    "frequencyRank": 205,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出します",
+    "reading": "だします",
+    "meaning": "Send (a letter)",
+    "context": "errands",
+    "frequencyRank": 206,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "登録",
+    "reading": "とうろく",
+    "meaning": "Registration",
+    "context": "errands",
+    "frequencyRank": 207,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大使館",
+    "reading": "たいしかん",
+    "meaning": "Embassy",
+    "context": "errands",
+    "frequencyRank": 208,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "郵便局員",
+    "reading": "ゆうびんきょくいん",
+    "meaning": "Postman",
+    "context": "errands",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "理容師",
+    "reading": "りようし",
+    "meaning": "Barber",
+    "context": "errands",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "美容師",
+    "reading": "びようし",
+    "meaning": "Beautician",
+    "context": "errands",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お引き出しですか",
+    "reading": "おひきだしですか",
+    "meaning": "Are you making a withdrawal?",
+    "context": "errands",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お預け入れ",
+    "reading": "おあずけいれ",
+    "meaning": "Deposit",
+    "context": "errands",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お振込み",
+    "reading": "おふりこみ",
+    "meaning": "Payment",
+    "context": "errands",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お振り替え",
+    "reading": "おふりかえ",
+    "meaning": "Transfer (Money)",
+    "context": "errands",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通帳記入",
+    "reading": "つうちょうきにゅう",
+    "meaning": "Updating passbook",
+    "context": "errands",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "残高照会",
+    "reading": "ざんだかしょうかい",
+    "meaning": "Balance inquiry",
+    "context": "errands",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "修理します",
+    "reading": "しゅうりします",
+    "meaning": "Repair (ます form)",
+    "context": "errands",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "申し込みます",
+    "reading": "もうしこみます",
+    "meaning": "Apply for, enter for",
+    "context": "errands",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通信販売",
+    "reading": "つうしんはんばい",
+    "meaning": "Mail order, mail-order sails",
+    "context": "errands",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "防水加工",
+    "reading": "ぼうすいかこう",
+    "meaning": "Waterproof",
+    "context": "errands",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宅配便の受付",
+    "reading": "たくはいびんおうけつけ",
+    "meaning": "Delivery Service",
+    "context": "errands",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "公共料金振込み",
+    "reading": "こうきょうりょうきんふりこえ",
+    "meaning": "Payment of utility charges",
+    "context": "errands",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はがき、切手の販売",
+    "reading": "はがき、きってのはんばい",
+    "meaning": "Sale of Post cards and Stamps",
+    "context": "errands",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "礼金",
+    "reading": "れいきん",
+    "meaning": "Gift money",
+    "context": "errands",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "付きます",
+    "reading": "つきます",
+    "meaning": "[a pocket] be attached",
+    "context": "errands",
+    "frequencyRank": 226,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "落とします",
+    "reading": "おとします",
+    "meaning": "Drop, lose",
+    "context": "errands",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "穴が開いている",
+    "reading": "あながあいている",
+    "meaning": "Have a hole",
+    "context": "errands",
+    "frequencyRank": 228,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "守ります",
+    "reading": "まもります",
+    "meaning": "Keep, follow, obey",
+    "context": "errands",
+    "frequencyRank": 229,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "規則",
+    "reading": "きそく",
+    "meaning": "Regulation, Law",
+    "context": "errands",
+    "frequencyRank": 230,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "使用禁止",
+    "reading": "しようきんし",
+    "meaning": "Do not use",
+    "context": "errands",
+    "frequencyRank": 231,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "本日休強",
+    "reading": "ほんじつきゅうぎょう",
+    "meaning": "Closed day",
+    "context": "errands",
+    "frequencyRank": 232,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "営業中",
+    "reading": "えいぎょうちゅう",
+    "meaning": "Open for business",
+    "context": "errands",
+    "frequencyRank": 233,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "使用中",
+    "reading": "しようちゅう",
+    "meaning": "In use",
+    "context": "errands",
+    "frequencyRank": 234,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駐車違反",
+    "reading": "ちゅうしゃいはん",
+    "meaning": "Parking violation",
+    "context": "errands",
+    "frequencyRank": 235,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "罰金",
+    "reading": "ばつきん",
+    "meaning": "Fine",
+    "context": "errands",
+    "frequencyRank": 236,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電報",
+    "reading": "でんぽう",
+    "meaning": "Telegram",
+    "context": "errands",
+    "frequencyRank": 237,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "打ちます",
+    "reading": "うちます",
+    "meaning": "Send (telegram)",
+    "context": "errands",
+    "frequencyRank": 238,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電報代",
+    "reading": "でんぽうだい",
+    "meaning": "Telegram charge",
+    "context": "errands",
+    "frequencyRank": 239,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "準備中",
+    "reading": "じゅんびちゅう",
+    "meaning": "In preparation",
+    "context": "errands",
+    "frequencyRank": 240,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "化粧室",
+    "reading": "けしょうしつ",
+    "meaning": "Toilet",
+    "context": "errands",
+    "frequencyRank": 241,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "割れ物注意",
+    "reading": "われものちゅうい",
+    "meaning": "Fragile",
+    "context": "errands",
+    "frequencyRank": 242,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運転初心者注意",
+    "reading": "うんてんしょしんしゃちゅうい",
+    "meaning": "Beginner Driver",
+    "context": "errands",
+    "frequencyRank": 243,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "許可",
+    "reading": "きょか",
+    "meaning": "Permission",
+    "context": "errands",
+    "frequencyRank": 244,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "設備",
+    "reading": "せつび",
+    "meaning": "Equipment, Facilities",
+    "context": "errands",
+    "frequencyRank": 245,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "届きます（荷物が）",
+    "reading": "とどきます（にもつが）",
+    "meaning": "Be delivered (parcels)",
+    "context": "errands",
+    "frequencyRank": 246,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "貯金します",
+    "reading": "ちょきんします",
+    "meaning": "Save money",
+    "context": "errands",
+    "frequencyRank": 247,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はんこ",
+    "reading": "はんこ",
+    "meaning": "Seal Stamp",
+    "context": "errands",
+    "frequencyRank": 248,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "押します「はんこを～」",
+    "reading": "おします「はんこを～」",
+    "meaning": "Affix (a seal)",
+    "context": "errands",
+    "frequencyRank": 249,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電話代",
+    "reading": "でんわだい",
+    "meaning": "Telephone charge",
+    "context": "errands",
+    "frequencyRank": 250,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "並びます",
+    "reading": "ならびます",
+    "meaning": "Stand in a queue, line up",
+    "context": "errands",
+    "frequencyRank": 251,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "預かります",
+    "reading": "あずかります",
+    "meaning": "Keep, Receive (a thing) in trust",
+    "context": "errands",
+    "frequencyRank": 252,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "法律",
+    "reading": "ほうりつ",
+    "meaning": "law (statute, the law itself)",
+    "context": "errands",
+    "frequencyRank": 253,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "下ろします，降ろします",
+    "reading": "おろします",
+    "meaning": "Put down, lower",
+    "context": "errands",
+    "frequencyRank": 254,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "届けます",
+    "reading": "とどけます",
+    "meaning": "Deliver, Report",
+    "context": "errands",
+    "frequencyRank": 255,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寄ります「銀行に」",
+    "reading": "よります「ぎんこうに」",
+    "meaning": "Drop into (a bank)",
+    "context": "errands",
+    "frequencyRank": 256,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "下がります「値段が」",
+    "reading": "さがります「ねだんが」",
+    "meaning": "To go down (Prices)",
+    "context": "errands",
+    "frequencyRank": 257,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "問い合わせます",
+    "reading": "といあわせます",
+    "meaning": "To make inquiries",
+    "context": "errands",
+    "frequencyRank": 258,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "返済します",
+    "reading": "へんさいします",
+    "meaning": "To pay back",
+    "context": "errands",
+    "frequencyRank": 259,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "配達する",
+    "reading": "はいたつする",
+    "meaning": "deliver",
+    "context": "errands",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "両替する",
+    "reading": "りょうがえする",
+    "meaning": "exchange for small money",
+    "context": "errands",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "貯金する",
+    "reading": "ちょきんする",
+    "meaning": "save up money",
+    "context": "errands",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不動産",
+    "reading": "ふどうさん",
+    "meaning": "real estate",
+    "context": "errands",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "カットする",
+    "reading": "カットする",
+    "meaning": "cut",
+    "context": "errands",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "区役所",
+    "reading": "くやくしょ",
+    "meaning": "ward office",
+    "context": "errands",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自転車がなくなった",
+    "reading": "じてんしゃがなくなった",
+    "meaning": "“I lost my bicycle.”",
+    "context": "errands",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "代金",
+    "reading": "だいきん",
+    "meaning": "charges, fees",
+    "context": "errands",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お巡りさん",
+    "reading": "おまわりさん",
+    "meaning": "policeman (friendly/polite term)",
+    "context": "errands",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "届ける",
+    "reading": "とどける",
+    "meaning": "send, deliver",
+    "context": "errands",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "髪の毛",
+    "reading": "かみのけ",
+    "meaning": "hair",
+    "context": "errands",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "meaning": "washroom, toilet",
+    "context": "errands",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "meaning": "gasoline",
+    "context": "errands",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "係の人に注意される",
+    "reading": "かかりのひとにちゅういされる",
+    "meaning": "be given notice by the staff",
+    "context": "errands",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

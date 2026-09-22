@@ -1,42 +1,1117 @@
 [
-  { "sentence": "先生に質問をしました。", "target": "先生", "reading": "せんせい", "fullReading": "せんせいにしつもんをしました。", "meaning": "teacher", "translation": "I asked the teacher a question.", "context": "classroom" },
-  { "sentence": "教室には生徒が三十人います。", "target": "生徒", "reading": "せいと", "fullReading": "きょうしつにはせいとがさんじゅうにんいます。", "meaning": "pupil (school student)", "translation": "There are thirty students in the classroom.", "context": "classroom" },
-  { "sentence": "宿題を忘れました。", "target": "宿題", "reading": "しゅくだい", "fullReading": "しゅくだいをわすれました。", "meaning": "homework", "translation": "I forgot my homework.", "context": "classroom" },
-  { "sentence": "教科書を開いてください。", "target": "教科書", "reading": "きょうかしょ", "fullReading": "きょうかしょをひらいてください。", "meaning": "textbook", "translation": "Please open your textbook.", "context": "classroom" },
-  { "sentence": "先生が黒板に字を書きました。", "target": "黒板", "reading": "こくばん", "fullReading": "せんせいがこくばんにじをかきました。", "meaning": "blackboard", "translation": "The teacher wrote characters on the blackboard.", "context": "classroom" },
-  { "sentence": "次の授業は数学です。", "target": "授業", "reading": "じゅぎょう", "fullReading": "つぎのじゅぎょうはすうがくです。", "meaning": "class", "translation": "The next class is math.", "context": "classroom" },
-  { "sentence": "来週、試験があります。", "target": "試験", "reading": "しけん", "fullReading": "らいしゅう、しけんがあります。", "meaning": "exam", "translation": "There is an exam next week.", "context": "classroom" },
-  { "sentence": "手を挙げて質問しました。", "target": "質問", "reading": "しつもん", "fullReading": "てをあげてしつもんしました。", "meaning": "question", "translation": "I raised my hand and asked a question.", "context": "classroom" },
-  { "sentence": "明日、研究の発表をします。", "target": "発表", "reading": "はっぴょう", "fullReading": "あした、けんきゅうのはっぴょうをします。", "meaning": "presentation", "translation": "I'll give a presentation on my research tomorrow.", "context": "classroom" },
-  { "sentence": "休み時間に友達と話しました。", "target": "休み時間", "reading": "やすみじかん", "fullReading": "やすみじかんにともだちとはなしました。", "meaning": "recess", "translation": "I talked with my friend during recess.", "context": "classroom" },
-  { "sentence": "毎日、授業に出席しています。", "target": "出席", "reading": "しゅっせき", "fullReading": "まいにち、じゅぎょうにしゅっせきしています。", "meaning": "attendance", "translation": "I attend class every day.", "context": "classroom" },
-  { "sentence": "風邪で学校を欠席しました。", "target": "欠席", "reading": "けっせき", "fullReading": "かぜでがっこうをけっせきしました。", "meaning": "absence", "translation": "I was absent from school due to a cold.", "context": "classroom" },
-  { "sentence": "金曜日までにレポートを提出します。", "target": "提出", "reading": "ていしゅつ", "fullReading": "きんようびまでにレポートをていしゅつします。", "meaning": "submission", "translation": "I'll submit the report by Friday.", "context": "classroom" },
-  { "sentence": "分からない言葉を辞書で調べました。", "target": "辞書", "reading": "じしょ", "fullReading": "わからないことばをじしょでしらべました。", "meaning": "dictionary", "translation": "I looked up an unknown word in the dictionary.", "context": "classroom" },
-  { "sentence": "ノートに大切なことを書きました。", "target": "ノート", "reading": "ノート", "fullReading": "ノートにたいせつなことをかきました。", "meaning": "notebook", "translation": "I wrote important things in my notebook.", "context": "classroom" },
-  { "sentence": "私は大学の学生です。", "target": "学生", "reading": "がくせい", "fullReading": "わたしはだいがくのがくせいです。", "meaning": "student (college/university)", "translation": "I am a university student.", "context": "classroom" },
-  { "sentence": "授業の前に教室を掃除します。", "target": "教室", "reading": "きょうしつ", "fullReading": "じゅぎょうのまえにきょうしつをそうじします。", "meaning": "classroom", "translation": "We clean the classroom before class.", "context": "classroom" },
-  { "sentence": "鉛筆で名前を書いてください。", "target": "鉛筆", "reading": "えんぴつ", "fullReading": "えんぴつでなまえをかいてください。", "meaning": "pencil", "translation": "Please write your name in pencil.", "context": "classroom" },
-  { "sentence": "消しゴムを貸してくれますか。", "target": "消しゴム", "reading": "けしゴム", "fullReading": "けしゴムをかしてくれますか。", "meaning": "eraser", "translation": "Can you lend me an eraser?", "context": "classroom" },
-  { "sentence": "定規でまっすぐな線を引きます。", "target": "定規", "reading": "じょうぎ", "fullReading": "じょうぎでまっすぐなせんをひきます。", "meaning": "ruler", "translation": "I draw a straight line with a ruler.", "context": "classroom" },
-  { "sentence": "先生は漢字を教えるのが上手です。", "target": "教える", "reading": "おしえる", "fullReading": "せんせいはかんじをおしえるのがじょうずです。", "meaning": "to teach", "translation": "The teacher is good at teaching kanji.", "context": "classroom" },
-  { "sentence": "日本語を習うのは楽しいです。", "target": "習う", "reading": "ならう", "fullReading": "にほんごをならうのはたのしいです。", "meaning": "to learn", "translation": "Learning Japanese is fun.", "context": "classroom" },
-  { "sentence": "新しい単語を覚えるのは大変です。", "target": "覚える", "reading": "おぼえる", "fullReading": "あたらしいたんごをおぼえるのはたいへんです。", "meaning": "to memorize", "translation": "Memorizing new words is tough.", "context": "classroom" },
-  { "sentence": "毎晩、その日の授業を復習します。", "target": "復習", "reading": "ふくしゅう", "fullReading": "まいばん、そのひのじゅぎょうをふくしゅうします。", "meaning": "review", "translation": "Every night I review that day's lessons.", "context": "classroom" },
-  { "sentence": "明日の授業の予習をしておきます。", "target": "予習", "reading": "よしゅう", "fullReading": "あしたのじゅぎょうのよしゅうをしておきます。", "meaning": "preparation before class", "translation": "I'll prepare for tomorrow's class in advance.", "context": "classroom" },
-  { "sentence": "今学期は成績が上がりました。", "target": "成績", "reading": "せいせき", "fullReading": "こんがっきはせいせきがあがりました。", "meaning": "grades", "translation": "My grades went up this semester.", "context": "classroom" },
-  { "sentence": "テストの点数が思ったより良かったです。", "target": "点数", "reading": "てんすう", "fullReading": "テストのてんすうがおもったよりよかったです。", "meaning": "score", "translation": "My test score was better than I expected.", "context": "classroom" },
-  { "sentence": "志望校の試験に合格しました。", "target": "合格", "reading": "ごうかく", "fullReading": "しぼうこうのしけんにごうかくしました。", "meaning": "passing (an exam)", "translation": "I passed the exam for the school I wanted.", "context": "classroom" },
-  { "sentence": "残念ながら不合格でした。", "target": "不合格", "reading": "ふごうかく", "fullReading": "ざんねんながらふごうかくでした。", "meaning": "failing (an exam)", "translation": "Unfortunately, I failed.", "context": "classroom" },
-  { "sentence": "レポートの締め切りは金曜日です。", "target": "締め切り", "reading": "しめきり", "fullReading": "レポートのしめきりはきんようびです。", "meaning": "deadline", "translation": "The report deadline is Friday.", "context": "classroom" },
-  { "sentence": "電車が遅れて授業に遅刻しました。", "target": "遅刻", "reading": "ちこく", "fullReading": "でんしゃがおくれてじゅぎょうにちこくしました。", "meaning": "being late; tardiness", "translation": "I was late to class because the train was delayed.", "context": "classroom" },
-  { "sentence": "体調が悪くて早退しました。", "target": "早退", "reading": "そうたい", "fullReading": "たいちょうがわるくてそうたいしました。", "meaning": "leaving early", "translation": "I left early because I felt unwell.", "context": "classroom" },
-  { "sentence": "兄は高校の教師をしています。", "target": "教師", "reading": "きょうし", "fullReading": "あにはこうこうのきょうしをしています。", "meaning": "schoolteacher (occupation)", "translation": "My older brother works as a high school teacher.", "context": "classroom" },
-  { "sentence": "授業のあと教授に質問しに行きます。", "target": "教授", "reading": "きょうじゅ", "fullReading": "じゅぎょうのあときょうじゅにしつもんしにいきます。", "meaning": "professor", "translation": "After class I go to ask the professor a question.", "context": "classroom" },
-  { "sentence": "放課後にサッカーの部活があります。", "target": "部活", "reading": "ぶかつ", "fullReading": "ほうかごにサッカーのぶかつがあります。", "meaning": "club activity", "translation": "There's soccer club after school.", "context": "classroom" },
-  { "sentence": "図書館で試験勉強をしました。", "target": "図書館", "reading": "としょかん", "fullReading": "としょかんでしけんべんきょうをしました。", "meaning": "library", "translation": "I studied for the exam at the library.", "context": "classroom" },
-  { "sentence": "この学校には制服があります。", "target": "制服", "reading": "せいふく", "fullReading": "このがっこうにはせいふくがあります。", "meaning": "school uniform", "translation": "This school has a uniform.", "context": "classroom" },
-  { "sentence": "時間割を見て教科書を準備します。", "target": "時間割", "reading": "じかんわり", "fullReading": "じかんわりをみてきょうかしょをじゅんびします。", "meaning": "class schedule", "translation": "I check the schedule and get my textbooks ready.", "context": "classroom" },
-  { "sentence": "四月に高校に入学しました。", "target": "入学", "reading": "にゅうがく", "fullReading": "しがつにこうこうににゅうがくしました。", "meaning": "school enrollment", "translation": "I entered high school in April.", "context": "classroom" },
-  { "sentence": "来年、大学を卒業します。", "target": "卒業", "reading": "そつぎょう", "fullReading": "らいねん、だいがくをそつぎょうします。", "meaning": "graduation", "translation": "I'll graduate from university next year.", "context": "classroom" }
+  {
+    "sentence": "先生に質問をしました。",
+    "target": "先生",
+    "reading": "せんせい",
+    "fullReading": "せんせいにしつもんをしました。",
+    "meaning": "teacher",
+    "translation": "I asked the teacher a question.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "教室には生徒が三十人います。",
+    "target": "生徒",
+    "reading": "せいと",
+    "fullReading": "きょうしつにはせいとがさんじゅうにんいます。",
+    "meaning": "pupil (school student)",
+    "translation": "There are thirty students in the classroom.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "宿題を忘れました。",
+    "target": "宿題",
+    "reading": "しゅくだい",
+    "fullReading": "しゅくだいをわすれました。",
+    "meaning": "homework",
+    "translation": "I forgot my homework.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "教科書を開いてください。",
+    "target": "教科書",
+    "reading": "きょうかしょ",
+    "fullReading": "きょうかしょをひらいてください。",
+    "meaning": "textbook",
+    "translation": "Please open your textbook.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "先生が黒板に字を書きました。",
+    "target": "黒板",
+    "reading": "こくばん",
+    "fullReading": "せんせいがこくばんにじをかきました。",
+    "meaning": "blackboard",
+    "translation": "The teacher wrote characters on the blackboard.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "次の授業は数学です。",
+    "target": "授業",
+    "reading": "じゅぎょう",
+    "fullReading": "つぎのじゅぎょうはすうがくです。",
+    "meaning": "class",
+    "translation": "The next class is math.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "来週、試験があります。",
+    "target": "試験",
+    "reading": "しけん",
+    "fullReading": "らいしゅう、しけんがあります。",
+    "meaning": "exam",
+    "translation": "There is an exam next week.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "手を挙げて質問しました。",
+    "target": "質問",
+    "reading": "しつもん",
+    "fullReading": "てをあげてしつもんしました。",
+    "meaning": "question",
+    "translation": "I raised my hand and asked a question.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "明日、研究の発表をします。",
+    "target": "発表",
+    "reading": "はっぴょう",
+    "fullReading": "あした、けんきゅうのはっぴょうをします。",
+    "meaning": "presentation",
+    "translation": "I'll give a presentation on my research tomorrow.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "休み時間に友達と話しました。",
+    "target": "休み時間",
+    "reading": "やすみじかん",
+    "fullReading": "やすみじかんにともだちとはなしました。",
+    "meaning": "recess",
+    "translation": "I talked with my friend during recess.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "毎日、授業に出席しています。",
+    "target": "出席",
+    "reading": "しゅっせき",
+    "fullReading": "まいにち、じゅぎょうにしゅっせきしています。",
+    "meaning": "attendance",
+    "translation": "I attend class every day.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "風邪で学校を欠席しました。",
+    "target": "欠席",
+    "reading": "けっせき",
+    "fullReading": "かぜでがっこうをけっせきしました。",
+    "meaning": "absence",
+    "translation": "I was absent from school due to a cold.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "金曜日までにレポートを提出します。",
+    "target": "提出",
+    "reading": "ていしゅつ",
+    "fullReading": "きんようびまでにレポートをていしゅつします。",
+    "meaning": "submission",
+    "translation": "I'll submit the report by Friday.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "分からない言葉を辞書で調べました。",
+    "target": "辞書",
+    "reading": "じしょ",
+    "fullReading": "わからないことばをじしょでしらべました。",
+    "meaning": "dictionary",
+    "translation": "I looked up an unknown word in the dictionary.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "ノートに大切なことを書きました。",
+    "target": "ノート",
+    "reading": "ノート",
+    "fullReading": "ノートにたいせつなことをかきました。",
+    "meaning": "notebook",
+    "translation": "I wrote important things in my notebook.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "私は大学の学生です。",
+    "target": "学生",
+    "reading": "がくせい",
+    "fullReading": "わたしはだいがくのがくせいです。",
+    "meaning": "student (college/university)",
+    "translation": "I am a university student.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "授業の前に教室を掃除します。",
+    "target": "教室",
+    "reading": "きょうしつ",
+    "fullReading": "じゅぎょうのまえにきょうしつをそうじします。",
+    "meaning": "classroom",
+    "translation": "We clean the classroom before class.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "鉛筆で名前を書いてください。",
+    "target": "鉛筆",
+    "reading": "えんぴつ",
+    "fullReading": "えんぴつでなまえをかいてください。",
+    "meaning": "pencil",
+    "translation": "Please write your name in pencil.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "消しゴムを貸してくれますか。",
+    "target": "消しゴム",
+    "reading": "けしゴム",
+    "fullReading": "けしゴムをかしてくれますか。",
+    "meaning": "eraser",
+    "translation": "Can you lend me an eraser?",
+    "context": "classroom"
+  },
+  {
+    "sentence": "定規でまっすぐな線を引きます。",
+    "target": "定規",
+    "reading": "じょうぎ",
+    "fullReading": "じょうぎでまっすぐなせんをひきます。",
+    "meaning": "ruler",
+    "translation": "I draw a straight line with a ruler.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "先生は漢字を教えるのが上手です。",
+    "target": "教える",
+    "reading": "おしえる",
+    "fullReading": "せんせいはかんじをおしえるのがじょうずです。",
+    "meaning": "to teach",
+    "translation": "The teacher is good at teaching kanji.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "日本語を習うのは楽しいです。",
+    "target": "習う",
+    "reading": "ならう",
+    "fullReading": "にほんごをならうのはたのしいです。",
+    "meaning": "to learn",
+    "translation": "Learning Japanese is fun.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "新しい単語を覚えるのは大変です。",
+    "target": "覚える",
+    "reading": "おぼえる",
+    "fullReading": "あたらしいたんごをおぼえるのはたいへんです。",
+    "meaning": "to memorize",
+    "translation": "Memorizing new words is tough.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "毎晩、その日の授業を復習します。",
+    "target": "復習",
+    "reading": "ふくしゅう",
+    "fullReading": "まいばん、そのひのじゅぎょうをふくしゅうします。",
+    "meaning": "review",
+    "translation": "Every night I review that day's lessons.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "明日の授業の予習をしておきます。",
+    "target": "予習",
+    "reading": "よしゅう",
+    "fullReading": "あしたのじゅぎょうのよしゅうをしておきます。",
+    "meaning": "preparation before class",
+    "translation": "I'll prepare for tomorrow's class in advance.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "今学期は成績が上がりました。",
+    "target": "成績",
+    "reading": "せいせき",
+    "fullReading": "こんがっきはせいせきがあがりました。",
+    "meaning": "grades",
+    "translation": "My grades went up this semester.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "テストの点数が思ったより良かったです。",
+    "target": "点数",
+    "reading": "てんすう",
+    "fullReading": "テストのてんすうがおもったよりよかったです。",
+    "meaning": "score",
+    "translation": "My test score was better than I expected.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "志望校の試験に合格しました。",
+    "target": "合格",
+    "reading": "ごうかく",
+    "fullReading": "しぼうこうのしけんにごうかくしました。",
+    "meaning": "passing (an exam)",
+    "translation": "I passed the exam for the school I wanted.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "残念ながら不合格でした。",
+    "target": "不合格",
+    "reading": "ふごうかく",
+    "fullReading": "ざんねんながらふごうかくでした。",
+    "meaning": "failing (an exam)",
+    "translation": "Unfortunately, I failed.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "レポートの締め切りは金曜日です。",
+    "target": "締め切り",
+    "reading": "しめきり",
+    "fullReading": "レポートのしめきりはきんようびです。",
+    "meaning": "deadline",
+    "translation": "The report deadline is Friday.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "電車が遅れて授業に遅刻しました。",
+    "target": "遅刻",
+    "reading": "ちこく",
+    "fullReading": "でんしゃがおくれてじゅぎょうにちこくしました。",
+    "meaning": "being late; tardiness",
+    "translation": "I was late to class because the train was delayed.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "体調が悪くて早退しました。",
+    "target": "早退",
+    "reading": "そうたい",
+    "fullReading": "たいちょうがわるくてそうたいしました。",
+    "meaning": "leaving early",
+    "translation": "I left early because I felt unwell.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "兄は高校の教師をしています。",
+    "target": "教師",
+    "reading": "きょうし",
+    "fullReading": "あにはこうこうのきょうしをしています。",
+    "meaning": "schoolteacher (occupation)",
+    "translation": "My older brother works as a high school teacher.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "授業のあと教授に質問しに行きます。",
+    "target": "教授",
+    "reading": "きょうじゅ",
+    "fullReading": "じゅぎょうのあときょうじゅにしつもんしにいきます。",
+    "meaning": "professor",
+    "translation": "After class I go to ask the professor a question.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "放課後にサッカーの部活があります。",
+    "target": "部活",
+    "reading": "ぶかつ",
+    "fullReading": "ほうかごにサッカーのぶかつがあります。",
+    "meaning": "club activity",
+    "translation": "There's soccer club after school.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "図書館で試験勉強をしました。",
+    "target": "図書館",
+    "reading": "としょかん",
+    "fullReading": "としょかんでしけんべんきょうをしました。",
+    "meaning": "library",
+    "translation": "I studied for the exam at the library.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "この学校には制服があります。",
+    "target": "制服",
+    "reading": "せいふく",
+    "fullReading": "このがっこうにはせいふくがあります。",
+    "meaning": "school uniform",
+    "translation": "This school has a uniform.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "時間割を見て教科書を準備します。",
+    "target": "時間割",
+    "reading": "じかんわり",
+    "fullReading": "じかんわりをみてきょうかしょをじゅんびします。",
+    "meaning": "class schedule",
+    "translation": "I check the schedule and get my textbooks ready.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "四月に高校に入学しました。",
+    "target": "入学",
+    "reading": "にゅうがく",
+    "fullReading": "しがつにこうこうににゅうがくしました。",
+    "meaning": "school enrollment",
+    "translation": "I entered high school in April.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "来年、大学を卒業します。",
+    "target": "卒業",
+    "reading": "そつぎょう",
+    "fullReading": "らいねん、だいがくをそつぎょうします。",
+    "meaning": "graduation",
+    "translation": "I'll graduate from university next year.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "私は音楽を聞きながら勉強します。",
+    "target": "勉強します",
+    "reading": "べんきょうします",
+    "fullReading": "わたしはおんがくをききながらべんきょうします。",
+    "meaning": "Study",
+    "translation": "I study while listening to music.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "毎朝ラジオで日本語を聞きます。",
+    "target": "聞きます",
+    "reading": "ききます",
+    "fullReading": "まいあさラジオでにほんごをききます。",
+    "meaning": "Hear, listen",
+    "translation": "I listen to Japanese on the radio every morning.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "寝室で本を読みます。",
+    "target": "読みます",
+    "reading": "よみます",
+    "fullReading": "しんしつでほんをよみます。",
+    "meaning": "Read",
+    "translation": "I read a book in the bedroom.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "「期間」のところは、いつからいつまで何日間休みたいかを書きます。",
+    "target": "書きます",
+    "reading": "かきます",
+    "fullReading": "「きかん」のところは、いつからいつまでなんにちかんやすみたいかをかきます。",
+    "meaning": "Write",
+    "translation": "In the \"Period\" section, write down from when until when and how many days off you want to take.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "来年度は、英語を教えます。",
+    "target": "教えます",
+    "reading": "おしえます",
+    "fullReading": "来年度は、英語を教えます。",
+    "meaning": "Teach",
+    "translation": "I'm teaching English next school year.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ドアに指をはさみました。",
+    "target": "はさみ",
+    "reading": "はさみ",
+    "fullReading": "ドアに指をはさみました。",
+    "meaning": "Scissors",
+    "translation": "I caught my finger in the door.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "カンボジア料理の屋台は、どこかわかりますか？",
+    "target": "わかります",
+    "reading": "わかります",
+    "fullReading": "かんぼじありょうりのやたいは、どこかわかりますか？",
+    "meaning": "Understand",
+    "translation": "Do you know where the Cambodian food stalls are?",
+    "context": "classroom"
+  },
+  {
+    "sentence": "日本語は文字が難しいです。",
+    "target": "字",
+    "reading": "じ",
+    "fullReading": "にほんごはもじがむずかしいです。",
+    "meaning": "Letter, Character",
+    "translation": "The characters are a difficult part of Japanese.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "弟は今、専門学校の学生です。",
+    "target": "専門",
+    "reading": "せんもん",
+    "fullReading": "おとうとはいま、せんもんがっこうのがくせいです。",
+    "meaning": "Speciality",
+    "translation": "My younger brother is a vocational-school student now.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "地方では医療従事者不足が深刻な問題です。",
+    "target": "問題",
+    "reading": "もんだい",
+    "fullReading": "ちほうではいりょうじゅうじしゃぶそくがしんこくなもんだいです。",
+    "meaning": "Question, Problem, Trouble",
+    "translation": "In rural areas, the shortage of healthcare workers is a serious problem.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "先生に質問の答えを聞きました。",
+    "target": "答え",
+    "reading": "こたえ",
+    "fullReading": "せんせいにしつもんのこたえをききました。",
+    "meaning": "Answer",
+    "translation": "I asked the teacher for the answer to the question.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "しげみちゃんを保育園に迎えに行ってもらえる？",
+    "target": "保育園",
+    "reading": "ほいくえん",
+    "fullReading": "しげみちゃんを保育園に迎えに行ってもらえる？",
+    "meaning": "Nursery school",
+    "translation": "Could you please pick Shigemi up for me at the day-care center?",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大学院に進学するつもりです。",
+    "target": "大学院",
+    "reading": "だいがくいん",
+    "fullReading": "大学院に進学するつもりです。",
+    "meaning": "Post graduate school",
+    "translation": "I'm planning to go to graduate school.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このレバーを引くとドアが開きます。",
+    "target": "開きます",
+    "reading": "ひらきます",
+    "fullReading": "このレバーをひくとドアがひらきます。",
+    "meaning": "Set up [a class], open, hold",
+    "translation": "Pulling this lever opens the door.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "彼は先生の講義をメモった。",
+    "target": "講義",
+    "reading": "こうぎ",
+    "fullReading": "彼は先生の講義をメモった。",
+    "meaning": "Lecture",
+    "translation": "He made notes of the teacher's lecture.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "来週、お腹の手術を受けます。",
+    "target": "受けます",
+    "reading": "うけます",
+    "fullReading": "らいしゅう、おなかのしゅじゅつをうけます。",
+    "meaning": "Take (an examination)",
+    "translation": "I'm having stomach surgery next week.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "来年、大学を卒業します。",
+    "target": "卒業します",
+    "reading": "そつぎょうします",
+    "fullReading": "らいねん、だいがくをそつぎょうします。",
+    "meaning": "Graduate from (a university)",
+    "translation": "I'll graduate from university next year.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "彼女は作文が優秀だ。",
+    "target": "作文",
+    "reading": "さくぶん",
+    "fullReading": "彼女は作文が優秀だ。",
+    "meaning": "Essay, composition",
+    "translation": "She is excellent in composition.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "薬剤師になる目的で薬学を志望する人は６年制学科を選んでください。",
+    "target": "薬学",
+    "reading": "やくがく",
+    "fullReading": "薬剤師になる目的で薬学を志望する人は６年制学科を選んでください。",
+    "meaning": "Pharmacology",
+    "translation": "People taking pharmacy with the intent of becoming chemists should choose the six year course.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "生化学の試験はやさしかった。",
+    "target": "生化学",
+    "reading": "せいかがく",
+    "fullReading": "生化学の試験はやさしかった。",
+    "meaning": "Biochemistry",
+    "translation": "The biochemistry test was a cinch.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この本は生物学を理解する基礎となるものだ。",
+    "target": "生物学",
+    "reading": "せいぶつがく",
+    "fullReading": "この本は生物学を理解する基礎となるものだ。",
+    "meaning": "Biology",
+    "translation": "This book is fundamental for an understanding of biology.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "クライブは電子工学の技術者になりたい。",
+    "target": "電子工学",
+    "reading": "でんしこうがく",
+    "fullReading": "クライブは電子工学の技術者になりたい。",
+    "meaning": "Electronics",
+    "translation": "Clive wants to be an electronic engineer.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私はプリマス大学で電気工学を勉強しています。",
+    "target": "電気工学",
+    "reading": "でんきこうがく",
+    "fullReading": "私はプリマス大学で電気工学を勉強しています。",
+    "meaning": "Electrical engineering",
+    "translation": "I am studying electrical engineering at the University of Plymouth.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大学では建築学を専攻してたよ。",
+    "target": "建築学",
+    "reading": "けんちくがく",
+    "fullReading": "大学では建築学を専攻してたよ。",
+    "meaning": "Architecture",
+    "translation": "I majored in architecture in college.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大学では経営学を専攻しました。",
+    "target": "経営学",
+    "reading": "けいえいがく",
+    "fullReading": "大学では経営学を専攻しました。",
+    "meaning": "Business administration",
+    "translation": "I majored in management at university.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は社会学の研究をしている。",
+    "target": "社会学",
+    "reading": "しゃかいがく",
+    "fullReading": "彼は社会学の研究をしている。",
+    "meaning": "Sociology",
+    "translation": "He is doing research in sociology.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "歴史言語学に興味があります。",
+    "target": "言語学",
+    "reading": "げんごがく",
+    "fullReading": "歴史言語学に興味があります。",
+    "meaning": "Linguistics",
+    "translation": "I have an interest in historical linguistics.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女は児童心理学専攻だ。",
+    "target": "心理学",
+    "reading": "しんりがく",
+    "fullReading": "彼女は児童心理学専攻だ。",
+    "meaning": "Psychology",
+    "translation": "She majors in child psychology.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "哲学の研究は人文学に属する。",
+    "target": "哲学",
+    "reading": "てつがく",
+    "fullReading": "哲学の研究は人文学に属する。",
+    "meaning": "Philosophy",
+    "translation": "The study of philosophy belongs to the humanities.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:だいじょうぶ。きっと合格しますよ。",
+    "target": "合格します",
+    "reading": "ごうかくします",
+    "fullReading": "B:だいじょうぶ。きっとごうかくしますよ。",
+    "meaning": "Pass (an examination)",
+    "translation": "B : It's alright. I'm sure you'll pass.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "質問があれば、いつでも研究室にいらしてください。",
+    "target": "研究室",
+    "reading": "けんきゅうしつ",
+    "fullReading": "しつもんがあれば、いつでもけんきゅうしつにいらしてください。",
+    "meaning": "Study room, Laboratory",
+    "translation": "If you have questions, please come to my office anytime.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "生理学は３単位です。",
+    "target": "単位",
+    "reading": "たんい",
+    "fullReading": "生理学は３単位です。",
+    "meaning": "Unit, Credit (in school)",
+    "translation": "Human physiology is a three-credit course.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この都市の面積はどれくらいか。",
+    "target": "面積",
+    "reading": "めんせき",
+    "fullReading": "この都市の面積はどれくらいか。",
+    "meaning": "Area",
+    "translation": "What is the area of this city?",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "体積が大きいからといって常に重量も重いとは限らない。",
+    "target": "体積",
+    "reading": "たいせき",
+    "fullReading": "体積が大きいからといって常に重量も重いとは限らない。",
+    "meaning": "Capacity, Volume",
+    "translation": "Great bulk does not always mean great weight.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "近い将来、ゴミ処理費用が容積基準で有料化される可能性が高い。",
+    "target": "容積",
+    "reading": "ようせき",
+    "fullReading": "近い将来、ゴミ処理費用が容積基準で有料化される可能性が高い。",
+    "meaning": "Capacity, Volume",
+    "translation": "We will soon most likely be charged for garbage disposal by how much of it there is.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この計算機は調子が良くない。",
+    "target": "計算",
+    "reading": "けいさん",
+    "fullReading": "この計算機は調子が良くない。",
+    "meaning": "Calculation",
+    "translation": "Something is wrong with this calculator.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "君はその義務を果たすべきである。",
+    "target": "たす",
+    "reading": "たす",
+    "fullReading": "君はその義務を果たすべきである。",
+    "meaning": "Plus (math operator)",
+    "translation": "You must perform your duty.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "かぜをひくと、せきが出るのは普通です。",
+    "target": "ひく",
+    "reading": "ひく",
+    "fullReading": "かぜをひくと、せきがでるのはふつうです。",
+    "meaning": "Minus (math operator)",
+    "translation": "It's normal to have a cough when you catch a cold.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "会議は3時に終わる予定です。",
+    "target": "わる",
+    "reading": "わる",
+    "fullReading": "かいぎは3じにおわるよていです。",
+    "meaning": "Divide (math operator)",
+    "translation": "The meeting is scheduled to finish at 3 o'clock.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "B:はい。",
+    "target": "は",
+    "reading": "は",
+    "fullReading": "B:はい。",
+    "meaning": "Equal (math operator)",
+    "translation": "B : Yes.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "この２つの直線は直角に交わっている。",
+    "target": "直線",
+    "reading": "ちょくせん",
+    "fullReading": "この２つの直線は直角に交わっている。",
+    "meaning": "Straight line",
+    "translation": "These two lines are at right angles.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "本当の女性には曲線がある。",
+    "target": "曲線",
+    "reading": "きょくせん",
+    "fullReading": "本当の女性には曲線がある。",
+    "meaning": "Curved line",
+    "translation": "Real women have curves.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は教育畑で育った。",
+    "target": "教育",
+    "reading": "きょういく",
+    "fullReading": "彼は教育畑で育った。",
+    "meaning": "Education",
+    "translation": "He has had a long teaching career.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "算盤とは日本のアバカスのことだ。",
+    "target": "算盤",
+    "reading": "そろばん",
+    "fullReading": "算盤とは日本のアバカスのことだ。",
+    "meaning": "Abacus (Counting Frame)",
+    "translation": "A \"soroban\" is a type of Japanese abacus.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "次の交差点を左に曲がります。",
+    "target": "点",
+    "reading": "てん",
+    "fullReading": "つぎのこうさてんをひだりにまがります。",
+    "meaning": "Point, score",
+    "translation": "I'll turn left at the next intersection.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "実験は成功だった。",
+    "target": "実験",
+    "reading": "じっけん",
+    "fullReading": "実験は成功だった。",
+    "meaning": "Experiment",
+    "translation": "The experiment was successful.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は文学者である。",
+    "target": "文学",
+    "reading": "ぶんがく",
+    "fullReading": "彼は文学者である。",
+    "meaning": "Literature",
+    "translation": "He is a man of letters.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女は博士号を取得した。",
+    "target": "博士",
+    "reading": "はかせ",
+    "fullReading": "彼女は博士号を取得した。",
+    "meaning": "Doctor",
+    "translation": "She received a doctor's degree.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "税関で荷物を調べられました。",
+    "target": "調べ",
+    "reading": "しらべ",
+    "fullReading": "ぜいかんでにもつをしらべられました。",
+    "meaning": "Survey, Research",
+    "translation": "My bag was inspected at customs.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "あの子を無理に塾に通わせるのは反対だね。",
+    "target": "塾",
+    "reading": "じゅく",
+    "fullReading": "あの子を無理に塾に通わせるのは反対だね。",
+    "meaning": "Cram school",
+    "translation": "I'm against us forcing the child to go to cram school.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "正確に言うと私は大学講師です。",
+    "target": "講師",
+    "reading": "こうし",
+    "fullReading": "正確に言うと私は大学講師です。",
+    "meaning": "Lecturer",
+    "translation": "Specifically, I'm a university lecturer.",
+    "context": "classroom",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "世界地図を見てごらん。",
+    "fullReading": "世界地図を見てごらん。",
+    "translation": "Have a look at the world map.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "世界地図",
+    "reading": "せかいちず",
+    "meaning": "world map",
+    "context": "classroom"
+  },
+  {
+    "sentence": "彼は医学部の教授だ。",
+    "fullReading": "彼は医学部の教授だ。",
+    "translation": "He is a professor of the medical department.",
+    "target": "学部",
+    "reading": "がくぶ",
+    "meaning": "academic department",
+    "context": "classroom"
+  },
+  {
+    "sentence": "志望校に合格するように努力した。",
+    "fullReading": "志望校に合格するように努力した。",
+    "translation": "I worked hard to get into my preferred school.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "合格する",
+    "reading": "ごうかくする",
+    "meaning": "pass (an examination)",
+    "context": "classroom"
+  },
+  {
+    "sentence": "大学院に進学するつもりです。",
+    "fullReading": "大学院に進学するつもりです。",
+    "translation": "I'm planning to go to graduate school.",
+    "target": "進学する",
+    "reading": "しんがくする",
+    "meaning": "proceed to higher education",
+    "context": "classroom"
+  },
+  {
+    "sentence": "私はフランス語を専攻するつもりです。",
+    "fullReading": "私はフランス語を専攻するつもりです。",
+    "translation": "I am going to major in French.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "専攻する",
+    "reading": "せんこうする",
+    "meaning": "specialize in, major in",
+    "context": "classroom"
+  },
+  {
+    "sentence": "私は市長に嘆願書を提出した。",
+    "fullReading": "私は市長に嘆願書を提出した。",
+    "translation": "I addressed a petition to the mayor.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "願書",
+    "reading": "がんしょ",
+    "meaning": "application",
+    "context": "classroom"
+  },
+  {
+    "sentence": "「トムって中学受験するんだってね。どこの塾にいってるの」「市内の塾に行ってるよ」「どうやって行くの？送り迎えしてるの？」「ううん。いつも自分で帰ってくるよ」",
+    "fullReading": "「トムって中学受験するんだってね。どこの塾にいってるの」「市内の塾に行ってるよ」「どうやって行くの？送り迎えしてるの？」「ううん。いつも自分で帰ってくるよ」",
+    "translation": "\"You said that Tom is taking the secondary school entrance exam? Where is he going for preparatory school?\" \"He's going to one in the city.\" \"How is he getting there? Are you taking him to and from?\" \"No. He always gets there by himself.\"",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "受験する",
+    "reading": "じゅけんする",
+    "meaning": "take an examination",
+    "context": "classroom"
+  },
+  {
+    "sentence": "質問するのをためらわないでください。",
+    "fullReading": "質問するのをためらわないでください。",
+    "translation": "Don't hesitate to ask questions.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "質問する",
+    "reading": "しつもんする",
+    "meaning": "ask a question",
+    "context": "classroom"
+  },
+  {
+    "sentence": "漢文の試験で満点を取る生徒はほとんどいません。",
+    "fullReading": "漢文の試験で満点を取る生徒はほとんどいません。",
+    "translation": "Almost no students get full marks in Chinese classics.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "点を取る",
+    "reading": "てんをとる",
+    "meaning": "get points, get marks",
+    "context": "classroom"
+  },
+  {
+    "sentence": "君主はその葬儀に出席することになっている。",
+    "fullReading": "君主はその葬儀に出席することになっている。",
+    "translation": "The monarch is supposed to attend the funeral.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "出席する",
+    "reading": "しゅっせきする",
+    "meaning": "attend",
+    "context": "classroom"
+  },
+  {
+    "sentence": "君は自分の安全にもっと気を配るべきだ。",
+    "fullReading": "君は自分の安全にもっと気を配るべきだ。",
+    "translation": "You should be more thoughtful of your safety.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "配る",
+    "reading": "くばる",
+    "meaning": "distribute",
+    "context": "classroom"
+  },
+  {
+    "sentence": "学ぶのに年は関係ない。",
+    "fullReading": "学ぶのに年は関係ない。",
+    "translation": "One is never too old to learn.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "学ぶ",
+    "reading": "まなぶ",
+    "meaning": "learn, study",
+    "context": "classroom"
+  },
+  {
+    "sentence": "心理学は心を科学研究する学問である。",
+    "fullReading": "心理学は心を科学研究する学問である。",
+    "translation": "Psychology is the scientific study of the mind.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "研究する",
+    "reading": "けんきゅうする",
+    "meaning": "research",
+    "context": "classroom"
+  },
+  {
+    "sentence": "契約者と話すまでは最終的な予算を計算することはできません。",
+    "fullReading": "契約者と話すまでは最終的な予算を計算することはできません。",
+    "translation": "I cannot calculate the final cost until I talk with our contractors.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "計算する",
+    "reading": "けいさんする",
+    "meaning": "calculate",
+    "context": "classroom"
+  },
+  {
+    "sentence": "次の授業は数学です。",
+    "fullReading": "つぎのじゅぎょうはすうがくです。",
+    "translation": "The next class is math.",
+    "target": "数学",
+    "reading": "すうがく",
+    "meaning": "mathematics, math",
+    "context": "classroom"
+  },
+  {
+    "sentence": "私はいつも宿題をやるのを延ばしては泣きを見ています。",
+    "fullReading": "私はいつも宿題をやるのを延ばしては泣きを見ています。",
+    "translation": "I always put off doing my homework and get into trouble.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "宿題をやる",
+    "reading": "しゅくだいをやる",
+    "meaning": "do my homework",
+    "context": "classroom"
+  },
+  {
+    "sentence": "その作家は来月新作を発表する。",
+    "fullReading": "その作家は来月新作を発表する。",
+    "translation": "The writer is bringing out a new book next month.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "発表する",
+    "reading": "はっぴょうする",
+    "meaning": "announce",
+    "context": "classroom"
+  },
+  {
+    "sentence": "彼はその奨学金に応募した。",
+    "fullReading": "彼はその奨学金に応募した。",
+    "translation": "He applied for the scholarship.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "奨学金",
+    "reading": "しょうがくきん",
+    "meaning": "scholarship",
+    "context": "classroom"
+  },
+  {
+    "sentence": "一口に英会話教材といっても、千差万別だ。",
+    "fullReading": "一口に英会話教材といっても、千差万別だ。",
+    "translation": "They all get lumped together as English texts. But in fact these books are extremely varied and wide-ranging.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "英会話",
+    "reading": "えいかいわ",
+    "meaning": "English conversation",
+    "context": "classroom"
+  },
+  {
+    "sentence": "そのパラグラフは内容を重視しています。",
+    "fullReading": "そのパラグラフは内容を重視しています。",
+    "translation": "The paragraph emphasises the message.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "グラフ",
+    "reading": "グラフ",
+    "meaning": "graph",
+    "context": "classroom"
+  },
+  {
+    "sentence": "スピーチのテーマは、何でもいいですか？",
+    "fullReading": "すぴーちのてーまは、なんでもいいですか？",
+    "translation": "For the speech topic, is any topic okay?",
+    "target": "テーマ",
+    "reading": "テーマ",
+    "meaning": "theme, topic, subject matter (from the German word thema)",
+    "context": "classroom"
+  },
+  {
+    "sentence": "検査の結果、病名がわかりました。",
+    "fullReading": "けんさのけっか、びょうめいがわかりました。",
+    "translation": "The test results revealed the name of the illness.",
+    "target": "結果",
+    "reading": "けっか",
+    "meaning": "results",
+    "context": "classroom"
+  }
 ]

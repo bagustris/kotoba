@@ -815,5 +815,316 @@
     "meaning": "to wear a dress",
     "context": "life-story",
     "frequencyRank": 94
+  },
+  {
+    "word": "失礼ですが",
+    "reading": "しつれいですが",
+    "meaning": "Excuse me but",
+    "context": "life-story",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お名前は？",
+    "reading": "おなまえは？",
+    "meaning": "May I have your name?",
+    "context": "life-story",
+    "frequencyRank": 96,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "初めまして",
+    "reading": "はじめまして",
+    "meaning": "How do you do? (first time meeting)",
+    "context": "life-story",
+    "frequencyRank": 97,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうぞよろしく",
+    "reading": "どうぞよろしく",
+    "meaning": "Pleased to meet you.",
+    "context": "life-story",
+    "frequencyRank": 98,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "こちらは～さんです",
+    "reading": "こちらは～さんです",
+    "meaning": "This is Mr. /Ms. ~.",
+    "context": "life-story",
+    "frequencyRank": 99,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中国",
+    "reading": "ちゅうごく",
+    "meaning": "China",
+    "context": "life-story",
+    "frequencyRank": 100,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "これからお世話になります",
+    "reading": "これからおせわになります",
+    "meaning": "I hope for your kind assistance here after.",
+    "context": "life-story",
+    "frequencyRank": 101,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "こちらこそよろしく",
+    "reading": "こちらこそよろしく",
+    "meaning": "I am pleased to meet you.",
+    "context": "life-story",
+    "frequencyRank": 102,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お国",
+    "reading": "おくに",
+    "meaning": "[your] Country",
+    "context": "life-story",
+    "frequencyRank": 103,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "名前",
+    "reading": "なまえ",
+    "meaning": "Name",
+    "context": "life-story",
+    "frequencyRank": 104,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "住所",
+    "reading": "じゅうしゃ",
+    "meaning": "Address",
+    "context": "life-story",
+    "frequencyRank": 105,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "住みます",
+    "reading": "すみます",
+    "meaning": "be going to live",
+    "context": "life-story",
+    "frequencyRank": 106,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "住んでいます",
+    "reading": "すんでいます",
+    "meaning": "Live in a place",
+    "context": "life-story",
+    "frequencyRank": 107,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "日記",
+    "reading": "にっき",
+    "meaning": "Diary",
+    "context": "life-story",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "国",
+    "reading": "くに",
+    "meaning": "Nation",
+    "context": "life-story",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "留学します",
+    "reading": "りゅうがくします",
+    "meaning": "Study abroad",
+    "context": "life-story",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning": "Dream",
+    "context": "life-story",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "将来",
+    "reading": "しょうらい",
+    "meaning": "Future",
+    "context": "life-story",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "懐かしい",
+    "reading": "なつかしい",
+    "meaning": "Dear, longed for",
+    "context": "life-story",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "昔話",
+    "reading": "むかしばなし",
+    "meaning": "Old tale, folklore",
+    "context": "life-story",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お姫様",
+    "reading": "おひめさま",
+    "meaning": "Princess",
+    "context": "life-story",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "暮らします",
+    "reading": "くらします",
+    "meaning": "Live, Lead a life",
+    "context": "life-story",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "年齢",
+    "reading": "ねんれい",
+    "meaning": "Age, Years",
+    "context": "life-story",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "カナダ",
+    "reading": "カナダ",
+    "meaning": "Canada",
+    "context": "life-story",
+    "frequencyRank": 118,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "国へ帰るかどうか迷っている",
+    "reading": "くにへかえるかどうかまよっている",
+    "meaning": "“wavering whether to return to my country or not”",
+    "context": "life-story",
+    "frequencyRank": 119,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "将来の夢",
+    "reading": "しょうらいのゆめ",
+    "meaning": "(one’s) future dream",
+    "context": "life-story",
+    "frequencyRank": 120,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "生きる",
+    "reading": "いきる",
+    "meaning": "live, to be alive",
+    "context": "life-story",
+    "frequencyRank": 121,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "将来のこと",
+    "reading": "しょうらいのこと",
+    "meaning": "things about the future",
+    "context": "life-story",
+    "frequencyRank": 122,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "長崎県",
+    "reading": "ながさきけん",
+    "meaning": "Nagasaki Prefecture",
+    "context": "life-story",
+    "frequencyRank": 123,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "来日する",
+    "reading": "らいにちする",
+    "meaning": "visit Japan",
+    "context": "life-story",
+    "frequencyRank": 124,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

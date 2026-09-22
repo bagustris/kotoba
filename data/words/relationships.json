@@ -1048,5 +1048,1392 @@
     "meaning": "I hope ～ . (used when expressing a wish)",
     "context": "relationships",
     "frequencyRank": 126
+  },
+  {
+    "word": "ほんの気持ちです",
+    "reading": "ほんのきもちです",
+    "meaning": "It's nothing. It's a token of my gratitude.",
+    "context": "relationships",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大変ですね",
+    "reading": "たいへんですね",
+    "meaning": "That's tough, isn't it?",
+    "context": "relationships",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "彼",
+    "reading": "かれ",
+    "meaning": "He, boyfriend, lover",
+    "context": "relationships",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning": "She, girlfriend, lover",
+    "context": "relationships",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "家族",
+    "reading": "かぞく",
+    "meaning": "Family",
+    "context": "relationships",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "会います",
+    "reading": "あいます",
+    "meaning": "Meet",
+    "context": "relationships",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あげます",
+    "reading": "あげます",
+    "meaning": "Give",
+    "context": "relationships",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もらいます",
+    "reading": "もらいます",
+    "meaning": "Receive",
+    "context": "relationships",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "貸します",
+    "reading": "かします",
+    "meaning": "Lend",
+    "context": "relationships",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "借ります",
+    "reading": "かります",
+    "meaning": "Borrow",
+    "context": "relationships",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "父",
+    "reading": "ちち",
+    "meaning": "(my) Father",
+    "context": "relationships",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "母",
+    "reading": "はは",
+    "meaning": "(my) Mother",
+    "context": "relationships",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "meaning": "(someone else's) Father",
+    "context": "relationships",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "meaning": "(someone else's) Mother",
+    "context": "relationships",
+    "frequencyRank": 140,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ご主人",
+    "reading": "ごしゅじん",
+    "meaning": "(Someone else's) Husband",
+    "context": "relationships",
+    "frequencyRank": 141,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夫/主人",
+    "reading": "おっと/しゅじん",
+    "meaning": "(my) Husband",
+    "context": "relationships",
+    "frequencyRank": 142,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "妻/家内",
+    "reading": "つま/かない",
+    "meaning": "(my) Wife",
+    "context": "relationships",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子ども",
+    "reading": "こども",
+    "meaning": "Child",
+    "context": "relationships",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "残念です「ね」",
+    "reading": "ざんねんです「ね」",
+    "meaning": "I'm sorry to hear that / that's a pity",
+    "context": "relationships",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "meaning": "Brothers and Sisters",
+    "context": "relationships",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "兄",
+    "reading": "あに",
+    "meaning": "(my) elder Brother",
+    "context": "relationships",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "meaning": "(someone else's) elder Brother",
+    "context": "relationships",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "姉",
+    "reading": "あね",
+    "meaning": "(my) elder Sister",
+    "context": "relationships",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "meaning": "(someone else's) elder Sister",
+    "context": "relationships",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "弟",
+    "reading": "おとうと",
+    "meaning": "(my) younger Brother",
+    "context": "relationships",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "弟さん",
+    "reading": "おとうとさん",
+    "meaning": "(someone else's) younger Brother",
+    "context": "relationships",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "妹",
+    "reading": "いもうと",
+    "meaning": "(my) younger Sister",
+    "context": "relationships",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "妹さん",
+    "reading": "いもうとさん",
+    "meaning": "(someone else's) younger Sister",
+    "context": "relationships",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning": "Lonely",
+    "context": "relationships",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "独身",
+    "reading": "どくしん",
+    "meaning": "Single, Unmarried",
+    "context": "relationships",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "心配します",
+    "reading": "しんぱいします",
+    "meaning": "Worry (ます form)",
+    "context": "relationships",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おかげさまで",
+    "reading": "おかげさまで",
+    "meaning": "Thank you (expressing gratitude for help)",
+    "context": "relationships",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紹介します",
+    "reading": "しょうかいします",
+    "meaning": "Introduce",
+    "context": "relationships",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おじいさん<br>おじいちゃん",
+    "reading": "おじいさん<br>おじいちゃん",
+    "meaning": "Grandfather / Old man",
+    "context": "relationships",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おばあさん<br>おばあちゃん",
+    "reading": "おばあさん<br>おばあちゃん",
+    "meaning": "Grandmother/ Old woman",
+    "context": "relationships",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "優しい",
+    "reading": "やさしい",
+    "meaning": "Gentle, Kind",
+    "context": "relationships",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "偉い",
+    "reading": "えらい",
+    "meaning": "Great, admirable",
+    "context": "relationships",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "息子さん",
+    "reading": "むすこさん",
+    "meaning": "(someone else's) Son",
+    "context": "relationships",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "娘さん",
+    "reading": "むすめさん",
+    "meaning": "(someone else's) Daughter",
+    "context": "relationships",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それわいけませんね",
+    "reading": "それわいけあせんね",
+    "meaning": "That's too bad",
+    "context": "relationships",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "恋愛",
+    "reading": "れんあい",
+    "meaning": "Romantic love",
+    "context": "relationships",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "交わります",
+    "reading": "まじわります",
+    "meaning": "Keep company with",
+    "context": "relationships",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "仲よくします",
+    "reading": "なかよくします",
+    "meaning": "Be on good terms with",
+    "context": "relationships",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "褒めます",
+    "reading": "ほめます",
+    "meaning": "Praise (ます form)",
+    "context": "relationships",
+    "frequencyRank": 170,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "しかります",
+    "reading": "しかります",
+    "meaning": "Scold, Bother",
+    "context": "relationships",
+    "frequencyRank": 171,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "誘います",
+    "reading": "さそいます",
+    "meaning": "Invite, ask someone to join",
+    "context": "relationships",
+    "frequencyRank": 172,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "招待します",
+    "reading": "しょうたいします",
+    "meaning": "Invite",
+    "context": "relationships",
+    "frequencyRank": 173,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "仲間",
+    "reading": "なかま",
+    "meaning": "Colleague, friend",
+    "context": "relationships",
+    "frequencyRank": 174,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "育てます",
+    "reading": "そだてます",
+    "meaning": "To Breed, Bring up",
+    "context": "relationships",
+    "frequencyRank": 175,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "双子",
+    "reading": "ふたご",
+    "meaning": "Twins",
+    "context": "relationships",
+    "frequencyRank": 176,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "姉妹",
+    "reading": "しまい",
+    "meaning": "Sisters",
+    "context": "relationships",
+    "frequencyRank": 177,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "似ています",
+    "reading": "にています",
+    "meaning": "Resemble",
+    "context": "relationships",
+    "frequencyRank": 178,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "性格",
+    "reading": "せいかく",
+    "meaning": "Character",
+    "context": "relationships",
+    "frequencyRank": 179,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "世話をします",
+    "reading": "せわをします",
+    "meaning": "Take care",
+    "context": "relationships",
+    "frequencyRank": 180,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "けんかします",
+    "reading": "けんかします",
+    "meaning": "Quarrel, fight",
+    "context": "relationships",
+    "frequencyRank": 181,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "うらやましい",
+    "reading": "うらやましい",
+    "meaning": "Envious",
+    "context": "relationships",
+    "frequencyRank": 182,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どきどきします",
+    "reading": "どきどきします",
+    "meaning": "Be scared",
+    "context": "relationships",
+    "frequencyRank": 183,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "うわさします",
+    "reading": "うわさします",
+    "meaning": "Gossip",
+    "context": "relationships",
+    "frequencyRank": 184,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "親切にします",
+    "reading": "しんせつにします",
+    "meaning": "Be kind to",
+    "context": "relationships",
+    "frequencyRank": 185,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "meaning": "Ring",
+    "context": "relationships",
+    "frequencyRank": 186,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "祖父",
+    "reading": "そふ",
+    "meaning": "(my) Grandfather",
+    "context": "relationships",
+    "frequencyRank": 187,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "祖母",
+    "reading": "そぼ",
+    "meaning": "(my) Grandmother",
+    "context": "relationships",
+    "frequencyRank": 188,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "伯父、叔父",
+    "reading": "おじ",
+    "meaning": "(My) Uncle Older, Younger",
+    "context": "relationships",
+    "frequencyRank": 189,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おじさん",
+    "reading": "おじさん",
+    "meaning": "(Someone else's) Uncle",
+    "context": "relationships",
+    "frequencyRank": 190,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "伯母，叔母",
+    "reading": "おば",
+    "meaning": "(My) Aunt Older, younger",
+    "context": "relationships",
+    "frequencyRank": 191,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おばさん",
+    "reading": "おばさん",
+    "meaning": "(Someone else's) Aunt",
+    "context": "relationships",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いじめます",
+    "reading": "いじめます",
+    "meaning": "Bully, Abuse, Ill-treat",
+    "context": "relationships",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子供たち",
+    "reading": "こどもたち",
+    "meaning": "Children",
+    "context": "relationships",
+    "frequencyRank": 194,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "関係",
+    "reading": "かんけい",
+    "meaning": "Relation, Connection",
+    "context": "relationships",
+    "frequencyRank": 195,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大人しい",
+    "reading": "おとなしい",
+    "meaning": "Obedient, Quiet",
+    "context": "relationships",
+    "frequencyRank": 196,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaning": "Strict, Severe",
+    "context": "relationships",
+    "frequencyRank": 197,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気が長い",
+    "reading": "きがながい",
+    "meaning": "Slow tempered, Patient",
+    "context": "relationships",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "気が短い",
+    "reading": "きがみじかい",
+    "meaning": "Quick tempered",
+    "context": "relationships",
+    "frequencyRank": 199,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "気が強い",
+    "reading": "きがつよい",
+    "meaning": "Strong willed",
+    "context": "relationships",
+    "frequencyRank": 200,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "気が弱い",
+    "reading": "きがよわい",
+    "meaning": "Timid",
+    "context": "relationships",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "活発",
+    "reading": "かっぱつ",
+    "meaning": "Active",
+    "context": "relationships",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "誠実",
+    "reading": "せいじつ",
+    "meaning": "Sincere",
+    "context": "relationships",
+    "frequencyRank": 203,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "我が侭",
+    "reading": "わがまま",
+    "meaning": "Selfish",
+    "context": "relationships",
+    "frequencyRank": 204,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "真面目",
+    "reading": "まじめ",
+    "meaning": "Serious, honest, diligent",
+    "context": "relationships",
+    "frequencyRank": 205,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "不真面目",
+    "reading": "ふまじめ",
+    "meaning": "Frivolous",
+    "context": "relationships",
+    "frequencyRank": 206,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "頑固",
+    "reading": "がんこ",
+    "meaning": "Stubborn",
+    "context": "relationships",
+    "frequencyRank": 207,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "素直",
+    "reading": "すなお",
+    "meaning": "Obedient, Gentle",
+    "context": "relationships",
+    "frequencyRank": 208,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "意地悪",
+    "reading": "いじわる",
+    "meaning": "Ill-natured, Spiteful",
+    "context": "relationships",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "勝ち気",
+    "reading": "かちき",
+    "meaning": "Competitive, unyielding",
+    "context": "relationships",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "神経質",
+    "reading": "しんけいしつ",
+    "meaning": "Nervous",
+    "context": "relationships",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "泣きます",
+    "reading": "なきます",
+    "meaning": "Cry",
+    "context": "relationships",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "笑います",
+    "reading": "わらいます",
+    "meaning": "Laugh, Smile",
+    "context": "relationships",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "涙",
+    "reading": "なみだ",
+    "meaning": "Tear",
+    "context": "relationships",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "嫌がります",
+    "reading": "いやがります",
+    "meaning": "dislike (show reluctance, verb)",
+    "context": "relationships",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "別れます",
+    "reading": "わかれます",
+    "meaning": "Part, separate",
+    "context": "relationships",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "謝ります",
+    "reading": "あやまります",
+    "meaning": "Apologize",
+    "context": "relationships",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "信じます",
+    "reading": "しんじます",
+    "meaning": "Believe, Trust",
+    "context": "relationships",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "悩み",
+    "reading": "なやみ",
+    "meaning": "Trouble, Worry",
+    "context": "relationships",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "別れます「人が～」",
+    "reading": "わかれます「ひとが～」",
+    "meaning": "Part, separate (people)",
+    "context": "relationships",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "知り合います",
+    "reading": "しりあいます",
+    "meaning": "Get acquainted",
+    "context": "relationships",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning": "After a long time",
+    "context": "relationships",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "長男",
+    "reading": "ちょうなん",
+    "meaning": "One's eldest son",
+    "context": "relationships",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "感謝します",
+    "reading": "かんしゃします",
+    "meaning": "Be grateful, Be thankful",
+    "context": "relationships",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "迷惑掛けます",
+    "reading": "めいわくかけます",
+    "meaning": "Trouble, annoy, inconvenience",
+    "context": "relationships",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "育ちます",
+    "reading": "そだちます",
+    "meaning": "To grow",
+    "context": "relationships",
+    "frequencyRank": 226,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "育てります",
+    "reading": "そだてります",
+    "meaning": "To bring up",
+    "context": "relationships",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "笑顔",
+    "reading": "えがお",
+    "meaning": "smile",
+    "context": "relationships",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "交流会",
+    "reading": "こうりゅうかい",
+    "meaning": "(cultural) exchange meeting",
+    "context": "relationships",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "失礼",
+    "reading": "しつれい",
+    "meaning": "rude, impolite",
+    "context": "relationships",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お邪魔します",
+    "reading": "おじゃまします",
+    "meaning": "excuse me for interrupting, excuse me for intruding",
+    "context": "relationships",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "よくいらっしゃいました",
+    "reading": "よくいらっしゃいました",
+    "meaning": "thank you for coming",
+    "context": "relationships",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "車でうちまで送る",
+    "reading": "くるまでうちまでおくる",
+    "meaning": "take someone home by car",
+    "context": "relationships",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "連れて行く",
+    "reading": "つれていく",
+    "meaning": "take someone along",
+    "context": "relationships",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "譲る",
+    "reading": "ゆずる",
+    "meaning": "pass on, transfer to",
+    "context": "relationships",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "助ける",
+    "reading": "たすける",
+    "meaning": "help, save",
+    "context": "relationships",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "迎えに来る",
+    "reading": "むかえにくる",
+    "meaning": "come get (someone)",
+    "context": "relationships",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お礼",
+    "reading": "おれい",
+    "meaning": "thanks, appreciation",
+    "context": "relationships",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いただく",
+    "reading": "いただく",
+    "meaning": "(gratefully) receive (humble language referring to oneself)",
+    "context": "relationships",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "くださる",
+    "reading": "くださる",
+    "meaning": "(gratefully) receive from someone (respectful language referring to someone else)",
+    "context": "relationships",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "あいさつする",
+    "reading": "あいさつする",
+    "meaning": "greet",
+    "context": "relationships",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おじいさん",
+    "reading": "おじいさん",
+    "meaning": "an old man",
+    "context": "relationships",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "meaning": "an old woman",
+    "context": "relationships",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "誘う",
+    "reading": "さそう",
+    "meaning": "invite, take out",
+    "context": "relationships",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "けんかする",
+    "reading": "けんかする",
+    "meaning": "argue",
+    "context": "relationships",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "招待する",
+    "reading": "しょうたいする",
+    "meaning": "invite, ask",
+    "context": "relationships",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "話しかける",
+    "reading": "はなしかける",
+    "meaning": "talk to, speak to",
+    "context": "relationships",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "親しい",
+    "reading": "したしい",
+    "meaning": "familiar, intimate",
+    "context": "relationships",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "国の彼女／彼に会いたい",
+    "reading": "くにのかのじょ／かれにあいたい",
+    "meaning": "“I miss my girlfriend/boyfriend back home.”",
+    "context": "relationships",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "育てる",
+    "reading": "そだてる",
+    "meaning": "raise (a child), bring up",
+    "context": "relationships",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "成長する",
+    "reading": "せいちょうする",
+    "meaning": "grow, develop",
+    "context": "relationships",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "親",
+    "reading": "おや",
+    "meaning": "parent",
+    "context": "relationships",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "父親",
+    "reading": "ちちおや",
+    "meaning": "father",
+    "context": "relationships",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "母親",
+    "reading": "ははおや",
+    "meaning": "mother",
+    "context": "relationships",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaning": "be noisy, act up",
+    "context": "relationships",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "世話する",
+    "reading": "せわする",
+    "meaning": "take care of",
+    "context": "relationships",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "叱る",
+    "reading": "しかる",
+    "meaning": "scold",
+    "context": "relationships",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "褒める",
+    "reading": "ほめる",
+    "meaning": "praise (dictionary form)",
+    "context": "relationships",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "感謝する",
+    "reading": "かんしゃする",
+    "meaning": "thank, express appreciation",
+    "context": "relationships",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "贈る",
+    "reading": "おくる",
+    "meaning": "give a gift",
+    "context": "relationships",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

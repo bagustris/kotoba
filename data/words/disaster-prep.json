@@ -1838,5 +1838,323 @@
     "meaning": "candle",
     "context": "disaster-prep",
     "frequencyRank": 226
+  },
+  {
+    "word": "電池",
+    "reading": "でんち",
+    "meaning": "Battery",
+    "context": "disaster-prep",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "燃えます",
+    "reading": "もえます",
+    "meaning": "[trash] Burn",
+    "context": "disaster-prep",
+    "frequencyRank": 228,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "瓶",
+    "reading": "びん",
+    "meaning": "Bottle",
+    "context": "disaster-prep",
+    "frequencyRank": 229,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "紙くず",
+    "reading": "かみくず",
+    "meaning": "Paper",
+    "context": "disaster-prep",
+    "frequencyRank": 230,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "波",
+    "reading": "なみ",
+    "meaning": "wave (noun, ocean wave)",
+    "context": "disaster-prep",
+    "frequencyRank": 231,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "地球",
+    "reading": "ちきゅう",
+    "meaning": "Earth",
+    "context": "disaster-prep",
+    "frequencyRank": 232,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "逃げます",
+    "reading": "にげます",
+    "meaning": "Run away",
+    "context": "disaster-prep",
+    "frequencyRank": 233,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "非常口",
+    "reading": "ひじょうぐち",
+    "meaning": "Emergency Exit",
+    "context": "disaster-prep",
+    "frequencyRank": 234,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "火気厳禁",
+    "reading": "かきげんきん",
+    "meaning": "Flammable",
+    "context": "disaster-prep",
+    "frequencyRank": 235,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "埋め立てます",
+    "reading": "うめたてます",
+    "meaning": "Reclaim",
+    "context": "disaster-prep",
+    "frequencyRank": 236,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "爆発します",
+    "reading": "ばくはつします",
+    "meaning": "To explode",
+    "context": "disaster-prep",
+    "frequencyRank": 237,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "助けります",
+    "reading": "たすけります",
+    "meaning": "To rescue",
+    "context": "disaster-prep",
+    "frequencyRank": 238,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "沈没します",
+    "reading": "ちんぼつします",
+    "meaning": "To sink",
+    "context": "disaster-prep",
+    "frequencyRank": 239,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "焼けます",
+    "reading": "やけます",
+    "meaning": "Burn down (a building), Be baked (bread), Be roasted, grilled (meat)",
+    "context": "disaster-prep",
+    "frequencyRank": 240,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "事件",
+    "reading": "じけん",
+    "meaning": "Incident, Case",
+    "context": "disaster-prep",
+    "frequencyRank": 241,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "爆弾",
+    "reading": "ばくだん",
+    "meaning": "Bomb",
+    "context": "disaster-prep",
+    "frequencyRank": 242,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "犯人",
+    "reading": "はんにん",
+    "meaning": "Suspect, Criminal",
+    "context": "disaster-prep",
+    "frequencyRank": 243,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "助けます",
+    "reading": "たずけます",
+    "meaning": "Save, Help",
+    "context": "disaster-prep",
+    "frequencyRank": 244,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "陸",
+    "reading": "りく",
+    "meaning": "Land, Shore",
+    "context": "disaster-prep",
+    "frequencyRank": 245,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "煙",
+    "reading": "けむり",
+    "meaning": "smoke (noun, from fire)",
+    "context": "disaster-prep",
+    "frequencyRank": 246,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "戦争",
+    "reading": "せんそう",
+    "meaning": "War",
+    "context": "disaster-prep",
+    "frequencyRank": 247,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "滑ります",
+    "reading": "すべります",
+    "meaning": "Slip",
+    "context": "disaster-prep",
+    "frequencyRank": 248,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "起きます「事故が～」",
+    "reading": "おきます「じこが～」",
+    "meaning": "Happen (an accident)",
+    "context": "disaster-prep",
+    "frequencyRank": 249,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会います「事故に」",
+    "reading": "あいます「じこに」",
+    "meaning": "Encounter [an accident]",
+    "context": "disaster-prep",
+    "frequencyRank": 250,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "非常の場合",
+    "reading": "ひじょうのばあい",
+    "meaning": "Emergency",
+    "context": "disaster-prep",
+    "frequencyRank": 251,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "撥ねます",
+    "reading": "はねます",
+    "meaning": "hit (by car, ます form)",
+    "context": "disaster-prep",
+    "frequencyRank": 252,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "轢きます",
+    "reading": "ひきます",
+    "meaning": "Run over",
+    "context": "disaster-prep",
+    "frequencyRank": 253,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "湿原",
+    "reading": "しつげん",
+    "meaning": "marsh",
+    "context": "disaster-prep",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "注意する",
+    "reading": "ちゅういする",
+    "meaning": "pay attention",
+    "context": "disaster-prep",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぶつかる",
+    "reading": "ぶつかる",
+    "meaning": "hit, run against",
+    "context": "disaster-prep",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "温暖化",
+    "reading": "おんだんか",
+    "meaning": "global warming",
+    "context": "disaster-prep",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

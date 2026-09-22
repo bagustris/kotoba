@@ -1,42 +1,1025 @@
 [
-  { "sentence": "台所で料理を作りました。", "target": "台所", "reading": "だいどころ", "fullReading": "だいどころでりょうりをつくりました。", "meaning": "kitchen", "translation": "I cooked in the kitchen.", "context": "home" },
-  { "sentence": "寝室で本を読みます。", "target": "寝室", "reading": "しんしつ", "fullReading": "しんしつでほんをよみます。", "meaning": "bedroom", "translation": "I read a book in the bedroom.", "context": "home" },
-  { "sentence": "玄関で靴を脱ぎました。", "target": "玄関", "reading": "げんかん", "fullReading": "げんかんでくつをぬぎました。", "meaning": "entryway", "translation": "I took off my shoes at the entryway.", "context": "home" },
-  { "sentence": "週末に部屋の掃除をします。", "target": "掃除", "reading": "そうじ", "fullReading": "しゅうまつにへやのそうじをします。", "meaning": "cleaning", "translation": "I clean my room on weekends.", "context": "home" },
-  { "sentence": "毎朝、洗濯をします。", "target": "洗濯", "reading": "せんたく", "fullReading": "まいあさ、せんたくをします。", "meaning": "laundry", "translation": "I do the laundry every morning.", "context": "home" },
-  { "sentence": "冷蔵庫に牛乳があります。", "target": "冷蔵庫", "reading": "れいぞうこ", "fullReading": "れいぞうこにぎゅうにゅうがあります。", "meaning": "refrigerator", "translation": "There is milk in the refrigerator.", "context": "home" },
-  { "sentence": "夕食の後、テレビを見ます。", "target": "テレビ", "reading": "テレビ", "fullReading": "ゆうしょくのあと、テレビをみます。", "meaning": "television", "translation": "I watch television after dinner.", "context": "home" },
-  { "sentence": "鍵をなくしてしまいました。", "target": "鍵", "reading": "かぎ", "fullReading": "かぎをなくしてしまいました。", "meaning": "key", "translation": "I lost my key.", "context": "home" },
-  { "sentence": "朝、ゴミを出しました。", "target": "ゴミ", "reading": "ゴミ", "fullReading": "あさ、ゴミをだしました。", "meaning": "trash", "translation": "I took out the trash this morning.", "context": "home" },
-  { "sentence": "寝る前に電気を消します。", "target": "電気", "reading": "でんき", "fullReading": "ねるまえにでんきをけします。", "meaning": "electricity; light", "translation": "I turn off the light before sleeping.", "context": "home" },
-  { "sentence": "布団をたたみました。", "target": "布団", "reading": "ふとん", "fullReading": "ふとんをたたみました。", "meaning": "futon", "translation": "I folded the futon.", "context": "home" },
-  { "sentence": "庭に花を植えました。", "target": "庭", "reading": "にわ", "fullReading": "にわにはなをうえました。", "meaning": "garden", "translation": "I planted flowers in the garden.", "context": "home" },
-  { "sentence": "隣人に挨拶をしました。", "target": "隣人", "reading": "りんじん", "fullReading": "りんじんにあいさつをしました。", "meaning": "neighbor", "translation": "I greeted my neighbor.", "context": "home" },
-  { "sentence": "毎月、家賃を払います。", "target": "家賃", "reading": "やちん", "fullReading": "まいつき、やちんをはらいます。", "meaning": "rent", "translation": "I pay rent every month.", "context": "home" },
-  { "sentence": "来月、引っ越しをします。", "target": "引っ越し", "reading": "ひっこし", "fullReading": "らいげつ、ひっこしをします。", "meaning": "moving house", "translation": "I'm moving house next month.", "context": "home" },
-  { "sentence": "週末に自分の部屋を片付けました。", "target": "部屋", "reading": "へや", "fullReading": "しゅうまつにじぶんのへやをかたづけました。", "meaning": "room", "translation": "I tidied up my room over the weekend.", "context": "home" },
-  { "sentence": "夜はゆっくりお風呂に入ります。", "target": "風呂", "reading": "ふろ", "fullReading": "よるはゆっくりおふろにはいります。", "meaning": "bath", "translation": "I take a relaxing bath at night.", "context": "home" },
-  { "sentence": "すみません、トイレはどこですか。", "target": "トイレ", "reading": "トイレ", "fullReading": "すみません、トイレはどこですか。", "meaning": "toilet", "translation": "Excuse me, where is the toilet?", "context": "home" },
-  { "sentence": "朝、洗面所で歯を磨きます。", "target": "洗面所", "reading": "せんめんじょ", "fullReading": "あさ、せんめんじょではをみがきます。", "meaning": "washroom", "translation": "I brush my teeth in the washroom in the morning.", "context": "home" },
-  { "sentence": "家族でリビングでくつろぎます。", "target": "リビング", "reading": "リビング", "fullReading": "かぞくでリビングでくつろぎます。", "meaning": "living room", "translation": "The family relaxes in the living room.", "context": "home" },
-  { "sentence": "朝、窓を開けて換気します。", "target": "窓", "reading": "まど", "fullReading": "あさ、まどをあけてかんきします。", "meaning": "window", "translation": "In the morning I open the window to air out the room.", "context": "home" },
-  { "sentence": "勉強の前に机の上を片付けます。", "target": "机", "reading": "つくえ", "fullReading": "べんきょうのまえにつくえのうえをかたづけます。", "meaning": "desk", "translation": "I clear off my desk before studying.", "context": "home" },
-  { "sentence": "どうぞ、この椅子に座ってください。", "target": "椅子", "reading": "いす", "fullReading": "どうぞ、このいすにすわってください。", "meaning": "chair", "translation": "Please, have a seat in this chair.", "context": "home" },
-  { "sentence": "夜になったらカーテンを閉めます。", "target": "カーテン", "reading": "カーテン", "fullReading": "よるになったらカーテンをしめます。", "meaning": "curtain", "translation": "I close the curtains when it gets dark.", "context": "home" },
-  { "sentence": "引っ越しで新しい家具を買いました。", "target": "家具", "reading": "かぐ", "fullReading": "ひっこしであたらしいかぐをかいました。", "meaning": "furniture", "translation": "I bought new furniture for the move.", "context": "home" },
-  { "sentence": "暑いのでエアコンをつけました。", "target": "エアコン", "reading": "エアコン", "fullReading": "あついのでエアコンをつけました。", "meaning": "air conditioner", "translation": "It was hot, so I turned on the air conditioner.", "context": "home" },
-  { "sentence": "洗濯機で毎日、服を洗います。", "target": "洗濯機", "reading": "せんたくき", "fullReading": "せんたくきでまいにち、ふくをあらいます。", "meaning": "washing machine", "translation": "I wash clothes in the washing machine every day.", "context": "home" },
-  { "sentence": "週に一度、掃除機をかけます。", "target": "掃除機", "reading": "そうじき", "fullReading": "しゅうにいちど、そうじきをかけます。", "meaning": "vacuum cleaner", "translation": "I vacuum once a week.", "context": "home" },
-  { "sentence": "電子レンジでご飯を温めます。", "target": "電子レンジ", "reading": "でんしレンジ", "fullReading": "でんしレンジでごはんをあたためます。", "meaning": "microwave", "translation": "I heat up rice in the microwave.", "context": "home" },
-  { "sentence": "炊飯器でご飯を炊きます。", "target": "炊飯器", "reading": "すいはんき", "fullReading": "すいはんきでごはんをたきます。", "meaning": "rice cooker", "translation": "I cook rice in the rice cooker.", "context": "home" },
-  { "sentence": "夏はエアコンで電気代が高くなります。", "target": "電気代", "reading": "でんきだい", "fullReading": "なつはエアコンででんきだいがたかくなります。", "meaning": "electricity bill", "translation": "In summer the electricity bill goes up from the AC.", "context": "home" },
-  { "sentence": "日本では水道の水をそのまま飲めます。", "target": "水道", "reading": "すいどう", "fullReading": "にほんではすいどうのみずをそのままのめます。", "meaning": "water supply; tap water", "translation": "In Japan you can drink the tap water as it is.", "context": "home" },
-  { "sentence": "引っ越したらガスの手続きが必要です。", "target": "ガス", "reading": "ガス", "fullReading": "ひっこしたらガスのてつづきがひつようです。", "meaning": "gas", "translation": "You need to set up the gas after moving in.", "context": "home" },
-  { "sentence": "毎月、大家さんに家賃を払います。", "target": "大家", "reading": "おおや", "fullReading": "まいつき、おおやさんにやちんをはらいます。", "meaning": "landlord", "translation": "I pay rent to the landlord every month.", "context": "home" },
-  { "sentence": "退去のとき敷金が戻ってきました。", "target": "敷金", "reading": "しききん", "fullReading": "たいきょのときしききんがもどってきました。", "meaning": "deposit", "translation": "The deposit came back when I moved out.", "context": "home" },
-  { "sentence": "家事は家族で分担しています。", "target": "家事", "reading": "かじ", "fullReading": "かじはかぞくでぶんたんしています。", "meaning": "housework", "translation": "We share the housework as a family.", "context": "home" },
-  { "sentence": "節約のためになるべく自炊します。", "target": "自炊", "reading": "じすい", "fullReading": "せつやくのためになるべくじすいします。", "meaning": "cooking for oneself", "translation": "I cook for myself as much as I can to save money.", "context": "home" },
-  { "sentence": "近所にスーパーがあって便利です。", "target": "近所", "reading": "きんじょ", "fullReading": "きんじょにスーパーがあってべんりです。", "meaning": "neighborhood", "translation": "It's convenient having a supermarket nearby.", "context": "home" },
-  { "sentence": "うちではペットに猫を飼っています。", "target": "ペット", "reading": "ペット", "fullReading": "うちではペットにねこをかっています。", "meaning": "pet", "translation": "We keep a cat as a pet at home.", "context": "home" },
-  { "sentence": "エアコンが壊れたので修理を頼みました。", "target": "修理", "reading": "しゅうり", "fullReading": "エアコンがこわれたのでしゅうりをたのみました。", "meaning": "repair", "translation": "The AC broke, so I asked for a repair.", "context": "home" }
+  {
+    "sentence": "台所で料理を作りました。",
+    "target": "台所",
+    "reading": "だいどころ",
+    "fullReading": "だいどころでりょうりをつくりました。",
+    "meaning": "kitchen",
+    "translation": "I cooked in the kitchen.",
+    "context": "home"
+  },
+  {
+    "sentence": "寝室で本を読みます。",
+    "target": "寝室",
+    "reading": "しんしつ",
+    "fullReading": "しんしつでほんをよみます。",
+    "meaning": "bedroom",
+    "translation": "I read a book in the bedroom.",
+    "context": "home"
+  },
+  {
+    "sentence": "玄関で靴を脱ぎました。",
+    "target": "玄関",
+    "reading": "げんかん",
+    "fullReading": "げんかんでくつをぬぎました。",
+    "meaning": "entryway",
+    "translation": "I took off my shoes at the entryway.",
+    "context": "home"
+  },
+  {
+    "sentence": "週末に部屋の掃除をします。",
+    "target": "掃除",
+    "reading": "そうじ",
+    "fullReading": "しゅうまつにへやのそうじをします。",
+    "meaning": "cleaning",
+    "translation": "I clean my room on weekends.",
+    "context": "home"
+  },
+  {
+    "sentence": "毎朝、洗濯をします。",
+    "target": "洗濯",
+    "reading": "せんたく",
+    "fullReading": "まいあさ、せんたくをします。",
+    "meaning": "laundry",
+    "translation": "I do the laundry every morning.",
+    "context": "home"
+  },
+  {
+    "sentence": "冷蔵庫に牛乳があります。",
+    "target": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "fullReading": "れいぞうこにぎゅうにゅうがあります。",
+    "meaning": "refrigerator",
+    "translation": "There is milk in the refrigerator.",
+    "context": "home"
+  },
+  {
+    "sentence": "夕食の後、テレビを見ます。",
+    "target": "テレビ",
+    "reading": "テレビ",
+    "fullReading": "ゆうしょくのあと、テレビをみます。",
+    "meaning": "television",
+    "translation": "I watch television after dinner.",
+    "context": "home"
+  },
+  {
+    "sentence": "鍵をなくしてしまいました。",
+    "target": "鍵",
+    "reading": "かぎ",
+    "fullReading": "かぎをなくしてしまいました。",
+    "meaning": "key",
+    "translation": "I lost my key.",
+    "context": "home"
+  },
+  {
+    "sentence": "朝、ゴミを出しました。",
+    "target": "ゴミ",
+    "reading": "ゴミ",
+    "fullReading": "あさ、ゴミをだしました。",
+    "meaning": "trash",
+    "translation": "I took out the trash this morning.",
+    "context": "home"
+  },
+  {
+    "sentence": "寝る前に電気を消します。",
+    "target": "電気",
+    "reading": "でんき",
+    "fullReading": "ねるまえにでんきをけします。",
+    "meaning": "electricity; light",
+    "translation": "I turn off the light before sleeping.",
+    "context": "home"
+  },
+  {
+    "sentence": "布団をたたみました。",
+    "target": "布団",
+    "reading": "ふとん",
+    "fullReading": "ふとんをたたみました。",
+    "meaning": "futon",
+    "translation": "I folded the futon.",
+    "context": "home"
+  },
+  {
+    "sentence": "庭に花を植えました。",
+    "target": "庭",
+    "reading": "にわ",
+    "fullReading": "にわにはなをうえました。",
+    "meaning": "garden",
+    "translation": "I planted flowers in the garden.",
+    "context": "home"
+  },
+  {
+    "sentence": "隣人に挨拶をしました。",
+    "target": "隣人",
+    "reading": "りんじん",
+    "fullReading": "りんじんにあいさつをしました。",
+    "meaning": "neighbor",
+    "translation": "I greeted my neighbor.",
+    "context": "home"
+  },
+  {
+    "sentence": "毎月、家賃を払います。",
+    "target": "家賃",
+    "reading": "やちん",
+    "fullReading": "まいつき、やちんをはらいます。",
+    "meaning": "rent",
+    "translation": "I pay rent every month.",
+    "context": "home"
+  },
+  {
+    "sentence": "来月、引っ越しをします。",
+    "target": "引っ越し",
+    "reading": "ひっこし",
+    "fullReading": "らいげつ、ひっこしをします。",
+    "meaning": "moving house",
+    "translation": "I'm moving house next month.",
+    "context": "home"
+  },
+  {
+    "sentence": "週末に自分の部屋を片付けました。",
+    "target": "部屋",
+    "reading": "へや",
+    "fullReading": "しゅうまつにじぶんのへやをかたづけました。",
+    "meaning": "room",
+    "translation": "I tidied up my room over the weekend.",
+    "context": "home"
+  },
+  {
+    "sentence": "夜はゆっくりお風呂に入ります。",
+    "target": "風呂",
+    "reading": "ふろ",
+    "fullReading": "よるはゆっくりおふろにはいります。",
+    "meaning": "bath",
+    "translation": "I take a relaxing bath at night.",
+    "context": "home"
+  },
+  {
+    "sentence": "すみません、トイレはどこですか。",
+    "target": "トイレ",
+    "reading": "トイレ",
+    "fullReading": "すみません、トイレはどこですか。",
+    "meaning": "toilet",
+    "translation": "Excuse me, where is the toilet?",
+    "context": "home"
+  },
+  {
+    "sentence": "朝、洗面所で歯を磨きます。",
+    "target": "洗面所",
+    "reading": "せんめんじょ",
+    "fullReading": "あさ、せんめんじょではをみがきます。",
+    "meaning": "washroom",
+    "translation": "I brush my teeth in the washroom in the morning.",
+    "context": "home"
+  },
+  {
+    "sentence": "家族でリビングでくつろぎます。",
+    "target": "リビング",
+    "reading": "リビング",
+    "fullReading": "かぞくでリビングでくつろぎます。",
+    "meaning": "living room",
+    "translation": "The family relaxes in the living room.",
+    "context": "home"
+  },
+  {
+    "sentence": "朝、窓を開けて換気します。",
+    "target": "窓",
+    "reading": "まど",
+    "fullReading": "あさ、まどをあけてかんきします。",
+    "meaning": "window",
+    "translation": "In the morning I open the window to air out the room.",
+    "context": "home"
+  },
+  {
+    "sentence": "勉強の前に机の上を片付けます。",
+    "target": "机",
+    "reading": "つくえ",
+    "fullReading": "べんきょうのまえにつくえのうえをかたづけます。",
+    "meaning": "desk",
+    "translation": "I clear off my desk before studying.",
+    "context": "home"
+  },
+  {
+    "sentence": "どうぞ、この椅子に座ってください。",
+    "target": "椅子",
+    "reading": "いす",
+    "fullReading": "どうぞ、このいすにすわってください。",
+    "meaning": "chair",
+    "translation": "Please, have a seat in this chair.",
+    "context": "home"
+  },
+  {
+    "sentence": "夜になったらカーテンを閉めます。",
+    "target": "カーテン",
+    "reading": "カーテン",
+    "fullReading": "よるになったらカーテンをしめます。",
+    "meaning": "curtain",
+    "translation": "I close the curtains when it gets dark.",
+    "context": "home"
+  },
+  {
+    "sentence": "引っ越しで新しい家具を買いました。",
+    "target": "家具",
+    "reading": "かぐ",
+    "fullReading": "ひっこしであたらしいかぐをかいました。",
+    "meaning": "furniture",
+    "translation": "I bought new furniture for the move.",
+    "context": "home"
+  },
+  {
+    "sentence": "暑いのでエアコンをつけました。",
+    "target": "エアコン",
+    "reading": "エアコン",
+    "fullReading": "あついのでエアコンをつけました。",
+    "meaning": "air conditioner",
+    "translation": "It was hot, so I turned on the air conditioner.",
+    "context": "home"
+  },
+  {
+    "sentence": "洗濯機で毎日、服を洗います。",
+    "target": "洗濯機",
+    "reading": "せんたくき",
+    "fullReading": "せんたくきでまいにち、ふくをあらいます。",
+    "meaning": "washing machine",
+    "translation": "I wash clothes in the washing machine every day.",
+    "context": "home"
+  },
+  {
+    "sentence": "週に一度、掃除機をかけます。",
+    "target": "掃除機",
+    "reading": "そうじき",
+    "fullReading": "しゅうにいちど、そうじきをかけます。",
+    "meaning": "vacuum cleaner",
+    "translation": "I vacuum once a week.",
+    "context": "home"
+  },
+  {
+    "sentence": "電子レンジでご飯を温めます。",
+    "target": "電子レンジ",
+    "reading": "でんしレンジ",
+    "fullReading": "でんしレンジでごはんをあたためます。",
+    "meaning": "microwave",
+    "translation": "I heat up rice in the microwave.",
+    "context": "home"
+  },
+  {
+    "sentence": "炊飯器でご飯を炊きます。",
+    "target": "炊飯器",
+    "reading": "すいはんき",
+    "fullReading": "すいはんきでごはんをたきます。",
+    "meaning": "rice cooker",
+    "translation": "I cook rice in the rice cooker.",
+    "context": "home"
+  },
+  {
+    "sentence": "夏はエアコンで電気代が高くなります。",
+    "target": "電気代",
+    "reading": "でんきだい",
+    "fullReading": "なつはエアコンででんきだいがたかくなります。",
+    "meaning": "electricity bill",
+    "translation": "In summer the electricity bill goes up from the AC.",
+    "context": "home"
+  },
+  {
+    "sentence": "日本では水道の水をそのまま飲めます。",
+    "target": "水道",
+    "reading": "すいどう",
+    "fullReading": "にほんではすいどうのみずをそのままのめます。",
+    "meaning": "water supply; tap water",
+    "translation": "In Japan you can drink the tap water as it is.",
+    "context": "home"
+  },
+  {
+    "sentence": "引っ越したらガスの手続きが必要です。",
+    "target": "ガス",
+    "reading": "ガス",
+    "fullReading": "ひっこしたらガスのてつづきがひつようです。",
+    "meaning": "gas",
+    "translation": "You need to set up the gas after moving in.",
+    "context": "home"
+  },
+  {
+    "sentence": "毎月、大家さんに家賃を払います。",
+    "target": "大家",
+    "reading": "おおや",
+    "fullReading": "まいつき、おおやさんにやちんをはらいます。",
+    "meaning": "landlord",
+    "translation": "I pay rent to the landlord every month.",
+    "context": "home"
+  },
+  {
+    "sentence": "退去のとき敷金が戻ってきました。",
+    "target": "敷金",
+    "reading": "しききん",
+    "fullReading": "たいきょのときしききんがもどってきました。",
+    "meaning": "deposit",
+    "translation": "The deposit came back when I moved out.",
+    "context": "home"
+  },
+  {
+    "sentence": "家事は家族で分担しています。",
+    "target": "家事",
+    "reading": "かじ",
+    "fullReading": "かじはかぞくでぶんたんしています。",
+    "meaning": "housework",
+    "translation": "We share the housework as a family.",
+    "context": "home"
+  },
+  {
+    "sentence": "節約のためになるべく自炊します。",
+    "target": "自炊",
+    "reading": "じすい",
+    "fullReading": "せつやくのためになるべくじすいします。",
+    "meaning": "cooking for oneself",
+    "translation": "I cook for myself as much as I can to save money.",
+    "context": "home"
+  },
+  {
+    "sentence": "近所にスーパーがあって便利です。",
+    "target": "近所",
+    "reading": "きんじょ",
+    "fullReading": "きんじょにスーパーがあってべんりです。",
+    "meaning": "neighborhood",
+    "translation": "It's convenient having a supermarket nearby.",
+    "context": "home"
+  },
+  {
+    "sentence": "うちではペットに猫を飼っています。",
+    "target": "ペット",
+    "reading": "ペット",
+    "fullReading": "うちではペットにねこをかっています。",
+    "meaning": "pet",
+    "translation": "We keep a cat as a pet at home.",
+    "context": "home"
+  },
+  {
+    "sentence": "エアコンが壊れたので修理を頼みました。",
+    "target": "修理",
+    "reading": "しゅうり",
+    "fullReading": "エアコンがこわれたのでしゅうりをたのみました。",
+    "meaning": "repair",
+    "translation": "The AC broke, so I asked for a repair.",
+    "context": "home"
+  },
+  {
+    "sentence": "パソコンを使いすぎて、肩が痛いです。",
+    "target": "いす",
+    "reading": "いす",
+    "fullReading": "パソコンをつかいすぎて、かたがいたいです。",
+    "meaning": "Chair",
+    "translation": "My shoulders hurt from using the computer too much.",
+    "context": "home"
+  },
+  {
+    "sentence": "館内は撮影禁止です。",
+    "target": "内",
+    "reading": "うち",
+    "fullReading": "かんないはさつえいきんしです。",
+    "meaning": "House (in this pronunciation)",
+    "translation": "No photography inside the building.",
+    "context": "home"
+  },
+  {
+    "sentence": "私は毎朝六時に起きます。",
+    "target": "起きます",
+    "reading": "おきます",
+    "fullReading": "私は毎朝六時に起きます。",
+    "meaning": "Get up, wake up",
+    "translation": "I get up at six every morning.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "寝が足りないので、今日は早めに寝ます。",
+    "target": "寝ます",
+    "reading": "ねます",
+    "fullReading": "寝が足りないので、今日は早めに寝ます。",
+    "meaning": "Sleep, go to bed",
+    "translation": "Because of my lack of sleep I'm going to bed early tonight.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "これから財布を取りに帰ります。",
+    "target": "帰ります",
+    "reading": "かえります",
+    "fullReading": "これからさいふをとりにかえります。",
+    "meaning": "Go home, return",
+    "translation": "I will go back to get my wallet right now.",
+    "context": "home"
+  },
+  {
+    "sentence": "朝ごはんにバナナを食べます。",
+    "target": "朝ごはん",
+    "reading": "あさごはん",
+    "fullReading": "あさごはんにバナナをたべます。",
+    "meaning": "Breakfast",
+    "translation": "I eat a banana for breakfast.",
+    "context": "home"
+  },
+  {
+    "sentence": "寮の掲示板でアルバイトのチラシを見つけました。",
+    "target": "寮",
+    "reading": "りょう",
+    "fullReading": "りょうのけいじばんでアルバイトのチラシをみつけました。",
+    "meaning": "Dormitory",
+    "translation": "I found a part-time job flyer on the dorm notice board.",
+    "context": "home"
+  },
+  {
+    "sentence": "母は私に風呂場の掃除をさせた。",
+    "target": "風呂場",
+    "reading": "ふろば",
+    "fullReading": "母は私に風呂場の掃除をさせた。",
+    "meaning": "Bathroom",
+    "translation": "Mother made me clean the bathroom.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "家の居間は日当たりが良いよ。",
+    "target": "居間",
+    "reading": "いま",
+    "fullReading": "家の居間は日当たりが良いよ。",
+    "meaning": "Living room",
+    "translation": "Our living room is sunny.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "深々と嘆息して、廊下へ向かう。",
+    "target": "廊下",
+    "reading": "そうか",
+    "fullReading": "深々と嘆息して、廊下へ向かう。",
+    "meaning": "Hallway",
+    "translation": "He sighed deeply and headed to the corridor.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "「ただいまー」「お帰りなさい」",
+    "target": "お帰りなさい",
+    "reading": "おかえになさい",
+    "fullReading": "「ただいまー」「お帰りなさい」",
+    "meaning": "Welcome home",
+    "translation": "\"I'm back.\" \"Welcome home.\"",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "短冊に願い事を書いて、笹につけます。",
+    "target": "つけます",
+    "reading": "つけます",
+    "fullReading": "たんざくにねがいごとをかいて、ささにつけます。",
+    "meaning": "Turn on",
+    "translation": "Write your wish on a tanzaku and attach it to the bamboo.",
+    "context": "home"
+  },
+  {
+    "sentence": "寝る前に電気を消します。",
+    "target": "消します",
+    "reading": "けします",
+    "fullReading": "ねるまえにでんきをけします。",
+    "meaning": "Turn off",
+    "translation": "I turn off the light before sleeping.",
+    "context": "home"
+  },
+  {
+    "sentence": "テスト期間中、図書館の1Fと2Fは24時間開けます。",
+    "target": "開けます",
+    "reading": "あけます",
+    "fullReading": "テスト期間中、図書館の1Fと2Fは24時間開けます。",
+    "meaning": "Open",
+    "translation": "During finals week, the first and second floors of the library will be open twenty-four seven.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "夜になったらカーテンを閉めます。",
+    "target": "閉めます",
+    "reading": "しめます",
+    "fullReading": "よるになったらカーテンをしめます。",
+    "meaning": "Close",
+    "translation": "I close the curtains when it gets dark.",
+    "context": "home"
+  },
+  {
+    "sentence": "彼女は毎朝シャワーを浴びます。",
+    "target": "浴びます",
+    "reading": "あびます",
+    "fullReading": "彼女は毎朝シャワーを浴びます。",
+    "meaning": "Take (a shower)",
+    "translation": "She takes a shower every morning.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "洗濯機で毎日、服を洗います。",
+    "target": "洗います",
+    "reading": "あらいます",
+    "fullReading": "せんたくきでまいにち、ふくをあらいます。",
+    "meaning": "Wash",
+    "translation": "I wash clothes in the washing machine every day.",
+    "context": "home"
+  },
+  {
+    "sentence": "3分待つて、お湯を捨てます。",
+    "target": "捨てます",
+    "reading": "すてます",
+    "fullReading": "3ふんまつて、おゆをすてます。",
+    "meaning": "Throw away",
+    "translation": "Wait for three minutes and then drain the hot water.",
+    "context": "home"
+  },
+  {
+    "sentence": "授業の前に教室を掃除します。",
+    "target": "掃除します",
+    "reading": "そうじします",
+    "fullReading": "じゅぎょうのまえにきょうしつをそうじします。",
+    "meaning": "Clean (a room)",
+    "translation": "We clean the classroom before class.",
+    "context": "home"
+  },
+  {
+    "sentence": "和室が好きな英国人もいると言われます。",
+    "target": "和室",
+    "reading": "わしつ",
+    "fullReading": "和室が好きな英国人もいると言われます。",
+    "meaning": "Japanese style room",
+    "translation": "It is said that some British people like a Japanese-style room.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "強盗はその子供を押し入れに閉じ込めた。",
+    "target": "押し入れ",
+    "reading": "おしいれ",
+    "fullReading": "強盗はその子供を押し入れに閉じ込めた。",
+    "meaning": "Japanese style closet",
+    "translation": "The burglar shut the child in the closet.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "何かおつまみない？",
+    "target": "つまみ",
+    "reading": "つまみ",
+    "fullReading": "何かおつまみない？",
+    "meaning": "Knob",
+    "translation": "Do we have anything I can snack on?",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ゴミ置き場はどこですか？",
+    "target": "置き場",
+    "reading": "おきば",
+    "fullReading": "ゴミ置き場はどこですか？",
+    "meaning": "Place where something is put",
+    "translation": "Where is the garbage area?",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このドレスは水洗いができますか。",
+    "target": "水洗い",
+    "reading": "みずあらい",
+    "fullReading": "このドレスは水洗いができますか。",
+    "meaning": "Laundering",
+    "translation": "Is this dress washable?",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "消費は心持ち伸びる程度でしょう。",
+    "target": "伸びる",
+    "reading": "のびる",
+    "fullReading": "消費は心持ち伸びる程度でしょう。",
+    "meaning": "Stretch [clothes]",
+    "translation": "Spending will grow only a touch faster.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "管理人体調不良、モチの低下等により継続は不可能と判断しました。",
+    "target": "管理人",
+    "reading": "管理人",
+    "fullReading": "管理人体調不良、モチの低下等により継続は不可能と判断しました。",
+    "meaning": "Janitor",
+    "translation": "Due to ill-health of the web-manager, loss of motivation and other circumstances I have decided that it is not possible to continue.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ジムは８時に閉まります。",
+    "target": "閉まります",
+    "reading": "しまります",
+    "fullReading": "ジムははちじにしまります。",
+    "meaning": "[a door] Close",
+    "translation": "The gym closes at 8 o'clock.",
+    "context": "home"
+  },
+  {
+    "sentence": "お正月には、新しいお米でお餅をつきます。",
+    "target": "つきます",
+    "reading": "つきます",
+    "fullReading": "おしょうがつには、あたらしいおこめでおもちをつきます。",
+    "meaning": "[a light] Come on",
+    "translation": "For New Year, we pound rice cakes using new rice.",
+    "context": "home"
+  },
+  {
+    "sentence": "白い服は、すぐ汚れます。",
+    "target": "汚れます",
+    "reading": "よごれます",
+    "fullReading": "しろいふくは、すぐよごれます。",
+    "meaning": "[the clothes] Get dirty",
+    "translation": "White clothes get dirty quickly.",
+    "context": "home"
+  },
+  {
+    "sentence": "普通電車は各駅に止まります。",
+    "target": "止まります",
+    "reading": "とまります",
+    "fullReading": "ふつうでんしゃはかくえきにとまります。",
+    "meaning": "[an elevator] Stop",
+    "translation": "The local train stops at every station.",
+    "context": "home"
+  },
+  {
+    "sentence": "ッオドブレームに日本でみんなど撮った写真を入れて、飾ります。",
+    "target": "飾ります",
+    "reading": "かざります",
+    "fullReading": "っおどぶれーむににっぽんでみんなどとったしゃしんをいれて、かざります。",
+    "meaning": "Display, Decorate",
+    "translation": "I will put the picture taken with everyone in Japan in the photo frame and display it.",
+    "context": "home"
+  },
+  {
+    "sentence": "商品を安い順に並べます。",
+    "target": "並べます",
+    "reading": "ならべます",
+    "fullReading": "しょうひんをやすいじゅんにならべます。",
+    "meaning": "Arrange, Line up",
+    "translation": "You can list the products by price in ascending order.",
+    "context": "home"
+  },
+  {
+    "sentence": "朝になると布団を片づけます。",
+    "target": "片づけます",
+    "reading": "かたづけます",
+    "fullReading": "朝になると布団を片づけます。",
+    "meaning": "Put things in order, tidy up",
+    "translation": "In the morning, we put away our futons.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ちょっとしたことで直ぐに落ち込んでしまいます。",
+    "target": "しまいます",
+    "reading": "しまいます",
+    "fullReading": "ちょっとしたことで直ぐに落ち込んでしまいます。",
+    "meaning": "Put things in their proper place",
+    "translation": "I get depressed by the slightest things.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "花瓶は粉々に砕けた。",
+    "target": "花瓶",
+    "reading": "かびん",
+    "fullReading": "花瓶は粉々に砕けた。",
+    "meaning": "Vase",
+    "translation": "The vase burst into fragments.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お引き出しは、こちらのボタンを押してください。",
+    "target": "引き出し",
+    "reading": "ひきだし",
+    "fullReading": "おひきだしは、こちらのボタンをおしてください。",
+    "meaning": "Drawer",
+    "translation": "For withdrawal, please press this button.",
+    "context": "home"
+  },
+  {
+    "sentence": "数日留守にします。",
+    "target": "留守",
+    "reading": "るす",
+    "fullReading": "数日留守にします。",
+    "meaning": "Absence",
+    "translation": "I am leaving town for a few days.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あなたは留守番電話を買うべきだ。",
+    "target": "留守番",
+    "reading": "るすばん",
+    "fullReading": "あなたは留守番電話を買うべきだ。",
+    "meaning": "Looking for a house during the owner's absence",
+    "translation": "You should buy an answering machine.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "朝、洗面所で歯を磨きます。",
+    "target": "磨きます",
+    "reading": "みがきます",
+    "fullReading": "あさ、せんめんじょではをみがきます。",
+    "meaning": "Brush (teeth), Polish",
+    "translation": "I brush my teeth in the washroom in the morning.",
+    "context": "home"
+  },
+  {
+    "sentence": "ノロウイルスに感染すると、腹痛、おう吐、下痢などを起こします。",
+    "target": "起こします",
+    "reading": "おこします",
+    "fullReading": "のろういるすにかんせんすると、ふくつう、おうと、げりなどをおこします。",
+    "meaning": "Wake (someone) up",
+    "translation": "An infection by the norovirus causes abdominal pain, vomiting, and diarrhea, among others.",
+    "context": "home"
+  },
+  {
+    "sentence": "その玩具は木製だ。",
+    "target": "玩具",
+    "reading": "おもちゃ",
+    "fullReading": "その玩具は木製だ。",
+    "meaning": "Toy",
+    "translation": "That toy is made out of wood.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "絵本は子供たちの頭を啓発する。",
+    "target": "絵本",
+    "reading": "えほん",
+    "fullReading": "絵本は子供たちの頭を啓発する。",
+    "meaning": "Picture book",
+    "translation": "Picture books will cultivate the minds of children.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼の大風呂敷はいつものこと。",
+    "target": "風呂敷",
+    "reading": "ふろしき",
+    "fullReading": "彼の大風呂敷はいつものこと。",
+    "meaning": "Wrapping cloth used to carry things",
+    "translation": "He is always talking big.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この暖房装置は石油を燃料とする。",
+    "target": "暖房",
+    "reading": "だんぼう",
+    "fullReading": "この暖房装置は石油を燃料とする。",
+    "meaning": "Heating",
+    "translation": "This heating system burns oil.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "夏は冷房を控えて節電しています。",
+    "target": "冷房",
+    "reading": "れいぼう",
+    "fullReading": "なつはれいぼうをひかえてせつでんしています。",
+    "meaning": "Air-Conditioning",
+    "translation": "In summer I hold back on air conditioning to save electricity.",
+    "context": "home"
+  },
+  {
+    "sentence": "洗濯物はまだ湿っている。",
+    "target": "洗濯物",
+    "reading": "せんたくもの",
+    "fullReading": "洗濯物はまだ湿っている。",
+    "meaning": "Washing, Laundry",
+    "translation": "The washing is still damp.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女の厚化粧が嫌らしい。",
+    "target": "化粧",
+    "reading": "けしょう",
+    "fullReading": "彼女の厚化粧が嫌らしい。",
+    "meaning": "Make up",
+    "translation": "Her thick makeup is disgusting.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ただ今気流の関係で揺れております。",
+    "target": "ただ今",
+    "reading": "ただいま",
+    "fullReading": "ただ今気流の関係で揺れております。",
+    "meaning": "Now",
+    "translation": "We are currently experiencing some turbulence.",
+    "context": "home",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "水差しの取っ手が壊れた。",
+    "fullReading": "水差しの取っ手が壊れた。",
+    "translation": "The handle of the pitcher was broken.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "取っ手",
+    "reading": "とって",
+    "meaning": "handle, knob",
+    "context": "home"
+  },
+  {
+    "sentence": "かべにカレンダーをつけました。",
+    "fullReading": "かべにカレンダーをつけました。",
+    "translation": "I attached a calendar to the wall.",
+    "target": "カレンダー",
+    "reading": "カレンダー",
+    "meaning": "calendar",
+    "context": "home"
+  },
+  {
+    "sentence": "タオルは受付に返してください。",
+    "fullReading": "タオルはうけつけにかえしてください。",
+    "translation": "Please return the towel at the reception.",
+    "target": "タオル",
+    "reading": "タオル",
+    "meaning": "towel",
+    "context": "home"
+  },
+  {
+    "sentence": "彼はときどき寝坊する。",
+    "fullReading": "彼はときどき寝坊する。",
+    "translation": "He sometimes sleeps in.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "寝坊する",
+    "reading": "ねぼうする",
+    "meaning": "sleep late",
+    "context": "home"
+  },
+  {
+    "sentence": "心機一転して出直すのが一番だね。",
+    "fullReading": "心機一転して出直すのが一番だね。",
+    "translation": "You'll have to turn over a new leaf.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "直す",
+    "reading": "なおす",
+    "meaning": "fix, correct, repair",
+    "context": "home"
+  },
+  {
+    "sentence": "地震で本棚が倒れました。",
+    "fullReading": "じしんでほんだながたおれました。",
+    "translation": "The bookshelf fell over in the earthquake.",
+    "target": "本棚",
+    "reading": "ほんだな",
+    "meaning": "bookshelf",
+    "context": "home"
+  },
+  {
+    "sentence": "皮は乾くにつれて堅くなった。",
+    "fullReading": "皮は乾くにつれて堅くなった。",
+    "translation": "The skin tightened as it dried.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "乾く",
+    "reading": "かわく",
+    "meaning": "dry",
+    "context": "home"
+  },
+  {
+    "sentence": "無洗米でもつい研いでしまう。",
+    "fullReading": "無洗米でもつい研いでしまう。",
+    "translation": "Even if it's pre-washed rice, I still end up washing it out of habit.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "しまう",
+    "reading": "しまう",
+    "meaning": "put away",
+    "context": "home"
+  },
+  {
+    "sentence": "月曜日にごみを出す予定です。",
+    "fullReading": "げつようびにごみをだすよていです。",
+    "translation": "I plan to put out the garbage on Monday.",
+    "target": "ごみを出す",
+    "reading": "ごみをだす",
+    "meaning": "take out the garbage",
+    "context": "home"
+  },
+  {
+    "sentence": "便座におしっこしちゃったら、ちゃんと拭くのよ！",
+    "fullReading": "便座におしっこしちゃったら、ちゃんと拭くのよ！",
+    "translation": "If you piss on the toilet seat, wipe it off!",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "拭く",
+    "reading": "ふく",
+    "meaning": "wipe",
+    "context": "home"
+  },
+  {
+    "sentence": "このモップで床を綺麗にしてください。",
+    "fullReading": "このモップで床を綺麗にしてください。",
+    "translation": "Please clean the floor with this mop.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "モップ",
+    "reading": "モップ",
+    "meaning": "mop",
+    "context": "home"
+  },
+  {
+    "sentence": "梁が屋根をささえている。",
+    "fullReading": "梁が屋根をささえている。",
+    "translation": "Beams bear the weight of the roof.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "屋根",
+    "reading": "やね",
+    "meaning": "roof",
+    "context": "home"
+  },
+  {
+    "sentence": "いつでもお手伝いします。",
+    "fullReading": "いつでもお手伝いします。",
+    "translation": "I am always ready to help you.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "手伝い",
+    "reading": "てつだい",
+    "meaning": "help, assistance, assistant",
+    "context": "home"
+  },
+  {
+    "sentence": "トムが、メアリーに小さなリスの置物をあげてたよ。",
+    "fullReading": "トムが、メアリーに小さなリスの置物をあげてたよ。",
+    "translation": "Tom gave the small squirrel statue to Mary.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "置物",
+    "reading": "おきもの",
+    "meaning": "ornament",
+    "context": "home"
+  },
+  {
+    "sentence": "鍵をなくしてしまいました。",
+    "fullReading": "かぎをなくしてしまいました。",
+    "translation": "I lost my key.",
+    "target": "くし",
+    "reading": "くし",
+    "meaning": "hair comb",
+    "context": "home"
+  },
+  {
+    "sentence": "インコを飼うために必要なものを揃えましょう。",
+    "fullReading": "インコを飼うために必要なものを揃えましょう。",
+    "translation": "Let's get what we need to keep a parrot.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "飼う",
+    "reading": "かう",
+    "meaning": "raise (a pet or other animal)",
+    "context": "home"
+  },
+  {
+    "sentence": "医者は自分でミスを隠蔽できるが、建築家は依頼主にツタを植えるよう、言うことしかできない。",
+    "fullReading": "医者は自分でミスを隠蔽できるが、建築家は依頼主にツタを植えるよう、言うことしかできない。",
+    "translation": "Doctors can bury their mistakes, but an architect can only advise his clients to plant ivy.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "植える",
+    "reading": "うえる",
+    "meaning": "to plant",
+    "context": "home"
+  }
 ]

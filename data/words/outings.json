@@ -2941,5 +2941,625 @@
     "meaning": "Is there no way?",
     "context": "outings",
     "frequencyRank": 366
+  },
+  {
+    "word": "旅行用品",
+    "reading": "りょこうようひん",
+    "meaning": "Leisure goods",
+    "context": "outings",
+    "frequencyRank": 367,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "催し物会場",
+    "reading": "もよおしものかいじょう",
+    "meaning": "Event hall",
+    "context": "outings",
+    "frequencyRank": 368,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "船",
+    "reading": "ふね",
+    "meaning": "Ship",
+    "context": "outings",
+    "frequencyRank": 369,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "撮ります",
+    "reading": "とります",
+    "meaning": "Take (a photograph)",
+    "context": "outings",
+    "frequencyRank": 370,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お花見",
+    "reading": "おはなみ",
+    "meaning": "Cherry blossom viewing",
+    "context": "outings",
+    "frequencyRank": 371,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning": "Appointment, promise",
+    "context": "outings",
+    "frequencyRank": 372,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "迎えます",
+    "reading": "むかえます",
+    "meaning": "Go to meet, Welcome",
+    "context": "outings",
+    "frequencyRank": 373,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "植物園",
+    "reading": "しょくぶつえん",
+    "meaning": "Botanical Garden",
+    "context": "outings",
+    "frequencyRank": 374,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出かけます",
+    "reading": "でかけます",
+    "meaning": "Go out",
+    "context": "outings",
+    "frequencyRank": 375,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "運転します",
+    "reading": "うんてんします",
+    "meaning": "Driving",
+    "context": "outings",
+    "frequencyRank": 376,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "牧場",
+    "reading": "ぼくじょう",
+    "meaning": "Ranch, stock farm",
+    "context": "outings",
+    "frequencyRank": 377,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "泊まります",
+    "reading": "とまります",
+    "meaning": "Stay (at a hotel)",
+    "context": "outings",
+    "frequencyRank": 378,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "連れて行きます",
+    "reading": "つれていきます",
+    "meaning": "Take (someone）",
+    "context": "outings",
+    "frequencyRank": 379,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "連れて来ます",
+    "reading": "つれてきます",
+    "meaning": "Bring (someone)",
+    "context": "outings",
+    "frequencyRank": 380,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "案内します",
+    "reading": "あんないします",
+    "meaning": "Show around, show the way",
+    "context": "outings",
+    "frequencyRank": 381,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "参加します",
+    "reading": "さんかします",
+    "meaning": "Attend (participate)",
+    "context": "outings",
+    "frequencyRank": 382,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "見えます",
+    "reading": "みえます",
+    "meaning": "[a mountain] can be seen",
+    "context": "outings",
+    "frequencyRank": 383,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "景色",
+    "reading": "けしき",
+    "meaning": "Scenery, view",
+    "context": "outings",
+    "frequencyRank": 384,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "案内書",
+    "reading": "あんないしょ",
+    "meaning": "Guide book",
+    "context": "outings",
+    "frequencyRank": 385,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "温泉",
+    "reading": "おんせん",
+    "meaning": "Hot spring, spa",
+    "context": "outings",
+    "frequencyRank": 386,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "夜行バス",
+    "reading": "やこうバス",
+    "meaning": "Night bus",
+    "context": "outings",
+    "frequencyRank": 387,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "旅行者",
+    "reading": "りょこうしゃ",
+    "meaning": "Traveler",
+    "context": "outings",
+    "frequencyRank": 388,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "酔います",
+    "reading": "よいます",
+    "meaning": "Get drunk",
+    "context": "outings",
+    "frequencyRank": 389,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "二次会",
+    "reading": "にじかい",
+    "meaning": "Second Party",
+    "context": "outings",
+    "frequencyRank": 390,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "絵はがき",
+    "reading": "えはがき",
+    "meaning": "Picture post card",
+    "context": "outings",
+    "frequencyRank": 391,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "楽しみにしています",
+    "reading": "たのしみにしています",
+    "meaning": "Be looking forward to, be expecting",
+    "context": "outings",
+    "frequencyRank": 392,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "集まります「人が～」",
+    "reading": "あつまります「ひとが～」",
+    "meaning": "Gather (people)",
+    "context": "outings",
+    "frequencyRank": 393,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "上京します",
+    "reading": "じょうきょうします",
+    "meaning": "To go up to Tokyo",
+    "context": "outings",
+    "frequencyRank": 394,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "外出します",
+    "reading": "がいしゅします",
+    "meaning": "To go out",
+    "context": "outings",
+    "frequencyRank": 395,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宿泊します",
+    "reading": "しゅくはくします",
+    "meaning": "To stay",
+    "context": "outings",
+    "frequencyRank": 396,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "旅行します",
+    "reading": "りょこうします",
+    "meaning": "To travel",
+    "context": "outings",
+    "frequencyRank": 397,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "来日します",
+    "reading": "らいにちします",
+    "meaning": "To visit Japan",
+    "context": "outings",
+    "frequencyRank": 398,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "渡米します",
+    "reading": "とべいします",
+    "meaning": "To visit USA",
+    "context": "outings",
+    "frequencyRank": 399,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "荷作りします",
+    "reading": "につくりします",
+    "meaning": "To pack",
+    "context": "outings",
+    "frequencyRank": 400,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "見物します",
+    "reading": "けんぶつします",
+    "meaning": "To go sightseeing",
+    "context": "outings",
+    "frequencyRank": 401,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "リュックサック",
+    "reading": "リュックサック",
+    "meaning": "rucksack, backpack",
+    "context": "outings",
+    "frequencyRank": 402,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "旅行会社",
+    "reading": "りょこうがいしゃ",
+    "meaning": "travel agency",
+    "context": "outings",
+    "frequencyRank": 403,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タクシー",
+    "reading": "タクシー",
+    "meaning": "taxi",
+    "context": "outings",
+    "frequencyRank": 404,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ラベンダー畑",
+    "reading": "ラベンダーばたけ",
+    "meaning": "Lavender Farm",
+    "context": "outings",
+    "frequencyRank": 405,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "宿泊",
+    "reading": "しゅくはく",
+    "meaning": "lodging",
+    "context": "outings",
+    "frequencyRank": 406,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "朝食",
+    "reading": "ちょうしょく",
+    "meaning": "breakfast (formal)",
+    "context": "outings",
+    "frequencyRank": 407,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "夕食",
+    "reading": "ゆうしょく",
+    "meaning": "dinner (formal)",
+    "context": "outings",
+    "frequencyRank": 408,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "プラン",
+    "reading": "プラン",
+    "meaning": "plan",
+    "context": "outings",
+    "frequencyRank": 409,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "朝食付き",
+    "reading": "ちょうしょくつき",
+    "meaning": "with breakfast included",
+    "context": "outings",
+    "frequencyRank": 410,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "2泊3日",
+    "reading": "にはくみっか",
+    "meaning": "two nights, three days",
+    "context": "outings",
+    "frequencyRank": 411,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交通費",
+    "reading": "こうつうひ",
+    "meaning": "transportation costs",
+    "context": "outings",
+    "frequencyRank": 412,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "待ち合わせる",
+    "reading": "まちあわせる",
+    "meaning": "meet with",
+    "context": "outings",
+    "frequencyRank": 413,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ガイドする",
+    "reading": "ガイドする",
+    "meaning": "guide",
+    "context": "outings",
+    "frequencyRank": 414,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "観光する",
+    "reading": "かんこうする",
+    "meaning": "go sightseeing, tour",
+    "context": "outings",
+    "frequencyRank": 415,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "チェックインする",
+    "reading": "チェックインする",
+    "meaning": "check in (at a hotel)",
+    "context": "outings",
+    "frequencyRank": 416,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "レンタルする",
+    "reading": "レンタルする",
+    "meaning": "rent (a car, office, etc.)",
+    "context": "outings",
+    "frequencyRank": 417,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "イルカ",
+    "reading": "いるか",
+    "meaning": "dolphin",
+    "context": "outings",
+    "frequencyRank": 418,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ガイドブック",
+    "reading": "ガイドブック",
+    "meaning": "guidebook",
+    "context": "outings",
+    "frequencyRank": 419,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "旅行中",
+    "reading": "りょこうちゅう",
+    "meaning": "during travel",
+    "context": "outings",
+    "frequencyRank": 420,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シングル",
+    "reading": "シングル",
+    "meaning": "single",
+    "context": "outings",
+    "frequencyRank": 421,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ツイン",
+    "reading": "ツイン",
+    "meaning": "twin",
+    "context": "outings",
+    "frequencyRank": 422,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フロント",
+    "reading": "フロント",
+    "meaning": "front desk",
+    "context": "outings",
+    "frequencyRank": 423,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お化け屋敷",
+    "reading": "おばけやしき",
+    "meaning": "haunted house",
+    "context": "outings",
+    "frequencyRank": 424,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ヨーロッパ",
+    "reading": "ヨーロッパ",
+    "meaning": "Europe",
+    "context": "outings",
+    "frequencyRank": 425,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ロープウエー",
+    "reading": "ロープウエー",
+    "meaning": "ropeway",
+    "context": "outings",
+    "frequencyRank": 426,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "回る",
+    "reading": "まわる",
+    "meaning": "go around",
+    "context": "outings",
+    "frequencyRank": 427,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]

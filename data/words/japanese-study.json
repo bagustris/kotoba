@@ -1077,5 +1077,218 @@
     "meaning": "a day of the week",
     "context": "japanese-study",
     "frequencyRank": 125
+  },
+  {
+    "word": "読み方",
+    "reading": "よみかた",
+    "meaning": "Way of reading",
+    "context": "japanese-study",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "留学生",
+    "reading": "りょうがくせい",
+    "meaning": "Foreign Student",
+    "context": "japanese-study",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "覚えます",
+    "reading": "おばえます",
+    "meaning": "Memorize",
+    "context": "japanese-study",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ことば",
+    "reading": "ことば",
+    "meaning": "Word, Language",
+    "context": "japanese-study",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～弁",
+    "reading": "～べん",
+    "meaning": "～Dialect",
+    "context": "japanese-study",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "予習します",
+    "reading": "よしゅうします",
+    "meaning": "Prepare one's lesson",
+    "context": "japanese-study",
+    "frequencyRank": 131,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "復習します",
+    "reading": "ふくしゅうします",
+    "meaning": "Review one's lesson",
+    "context": "japanese-study",
+    "frequencyRank": 132,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ことわざ",
+    "reading": "ことわざ",
+    "meaning": "Proverb",
+    "context": "japanese-study",
+    "frequencyRank": 133,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "翻訳します",
+    "reading": "ほんやくします",
+    "meaning": "Translate (ます form)",
+    "context": "japanese-study",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～という本",
+    "reading": "～というほん",
+    "meaning": "The book titled~",
+    "context": "japanese-study",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "論文",
+    "reading": "ろんぶん",
+    "meaning": "Thesis, Academic paper",
+    "context": "japanese-study",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "表現",
+    "reading": "ひょうげん",
+    "meaning": "Expression",
+    "context": "japanese-study",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "知識",
+    "reading": "ちしき",
+    "meaning": "Knowledge",
+    "context": "japanese-study",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "学習します",
+    "reading": "がくしゅうします",
+    "meaning": "To learn",
+    "context": "japanese-study",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "聴解",
+    "reading": "ちょうかい",
+    "meaning": "listening comprehension",
+    "context": "japanese-study",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "日本語能力試験",
+    "reading": "にほんごのうりょくしけん",
+    "meaning": "Japanese Language Proficiency Test",
+    "context": "japanese-study",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "復習する",
+    "reading": "ふくしゅうする",
+    "meaning": "review (a lesson)",
+    "context": "japanese-study",
+    "frequencyRank": 142,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "予習する",
+    "reading": "よしゅうする",
+    "meaning": "prepare for (a lesson)",
+    "context": "japanese-study",
+    "frequencyRank": 143,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ゆっくり話してください",
+    "reading": "ゆっくりはなしてください",
+    "meaning": "“Please speak slowly.”",
+    "context": "japanese-study",
+    "frequencyRank": 144,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "敬語",
+    "reading": "けいご",
+    "meaning": "respectful language",
+    "context": "japanese-study",
+    "frequencyRank": 145,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発音する",
+    "reading": "はつおんする",
+    "meaning": "pronounce",
+    "context": "japanese-study",
+    "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

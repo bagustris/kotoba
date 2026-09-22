@@ -1941,5 +1941,415 @@
     "meaning": "to forget",
     "translation": "Please check before you forget something important.",
     "context": "work-communication"
+  },
+  {
+    "sentence": "写真をメールで送ります。",
+    "target": "送ります",
+    "reading": "おくります",
+    "fullReading": "しゃしんをメールでおくります。",
+    "meaning": "Send",
+    "translation": "I'll send the photo by email.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "今から出かけます。",
+    "target": "かけます",
+    "reading": "かけます",
+    "fullReading": "いまからでかけます。",
+    "meaning": "Make (a telephone call)",
+    "translation": "I'm going out now.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "１週間以内に電話します。",
+    "target": "電話します",
+    "reading": "でんわします",
+    "fullReading": "１週間以内に電話します。",
+    "meaning": "Phone",
+    "translation": "I'll call you within a week.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "もっとのちにそのことを説明します。",
+    "target": "説明します",
+    "reading": "せつめいします",
+    "fullReading": "もっとのちにそのことを説明します。",
+    "meaning": "Explain",
+    "translation": "I'll explain the matter to you later on.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お先にどうぞ。",
+    "target": "お先にどうぞ",
+    "reading": "おさきにどうぞ",
+    "fullReading": "お先にどうぞ。",
+    "meaning": "After you, Go ahead please",
+    "translation": "After you.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "万一彼がこちらへきたらすぐ知らせます。",
+    "target": "知らせます",
+    "reading": "しらせます",
+    "fullReading": "万一彼がこちらへきたらすぐ知らせます。",
+    "meaning": "To inform",
+    "translation": "If by any chance he comes here, I'll let you know at once.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "分娩予定日は来月です。",
+    "target": "予定",
+    "reading": "よてい",
+    "fullReading": "ぶんべんよていびはらいげつです。",
+    "meaning": "Plan, Schedule",
+    "translation": "The expected delivery date is next month.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "予定表を見てみましょう。",
+    "target": "予定表",
+    "reading": "よていひょう",
+    "fullReading": "予定表を見てみましょう。",
+    "meaning": "Schedule",
+    "translation": "I'll check my schedule.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "社内メールで日程を伝えます。",
+    "target": "伝えます",
+    "reading": "つたえます",
+    "fullReading": "しゃないメールでにっていをつたえます。",
+    "meaning": "Convey (a message)",
+    "translation": "I will convey the schedule via internal company email.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "あなたに急用がある。",
+    "target": "急用",
+    "reading": "きゅうよう",
+    "fullReading": "あなたに急用がある。",
+    "meaning": "Urgent business",
+    "translation": "I have urgent business with you.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "皆様、お疲れ様でした。",
+    "target": "お疲れ様でした",
+    "reading": "おつかれさまでした",
+    "fullReading": "みなさま、おつかれさまでした。",
+    "meaning": "Thank you for your hard work",
+    "translation": "Everyone, thank you for your hard work today.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "明日、お返事します。",
+    "target": "返事",
+    "reading": "へんじ",
+    "fullReading": "明日、お返事します。",
+    "meaning": "Reply",
+    "translation": "You shall have my answer tomorrow.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "明日天気はどうでしょうか。",
+    "target": "どうでしょうか",
+    "reading": "どうでしょうか",
+    "fullReading": "明日天気はどうでしょうか。",
+    "meaning": "How is~? (polite way of どうですか。)",
+    "translation": "What'll tomorrow's weather be like?",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その調査は進行中です。",
+    "target": "調査",
+    "reading": "ちょうさ",
+    "fullReading": "その調査は進行中です。",
+    "meaning": "Investigation, Survey",
+    "translation": "The investigation is under way.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "トムは丁寧にお辞儀をした。",
+    "target": "丁寧",
+    "reading": "ていねい",
+    "fullReading": "トムは丁寧にお辞儀をした。",
+    "meaning": "Polite, Courteous, Careful",
+    "translation": "Tom bowed politely.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "以上ですか？",
+    "target": "以上です",
+    "reading": "いじょうです",
+    "fullReading": "以上ですか？",
+    "meaning": "That's all",
+    "translation": "Is that all?",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "未回答の質問は、どんなものが残ってる？",
+    "target": "回答",
+    "reading": "かいとう",
+    "fullReading": "未回答の質問は、どんなものが残ってる？",
+    "meaning": "Answer, Reply",
+    "translation": "What unanswered questions remain?",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "速攻で賛成した。",
+    "target": "賛成",
+    "reading": "さんせい",
+    "fullReading": "速攻で賛成した。",
+    "meaning": "Approval, Agreement",
+    "translation": "I agreed immediately.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は人権侵害に反対だ。",
+    "target": "反対",
+    "reading": "たんたい",
+    "fullReading": "私は人権侵害に反対だ。",
+    "meaning": "Objection, opposition",
+    "translation": "I don't agree with violation of human rights.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:どうなさいますか？",
+    "target": "なさいます",
+    "reading": "なさいます",
+    "fullReading": "B:どうなさいますか？",
+    "meaning": "Do (respectful)",
+    "translation": "B: What would you like to do?",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "道順はご存知ですか。",
+    "target": "ご存知です",
+    "reading": "ごぞんじです",
+    "fullReading": "道順はご存知ですか。",
+    "meaning": "Know (respectful)",
+    "translation": "Do you know how to get there?",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "では、失礼いたします。",
+    "target": "失礼いたします",
+    "reading": "しつれいいたします",
+    "fullReading": "では、しつれいいたします。",
+    "meaning": "Good bye (humble of しつれいします）",
+    "translation": "Well then, excuse me. (closing a call politely)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "お薬はお持ちですか?",
+    "target": "お持ちです",
+    "reading": "おもちです",
+    "fullReading": "おくすりはおもちですか?",
+    "meaning": "Have (respectful of もっています)",
+    "translation": "Do you have?",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "ただいま参ります。",
+    "target": "参ります",
+    "reading": "まいります",
+    "fullReading": "ただいま参ります。",
+    "meaning": "Go, come (humble)",
+    "translation": "I will be with you right away.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "A:お待ちしております。",
+    "target": "おります",
+    "reading": "おります",
+    "fullReading": "A:おまちしております。",
+    "meaning": "Be (humble)",
+    "translation": "A: We'll be expecting you.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "初めまして。リンと申します。",
+    "target": "申します",
+    "reading": "もうします",
+    "fullReading": "はじめまして。リンともうします。",
+    "meaning": "Say (humble)",
+    "translation": "How do you do? My name is Rin.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "では、失礼いたします。",
+    "target": "いたします",
+    "reading": "いたします",
+    "fullReading": "では、しつれいいたします。",
+    "meaning": "Do (humble)",
+    "translation": "Well then, excuse me. (closing a call politely)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "ご健勝のことと存じます。",
+    "target": "存じます",
+    "reading": "ぞんじます",
+    "fullReading": "ご健勝のことと存じます。",
+    "meaning": "Know (humble)",
+    "translation": "I hope that you are very well.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "只今、空席がございます。",
+    "target": "ございます",
+    "reading": "ございます",
+    "fullReading": "ただいま、くうせきがございます。",
+    "meaning": "Be (polite of あります)",
+    "translation": "We currently have an open seat.",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "私の頭は楽譜を読むようにはよく慣らされて居りますが、どうも暗号を読むには適しません。",
+    "target": "居ります",
+    "reading": "おります",
+    "fullReading": "私の頭は楽譜を読むようにはよく慣らされて居りますが、どうも暗号を読むには適しません。",
+    "meaning": "Be (humble)",
+    "translation": "My mind is quite accustomed to reading music, but deciphering secret codes is not its forte.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "心中お察し致します。",
+    "target": "致します",
+    "reading": "いたします",
+    "fullReading": "心中お察し致します。",
+    "meaning": "Do (humble)",
+    "translation": "You have my sympathies.",
+    "context": "work-communication",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "本日からこちらでお世話になります。よろしくお願いいたします。",
+    "fullReading": "ほんじつからこちらでおせわになります。よろしくおねがいいたします。",
+    "translation": "I start working with everyone today. Please treat me kindly.",
+    "target": "よろしくお願いいたします",
+    "reading": "よろしくおねがいいたします",
+    "meaning": "“I am looking forward to knowing you”",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "なお、会社説明会後でも、会社見学は随時受け付けております。",
+    "fullReading": "なお、会社説明会後でも、会社見学は随時受け付けております。",
+    "translation": "Furthermore, even after the company information session, we sometimes hold company tours.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "説明会",
+    "reading": "せつめいかい",
+    "meaning": "explanatory meeting",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "第二言語から自分の母語へと翻訳するほうが、その逆よりも間違いが少ないでしょう。",
+    "fullReading": "第二言語から自分の母語へと翻訳するほうが、その逆よりも間違いが少ないでしょう。",
+    "translation": "If you translate from your second language into your own native language, rather than the other way around, you're less likely to make mistakes.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "翻訳する",
+    "reading": "ほんやくする",
+    "meaning": "translate",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "コピーする時はソートを選んでください。",
+    "fullReading": "コピーするときはソートをえらんでください。",
+    "translation": "When copying, please select sort.",
+    "target": "コピーする",
+    "reading": "コピーする",
+    "meaning": "make a photocopy",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "その後の話はご存じでしょう。",
+    "fullReading": "その後の話はご存じでしょう。",
+    "translation": "You know the rest of the story.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning": "know (respectful language)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "サファリパークにいらっしゃるなら５番のバスです。",
+    "fullReading": "サファリパークにいらっしゃるなら５番のバスです。",
+    "translation": "If you are going to the safari park, take the No.5 bus.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning": "come, go, be (respectful language)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "あなたのおっしゃることは認めるにしても、私はやはりあなたが悪いと思います。",
+    "fullReading": "あなたのおっしゃることは認めるにしても、私はやはりあなたが悪いと思います。",
+    "translation": "Even given what you say, I still think you are to blame.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning": "say (respectful language)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "あなたが帰国なさる頃には、桜はみんな散ってしまっていることでしょう。",
+    "fullReading": "あなたが帰国なさる頃には、桜はみんな散ってしまっていることでしょう。",
+    "translation": "By the time you get home, all the cherry blossoms will have fallen.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "なさる",
+    "reading": "なさる",
+    "meaning": "do (respectful language)",
+    "context": "work-communication"
+  },
+  {
+    "sentence": "何時がご都合がいいですか。",
+    "fullReading": "何時がご都合がいいですか。",
+    "translation": "When is it convenient for you?",
+    "target": "都合",
+    "reading": "つごう",
+    "meaning": "schedule",
+    "context": "work-communication"
   }
 ]

@@ -359,5 +359,1060 @@
     "tags": [
       "5000"
     ]
+  },
+  {
+    "word": "いす",
+    "reading": "いす",
+    "meaning": "Chair",
+    "context": "home",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "内",
+    "reading": "うち",
+    "meaning": "House (in this pronunciation)",
+    "context": "home",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "起きます",
+    "reading": "おきます",
+    "meaning": "Get up, wake up",
+    "context": "home",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寝ます",
+    "reading": "ねます",
+    "meaning": "Sleep, go to bed",
+    "context": "home",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "帰ります",
+    "reading": "かえります",
+    "meaning": "Go home, return",
+    "context": "home",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "朝ごはん",
+    "reading": "あさごはん",
+    "meaning": "Breakfast (casual)",
+    "context": "home",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "晩ごはん",
+    "reading": "ばんごはん",
+    "meaning": "Dinner (casual)",
+    "context": "home",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寮",
+    "reading": "りょう",
+    "meaning": "Dormitory",
+    "context": "home",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "風呂場",
+    "reading": "ふろば",
+    "meaning": "Bathroom",
+    "context": "home",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "居間",
+    "reading": "いま",
+    "meaning": "Living room",
+    "context": "home",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "廊下",
+    "reading": "そうか",
+    "meaning": "Hallway",
+    "context": "home",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お帰りなさい",
+    "reading": "おかえになさい",
+    "meaning": "Welcome home",
+    "context": "home",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "つけます",
+    "reading": "つけます",
+    "meaning": "Turn on",
+    "context": "home",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "消します",
+    "reading": "けします",
+    "meaning": "Turn off",
+    "context": "home",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "開けます",
+    "reading": "あけます",
+    "meaning": "Open",
+    "context": "home",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉めます",
+    "reading": "しめます",
+    "meaning": "Close (a door/window)",
+    "context": "home",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "浴びます",
+    "reading": "あびます",
+    "meaning": "Take (a shower)",
+    "context": "home",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "脱ぎます",
+    "reading": "ねぎます",
+    "meaning": "Take off (Clothes)",
+    "context": "home",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おふろ",
+    "reading": "おふろ",
+    "meaning": "Bath",
+    "context": "home",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "洗います",
+    "reading": "あらいます",
+    "meaning": "Wash",
+    "context": "home",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "捨てます",
+    "reading": "すてます",
+    "meaning": "Throw away",
+    "context": "home",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "掃除します",
+    "reading": "そうじします",
+    "meaning": "Clean (a room)",
+    "context": "home",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "洗濯します",
+    "reading": "せんたくします",
+    "meaning": "Wash (Clothes)",
+    "context": "home",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "和室",
+    "reading": "わしつ",
+    "meaning": "Japanese style room",
+    "context": "home",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meaning": "Japanese style closet",
+    "context": "home",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "引っ越しします",
+    "reading": "ひっこしします",
+    "meaning": "Move (from one house to another)",
+    "context": "home",
+    "frequencyRank": 66,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "つまみ",
+    "reading": "つまみ",
+    "meaning": "Knob",
+    "context": "home",
+    "frequencyRank": 67,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "片つかます",
+    "reading": "かたつきます",
+    "meaning": "[boxes] be put in order",
+    "context": "home",
+    "frequencyRank": 68,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "置き場",
+    "reading": "おきば",
+    "meaning": "Place where something is put",
+    "context": "home",
+    "frequencyRank": 69,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "水洗い",
+    "reading": "みずあらい",
+    "meaning": "Laundering",
+    "context": "home",
+    "frequencyRank": 70,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "染みめき",
+    "reading": "しみめき",
+    "meaning": "Stain removal",
+    "context": "home",
+    "frequencyRank": 71,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "縮む",
+    "reading": "ちぢむ",
+    "meaning": "Shrink [clothes]",
+    "context": "home",
+    "frequencyRank": 72,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "伸びる",
+    "reading": "のびる",
+    "meaning": "Stretch [clothes]",
+    "context": "home",
+    "frequencyRank": 73,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "管理人",
+    "reading": "管理人",
+    "meaning": "Janitor",
+    "context": "home",
+    "frequencyRank": 74,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "管理費",
+    "reading": "かんりひ",
+    "meaning": "Maintenance fee",
+    "context": "home",
+    "frequencyRank": 75,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉まります",
+    "reading": "しまります",
+    "meaning": "[a door] Close",
+    "context": "home",
+    "frequencyRank": 76,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "つきます",
+    "reading": "つきます",
+    "meaning": "[a light] Come on",
+    "context": "home",
+    "frequencyRank": 77,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "消えます",
+    "reading": "きえます",
+    "meaning": "[a light] Go off, disappear",
+    "context": "home",
+    "frequencyRank": 78,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "壊れます",
+    "reading": "こわれます",
+    "meaning": "[a chair] Break",
+    "context": "home",
+    "frequencyRank": 79,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "割れます",
+    "reading": "われます",
+    "meaning": "[a glass] Break, smash",
+    "context": "home",
+    "frequencyRank": 80,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "折れます",
+    "reading": "おれます",
+    "meaning": "[a tree] Break, snap",
+    "context": "home",
+    "frequencyRank": 81,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "破れます",
+    "reading": "やぶれます",
+    "meaning": "[the paper] Tear",
+    "context": "home",
+    "frequencyRank": 82,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "汚れます",
+    "reading": "よごれます",
+    "meaning": "[the clothes] Get dirty",
+    "context": "home",
+    "frequencyRank": 83,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "外れます",
+    "reading": "はずれます",
+    "meaning": "[a button] be undone",
+    "context": "home",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "止まります",
+    "reading": "とまります",
+    "meaning": "[an elevator] Stop",
+    "context": "home",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "掛かります",
+    "reading": "かかります",
+    "meaning": "Be locked",
+    "context": "home",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はります",
+    "reading": "はります",
+    "meaning": "Put up, post, paste",
+    "context": "home",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "掛けます",
+    "reading": "かけます",
+    "meaning": "Hang",
+    "context": "home",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "飾ります",
+    "reading": "かざります",
+    "meaning": "Display, Decorate",
+    "context": "home",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "並べます",
+    "reading": "ならべます",
+    "meaning": "Arrange, Line up",
+    "context": "home",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "植えます",
+    "reading": "うえます",
+    "meaning": "Plant",
+    "context": "home",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "戻します",
+    "reading": "もどします",
+    "meaning": "Return, Put Back",
+    "context": "home",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "片づけます",
+    "reading": "かたづけます",
+    "meaning": "Put things in order, tidy up",
+    "context": "home",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "しまいます",
+    "reading": "しまいます",
+    "meaning": "Put things in their proper place",
+    "context": "home",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "花瓶",
+    "reading": "かびん",
+    "meaning": "Vase",
+    "context": "home",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning": "Drawer",
+    "context": "home",
+    "frequencyRank": 96,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "目が覚めます",
+    "reading": "めがさめます",
+    "meaning": "Wake up",
+    "context": "home",
+    "frequencyRank": 97,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "留守",
+    "reading": "るす",
+    "meaning": "Absence",
+    "context": "home",
+    "frequencyRank": 98,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "留守番",
+    "reading": "るすばん",
+    "meaning": "Looking for a house during the owner's absence",
+    "context": "home",
+    "frequencyRank": 99,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "塩素系漂白剤不可",
+    "reading": "えんそけいひょうはくざいふか",
+    "meaning": "Don't use chlorine",
+    "context": "home",
+    "frequencyRank": 100,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "磨きます",
+    "reading": "みがきます",
+    "meaning": "Brush (teeth), Polish",
+    "context": "home",
+    "frequencyRank": 101,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "起こします",
+    "reading": "おこします",
+    "meaning": "Wake (someone) up",
+    "context": "home",
+    "frequencyRank": 102,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "汚します",
+    "reading": "よごします",
+    "meaning": "Make ~ dirty",
+    "context": "home",
+    "frequencyRank": 103,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "眠ります",
+    "reading": "ねむります",
+    "meaning": "Sleep (ます form)",
+    "context": "home",
+    "frequencyRank": 104,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "掛けます「かぎを」",
+    "reading": "かけます「かぎを」",
+    "meaning": "Lock",
+    "context": "home",
+    "frequencyRank": 105,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "整理します",
+    "reading": "せいりします",
+    "meaning": "Put (things) in order, tidy up",
+    "context": "home",
+    "frequencyRank": 106,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "せっけん",
+    "reading": "せっけん",
+    "meaning": "Soap",
+    "context": "home",
+    "frequencyRank": 107,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "玩具",
+    "reading": "おもちゃ",
+    "meaning": "Toy",
+    "context": "home",
+    "frequencyRank": 108,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "絵本",
+    "reading": "えほん",
+    "meaning": "Picture book",
+    "context": "home",
+    "frequencyRank": 109,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "風呂敷",
+    "reading": "ふろしき",
+    "meaning": "Wrapping cloth used to carry things",
+    "context": "home",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaning": "Heating",
+    "context": "home",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaning": "Air-Conditioning",
+    "context": "home",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "乾きます",
+    "reading": "かわきます",
+    "meaning": "dry (become dry, ます form)",
+    "context": "home",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "たんす",
+    "reading": "たんす",
+    "meaning": "Chest of Drawers",
+    "context": "home",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "洗濯物",
+    "reading": "せんたくもの",
+    "meaning": "Washing, Laundry",
+    "context": "home",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "目覚まし「時計」",
+    "reading": "めざまし「どけい」",
+    "meaning": "Alarm Clock",
+    "context": "home",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "鳴ります",
+    "reading": "なります",
+    "meaning": "To Ring",
+    "context": "home",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "帰って来ます",
+    "reading": "かえってきます",
+    "meaning": "Come back",
+    "context": "home",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "化粧",
+    "reading": "けしょう",
+    "meaning": "Make up",
+    "context": "home",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "掛けます「いすに」",
+    "reading": "かけます「いすに」",
+    "meaning": "Sit (on a chair)",
+    "context": "home",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ただ今",
+    "reading": "ただいま",
+    "meaning": "now (right now; also \"I'm home\")",
+    "context": "home",
+    "frequencyRank": 121,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "履きます",
+    "reading": "はきます",
+    "meaning": "To put on (wear) lower body clothing (pants, shoes)",
+    "context": "home",
+    "frequencyRank": 122,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "点きます「電気が」",
+    "reading": "つきます「でんきが」",
+    "meaning": "Come on　[a light]",
+    "context": "home",
+    "frequencyRank": 123,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "取っ手",
+    "reading": "とって",
+    "meaning": "handle, knob",
+    "context": "home",
+    "frequencyRank": 124,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カレンダー",
+    "reading": "カレンダー",
+    "meaning": "calendar",
+    "context": "home",
+    "frequencyRank": 125,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カレンダーをかける",
+    "reading": "カレンダーをかける",
+    "meaning": "hang up a calendar",
+    "context": "home",
+    "frequencyRank": 126,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タオル",
+    "reading": "タオル",
+    "meaning": "towel",
+    "context": "home",
+    "frequencyRank": 127,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "水が止まる",
+    "reading": "みずがとまる",
+    "meaning": "the water has stopped running",
+    "context": "home",
+    "frequencyRank": 128,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "寝坊する",
+    "reading": "ねぼうする",
+    "meaning": "sleep late",
+    "context": "home",
+    "frequencyRank": 129,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "直す",
+    "reading": "なおす",
+    "meaning": "fix, correct, repair",
+    "context": "home",
+    "frequencyRank": 130,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "お茶碗",
+    "reading": "おちゃわん",
+    "meaning": "china cup, china bowl",
+    "context": "home",
+    "frequencyRank": 131,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "本棚",
+    "reading": "ほんだな",
+    "meaning": "bookshelf",
+    "context": "home",
+    "frequencyRank": 132,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "乾く",
+    "reading": "かわく",
+    "meaning": "dry (become dry, dictionary form)",
+    "context": "home",
+    "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "しまう",
+    "reading": "しまう",
+    "meaning": "put away",
+    "context": "home",
+    "frequencyRank": 134,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ごみを出す",
+    "reading": "ごみをだす",
+    "meaning": "take out the garbage",
+    "context": "home",
+    "frequencyRank": 135,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "拭く",
+    "reading": "ふく",
+    "meaning": "wipe",
+    "context": "home",
+    "frequencyRank": 136,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "干す",
+    "reading": "ほす",
+    "meaning": "hang out to dry",
+    "context": "home",
+    "frequencyRank": 137,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "モップ",
+    "reading": "モップ",
+    "meaning": "mop",
+    "context": "home",
+    "frequencyRank": 138,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "屋根",
+    "reading": "やね",
+    "meaning": "roof (roof surface/covering)",
+    "context": "home",
+    "frequencyRank": 139,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "手伝い",
+    "reading": "てつだい",
+    "meaning": "help, assistance, assistant",
+    "context": "home",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "置物",
+    "reading": "おきもの",
+    "meaning": "ornament",
+    "context": "home",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "くし",
+    "reading": "くし",
+    "meaning": "hair comb",
+    "context": "home",
+    "frequencyRank": 142,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飼う",
+    "reading": "かう",
+    "meaning": "raise (a pet or other animal)",
+    "context": "home",
+    "frequencyRank": 143,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "植える",
+    "reading": "うえる",
+    "meaning": "to plant",
+    "context": "home",
+    "frequencyRank": 144,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
   }
 ]
