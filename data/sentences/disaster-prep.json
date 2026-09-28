@@ -3374,5 +3374,16 @@
     "reading": "ちゅういする",
     "meaning": "pay attention",
     "context": "disaster-prep"
+  },
+  {
+    "sentence": "毎年、防災の日に訓練をします。",
+    "target": "防災",
+    "reading": "ぼうさい",
+    "fullReading": "まいとし、ぼうさいのひにくんれんをします。",
+    "meaning": "disaster preparedness",
+    "translation": "Every year, we have a drill on Disaster Prevention Day.",
+    "context": "disaster-prep",
+    "source": "irodori2-l7",
+    "note": "reconstructed"
   }
 ]

@@ -1,0 +1,253 @@
+[
+  {
+    "sentence": "どのぐらいかかりそうですか?",
+    "target": "そうですか",
+    "reading": "そうですか",
+    "fullReading": "どのぐらいかかりそうですか?",
+    "meaning": "I see, Is that so?",
+    "translation": "How long will it take?",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "あのう、ちょっと休憩してもいいですか?",
+    "target": "あのう",
+    "reading": "あのう",
+    "fullReading": "あのう、ちょっときゅうけいしてもいいですか?",
+    "meaning": "Well… (used to show hesitation)",
+    "translation": "Excuse me, may I take a short break?",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "お茶をどうぞ。",
+    "target": "どうぞ",
+    "reading": "どうぞ",
+    "fullReading": "おちゃをどうぞ。",
+    "meaning": "Please, here you are..",
+    "translation": "Please have some tea.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "すみません、箸を落としました。",
+    "target": "すみません",
+    "reading": "すみません",
+    "fullReading": "すみません、はしをおとしました。",
+    "meaning": "Excuse me.",
+    "translation": "Excuse me, I dropped my chopsticks.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "ええと、私はジョギングはよいと思う。",
+    "target": "ええと",
+    "reading": "ええと",
+    "fullReading": "ええと、私はジョギングはよいと思う。",
+    "meaning": "Well, let me see",
+    "translation": "Well, I think jogging is good.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "会計をお願いします。",
+    "target": "お願いします",
+    "reading": "おねがいします",
+    "fullReading": "かいけいをおねがいします。",
+    "meaning": "Please",
+    "translation": "Check, please.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "「手伝ってくれてありがとう」「どういたしまして」",
+    "target": "どういたしまして",
+    "reading": "どういたしまして",
+    "fullReading": "「手伝ってくれてありがとう」「どういたしまして」",
+    "meaning": "Your welcome, don't mention it.",
+    "translation": "\"Thank you for your help.\" \"It's my pleasure.\"",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "春節は、どんなふうに祝うんですか？",
+    "target": "うん",
+    "reading": "うん",
+    "fullReading": "しゅんせつは、どんなふうにいわうんですか？",
+    "meaning": "Informal way of saying Yes",
+    "translation": "How do you celebrate Chinese New Year?",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "B:ううん、まだ。これから考える。A:楽しみですね。",
+    "target": "ううん",
+    "reading": "ううん",
+    "fullReading": "B:ううん、まだ。これからかんがえる。A:たのしみですね。",
+    "meaning": "Informal way of saying No",
+    "translation": "A : I'm looking forward to it. : Hmm, not yet. I'll be thinking about it.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "どうされましたか？お話を聞かせてください。",
+    "target": "お話",
+    "reading": "おはなし",
+    "fullReading": "どうされましたか？おはなしをきかせてください。",
+    "meaning": "Speech, Story",
+    "translation": "What's wrong? Please tell me about it.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "七子ちゃんはほんとうにかわいいですね。",
+    "target": "ほんとうに",
+    "reading": "ほんとうに",
+    "fullReading": "七子ちゃんはほんとうにかわいいですね。",
+    "meaning": "Really?",
+    "translation": "Nanako is really cute, isn't she?",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:ああ、確かに。",
+    "target": "確か",
+    "reading": "たしか",
+    "fullReading": "B:ああ、たしかに。",
+    "meaning": "I suppose, if I am correct",
+    "translation": "B : Ah, indeed.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "お祖父さまはお風邪を召していらっしゃいます。",
+    "target": "していらっしゃいます",
+    "reading": "していらっしゃいます",
+    "fullReading": "お祖父さまはお風邪を召していらっしゃいます。",
+    "meaning": "Be doing (respectful equivalent of しています）",
+    "translation": "Grandfather has caught a cold.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "妹さんが手術後危機を脱したそうで、よかったですね。",
+    "target": "よかったですね",
+    "reading": "よかったですね",
+    "fullReading": "妹さんが手術後危機を脱したそうで、よかったですね。",
+    "meaning": "That's lucky, isn't it?",
+    "translation": "I'm glad to hear that your sister is out of danger after her operation.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "強い風でろうそくの火が消えました。",
+    "target": "うそ",
+    "reading": "うそ",
+    "fullReading": "つよいかぜでろうそくのひがきえました。",
+    "meaning": "Lie, Fib",
+    "translation": "The candle flame went out due to the strong wind.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "本当ですね。",
+    "target": "本当",
+    "reading": "ほんとう",
+    "fullReading": "ほんとうですね。",
+    "meaning": "Truth, fact",
+    "translation": "That's true.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "さあ劇場に着いたぜ。",
+    "target": "さあ",
+    "reading": "さあ",
+    "fullReading": "さあ劇場に着いたぜ。",
+    "meaning": "Well, let me see (used when unsure of something)",
+    "translation": "Here we are at the theater.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ひとことで言えば、彼はおべっか使いだ。",
+    "target": "とことで",
+    "reading": "ところで",
+    "fullReading": "ひとことで言えば、彼はおべっか使いだ。",
+    "meaning": "By the way",
+    "translation": "In a word, he is a flatterer.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "出口はあちらです。",
+    "target": "はあ",
+    "reading": "はあ",
+    "fullReading": "でぐちはあちらです。",
+    "meaning": "Yes, I see",
+    "translation": "The exit is over there.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "わあ、いい天気だなー。",
+    "target": "わあ",
+    "reading": "わあ",
+    "fullReading": "わあ、いい天気だなー。",
+    "meaning": "Wow! Oh!",
+    "translation": "It's a beautiful day!",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "どうもご親切さま。",
+    "target": "どうも",
+    "reading": "どうも",
+    "fullReading": "どうもご親切さま。",
+    "meaning": "It appears that",
+    "translation": "That's very kind of you.",
+    "context": "everyday-expressions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この不良少女をどうしよう。",
+    "fullReading": "この不良少女をどうしよう。",
+    "translation": "What shall we do with this delinquent girl?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "どうしよう",
+    "reading": "どうしよう",
+    "meaning": "What should I do?",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "「じつは自由研究で相談したいことがあって・・・」「どれ・・・。ふーん、被子植物について調べてるのね」",
+    "fullReading": "「じつは自由研究で相談したいことがあって・・・」「どれ・・・。ふーん、被子植物について調べてるのね」",
+    "translation": "\"Well, there's something I'd like your advice on about my research project ...\" \"Let's see... Hmm, you're investigating flowering plants then.\"",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ふーん",
+    "reading": "ふん",
+    "meaning": "well ...",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "よし！掃討完了！",
+    "fullReading": "よし！掃討完了！",
+    "translation": "Alright! They're all mopped up!",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "よし",
+    "reading": "よし",
+    "meaning": "good, come on",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "共立物産に、貴社にご助力をお願いするよう提案しました。",
+    "fullReading": "共立物産に、貴社にご助力をお願いするよう提案しました。",
+    "translation": "We suggested Kyoritsu Bussan approach you for assistance.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "お願いする",
+    "reading": "おねがいする",
+    "meaning": "ask, beg (when politely requesting someone to do something for you)",
+    "context": "everyday-expressions"
+  }
+]

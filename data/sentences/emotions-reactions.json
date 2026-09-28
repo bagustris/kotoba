@@ -1,0 +1,182 @@
+[
+  {
+    "sentence": "今日はたくさん歩いて、疲れました。",
+    "target": "疲れました",
+    "reading": "つかれました",
+    "fullReading": "きょうはたくさんあるいて、つかれました。",
+    "meaning": "(I'm) tired.",
+    "translation": "I walked a lot today and got tired.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "仕事は疲れます。",
+    "target": "疲れます",
+    "reading": "つかれます",
+    "fullReading": "しごとはつかれます。",
+    "meaning": "Get tired",
+    "translation": "The work is tiring.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "林檎が欲しいな。",
+    "target": "欲しい",
+    "reading": "ほしい",
+    "fullReading": "林檎が欲しいな。",
+    "meaning": "Want",
+    "translation": "I want an apple.",
+    "context": "emotions-reactions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は地震が怖い。",
+    "target": "怖い",
+    "reading": "こわい",
+    "fullReading": "私は地震が怖い。",
+    "meaning": "Be afraid of",
+    "translation": "I'm afraid of earthquakes.",
+    "context": "emotions-reactions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "大切なものをなくすと、とても困ります。",
+    "target": "困ります",
+    "reading": "こまります",
+    "fullReading": "たいせつなものをなくすと、とてもこまります。",
+    "meaning": "Be in trouble, have a Problem",
+    "translation": "It's very troubling when you lose something important.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "旅行を楽しみたいです。",
+    "target": "楽しみ",
+    "reading": "たのしみ",
+    "fullReading": "りょこうをたのしみたいです。",
+    "meaning": "Pleasure, enjoyment, expectation",
+    "translation": "I want to enjoy the trip.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "ああ悲しい。",
+    "target": "悲しい",
+    "reading": "かなしい",
+    "fullReading": "ああ悲しい。",
+    "meaning": "Sad",
+    "translation": "Ah, me!",
+    "context": "emotions-reactions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "きみの言語道断な行いを恥ずかしいと思う。",
+    "target": "恥ずかしい",
+    "reading": "はずかしい",
+    "fullReading": "きみの言語道断な行いを恥ずかしいと思う。",
+    "meaning": "Embarrassed, Ashamed",
+    "translation": "I am ashamed of your despicable deed.",
+    "context": "emotions-reactions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "みんなで楽しく踊る。",
+    "target": "楽しく",
+    "reading": "たのしく",
+    "fullReading": "みんなでたのしくおどる。",
+    "meaning": "Happily, Merrily",
+    "translation": "Everyone dances happily together.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "B:ううん、まだ。これから考える。A:楽しみですね。",
+    "target": "楽しみです",
+    "reading": "たのしみです",
+    "fullReading": "B:ううん、まだ。これからかんがえる。A:たのしみですね。",
+    "meaning": "Enjoy one's self",
+    "translation": "A : I'm looking forward to it. : Hmm, not yet. I'll be thinking about it.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "大画面のモニタか中型を二枚買うか悩むな。",
+    "fullReading": "大画面のモニタか中型を二枚買うか悩むな。",
+    "translation": "I can't decide if I'll buy one big monitor or two normal sized ones.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "悩む",
+    "reading": "なやむ",
+    "meaning": "be troubled over, be worried about",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "知らない町で道に迷う。",
+    "fullReading": "しらないまちでみちにまよう。",
+    "translation": "I get lost in an unfamiliar town.",
+    "target": "迷う",
+    "reading": "まよう",
+    "meaning": "waver, hesitate",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "心配するな, どうにかなるさ。",
+    "fullReading": "心配するな, どうにかなるさ。",
+    "translation": "Don't worry, it will come out all right.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "心配する",
+    "reading": "しんぱいする",
+    "meaning": "worry",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "ご苦労様でした。",
+    "fullReading": "ご苦労様でした。",
+    "translation": "Thank you for your trouble.",
+    "target": "苦労",
+    "reading": "くろう",
+    "meaning": "trouble, burden",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "結果は気にするな。",
+    "fullReading": "結果は気にするな。",
+    "translation": "Don't worry about the results.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "気にする",
+    "reading": "きにする",
+    "meaning": "feel uneasy, be worried (about)",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "彼に不利な判決がでた。",
+    "fullReading": "彼に不利な判決がでた。",
+    "translation": "The judgement went against him.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "不利",
+    "reading": "ふり",
+    "meaning": "disadvantageous",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "漢字を書くのは自信がありません。",
+    "fullReading": "かんじをかくのはじしんがありません。",
+    "translation": "I'm not confident about writing kanji.",
+    "target": "自信",
+    "reading": "じしん",
+    "meaning": "confidence",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "あまり強気になるなよ。",
+    "fullReading": "あまり強気になるなよ。",
+    "translation": "Don't press your luck, kid.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "気になる",
+    "reading": "きになる",
+    "meaning": "worry about, care about, be interested in, feel like doing",
+    "context": "emotions-reactions"
+  }
+]

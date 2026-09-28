@@ -1,0 +1,448 @@
+[
+  {
+    "word": "横断歩道",
+    "reading": "おうだんほどう",
+    "meaning": "pedestrian crossing",
+    "context": "streets-traffic",
+    "frequencyRank": 1
+  },
+  {
+    "word": "角",
+    "reading": "かど",
+    "meaning": "corner",
+    "context": "streets-traffic",
+    "frequencyRank": 2,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "北口",
+    "reading": "きたぐち",
+    "meaning": "north exit / entrance",
+    "context": "streets-traffic",
+    "frequencyRank": 3
+  },
+  {
+    "word": "交差点",
+    "reading": "こうさてん",
+    "meaning": "intersection",
+    "context": "streets-traffic",
+    "frequencyRank": 4
+  },
+  {
+    "word": "ここでいいです",
+    "reading": "ここでいいです",
+    "meaning": "Here is fine.",
+    "context": "streets-traffic",
+    "frequencyRank": 5
+  },
+  {
+    "word": "信号",
+    "reading": "しんごう",
+    "meaning": "traffic lights",
+    "context": "streets-traffic",
+    "frequencyRank": 6,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ずっと",
+    "reading": "ずっと",
+    "meaning": "all the way / without turning",
+    "context": "streets-traffic",
+    "frequencyRank": 7,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "そうすると",
+    "reading": "そうすると",
+    "meaning": "after that",
+    "context": "streets-traffic",
+    "frequencyRank": 8
+  },
+  {
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning": "parking lot",
+    "context": "streets-traffic",
+    "frequencyRank": 9,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "入る",
+    "reading": "はいる",
+    "meaning": "to turn",
+    "context": "streets-traffic",
+    "frequencyRank": 10,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "橋",
+    "reading": "はし",
+    "meaning": "bridge",
+    "context": "streets-traffic",
+    "frequencyRank": 11,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "バス停",
+    "reading": "バスてい",
+    "meaning": "bus stop",
+    "context": "streets-traffic",
+    "frequencyRank": 12
+  },
+  {
+    "word": "左",
+    "reading": "ひだり",
+    "meaning": "left",
+    "context": "streets-traffic",
+    "frequencyRank": 13,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "1つ目",
+    "reading": "ひとつめ",
+    "meaning": "the first",
+    "context": "streets-traffic",
+    "frequencyRank": 14
+  },
+  {
+    "word": "2つ目",
+    "reading": "ふたつめ",
+    "meaning": "the second",
+    "context": "streets-traffic",
+    "frequencyRank": 15
+  },
+  {
+    "word": "曲がったところ",
+    "reading": "まがったところ",
+    "meaning": "after turning",
+    "context": "streets-traffic",
+    "frequencyRank": 16
+  },
+  {
+    "word": "曲がる",
+    "reading": "まがる",
+    "meaning": "to turn",
+    "context": "streets-traffic",
+    "frequencyRank": 17,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "meaning": "straight",
+    "context": "streets-traffic",
+    "frequencyRank": 18,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "見える",
+    "reading": "みえる",
+    "meaning": "to see",
+    "context": "streets-traffic",
+    "frequencyRank": 19,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "右",
+    "reading": "みぎ",
+    "meaning": "right",
+    "context": "streets-traffic",
+    "frequencyRank": 20,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "道",
+    "reading": "みち",
+    "meaning": "road",
+    "context": "streets-traffic",
+    "frequencyRank": 21,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "道案内",
+    "reading": "みちあんない",
+    "meaning": "directions",
+    "context": "streets-traffic",
+    "frequencyRank": 22
+  },
+  {
+    "word": "渡る",
+    "reading": "わたる",
+    "meaning": "to cross / to go across",
+    "context": "streets-traffic",
+    "frequencyRank": 23,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "～つ目",
+    "reading": "～つめ",
+    "meaning": "the ～ th (number)",
+    "context": "streets-traffic",
+    "frequencyRank": 24
+  },
+  {
+    "word": "青",
+    "reading": "あお",
+    "meaning": "blue",
+    "context": "streets-traffic",
+    "frequencyRank": 25,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "赤",
+    "reading": "あか",
+    "meaning": "red",
+    "context": "streets-traffic",
+    "frequencyRank": 26,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "駐輪場",
+    "reading": "ちゅうりんじょう",
+    "meaning": "bicycle parking area",
+    "context": "streets-traffic",
+    "frequencyRank": 27
+  },
+  {
+    "word": "停める",
+    "reading": "とめる",
+    "meaning": "to park",
+    "context": "streets-traffic",
+    "frequencyRank": 28
+  },
+  {
+    "word": "曲がります",
+    "reading": "まがります",
+    "meaning": "Turn to a direction",
+    "context": "streets-traffic",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning": "Transportation, Traffic",
+    "context": "streets-traffic",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "渡ります",
+    "reading": "わたります",
+    "meaning": "Cross, pass [a bridge]",
+    "context": "streets-traffic",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歩道",
+    "reading": "ほどう",
+    "meaning": "Sidewalk",
+    "context": "streets-traffic",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "車道",
+    "reading": "しゃどう",
+    "meaning": "Road",
+    "context": "streets-traffic",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "高速道路",
+    "reading": "こうそくどうろ",
+    "meaning": "Expressway, motorway",
+    "context": "streets-traffic",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "通り",
+    "reading": "とおり",
+    "meaning": "Street",
+    "context": "streets-traffic",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "歩道橋",
+    "reading": "ほどうきょう",
+    "meaning": "Pedestrian bridge",
+    "context": "streets-traffic",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "坂",
+    "reading": "さか",
+    "meaning": "Slope",
+    "context": "streets-traffic",
+    "frequencyRank": 37,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "止まれ",
+    "reading": "とまれ",
+    "meaning": "Stop",
+    "context": "streets-traffic",
+    "frequencyRank": 38,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "進入禁止",
+    "reading": "しんにゅうきんし",
+    "meaning": "No entry",
+    "context": "streets-traffic",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一方通行",
+    "reading": "いっぽうつうこう",
+    "meaning": "one way (traffic, street sign)",
+    "context": "streets-traffic",
+    "frequencyRank": 40,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駐車禁止",
+    "reading": "ちゅうしゃきんし",
+    "meaning": "No parking",
+    "context": "streets-traffic",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "右折禁止",
+    "reading": "うせつきんｋし",
+    "meaning": "No turning right",
+    "context": "streets-traffic",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "工事中",
+    "reading": "こうじちゅう",
+    "meaning": "Under construction",
+    "context": "streets-traffic",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "標識",
+    "reading": "ひょうしき",
+    "meaning": "Signs",
+    "context": "streets-traffic",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "通ります",
+    "reading": "とおります",
+    "meaning": "Pass (along a street)",
+    "context": "streets-traffic",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "右折します",
+    "reading": "うせつします",
+    "meaning": "To turn right",
+    "context": "streets-traffic",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "左折します",
+    "reading": "させつします",
+    "meaning": "To turn left",
+    "context": "streets-traffic",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駐車する",
+    "reading": "ちゅうしゃする",
+    "meaning": "park (a vehicle)",
+    "context": "streets-traffic",
+    "frequencyRank": 48,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  }
+]

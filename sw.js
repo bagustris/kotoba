@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kotoba-v44';
+const CACHE_VERSION = 'kotoba-v46';
 
 const CORE_ASSETS = [
   '.',
@@ -12,6 +12,7 @@ const CORE_ASSETS = [
   'js/settings.js',
   'js/audio.js',
   'js/pitch-accent.js',
+  'js/progress-context-renames.js',
   'js/progress.js',
   'js/progress-view.js',
   'js/learning/QuestionSelectionStrategy.js',
@@ -49,8 +50,16 @@ const CORE_ASSETS = [
   'data/sentences/weather.json',
   'data/words/neighborhood.json',
   'data/sentences/neighborhood.json',
+  'data/words/shopping.json',
+  'data/sentences/shopping.json',
+  'data/words/streets-traffic.json',
+  'data/sentences/streets-traffic.json',
   'data/words/outings.json',
   'data/sentences/outings.json',
+  'data/words/travel-trip.json',
+  'data/sentences/travel-trip.json',
+  'data/words/community-events.json',
+  'data/sentences/community-events.json',
   'data/words/japanese-study.json',
   'data/sentences/japanese-study.json',
   'data/words/cooking.json',

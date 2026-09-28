@@ -1,0 +1,245 @@
+[
+  {
+    "sentence": "お子さんは何歳ですか。",
+    "target": "何歳",
+    "reading": "なんさい",
+    "fullReading": "おこさんはなんさいですか。",
+    "meaning": "How old",
+    "translation": "How old is your child?",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "配送料はいくらですか？",
+    "target": "いくら",
+    "reading": "いくら",
+    "fullReading": "はいそうりょうはいくらですか？",
+    "meaning": "How much (price)",
+    "translation": "How much is the delivery charge?",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "液体物は百ミリリットルまでです。",
+    "target": "百",
+    "reading": "ひゃく",
+    "fullReading": "えきたいぶつはひゃくミリリットルまでです。",
+    "meaning": "Hundred",
+    "translation": "Liquids are limited to 100 milliliters.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "一部を千円札に両替できます。",
+    "target": "千",
+    "reading": "せん",
+    "fullReading": "いちぶをせんえんさつにりょうがえできます。",
+    "meaning": "Thousand",
+    "translation": "You can change some of the money into 1000 yen bills.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "女王万歳。",
+    "target": "万",
+    "reading": "まん",
+    "fullReading": "女王万歳。",
+    "meaning": "Ten Thousand",
+    "translation": "Long live the Queen!",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お客様の電話番号をお願いします。",
+    "target": "番号",
+    "reading": "ばんごう",
+    "fullReading": "おきゃくさまのでんわばんごうをおねがいします。",
+    "meaning": "Number",
+    "translation": "Your phone number please.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "電車は何番線から出ますか。",
+    "target": "何番",
+    "reading": "なんばん",
+    "fullReading": "でんしゃはなんばんせんからでますか。",
+    "meaning": "What number",
+    "translation": "Which platform does the train leave from?",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "毎朝りんごを一つ食べます。",
+    "target": "一つ",
+    "reading": "ひとつ",
+    "fullReading": "まいあさりんごをひとつたべます。",
+    "meaning": "One (universal counting of one)",
+    "translation": "I eat one apple every morning.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "この二つの漢字はとても似ている。",
+    "target": "二つ",
+    "reading": "ふたつ",
+    "fullReading": "このふたつのかんじはとてもにている。",
+    "meaning": "Two of…",
+    "translation": "These two kanji are very similar.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "非常持ち出し袋に缶づめを三つ入れました。",
+    "target": "三つ",
+    "reading": "みっつ",
+    "fullReading": "ひじょうもちだしぶくろにかんづめをみっついれました。",
+    "meaning": "Three of…",
+    "translation": "I put three cans of canned food in the emergency bag.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "正方形には四つの辺がある。",
+    "target": "四つ",
+    "reading": "よっつ",
+    "fullReading": "正方形には四つの辺がある。",
+    "meaning": "Four of …",
+    "translation": "A square has four sides.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この箱にはリンゴが五つ入っている。",
+    "target": "五つ",
+    "reading": "いつつ",
+    "fullReading": "この箱にはリンゴが五つ入っている。",
+    "meaning": "Five of …",
+    "translation": "This box contains five apples.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "そこに八つの小石があった。",
+    "target": "八つ",
+    "reading": "やっつ",
+    "fullReading": "そこに八つの小石があった。",
+    "meaning": "Eight of …",
+    "translation": "There were eight pebbles there.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "昨夜は十二時に寝ました。",
+    "target": "十",
+    "reading": "とお",
+    "fullReading": "さくやはじゅうにじにねました。",
+    "meaning": "Ten of …",
+    "translation": "Last night I went to bed at twelve.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "仕事のときは、黒いくつをはきます。",
+    "target": "いくつ",
+    "reading": "いくつ",
+    "fullReading": "しごとのときは、くろいくつをはきます。",
+    "meaning": "How many",
+    "translation": "I wear black shoes for work.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "週末は一人でのんびり過ごします。",
+    "target": "一人",
+    "reading": "ひとり",
+    "fullReading": "しゅうまつはひとりでのんびりすごします。",
+    "meaning": "One person",
+    "translation": "On weekends I take it easy by myself.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "二人で幸せな家庭を築く。",
+    "target": "二人",
+    "reading": "ふたり",
+    "fullReading": "ふたりでしあわせなかていをきずく。",
+    "meaning": "Two persons",
+    "translation": "The two of us will build a happy home together.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "湖の深さはどのくらいですか。",
+    "target": "どのくらい",
+    "reading": "どのくらい",
+    "fullReading": "湖の深さはどのくらいですか。",
+    "meaning": "How long?",
+    "translation": "What is the depth of the lake?",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私達は全部で十一名です。",
+    "target": "全部で",
+    "reading": "ぜんぶで",
+    "fullReading": "私達は全部で十一名です。",
+    "meaning": "In total",
+    "translation": "We are eleven in all.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "損失額は１億ドルに及ぶだろう。",
+    "target": "億",
+    "reading": "おく",
+    "fullReading": "損失額は１億ドルに及ぶだろう。",
+    "meaning": "Hundred million",
+    "translation": "The loss will amount to one hundred million dollars.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その建物の一部分だけが地震で破壊された。",
+    "target": "一部分",
+    "reading": "いちぶぶん",
+    "fullReading": "その建物の一部分だけが地震で破壊された。",
+    "meaning": "One part",
+    "translation": "Only part of the building has been destroyed by the earthquake.",
+    "context": "numbers-counters",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "消火器の噴射は、20秒ぐらいで終わります。",
+    "target": "秒",
+    "reading": "びょう",
+    "fullReading": "しょうかきのふんしゃは、20びょうぐらいでおわります。",
+    "meaning": "Second",
+    "translation": "The fire extinguisher spray ends after about 20 seconds.",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "数日留守にします。",
+    "fullReading": "数日留守にします。",
+    "translation": "I am leaving town for a few days.",
+    "target": "数",
+    "reading": "かず",
+    "meaning": "number",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "年中休まず営業中！",
+    "fullReading": "年中休まず営業中！",
+    "translation": "Open all year round!",
+    "target": "年",
+    "reading": "とし",
+    "meaning": "age, year",
+    "context": "numbers-counters"
+  },
+  {
+    "sentence": "回数券を下さい。",
+    "fullReading": "回数券を下さい。",
+    "translation": "May I have coupon tickets?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "回数",
+    "reading": "かいすう",
+    "meaning": "number of times",
+    "context": "numbers-counters"
+  }
+]

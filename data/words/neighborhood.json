@@ -112,18 +112,11 @@
     "frequencyRank": 13
   },
   {
-    "word": "ショッピングモール",
-    "reading": "ショッピングモール",
-    "meaning": "shopping mall",
-    "context": "neighborhood",
-    "frequencyRank": 14
-  },
-  {
     "word": "知る",
     "reading": "しる",
     "meaning": "to know",
     "context": "neighborhood",
-    "frequencyRank": 15,
+    "frequencyRank": 14,
     "tags": [
       "5000"
     ]
@@ -133,7 +126,7 @@
     "reading": "しんせつ",
     "meaning": "kind / helpful",
     "context": "neighborhood",
-    "frequencyRank": 16,
+    "frequencyRank": 15,
     "tags": [
       "5000"
     ]
@@ -143,7 +136,7 @@
     "reading": "すくない",
     "meaning": "few / a little",
     "context": "neighborhood",
-    "frequencyRank": 17,
+    "frequencyRank": 16,
     "tags": [
       "5000"
     ]
@@ -153,7 +146,7 @@
     "reading": "すなはま",
     "meaning": "sandy beach",
     "context": "neighborhood",
-    "frequencyRank": 18,
+    "frequencyRank": 17,
     "tags": [
       "5000"
     ]
@@ -163,56 +156,56 @@
     "reading": "スポーツセンター",
     "meaning": "sports center",
     "context": "neighborhood",
-    "frequencyRank": 19
+    "frequencyRank": 18
   },
   {
     "word": "住みやすい",
     "reading": "すみやすい",
     "meaning": "comfortable",
     "context": "neighborhood",
-    "frequencyRank": 20
+    "frequencyRank": 19
   },
   {
     "word": "ぜひ",
     "reading": "ぜひ",
     "meaning": "definitely",
     "context": "neighborhood",
-    "frequencyRank": 21
+    "frequencyRank": 20
   },
   {
     "word": "そうだなあ",
     "reading": "そうだなあ",
     "meaning": "Let’s see... (used when the speaker is",
     "context": "neighborhood",
-    "frequencyRank": 22
+    "frequencyRank": 21
   },
   {
     "word": "そうね……",
     "reading": "そうね……",
     "meaning": "Hmm... (used when the speaker is thinking)",
     "context": "neighborhood",
-    "frequencyRank": 23
+    "frequencyRank": 22
   },
   {
     "word": "タウンマップ",
     "reading": "タウンマップ",
     "meaning": "map of town",
     "context": "neighborhood",
-    "frequencyRank": 24
+    "frequencyRank": 23
   },
   {
     "word": "確かに",
     "reading": "たしかに",
     "meaning": "certainly",
     "context": "neighborhood",
-    "frequencyRank": 25
+    "frequencyRank": 24
   },
   {
     "word": "建物",
     "reading": "たてもの",
     "meaning": "building",
     "context": "neighborhood",
-    "frequencyRank": 26,
+    "frequencyRank": 25,
     "tags": [
       "5000"
     ]
@@ -222,7 +215,7 @@
     "reading": "つめたい",
     "meaning": "cold / indifferent",
     "context": "neighborhood",
-    "frequencyRank": 27,
+    "frequencyRank": 26,
     "tags": [
       "5000"
     ]
@@ -232,14 +225,14 @@
     "reading": "てんぼうだい",
     "meaning": "observation platform",
     "context": "neighborhood",
-    "frequencyRank": 28
+    "frequencyRank": 27
   },
   {
     "word": "遠い",
     "reading": "とおい",
     "meaning": "far",
     "context": "neighborhood",
-    "frequencyRank": 29,
+    "frequencyRank": 28,
     "tags": [
       "5000"
     ]
@@ -249,7 +242,7 @@
     "reading": "とかい",
     "meaning": "city",
     "context": "neighborhood",
-    "frequencyRank": 30,
+    "frequencyRank": 29,
     "tags": [
       "5000"
     ]
@@ -259,21 +252,21 @@
     "reading": "ところ",
     "meaning": "place",
     "context": "neighborhood",
-    "frequencyRank": 31
+    "frequencyRank": 30
   },
   {
     "word": "どこか",
     "reading": "どこか",
     "meaning": "somewhere",
     "context": "neighborhood",
-    "frequencyRank": 32
+    "frequencyRank": 31
   },
   {
     "word": "どんな",
     "reading": "どんな",
     "meaning": "what kind of",
     "context": "neighborhood",
-    "frequencyRank": 33,
+    "frequencyRank": 32,
     "tags": [
       "5000"
     ]
@@ -283,7 +276,7 @@
     "reading": "にぎやか",
     "meaning": "lively",
     "context": "neighborhood",
-    "frequencyRank": 34,
+    "frequencyRank": 33,
     "tags": [
       "5000"
     ]
@@ -293,7 +286,7 @@
     "reading": "にんき",
     "meaning": "popular",
     "context": "neighborhood",
-    "frequencyRank": 35,
+    "frequencyRank": 34,
     "tags": [
       "5000"
     ]
@@ -303,7 +296,7 @@
     "reading": "ばしょ",
     "meaning": "place",
     "context": "neighborhood",
-    "frequencyRank": 36,
+    "frequencyRank": 35,
     "tags": [
       "5000"
     ]
@@ -313,14 +306,14 @@
     "reading": "バーベキューじょう",
     "meaning": "barbecue area",
     "context": "neighborhood",
-    "frequencyRank": 37
+    "frequencyRank": 36
   },
   {
     "word": "人",
     "reading": "ひと",
     "meaning": "people",
     "context": "neighborhood",
-    "frequencyRank": 38,
+    "frequencyRank": 37,
     "tags": [
       "5000"
     ]
@@ -330,7 +323,7 @@
     "reading": "ひょうばん",
     "meaning": "reputation",
     "context": "neighborhood",
-    "frequencyRank": 39,
+    "frequencyRank": 38,
     "tags": [
       "5000"
     ]
@@ -340,14 +333,14 @@
     "reading": "ビーチ",
     "meaning": "beach",
     "context": "neighborhood",
-    "frequencyRank": 40
+    "frequencyRank": 39
   },
   {
     "word": "不便",
     "reading": "ふべん",
     "meaning": "inconvenient",
     "context": "neighborhood",
-    "frequencyRank": 41,
+    "frequencyRank": 40,
     "tags": [
       "5000"
     ]
@@ -357,7 +350,7 @@
     "reading": "べんり",
     "meaning": "convenient",
     "context": "neighborhood",
-    "frequencyRank": 42,
+    "frequencyRank": 41,
     "tags": [
       "5000"
     ]
@@ -367,7 +360,7 @@
     "reading": "まち",
     "meaning": "town",
     "context": "neighborhood",
-    "frequencyRank": 43,
+    "frequencyRank": 42,
     "tags": [
       "5000"
     ]
@@ -377,7 +370,7 @@
     "reading": "みせ",
     "meaning": "store / restaurant",
     "context": "neighborhood",
-    "frequencyRank": 44,
+    "frequencyRank": 43,
     "tags": [
       "5000"
     ]
@@ -387,7 +380,7 @@
     "reading": "みどり",
     "meaning": "greenery",
     "context": "neighborhood",
-    "frequencyRank": 45,
+    "frequencyRank": 44,
     "tags": [
       "5000"
     ]
@@ -397,7 +390,7 @@
     "reading": "みわたす",
     "meaning": "to overlook",
     "context": "neighborhood",
-    "frequencyRank": 46,
+    "frequencyRank": 45,
     "tags": [
       "5000"
     ]
@@ -407,21 +400,21 @@
     "reading": "めいぶつ",
     "meaning": "local specialty",
     "context": "neighborhood",
-    "frequencyRank": 47
+    "frequencyRank": 46
   },
   {
     "word": "やさしい",
     "reading": "やさしい",
     "meaning": "kind / friendly",
     "context": "neighborhood",
-    "frequencyRank": 48
+    "frequencyRank": 47
   },
   {
     "word": "安い",
     "reading": "やすい",
     "meaning": "cheap",
     "context": "neighborhood",
-    "frequencyRank": 49,
+    "frequencyRank": 48,
     "tags": [
       "5000"
     ]
@@ -431,7 +424,7 @@
     "reading": "ゆうひ",
     "meaning": "sunset",
     "context": "neighborhood",
-    "frequencyRank": 50,
+    "frequencyRank": 49,
     "tags": [
       "5000"
     ]
@@ -441,7 +434,7 @@
     "reading": "ゆうめい",
     "meaning": "famous",
     "context": "neighborhood",
-    "frequencyRank": 51,
+    "frequencyRank": 50,
     "tags": [
       "5000"
     ]
@@ -451,41 +444,27 @@
     "reading": "あおい",
     "meaning": "blue",
     "context": "neighborhood",
-    "frequencyRank": 52,
+    "frequencyRank": 51,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "アジア食材",
-    "reading": "アジアしょくざい",
-    "meaning": "Asian ingredients",
-    "context": "neighborhood",
-    "frequencyRank": 53
   },
   {
     "word": "ある",
     "reading": "ある",
     "meaning": "to be present in",
     "context": "neighborhood",
-    "frequencyRank": 54,
+    "frequencyRank": 52,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "横断歩道",
-    "reading": "おうだんほどう",
-    "meaning": "pedestrian crossing",
-    "context": "neighborhood",
-    "frequencyRank": 55
   },
   {
     "word": "大きな",
     "reading": "おおきな",
     "meaning": "large",
     "context": "neighborhood",
-    "frequencyRank": 56,
+    "frequencyRank": 53,
     "tags": [
       "5000"
     ]
@@ -495,7 +474,7 @@
     "reading": "おくる",
     "meaning": "to take someone home",
     "context": "neighborhood",
-    "frequencyRank": 57,
+    "frequencyRank": 54,
     "tags": [
       "5000"
     ]
@@ -505,48 +484,31 @@
     "reading": "おまちしております",
     "meaning": "We look forward to seeing you.",
     "context": "neighborhood",
-    "frequencyRank": 58
+    "frequencyRank": 55
   },
   {
     "word": "帰る",
     "reading": "かえる",
     "meaning": "to go home",
     "context": "neighborhood",
-    "frequencyRank": 59
+    "frequencyRank": 56
   },
   {
     "word": "科学",
     "reading": "かがく",
     "meaning": "science",
     "context": "neighborhood",
-    "frequencyRank": 60,
+    "frequencyRank": 57,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "角",
-    "reading": "かど",
-    "meaning": "corner",
-    "context": "neighborhood",
-    "frequencyRank": 61,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "北口",
-    "reading": "きたぐち",
-    "meaning": "north exit / entrance",
-    "context": "neighborhood",
-    "frequencyRank": 62
   },
   {
     "word": "銀行",
     "reading": "ぎんこう",
     "meaning": "bank",
     "context": "neighborhood",
-    "frequencyRank": 63,
+    "frequencyRank": 58,
     "tags": [
       "5000"
     ]
@@ -556,7 +518,7 @@
     "reading": "くろい",
     "meaning": "black",
     "context": "neighborhood",
-    "frequencyRank": 64,
+    "frequencyRank": 59,
     "tags": [
       "5000"
     ]
@@ -566,55 +528,31 @@
     "reading": "こうこう",
     "meaning": "high school",
     "context": "neighborhood",
-    "frequencyRank": 65,
+    "frequencyRank": 60,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "交差点",
-    "reading": "こうさてん",
-    "meaning": "intersection",
-    "context": "neighborhood",
-    "frequencyRank": 66
   },
   {
     "word": "交番",
     "reading": "こうばん",
     "meaning": "police substation",
     "context": "neighborhood",
-    "frequencyRank": 67
-  },
-  {
-    "word": "ここでいいです",
-    "reading": "ここでいいです",
-    "meaning": "Here is fine.",
-    "context": "neighborhood",
-    "frequencyRank": 68
+    "frequencyRank": 61
   },
   {
     "word": "市立",
     "reading": "しりつ",
     "meaning": "municipal",
     "context": "neighborhood",
-    "frequencyRank": 69
+    "frequencyRank": 62
   },
   {
     "word": "白い",
     "reading": "しろい",
     "meaning": "white",
     "context": "neighborhood",
-    "frequencyRank": 70,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "信号",
-    "reading": "しんごう",
-    "meaning": "traffic lights",
-    "context": "neighborhood",
-    "frequencyRank": 71,
+    "frequencyRank": 63,
     "tags": [
       "5000"
     ]
@@ -624,7 +562,7 @@
     "reading": "じんじゃ",
     "meaning": "shrine",
     "context": "neighborhood",
-    "frequencyRank": 72,
+    "frequencyRank": 64,
     "tags": [
       "5000"
     ]
@@ -634,54 +572,17 @@
     "reading": "すぐ",
     "meaning": "just",
     "context": "neighborhood",
-    "frequencyRank": 73,
+    "frequencyRank": 65,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "ずっと",
-    "reading": "ずっと",
-    "meaning": "all the way / without turning",
-    "context": "neighborhood",
-    "frequencyRank": 74,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "そうすると",
-    "reading": "そうすると",
-    "meaning": "after that",
-    "context": "neighborhood",
-    "frequencyRank": 75
   },
   {
     "word": "そちら",
     "reading": "そちら",
     "meaning": "there",
     "context": "neighborhood",
-    "frequencyRank": 76,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "駐車場",
-    "reading": "ちゅうしゃじょう",
-    "meaning": "parking lot",
-    "context": "neighborhood",
-    "frequencyRank": 77,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "デパート",
-    "reading": "デパート",
-    "meaning": "department store",
-    "context": "neighborhood",
-    "frequencyRank": 78,
+    "frequencyRank": 66,
     "tags": [
       "5000"
     ]
@@ -691,65 +592,21 @@
     "reading": "どのへん？",
     "meaning": "Where is it?",
     "context": "neighborhood",
-    "frequencyRank": 79
-  },
-  {
-    "word": "入る",
-    "reading": "はいる",
-    "meaning": "to turn",
-    "context": "neighborhood",
-    "frequencyRank": 80,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 67
   },
   {
     "word": "博物館",
     "reading": "はくぶつかん",
     "meaning": "museum",
     "context": "neighborhood",
-    "frequencyRank": 81
-  },
-  {
-    "word": "橋",
-    "reading": "はし",
-    "meaning": "bridge",
-    "context": "neighborhood",
-    "frequencyRank": 82,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "バス停",
-    "reading": "バスてい",
-    "meaning": "bus stop",
-    "context": "neighborhood",
-    "frequencyRank": 83
-  },
-  {
-    "word": "左",
-    "reading": "ひだり",
-    "meaning": "left",
-    "context": "neighborhood",
-    "frequencyRank": 84,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "1つ目",
-    "reading": "ひとつめ",
-    "meaning": "the first",
-    "context": "neighborhood",
-    "frequencyRank": 85
+    "frequencyRank": 68
   },
   {
     "word": "病院",
     "reading": "びょういん",
     "meaning": "hospital",
     "context": "neighborhood",
-    "frequencyRank": 86,
+    "frequencyRank": 69,
     "tags": [
       "5000"
     ]
@@ -759,88 +616,17 @@
     "reading": "ビル",
     "meaning": "building",
     "context": "neighborhood",
-    "frequencyRank": 87,
+    "frequencyRank": 70,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "2つ目",
-    "reading": "ふたつめ",
-    "meaning": "the second",
-    "context": "neighborhood",
-    "frequencyRank": 88
-  },
-  {
-    "word": "曲がったところ",
-    "reading": "まがったところ",
-    "meaning": "after turning",
-    "context": "neighborhood",
-    "frequencyRank": 89
-  },
-  {
-    "word": "曲がる",
-    "reading": "まがる",
-    "meaning": "to turn",
-    "context": "neighborhood",
-    "frequencyRank": 90,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "まっすぐ",
-    "reading": "まっすぐ",
-    "meaning": "straight",
-    "context": "neighborhood",
-    "frequencyRank": 91,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "見える",
-    "reading": "みえる",
-    "meaning": "to see",
-    "context": "neighborhood",
-    "frequencyRank": 92,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "右",
-    "reading": "みぎ",
-    "meaning": "right",
-    "context": "neighborhood",
-    "frequencyRank": 93,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "道",
-    "reading": "みち",
-    "meaning": "road",
-    "context": "neighborhood",
-    "frequencyRank": 94,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "道案内",
-    "reading": "みちあんない",
-    "meaning": "directions",
-    "context": "neighborhood",
-    "frequencyRank": 95
   },
   {
     "word": "もの",
     "reading": "もの",
     "meaning": "thing / something",
     "context": "neighborhood",
-    "frequencyRank": 96,
+    "frequencyRank": 71,
     "tags": [
       "5000"
     ]
@@ -850,44 +636,7 @@
     "reading": "ゆうびんきょく",
     "meaning": "post office",
     "context": "neighborhood",
-    "frequencyRank": 97,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "渡る",
-    "reading": "わたる",
-    "meaning": "to cross / to go across",
-    "context": "neighborhood",
-    "frequencyRank": 98,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "～つ目",
-    "reading": "～つめ",
-    "meaning": "the ～ th (number)",
-    "context": "neighborhood",
-    "frequencyRank": 99
-  },
-  {
-    "word": "青",
-    "reading": "あお",
-    "meaning": "blue",
-    "context": "neighborhood",
-    "frequencyRank": 100,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "赤",
-    "reading": "あか",
-    "meaning": "red",
-    "context": "neighborhood",
-    "frequencyRank": 101,
+    "frequencyRank": 72,
     "tags": [
       "5000"
     ]
@@ -897,188 +646,21 @@
     "reading": "あきのみかく",
     "meaning": "autumn food",
     "context": "neighborhood",
-    "frequencyRank": 102
-  },
-  {
-    "word": "案内する",
-    "reading": "あんないする",
-    "meaning": "to inform",
-    "context": "neighborhood",
-    "frequencyRank": 103
-  },
-  {
-    "word": "遺失物届",
-    "reading": "いしつぶつとどけ",
-    "meaning": "lost property report",
-    "context": "neighborhood",
-    "frequencyRank": 104
-  },
-  {
-    "word": "移動する",
-    "reading": "いどうする",
-    "meaning": "to move to",
-    "context": "neighborhood",
-    "frequencyRank": 105
-  },
-  {
-    "word": "インフォメーション",
-    "reading": "インフォメーション",
-    "meaning": "information desk",
-    "context": "neighborhood",
-    "frequencyRank": 106
-  },
-  {
-    "word": "海の幸",
-    "reading": "うみのさち",
-    "meaning": "seafood",
-    "context": "neighborhood",
-    "frequencyRank": 107
-  },
-  {
-    "word": "売り場",
-    "reading": "うりば",
-    "meaning": "sales counter",
-    "context": "neighborhood",
-    "frequencyRank": 108
-  },
-  {
-    "word": "営業時間",
-    "reading": "えいぎょうじかん",
-    "meaning": "open hours",
-    "context": "neighborhood",
-    "frequencyRank": 109
-  },
-  {
-    "word": "営業する",
-    "reading": "えいぎょうする",
-    "meaning": "to open / to do business",
-    "context": "neighborhood",
-    "frequencyRank": 110
-  },
-  {
-    "word": "S",
-    "reading": "エス",
-    "meaning": "small (size)",
-    "context": "neighborhood",
-    "frequencyRank": 111
-  },
-  {
-    "word": "XL",
-    "reading": "エックスエル",
-    "meaning": "extra large (size)",
-    "context": "neighborhood",
-    "frequencyRank": 112
-  },
-  {
-    "word": "M",
-    "reading": "エム",
-    "meaning": "medium (size)",
-    "context": "neighborhood",
-    "frequencyRank": 113
-  },
-  {
-    "word": "L",
-    "reading": "エル",
-    "meaning": "large (size)",
-    "context": "neighborhood",
-    "frequencyRank": 114
-  },
-  {
-    "word": "延長する",
-    "reading": "えんちょうする",
-    "meaning": "to extend",
-    "context": "neighborhood",
-    "frequencyRank": 115
-  },
-  {
-    "word": "お買い上げ",
-    "reading": "おかいあげ",
-    "meaning": "purchase",
-    "context": "neighborhood",
-    "frequencyRank": 116
-  },
-  {
-    "word": "落とし物",
-    "reading": "おとしもの",
-    "meaning": "lost and found item",
-    "context": "neighborhood",
-    "frequencyRank": 117
-  },
-  {
-    "word": "カーキ",
-    "reading": "カーキ",
-    "meaning": "khaki",
-    "context": "neighborhood",
-    "frequencyRank": 118
-  },
-  {
-    "word": "会員証",
-    "reading": "かいいんしょう",
-    "meaning": "membership card",
-    "context": "neighborhood",
-    "frequencyRank": 119
-  },
-  {
-    "word": "かぎ",
-    "reading": "かぎ",
-    "meaning": "key",
-    "context": "neighborhood",
-    "frequencyRank": 120
-  },
-  {
-    "word": "～限り",
-    "reading": "～かぎり",
-    "meaning": "～ only",
-    "context": "neighborhood",
-    "frequencyRank": 121
-  },
-  {
-    "word": "カバー",
-    "reading": "カバー",
-    "meaning": "cover",
-    "context": "neighborhood",
-    "frequencyRank": 122,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "黄色",
-    "reading": "きいろ",
-    "meaning": "yellow",
-    "context": "neighborhood",
-    "frequencyRank": 123,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "機種",
-    "reading": "きしゅ",
-    "meaning": "model (of a device)",
-    "context": "neighborhood",
-    "frequencyRank": 124
-  },
-  {
-    "word": "気づく",
-    "reading": "きづく",
-    "meaning": "to notice",
-    "context": "neighborhood",
-    "frequencyRank": 125
+    "frequencyRank": 73
   },
   {
     "word": "気分が悪くなる",
     "reading": "きぶんがわるくなる",
     "meaning": "to start to feel sick",
     "context": "neighborhood",
-    "frequencyRank": 126
+    "frequencyRank": 74
   },
   {
     "word": "救急車",
     "reading": "きゅうきゅうしゃ",
     "meaning": "ambulance",
     "context": "neighborhood",
-    "frequencyRank": 127,
+    "frequencyRank": 75,
     "tags": [
       "5000"
     ]
@@ -1088,38 +670,14 @@
     "reading": "きゅうに",
     "meaning": "suddenly",
     "context": "neighborhood",
-    "frequencyRank": 128
-  },
-  {
-    "word": "くり返し",
-    "reading": "くりかえし",
-    "meaning": "repeat",
-    "context": "neighborhood",
-    "frequencyRank": 129
-  },
-  {
-    "word": "グレー",
-    "reading": "グレー",
-    "meaning": "gray",
-    "context": "neighborhood",
-    "frequencyRank": 130
-  },
-  {
-    "word": "黒",
-    "reading": "くろ",
-    "meaning": "black",
-    "context": "neighborhood",
-    "frequencyRank": 131,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 76
   },
   {
     "word": "警察",
     "reading": "けいさつ",
     "meaning": "police",
     "context": "neighborhood",
-    "frequencyRank": 132,
+    "frequencyRank": 77,
     "tags": [
       "5000"
     ]
@@ -1129,257 +687,31 @@
     "reading": "けいさつにれんらくする",
     "meaning": "to contact the police",
     "context": "neighborhood",
-    "frequencyRank": 133
-  },
-  {
-    "word": "心当たり",
-    "reading": "こころあたり",
-    "meaning": "any idea",
-    "context": "neighborhood",
-    "frequencyRank": 134
-  },
-  {
-    "word": "財布",
-    "reading": "さいふ",
-    "meaning": "wallet",
-    "context": "neighborhood",
-    "frequencyRank": 135,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "探す",
-    "reading": "さがす",
-    "meaning": "to look for",
-    "context": "neighborhood",
-    "frequencyRank": 136,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "先ほど",
-    "reading": "さきほど",
-    "meaning": "just a little while ago",
-    "context": "neighborhood",
-    "frequencyRank": 137
-  },
-  {
-    "word": "さっき",
-    "reading": "さっき",
-    "meaning": "a short while ago",
-    "context": "neighborhood",
-    "frequencyRank": 138,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "試着室",
-    "reading": "しちゃくしつ",
-    "meaning": "fitting room",
-    "context": "neighborhood",
-    "frequencyRank": 139
-  },
-  {
-    "word": "試着する",
-    "reading": "しちゃくする",
-    "meaning": "to try on",
-    "context": "neighborhood",
-    "frequencyRank": 140
-  },
-  {
-    "word": "白",
-    "reading": "しろ",
-    "meaning": "white",
-    "context": "neighborhood",
-    "frequencyRank": 141,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "スイーツ",
-    "reading": "スイーツ",
-    "meaning": "sweets",
-    "context": "neighborhood",
-    "frequencyRank": 142
-  },
-  {
-    "word": "スタンプ",
-    "reading": "スタンプ",
-    "meaning": "stamp",
-    "context": "neighborhood",
-    "frequencyRank": 143
-  },
-  {
-    "word": "スタンプを押す",
-    "reading": "すたんぷをおす",
-    "meaning": "to put a stamp",
-    "context": "neighborhood",
-    "frequencyRank": 144
-  },
-  {
-    "word": "スマートフォン",
-    "reading": "スマートフォン",
-    "meaning": "smartphone",
-    "context": "neighborhood",
-    "frequencyRank": 145
-  },
-  {
-    "word": "スマホ",
-    "reading": "スマホ",
-    "meaning": "smartphone (casual)",
-    "context": "neighborhood",
-    "frequencyRank": 146
-  },
-  {
-    "word": "セーター",
-    "reading": "セーター",
-    "meaning": "sweater",
-    "context": "neighborhood",
-    "frequencyRank": 147
-  },
-  {
-    "word": "セール",
-    "reading": "セール",
-    "meaning": "sale",
-    "context": "neighborhood",
-    "frequencyRank": 148
-  },
-  {
-    "word": "～cm",
-    "reading": "～センチ",
-    "meaning": "～ cm",
-    "context": "neighborhood",
-    "frequencyRank": 149
-  },
-  {
-    "word": "全品",
-    "reading": "ぜんぴん",
-    "meaning": "all items",
-    "context": "neighborhood",
-    "frequencyRank": 150
-  },
-  {
-    "word": "ソファ",
-    "reading": "ソファ",
-    "meaning": "sofa",
-    "context": "neighborhood",
-    "frequencyRank": 151
+    "frequencyRank": 78
   },
   {
     "word": "ただいま",
     "reading": "ただいま",
     "meaning": "currently",
     "context": "neighborhood",
-    "frequencyRank": 152,
+    "frequencyRank": 79,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "茶色",
-    "reading": "ちゃいろ",
-    "meaning": "brown",
-    "context": "neighborhood",
-    "frequencyRank": 153
-  },
-  {
-    "word": "駐輪場",
-    "reading": "ちゅうりんじょう",
-    "meaning": "bicycle parking area",
-    "context": "neighborhood",
-    "frequencyRank": 154
   },
   {
     "word": "ついている",
     "reading": "ついている",
     "meaning": "has / is attached",
     "context": "neighborhood",
-    "frequencyRank": 155
-  },
-  {
-    "word": "通常どおり",
-    "reading": "つうじょうどおり",
-    "meaning": "as usual",
-    "context": "neighborhood",
-    "frequencyRank": 156
+    "frequencyRank": 80
   },
   {
     "word": "つながる",
     "reading": "つながる",
     "meaning": "to connect",
     "context": "neighborhood",
-    "frequencyRank": 157,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "特徴",
-    "reading": "とくちょう",
-    "meaning": "feature",
-    "context": "neighborhood",
-    "frequencyRank": 158,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "届く",
-    "reading": "とどく",
-    "meaning": "to be handed in",
-    "context": "neighborhood",
-    "frequencyRank": 159,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "停める",
-    "reading": "とめる",
-    "meaning": "to park",
-    "context": "neighborhood",
-    "frequencyRank": 160
-  },
-  {
-    "word": "とる",
-    "reading": "とる",
-    "meaning": "to steal",
-    "context": "neighborhood",
-    "frequencyRank": 161,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "なくす",
-    "reading": "なくす",
-    "meaning": "to lose",
-    "context": "neighborhood",
-    "frequencyRank": 162,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "盗む",
-    "reading": "ぬすむ",
-    "meaning": "to steal",
-    "context": "neighborhood",
-    "frequencyRank": 163,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "値段",
-    "reading": "ねだん",
-    "meaning": "price",
-    "context": "neighborhood",
-    "frequencyRank": 164,
+    "frequencyRank": 81,
     "tags": [
       "5000"
     ]
@@ -1389,7 +721,7 @@
     "reading": "はで",
     "meaning": "flashy",
     "context": "neighborhood",
-    "frequencyRank": 165,
+    "frequencyRank": 82,
     "tags": [
       "5000"
     ]
@@ -1399,993 +731,38 @@
     "reading": "ひろば",
     "meaning": "square / open space",
     "context": "neighborhood",
-    "frequencyRank": 166,
+    "frequencyRank": 83,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "ピンク",
-    "reading": "ピンク",
-    "meaning": "pink",
-    "context": "neighborhood",
-    "frequencyRank": 167,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "フードコート",
-    "reading": "フードコート",
-    "meaning": "food court",
-    "context": "neighborhood",
-    "frequencyRank": 168
-  },
-  {
-    "word": "婦人服",
-    "reading": "ふじんふく",
-    "meaning": "women's clothing",
-    "context": "neighborhood",
-    "frequencyRank": 169
-  },
-  {
-    "word": "フリー",
-    "reading": "フリー",
-    "meaning": "one size fits all",
-    "context": "neighborhood",
-    "frequencyRank": 170
-  },
-  {
-    "word": "ベージュ",
-    "reading": "ベージュ",
-    "meaning": "beige",
-    "context": "neighborhood",
-    "frequencyRank": 171
-  },
-  {
-    "word": "変更",
-    "reading": "へんこう",
-    "meaning": "change",
-    "context": "neighborhood",
-    "frequencyRank": 172,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "ポイントカード",
-    "reading": "ポイントカード",
-    "meaning": "point card",
-    "context": "neighborhood",
-    "frequencyRank": 173
-  },
-  {
-    "word": "見つかる",
-    "reading": "みつかる",
-    "meaning": "to find",
-    "context": "neighborhood",
-    "frequencyRank": 174
   },
   {
     "word": "もしかしたら",
     "reading": "もしかしたら",
     "meaning": "maybe",
     "context": "neighborhood",
-    "frequencyRank": 175
-  },
-  {
-    "word": "レシート",
-    "reading": "レシート",
-    "meaning": "receipt",
-    "context": "neighborhood",
-    "frequencyRank": 176
-  },
-  {
-    "word": "レストラン街",
-    "reading": "れすとらんがい",
-    "meaning": "restaurant area",
-    "context": "neighborhood",
-    "frequencyRank": 177
+    "frequencyRank": 84
   },
   {
     "word": "連絡をとる",
     "reading": "れんらくをとる",
     "meaning": "to get in touch",
     "context": "neighborhood",
-    "frequencyRank": 178
+    "frequencyRank": 85
   },
   {
     "word": "あれ？",
     "reading": "あれ？",
     "meaning": "Huh?",
     "context": "neighborhood",
-    "frequencyRank": 179
-  },
-  {
-    "word": "お伝えしたいことがございます",
-    "reading": "おつたえしたいことがございます",
-    "meaning": "I have some information for you.",
-    "context": "neighborhood",
-    "frequencyRank": 180
-  },
-  {
-    "word": "お持ちください",
-    "reading": "おもちください",
-    "meaning": "Please bring (it).",
-    "context": "neighborhood",
-    "frequencyRank": 181
-  },
-  {
-    "word": "お呼び出しを申し上げます",
-    "reading": "およびだしをもうしあげます",
-    "meaning": "I would like to call (a customer).",
-    "context": "neighborhood",
-    "frequencyRank": 182
-  },
-  {
-    "word": "くり返しご案内いたします",
-    "reading": "くりかえしごあんないいたします",
-    "meaning": "To repeat the information.",
-    "context": "neighborhood",
-    "frequencyRank": 183
-  },
-  {
-    "word": "ご案内いたします",
-    "reading": "ごあんないいたします",
-    "meaning": "I'll show you where it is.",
-    "context": "neighborhood",
-    "frequencyRank": 184
-  },
-  {
-    "word": "ごゆっくりごらんください",
-    "reading": "ごゆっくりごらんください",
-    "meaning": "Please take your time looking around.",
-    "context": "neighborhood",
-    "frequencyRank": 185
-  },
-  {
-    "word": "どうなさいましたか？",
-    "reading": "どうなさいましたか？",
-    "meaning": "Is something the matter?",
-    "context": "neighborhood",
-    "frequencyRank": 186
-  },
-  {
-    "word": "どうなさいますか？",
-    "reading": "どうなさいますか？",
-    "meaning": "What would you like to do?",
-    "context": "neighborhood",
-    "frequencyRank": 187
-  },
-  {
-    "word": "名前と連絡先をお書きください",
-    "reading": "なまえとれんらくさきをおかきください",
-    "meaning": "Please write your name and contact information.",
-    "context": "neighborhood",
-    "frequencyRank": 188
-  },
-  {
-    "word": "よろしければ",
-    "reading": "よろしければ",
-    "meaning": "if you want",
-    "context": "neighborhood",
-    "frequencyRank": 189
-  },
-  {
-    "word": "アイロン",
-    "reading": "アイロン",
-    "meaning": "iron",
-    "context": "neighborhood",
-    "frequencyRank": 190
-  },
-  {
-    "word": "合わせて",
-    "reading": "あわせて",
-    "meaning": "to add up to",
-    "context": "neighborhood",
-    "frequencyRank": 191
-  },
-  {
-    "word": "イヤホン",
-    "reading": "イヤホン",
-    "meaning": "earphones",
-    "context": "neighborhood",
-    "frequencyRank": 192
-  },
-  {
-    "word": "動かす",
-    "reading": "うごかす",
-    "meaning": "to move around",
-    "context": "neighborhood",
-    "frequencyRank": 193,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "エコモード",
-    "reading": "エコモード",
-    "meaning": "eco mode",
-    "context": "neighborhood",
-    "frequencyRank": 194
-  },
-  {
-    "word": "音",
-    "reading": "おと",
-    "meaning": "sound",
-    "context": "neighborhood",
-    "frequencyRank": 195,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "重い",
-    "reading": "おもい",
-    "meaning": "heavy",
-    "context": "neighborhood",
-    "frequencyRank": 196,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "重さ",
-    "reading": "おもさ",
-    "meaning": "weight",
-    "context": "neighborhood",
-    "frequencyRank": 197,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "カーペット",
-    "reading": "カーペット",
-    "meaning": "carpet",
-    "context": "neighborhood",
-    "frequencyRank": 198
-  },
-  {
-    "word": "開店",
-    "reading": "かいてん",
-    "meaning": "opening",
-    "context": "neighborhood",
-    "frequencyRank": 199
-  },
-  {
-    "word": "価格",
-    "reading": "かかく",
-    "meaning": "price",
-    "context": "neighborhood",
-    "frequencyRank": 200,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "かかる",
-    "reading": "かかる",
-    "meaning": "to cost",
-    "context": "neighborhood",
-    "frequencyRank": 201,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "軽い",
-    "reading": "かるい",
-    "meaning": "lightweight",
-    "context": "neighborhood",
-    "frequencyRank": 202,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "変わる",
-    "reading": "かわる",
-    "meaning": "to change",
-    "context": "neighborhood",
-    "frequencyRank": 203,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "傷",
-    "reading": "きず",
-    "meaning": "scratch",
-    "context": "neighborhood",
-    "frequencyRank": 204,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "機能",
-    "reading": "きのう",
-    "meaning": "function",
-    "context": "neighborhood",
-    "frequencyRank": 205,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "比べる",
-    "reading": "くらべる",
-    "meaning": "to compare",
-    "context": "neighborhood",
-    "frequencyRank": 206,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "車を出す",
-    "reading": "くるまをだす",
-    "meaning": "to give a ride",
-    "context": "neighborhood",
-    "frequencyRank": 207
-  },
-  {
-    "word": "～合",
-    "reading": "～ごう",
-    "meaning": "～ cups (unit of volume for rice, about 180 ml)",
-    "context": "neighborhood",
-    "frequencyRank": 208
-  },
-  {
-    "word": "購入する",
-    "reading": "こうにゅうする",
-    "meaning": "to buy",
-    "context": "neighborhood",
-    "frequencyRank": 209
-  },
-  {
-    "word": "国道沿い",
-    "reading": "こくどうぞい",
-    "meaning": "along the National Route",
-    "context": "neighborhood",
-    "frequencyRank": 210
-  },
-  {
-    "word": "～込み",
-    "reading": "～こみ",
-    "meaning": "including ～",
-    "context": "neighborhood",
-    "frequencyRank": 211
-  },
-  {
-    "word": "しっかり",
-    "reading": "しっかり",
-    "meaning": "thoroughly",
-    "context": "neighborhood",
-    "frequencyRank": 212,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "絞り込み",
-    "reading": "しぼりこみ",
-    "meaning": "narrow down",
-    "context": "neighborhood",
-    "frequencyRank": 213
-  },
-  {
-    "word": "重視する",
-    "reading": "じゅうしする",
-    "meaning": "to prioritize",
-    "context": "neighborhood",
-    "frequencyRank": 214
-  },
-  {
-    "word": "充電",
-    "reading": "じゅうでん",
-    "meaning": "charge",
-    "context": "neighborhood",
-    "frequencyRank": 215
-  },
-  {
-    "word": "～順",
-    "reading": "～じゅん",
-    "meaning": "in ～ order",
-    "context": "neighborhood",
-    "frequencyRank": 216
-  },
-  {
-    "word": "使用",
-    "reading": "しよう",
-    "meaning": "use",
-    "context": "neighborhood",
-    "frequencyRank": 217,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "状態",
-    "reading": "じょうたい",
-    "meaning": "condition",
-    "context": "neighborhood",
-    "frequencyRank": 218,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "消費税",
-    "reading": "しょうひぜい",
-    "meaning": "consumption tax",
-    "context": "neighborhood",
-    "frequencyRank": 219
-  },
-  {
-    "word": "商品",
-    "reading": "しょうひん",
-    "meaning": "products",
-    "context": "neighborhood",
-    "frequencyRank": 220,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "シンプル",
-    "reading": "シンプル",
-    "meaning": "simple",
-    "context": "neighborhood",
-    "frequencyRank": 221,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "炊飯器",
-    "reading": "すいはんき",
-    "meaning": "rice cooker",
-    "context": "neighborhood",
-    "frequencyRank": 222
-  },
-  {
-    "word": "ストーブ",
-    "reading": "ストーブ",
-    "meaning": "heating stove",
-    "context": "neighborhood",
-    "frequencyRank": 223
-  },
-  {
-    "word": "税別",
-    "reading": "ぜいべつ",
-    "meaning": "price before tax",
-    "context": "neighborhood",
-    "frequencyRank": 224
-  },
-  {
-    "word": "説明書",
-    "reading": "せつめいしょ",
-    "meaning": "manual",
-    "context": "neighborhood",
-    "frequencyRank": 225
-  },
-  {
-    "word": "洗濯機",
-    "reading": "せんたくき",
-    "meaning": "washing machine",
-    "context": "neighborhood",
-    "frequencyRank": 226
-  },
-  {
-    "word": "扇風機",
-    "reading": "せんぷうき",
-    "meaning": "electric fan",
-    "context": "neighborhood",
-    "frequencyRank": 227
-  },
-  {
-    "word": "掃除機",
-    "reading": "そうじき",
-    "meaning": "vacuum cleaner",
-    "context": "neighborhood",
-    "frequencyRank": 228
-  },
-  {
-    "word": "相談",
-    "reading": "そうだん",
-    "meaning": "negotiate",
-    "context": "neighborhood",
-    "frequencyRank": 229,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "送料",
-    "reading": "そうりょう",
-    "meaning": "shipping cost",
-    "context": "neighborhood",
-    "frequencyRank": 230
-  },
-  {
-    "word": "送料込み",
-    "reading": "そうりょうこみ",
-    "meaning": "includes shipping cost",
-    "context": "neighborhood",
-    "frequencyRank": 231
-  },
-  {
-    "word": "畳",
-    "reading": "たたみ",
-    "meaning": "tatami",
-    "context": "neighborhood",
-    "frequencyRank": 232,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "タブレット",
-    "reading": "タブレット",
-    "meaning": "tablet",
-    "context": "neighborhood",
-    "frequencyRank": 233
-  },
-  {
-    "word": "貯まる",
-    "reading": "たまる",
-    "meaning": "to accumulate",
-    "context": "neighborhood",
-    "frequencyRank": 234
-  },
-  {
-    "word": "～つき",
-    "reading": "～つき",
-    "meaning": "with ～",
-    "context": "neighborhood",
-    "frequencyRank": 235
-  },
-  {
-    "word": "つく",
-    "reading": "つく",
-    "meaning": "to attach / to include",
-    "context": "neighborhood",
-    "frequencyRank": 236,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "デザイン",
-    "reading": "デザイン",
-    "meaning": "design",
-    "context": "neighborhood",
-    "frequencyRank": 237,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "手続き",
-    "reading": "てつづき",
-    "meaning": "process",
-    "context": "neighborhood",
-    "frequencyRank": 238,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "手元",
-    "reading": "てもと",
-    "meaning": "at hand / me",
-    "context": "neighborhood",
-    "frequencyRank": 239,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "テレビ",
-    "reading": "テレビ",
-    "meaning": "TV",
-    "context": "neighborhood",
-    "frequencyRank": 240,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "店員",
-    "reading": "てんいん",
-    "meaning": "store staff",
-    "context": "neighborhood",
-    "frequencyRank": 241,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "電気屋",
-    "reading": "でんきや",
-    "meaning": "electric appliance store",
-    "context": "neighborhood",
-    "frequencyRank": 242
-  },
-  {
-    "word": "電子レンジ",
-    "reading": "でんしレンジ",
-    "meaning": "microwave oven",
-    "context": "neighborhood",
-    "frequencyRank": 243
-  },
-  {
-    "word": "ドライヤー",
-    "reading": "ドライヤー",
-    "meaning": "dryer",
-    "context": "neighborhood",
-    "frequencyRank": 244
-  },
-  {
-    "word": "～抜き",
-    "reading": "～ぬき",
-    "meaning": "without ～",
-    "context": "neighborhood",
-    "frequencyRank": 245
-  },
-  {
-    "word": "～のみ",
-    "reading": "～のみ",
-    "meaning": "～ only",
-    "context": "neighborhood",
-    "frequencyRank": 246
-  },
-  {
-    "word": "配送",
-    "reading": "はいそう",
-    "meaning": "delivery",
-    "context": "neighborhood",
-    "frequencyRank": 247
-  },
-  {
-    "word": "配送料",
-    "reading": "はいそうりょう",
-    "meaning": "delivery charges",
-    "context": "neighborhood",
-    "frequencyRank": 248
-  },
-  {
-    "word": "パソコン",
-    "reading": "パソコン",
-    "meaning": "computer",
-    "context": "neighborhood",
-    "frequencyRank": 249,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "パワフル",
-    "reading": "パワフル",
-    "meaning": "powerful",
-    "context": "neighborhood",
-    "frequencyRank": 250
-  },
-  {
-    "word": "販売中",
-    "reading": "はんばいちゅう",
-    "meaning": "on sale",
-    "context": "neighborhood",
-    "frequencyRank": 251
-  },
-  {
-    "word": "ヒーター",
-    "reading": "ヒーター",
-    "meaning": "heater",
-    "context": "neighborhood",
-    "frequencyRank": 252
-  },
-  {
-    "word": "～引き",
-    "reading": "～びき",
-    "meaning": "～ discount",
-    "context": "neighborhood",
-    "frequencyRank": 253
-  },
-  {
-    "word": "表示",
-    "reading": "ひょうじ",
-    "meaning": "show",
-    "context": "neighborhood",
-    "frequencyRank": 254,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "複雑",
-    "reading": "ふくざつ",
-    "meaning": "complicated",
-    "context": "neighborhood",
-    "frequencyRank": 255,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "フリマサイト",
-    "reading": "フリマサイト",
-    "meaning": "flea market website",
-    "context": "neighborhood",
-    "frequencyRank": 256
-  },
-  {
-    "word": "別に",
-    "reading": "べつに",
-    "meaning": "separately",
-    "context": "neighborhood",
-    "frequencyRank": 257,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "ポイント",
-    "reading": "ポイント",
-    "meaning": "point",
-    "context": "neighborhood",
-    "frequencyRank": 258,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "ポット",
-    "reading": "ポット",
-    "meaning": "hot water dispenser",
-    "context": "neighborhood",
-    "frequencyRank": 259
-  },
-  {
-    "word": "メーカー",
-    "reading": "メーカー",
-    "meaning": "manufacturer",
-    "context": "neighborhood",
-    "frequencyRank": 260,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "持つ",
-    "reading": "もつ",
-    "meaning": "to carry",
-    "context": "neighborhood",
-    "frequencyRank": 261,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "モデル",
-    "reading": "モデル",
-    "meaning": "model",
-    "context": "neighborhood",
-    "frequencyRank": 262,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "安い順",
-    "reading": "やすいじゅん",
-    "meaning": "price in ascending order",
-    "context": "neighborhood",
-    "frequencyRank": 263
-  },
-  {
-    "word": "容量",
-    "reading": "ようりょう",
-    "meaning": "capacity",
-    "context": "neighborhood",
-    "frequencyRank": 264
-  },
-  {
-    "word": "汚れ",
-    "reading": "よごれ",
-    "meaning": "dirt",
-    "context": "neighborhood",
-    "frequencyRank": 265,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "予算オーバー",
-    "reading": "よさんオーバー",
-    "meaning": "over budget",
-    "context": "neighborhood",
-    "frequencyRank": 266
-  },
-  {
-    "word": "冷蔵庫",
-    "reading": "れいぞうこ",
-    "meaning": "refrigerator",
-    "context": "neighborhood",
-    "frequencyRank": 267,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "連続する",
-    "reading": "れんぞくする",
-    "meaning": "to continue",
-    "context": "neighborhood",
-    "frequencyRank": 268
-  },
-  {
-    "word": "ワイヤレス",
-    "reading": "ワイヤレス",
-    "meaning": "wireless",
-    "context": "neighborhood",
-    "frequencyRank": 269
-  },
-  {
-    "word": "割引",
-    "reading": "わりびき",
-    "meaning": "discount",
-    "context": "neighborhood",
-    "frequencyRank": 270
-  },
-  {
-    "word": "おいくらぐらいでお探しですか？",
-    "reading": "おいくらぐらいでおさがしですか？",
-    "meaning": "How much is your budget?",
-    "context": "neighborhood",
-    "frequencyRank": 271
-  },
-  {
-    "word": "どちらにお住まいですか？",
-    "reading": "どちらにおすまいですか？",
-    "meaning": "Where do you live?",
-    "context": "neighborhood",
-    "frequencyRank": 272
-  },
-  {
-    "word": "ポイント、ご利用になりますか？",
-    "reading": "ポイント、ごりようになりますか？",
-    "meaning": "Will you be using your points?",
-    "context": "neighborhood",
-    "frequencyRank": 273
-  },
-  {
-    "word": "安くなりますか？",
-    "reading": "やすくなりますか？",
-    "meaning": "Can you lower the price?",
-    "context": "neighborhood",
-    "frequencyRank": 274
-  },
-  {
-    "word": "地下",
-    "reading": "ちか",
-    "meaning": "Basement",
-    "context": "neighborhood",
-    "frequencyRank": 275,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "食料品",
-    "reading": "しょくりょうひん",
-    "meaning": "Food (groceries/provisions)",
-    "context": "neighborhood",
-    "frequencyRank": 276,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "化粧品",
-    "reading": "けしょうひん",
-    "meaning": "Cosmetics",
-    "context": "neighborhood",
-    "frequencyRank": 277,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "紳士服",
-    "reading": "しんしふく",
-    "meaning": "Men's wear",
-    "context": "neighborhood",
-    "frequencyRank": 278,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "電気製品",
-    "reading": "でんきせいひん",
-    "meaning": "Electrical Appliances",
-    "context": "neighborhood",
-    "frequencyRank": 279,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "子ども服",
-    "reading": "こどもふく",
-    "meaning": "Children's clothes",
-    "context": "neighborhood",
-    "frequencyRank": 280,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "文房具",
-    "reading": "ぶんぼうぐ",
-    "meaning": "Stationary; writing accessories",
-    "context": "neighborhood",
-    "frequencyRank": 281,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "スポーツ用品",
-    "reading": "スポーツようひん",
-    "meaning": "Sporting goods",
-    "context": "neighborhood",
-    "frequencyRank": 282,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "屋上",
-    "reading": "おくじょ",
-    "meaning": "Roof (rooftop terrace)",
-    "context": "neighborhood",
-    "frequencyRank": 283,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "買います",
-    "reading": "かいます",
-    "meaning": "Buy",
-    "context": "neighborhood",
-    "frequencyRank": 284,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "本屋",
-    "reading": "ほんや",
-    "meaning": "Book Shop",
-    "context": "neighborhood",
-    "frequencyRank": 285,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
+    "frequencyRank": 86
   },
   {
     "word": "県",
     "reading": "けん",
     "meaning": "Prefecture",
     "context": "neighborhood",
-    "frequencyRank": 286,
+    "frequencyRank": 87,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2396,7 +773,7 @@
     "reading": "となり",
     "meaning": "Next, next door",
     "context": "neighborhood",
-    "frequencyRank": 287,
+    "frequencyRank": 88,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2406,20 +783,10 @@
     "reading": "ちかく",
     "meaning": "Near, vicinity",
     "context": "neighborhood",
-    "frequencyRank": 288,
+    "frequencyRank": 89,
     "tags": [
       "minna-no-nihongo",
       "5000"
-    ]
-  },
-  {
-    "word": "買い物します",
-    "reading": "かいものします",
-    "meaning": "Do shopping",
-    "context": "neighborhood",
-    "frequencyRank": 289,
-    "tags": [
-      "minna-no-nihongo"
     ]
   },
   {
@@ -2427,7 +794,7 @@
     "reading": "きょうかい",
     "meaning": "Christian Church",
     "context": "neighborhood",
-    "frequencyRank": 290,
+    "frequencyRank": 90,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2438,70 +805,10 @@
     "reading": "ようちえん",
     "meaning": "Kindergarten",
     "context": "neighborhood",
-    "frequencyRank": 291,
+    "frequencyRank": 91,
     "tags": [
       "minna-no-nihongo",
       "5000"
-    ]
-  },
-  {
-    "word": "肉や",
-    "reading": "にくや",
-    "meaning": "Butcher's Shop",
-    "context": "neighborhood",
-    "frequencyRank": 292,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "魚屋",
-    "reading": "さかなや",
-    "meaning": "Fishmonger's",
-    "context": "neighborhood",
-    "frequencyRank": 293,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "酒屋",
-    "reading": "さかや",
-    "meaning": "Liquor Shop",
-    "context": "neighborhood",
-    "frequencyRank": 294,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "八百屋",
-    "reading": "やおや",
-    "meaning": "Vegetable Shop",
-    "context": "neighborhood",
-    "frequencyRank": 295,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "曲がります",
-    "reading": "まがります",
-    "meaning": "Turn to a direction",
-    "context": "neighborhood",
-    "frequencyRank": 296,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "売ります",
-    "reading": "うります",
-    "meaning": "Sell",
-    "context": "neighborhood",
-    "frequencyRank": 297,
-    "tags": [
-      "minna-no-nihongo"
     ]
   },
   {
@@ -2509,165 +816,9 @@
     "reading": "おてら",
     "meaning": "Buddhist Temple",
     "context": "neighborhood",
-    "frequencyRank": 298,
+    "frequencyRank": 92,
     "tags": [
       "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "交通",
-    "reading": "こうつう",
-    "meaning": "Transportation, Traffic",
-    "context": "neighborhood",
-    "frequencyRank": 299,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "渡ります",
-    "reading": "わたります",
-    "meaning": "Cross, pass [a bridge]",
-    "context": "neighborhood",
-    "frequencyRank": 300,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "歩道",
-    "reading": "ほどう",
-    "meaning": "Sidewalk",
-    "context": "neighborhood",
-    "frequencyRank": 301,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "車道",
-    "reading": "しゃどう",
-    "meaning": "Road",
-    "context": "neighborhood",
-    "frequencyRank": 302,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "高速道路",
-    "reading": "こうそくどうろ",
-    "meaning": "Expressway, motorway",
-    "context": "neighborhood",
-    "frequencyRank": 303,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "通り",
-    "reading": "とおり",
-    "meaning": "Street",
-    "context": "neighborhood",
-    "frequencyRank": 304,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "歩道橋",
-    "reading": "ほどうきょう",
-    "meaning": "Pedestrian bridge",
-    "context": "neighborhood",
-    "frequencyRank": 305,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "坂",
-    "reading": "さか",
-    "meaning": "Slope",
-    "context": "neighborhood",
-    "frequencyRank": 306,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "止まれ",
-    "reading": "とまれ",
-    "meaning": "Stop",
-    "context": "neighborhood",
-    "frequencyRank": 307,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "進入禁止",
-    "reading": "しんにゅうきんし",
-    "meaning": "No entry",
-    "context": "neighborhood",
-    "frequencyRank": 308,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "一方通行",
-    "reading": "いっぽうつうこう",
-    "meaning": "one way (traffic, street sign)",
-    "context": "neighborhood",
-    "frequencyRank": 309,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "駐車禁止",
-    "reading": "ちゅうしゃきんし",
-    "meaning": "No parking",
-    "context": "neighborhood",
-    "frequencyRank": 310,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "右折禁止",
-    "reading": "うせつきんｋし",
-    "meaning": "No turning right",
-    "context": "neighborhood",
-    "frequencyRank": 311,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "自動販売機",
-    "reading": "じどうはんばいき",
-    "meaning": "Vending Machine",
-    "context": "neighborhood",
-    "frequencyRank": 312,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "品物",
-    "reading": "しなもの",
-    "meaning": "Goods",
-    "context": "neighborhood",
-    "frequencyRank": 313,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
     ]
   },
   {
@@ -2675,30 +826,10 @@
     "reading": "いけ",
     "meaning": "Pond",
     "context": "neighborhood",
-    "frequencyRank": 314,
+    "frequencyRank": 93,
     "tags": [
       "minna-no-nihongo",
       "5000"
-    ]
-  },
-  {
-    "word": "工事中",
-    "reading": "こうじちゅう",
-    "meaning": "Under construction",
-    "context": "neighborhood",
-    "frequencyRank": 315,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "標識",
-    "reading": "ひょうしき",
-    "meaning": "Signs",
-    "context": "neighborhood",
-    "frequencyRank": 316,
-    "tags": [
-      "minna-no-nihongo"
     ]
   },
   {
@@ -2706,7 +837,7 @@
     "reading": "むら",
     "meaning": "Village",
     "context": "neighborhood",
-    "frequencyRank": 317,
+    "frequencyRank": 94,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2717,7 +848,7 @@
     "reading": "みなと",
     "meaning": "Harbor, port",
     "context": "neighborhood",
-    "frequencyRank": 318,
+    "frequencyRank": 95,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2728,7 +859,7 @@
     "reading": "けいかん",
     "meaning": "Policeman",
     "context": "neighborhood",
-    "frequencyRank": 319,
+    "frequencyRank": 96,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2738,279 +869,7 @@
     "reading": "そうおん",
     "meaning": "Noise",
     "context": "neighborhood",
-    "frequencyRank": 320,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "通ります",
-    "reading": "とおります",
-    "meaning": "Pass (along a street)",
-    "context": "neighborhood",
-    "frequencyRank": 321,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "洋服",
-    "reading": "ようふく",
-    "meaning": "Western clothes",
-    "context": "neighborhood",
-    "frequencyRank": 322,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "模様",
-    "reading": "もよう",
-    "meaning": "Pattern, Figure, Design",
-    "context": "neighborhood",
-    "frequencyRank": 323,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "縦じま",
-    "reading": "たてじま",
-    "meaning": "Vertical Stripes",
-    "context": "neighborhood",
-    "frequencyRank": 324,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "横じま",
-    "reading": "よこじま",
-    "meaning": "Horizontal Strips",
-    "context": "neighborhood",
-    "frequencyRank": 325,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "水玉",
-    "reading": "みずたま",
-    "meaning": "Polka-dot",
-    "context": "neighborhood",
-    "frequencyRank": 326,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "花柄",
-    "reading": "はながら",
-    "meaning": "Floral (flower) Print",
-    "context": "neighborhood",
-    "frequencyRank": 327,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "無地",
-    "reading": "むじ",
-    "meaning": "Plain",
-    "context": "neighborhood",
-    "frequencyRank": 328,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "取り替えます",
-    "reading": "とりかえます",
-    "meaning": "Exchange",
-    "context": "neighborhood",
-    "frequencyRank": 329,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "靴下",
-    "reading": "くつした",
-    "meaning": "Socks, Stockings",
-    "context": "neighborhood",
-    "frequencyRank": 330,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "「値段が」上がります",
-    "reading": "「ねだんが」あがります",
-    "meaning": "Rise (prices)",
-    "context": "neighborhood",
-    "frequencyRank": 331,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "「値段が」下がります",
-    "reading": "「ねだんが」さがります",
-    "meaning": "Fall (Prices)",
-    "context": "neighborhood",
-    "frequencyRank": 332,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "どうなさいますか",
-    "reading": "どうなさいますか",
-    "meaning": "What can I do for you?",
-    "context": "neighborhood",
-    "frequencyRank": 333,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "どういうふうになさいますか",
-    "reading": "どういうふうになさいますか",
-    "meaning": "How would you like it done?",
-    "context": "neighborhood",
-    "frequencyRank": 334,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "～みたいにしてください",
-    "reading": "～みたいにしてください",
-    "meaning": "Do it like~.",
-    "context": "neighborhood",
-    "frequencyRank": 335,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "これでよろしいでしょうか",
-    "reading": "これでよろしいでしょうか",
-    "meaning": "Would this be alright?",
-    "context": "neighborhood",
-    "frequencyRank": 336,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "剃る「髭、顔を～」",
-    "reading": "そる「ひげ、かおを～」",
-    "meaning": "Shave [Moustache, Face]",
-    "context": "neighborhood",
-    "frequencyRank": 337,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "耳が見えるくらいに切ってください",
-    "reading": "みみがみえるくらいにきってください",
-    "meaning": "Please cut it so that you can see my ears",
-    "context": "neighborhood",
-    "frequencyRank": 338,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "肩にかかるくらいにきってください",
-    "reading": "かたにかかるくらいにきってください",
-    "meaning": "Please cut it to shoulder length",
-    "context": "neighborhood",
-    "frequencyRank": 339,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "眉が隠れるくらいにきってください",
-    "reading": "眉が隠れるくらいにきってください",
-    "meaning": "Please cut it so that my eyebrows are covered",
-    "context": "neighborhood",
-    "frequencyRank": 340,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "１センチくらいきってください",
-    "reading": "１センチくらいきってください",
-    "meaning": "Please cut it about one centimeter",
-    "context": "neighborhood",
-    "frequencyRank": 341,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "この写真みたいに切ってください",
-    "reading": "このしゃしんみたいにきってください",
-    "meaning": "Please cut it so that it looks like this photograph",
-    "context": "neighborhood",
-    "frequencyRank": 342,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "おかっぱ",
-    "reading": "おかっぱ",
-    "meaning": "Bobbed Hair",
-    "context": "neighborhood",
-    "frequencyRank": 343,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "三つ編み",
-    "reading": "みつあみ",
-    "meaning": "Braids",
-    "context": "neighborhood",
-    "frequencyRank": 344,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "丸刈り",
-    "reading": "まるがり",
-    "meaning": "Close-cropped cut",
-    "context": "neighborhood",
-    "frequencyRank": 345,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "長髪",
-    "reading": "ちょうはつ",
-    "meaning": "Long hair",
-    "context": "neighborhood",
-    "frequencyRank": 346,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "保証書",
-    "reading": "ほしょうしょ",
-    "meaning": "Guarantee",
-    "context": "neighborhood",
-    "frequencyRank": 347,
+    "frequencyRank": 97,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3020,7 +879,7 @@
     "reading": "「～えん」さつ",
     "meaning": "[~Yen] note, bill",
     "context": "neighborhood",
-    "frequencyRank": 348,
+    "frequencyRank": 98,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3030,7 +889,7 @@
     "reading": "じんこう",
     "meaning": "Population",
     "context": "neighborhood",
-    "frequencyRank": 349,
+    "frequencyRank": 99,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -3041,181 +900,10 @@
     "reading": "こうがい",
     "meaning": "Suburbs",
     "context": "neighborhood",
-    "frequencyRank": 350,
+    "frequencyRank": 100,
     "tags": [
       "minna-no-nihongo",
       "5000"
-    ]
-  },
-  {
-    "word": "右折します",
-    "reading": "うせつします",
-    "meaning": "To turn right",
-    "context": "neighborhood",
-    "frequencyRank": 351,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "左折します",
-    "reading": "させつします",
-    "meaning": "To turn left",
-    "context": "neighborhood",
-    "frequencyRank": 352,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "閉店します",
-    "reading": "へいてんします",
-    "meaning": "To close a store",
-    "context": "neighborhood",
-    "frequencyRank": 353,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "開店します",
-    "reading": "かいてんします",
-    "meaning": "To open a store",
-    "context": "neighborhood",
-    "frequencyRank": 354,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "腕時計",
-    "reading": "うでどけい",
-    "meaning": "wristwatch",
-    "context": "neighborhood",
-    "frequencyRank": 355,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ジーンズ",
-    "reading": "ジーンズ",
-    "meaning": "jeans",
-    "context": "neighborhood",
-    "frequencyRank": 356,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "サイズ",
-    "reading": "サイズ",
-    "meaning": "size",
-    "context": "neighborhood",
-    "frequencyRank": 357,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "ヒール",
-    "reading": "ヒール",
-    "meaning": "(high) heels",
-    "context": "neighborhood",
-    "frequencyRank": 358,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ファスナー",
-    "reading": "ファスナー",
-    "meaning": "fastener",
-    "context": "neighborhood",
-    "frequencyRank": 359,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "もっと大きいかばんがほしい",
-    "reading": "もっとおおきいかばんがほしい",
-    "meaning": "“I want a larger bag”",
-    "context": "neighborhood",
-    "frequencyRank": 360,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "定休日",
-    "reading": "ていきゅうび",
-    "meaning": "regular holiday",
-    "context": "neighborhood",
-    "frequencyRank": 361,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "期間限定",
-    "reading": "きかんげんてい",
-    "meaning": "limited period",
-    "context": "neighborhood",
-    "frequencyRank": 362,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "タイムサービス",
-    "reading": "タイムサービス",
-    "meaning": "limited time offer",
-    "context": "neighborhood",
-    "frequencyRank": 363,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "半額",
-    "reading": "はんがく",
-    "meaning": "half-price",
-    "context": "neighborhood",
-    "frequencyRank": 364,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "フロアガイド",
-    "reading": "フロアガイド",
-    "meaning": "floor guide",
-    "context": "neighborhood",
-    "frequencyRank": 365,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "割引券",
-    "reading": "わりびきけん",
-    "meaning": "discount ticket",
-    "context": "neighborhood",
-    "frequencyRank": 366,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "割引する",
-    "reading": "わりびきする",
-    "meaning": "discount",
-    "context": "neighborhood",
-    "frequencyRank": 367,
-    "tags": [
-      "dekiru-nihongo"
     ]
   },
   {
@@ -3223,7 +911,7 @@
     "reading": "しみん",
     "meaning": "citizen",
     "context": "neighborhood",
-    "frequencyRank": 368,
+    "frequencyRank": 101,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -3234,17 +922,7 @@
     "reading": "～かいだて",
     "meaning": "building with ~ floors",
     "context": "neighborhood",
-    "frequencyRank": 369,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "駐車する",
-    "reading": "ちゅうしゃする",
-    "meaning": "park (a vehicle)",
-    "context": "neighborhood",
-    "frequencyRank": 370,
+    "frequencyRank": 102,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3254,17 +932,7 @@
     "reading": "どのへん",
     "meaning": "whereabouts",
     "context": "neighborhood",
-    "frequencyRank": 371,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ショッピングセンター",
-    "reading": "ショッピングセンター",
-    "meaning": "shopping center, mall",
-    "context": "neighborhood",
-    "frequencyRank": 372,
+    "frequencyRank": 103,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3274,7 +942,7 @@
     "reading": "まち",
     "meaning": "town",
     "context": "neighborhood",
-    "frequencyRank": 373,
+    "frequencyRank": 104,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -3285,7 +953,7 @@
     "reading": "きんじょのおじいさん",
     "meaning": "an old man in the neighbourhood",
     "context": "neighborhood",
-    "frequencyRank": 374,
+    "frequencyRank": 105,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3295,17 +963,7 @@
     "reading": "きんじょのおばあさん",
     "meaning": "an old woman in the neighbourhood",
     "context": "neighborhood",
-    "frequencyRank": 375,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "発売する",
-    "reading": "はつばいする",
-    "meaning": "sell (release for sale, dictionary form)",
-    "context": "neighborhood",
-    "frequencyRank": 376,
+    "frequencyRank": 106,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3315,7 +973,7 @@
     "reading": "きんじょのこども",
     "meaning": "neighborhood child",
     "context": "neighborhood",
-    "frequencyRank": 377,
+    "frequencyRank": 107,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3325,7 +983,7 @@
     "reading": "ちいき",
     "meaning": "region, area, zone, locality",
     "context": "neighborhood",
-    "frequencyRank": 378,
+    "frequencyRank": 108,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -3336,30 +994,9 @@
     "reading": "まねきねこ",
     "meaning": "Welcoming cat (Statue of a cat with its front paw beckoning customers that is used as a decoration for storefronts and other locations)",
     "context": "neighborhood",
-    "frequencyRank": 379,
+    "frequencyRank": 109,
     "tags": [
       "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "値段が下がる",
-    "reading": "ねだんがさがる",
-    "meaning": "the price drops",
-    "context": "neighborhood",
-    "frequencyRank": 380,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ポスター",
-    "reading": "ポスター",
-    "meaning": "poster",
-    "context": "neighborhood",
-    "frequencyRank": 381,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
     ]
   }
 ]

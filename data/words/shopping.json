@@ -1,0 +1,1779 @@
+[
+  {
+    "word": "ショッピングモール",
+    "reading": "ショッピングモール",
+    "meaning": "shopping mall",
+    "context": "shopping",
+    "frequencyRank": 1
+  },
+  {
+    "word": "アジア食材",
+    "reading": "アジアしょくざい",
+    "meaning": "Asian ingredients",
+    "context": "shopping",
+    "frequencyRank": 2
+  },
+  {
+    "word": "デパート",
+    "reading": "デパート",
+    "meaning": "department store",
+    "context": "shopping",
+    "frequencyRank": 3,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "案内する",
+    "reading": "あんないする",
+    "meaning": "to inform",
+    "context": "shopping",
+    "frequencyRank": 4
+  },
+  {
+    "word": "遺失物届",
+    "reading": "いしつぶつとどけ",
+    "meaning": "lost property report",
+    "context": "shopping",
+    "frequencyRank": 5
+  },
+  {
+    "word": "移動する",
+    "reading": "いどうする",
+    "meaning": "to move to",
+    "context": "shopping",
+    "frequencyRank": 6
+  },
+  {
+    "word": "インフォメーション",
+    "reading": "インフォメーション",
+    "meaning": "information desk",
+    "context": "shopping",
+    "frequencyRank": 7
+  },
+  {
+    "word": "海の幸",
+    "reading": "うみのさち",
+    "meaning": "seafood",
+    "context": "shopping",
+    "frequencyRank": 8
+  },
+  {
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning": "sales counter",
+    "context": "shopping",
+    "frequencyRank": 9
+  },
+  {
+    "word": "営業時間",
+    "reading": "えいぎょうじかん",
+    "meaning": "open hours",
+    "context": "shopping",
+    "frequencyRank": 10
+  },
+  {
+    "word": "営業する",
+    "reading": "えいぎょうする",
+    "meaning": "to open / to do business",
+    "context": "shopping",
+    "frequencyRank": 11
+  },
+  {
+    "word": "S",
+    "reading": "エス",
+    "meaning": "small (size)",
+    "context": "shopping",
+    "frequencyRank": 12
+  },
+  {
+    "word": "XL",
+    "reading": "エックスエル",
+    "meaning": "extra large (size)",
+    "context": "shopping",
+    "frequencyRank": 13
+  },
+  {
+    "word": "M",
+    "reading": "エム",
+    "meaning": "medium (size)",
+    "context": "shopping",
+    "frequencyRank": 14
+  },
+  {
+    "word": "L",
+    "reading": "エル",
+    "meaning": "large (size)",
+    "context": "shopping",
+    "frequencyRank": 15
+  },
+  {
+    "word": "延長する",
+    "reading": "えんちょうする",
+    "meaning": "to extend",
+    "context": "shopping",
+    "frequencyRank": 16
+  },
+  {
+    "word": "お買い上げ",
+    "reading": "おかいあげ",
+    "meaning": "purchase",
+    "context": "shopping",
+    "frequencyRank": 17
+  },
+  {
+    "word": "落とし物",
+    "reading": "おとしもの",
+    "meaning": "lost and found item",
+    "context": "shopping",
+    "frequencyRank": 18
+  },
+  {
+    "word": "カーキ",
+    "reading": "カーキ",
+    "meaning": "khaki",
+    "context": "shopping",
+    "frequencyRank": 19
+  },
+  {
+    "word": "会員証",
+    "reading": "かいいんしょう",
+    "meaning": "membership card",
+    "context": "shopping",
+    "frequencyRank": 20
+  },
+  {
+    "word": "かぎ",
+    "reading": "かぎ",
+    "meaning": "key",
+    "context": "shopping",
+    "frequencyRank": 21
+  },
+  {
+    "word": "～限り",
+    "reading": "～かぎり",
+    "meaning": "～ only",
+    "context": "shopping",
+    "frequencyRank": 22
+  },
+  {
+    "word": "カバー",
+    "reading": "カバー",
+    "meaning": "cover",
+    "context": "shopping",
+    "frequencyRank": 23,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "黄色",
+    "reading": "きいろ",
+    "meaning": "yellow",
+    "context": "shopping",
+    "frequencyRank": 24,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "機種",
+    "reading": "きしゅ",
+    "meaning": "model (of a device)",
+    "context": "shopping",
+    "frequencyRank": 25
+  },
+  {
+    "word": "気づく",
+    "reading": "きづく",
+    "meaning": "to notice",
+    "context": "shopping",
+    "frequencyRank": 26
+  },
+  {
+    "word": "くり返し",
+    "reading": "くりかえし",
+    "meaning": "repeat",
+    "context": "shopping",
+    "frequencyRank": 27
+  },
+  {
+    "word": "グレー",
+    "reading": "グレー",
+    "meaning": "gray",
+    "context": "shopping",
+    "frequencyRank": 28
+  },
+  {
+    "word": "黒",
+    "reading": "くろ",
+    "meaning": "black",
+    "context": "shopping",
+    "frequencyRank": 29,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "心当たり",
+    "reading": "こころあたり",
+    "meaning": "any idea",
+    "context": "shopping",
+    "frequencyRank": 30
+  },
+  {
+    "word": "財布",
+    "reading": "さいふ",
+    "meaning": "wallet",
+    "context": "shopping",
+    "frequencyRank": 31,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "探す",
+    "reading": "さがす",
+    "meaning": "to look for",
+    "context": "shopping",
+    "frequencyRank": 32,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "先ほど",
+    "reading": "さきほど",
+    "meaning": "just a little while ago",
+    "context": "shopping",
+    "frequencyRank": 33
+  },
+  {
+    "word": "さっき",
+    "reading": "さっき",
+    "meaning": "a short while ago",
+    "context": "shopping",
+    "frequencyRank": 34,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "試着室",
+    "reading": "しちゃくしつ",
+    "meaning": "fitting room",
+    "context": "shopping",
+    "frequencyRank": 35
+  },
+  {
+    "word": "試着する",
+    "reading": "しちゃくする",
+    "meaning": "to try on",
+    "context": "shopping",
+    "frequencyRank": 36
+  },
+  {
+    "word": "白",
+    "reading": "しろ",
+    "meaning": "white",
+    "context": "shopping",
+    "frequencyRank": 37,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "スイーツ",
+    "reading": "スイーツ",
+    "meaning": "sweets",
+    "context": "shopping",
+    "frequencyRank": 38
+  },
+  {
+    "word": "スタンプ",
+    "reading": "スタンプ",
+    "meaning": "stamp",
+    "context": "shopping",
+    "frequencyRank": 39
+  },
+  {
+    "word": "スタンプを押す",
+    "reading": "すたんぷをおす",
+    "meaning": "to put a stamp",
+    "context": "shopping",
+    "frequencyRank": 40
+  },
+  {
+    "word": "スマートフォン",
+    "reading": "スマートフォン",
+    "meaning": "smartphone",
+    "context": "shopping",
+    "frequencyRank": 41
+  },
+  {
+    "word": "スマホ",
+    "reading": "スマホ",
+    "meaning": "smartphone (casual)",
+    "context": "shopping",
+    "frequencyRank": 42
+  },
+  {
+    "word": "セーター",
+    "reading": "セーター",
+    "meaning": "sweater",
+    "context": "shopping",
+    "frequencyRank": 43
+  },
+  {
+    "word": "セール",
+    "reading": "セール",
+    "meaning": "sale",
+    "context": "shopping",
+    "frequencyRank": 44
+  },
+  {
+    "word": "～cm",
+    "reading": "～センチ",
+    "meaning": "～ cm",
+    "context": "shopping",
+    "frequencyRank": 45
+  },
+  {
+    "word": "全品",
+    "reading": "ぜんぴん",
+    "meaning": "all items",
+    "context": "shopping",
+    "frequencyRank": 46
+  },
+  {
+    "word": "ソファ",
+    "reading": "ソファ",
+    "meaning": "sofa",
+    "context": "shopping",
+    "frequencyRank": 47
+  },
+  {
+    "word": "茶色",
+    "reading": "ちゃいろ",
+    "meaning": "brown",
+    "context": "shopping",
+    "frequencyRank": 48
+  },
+  {
+    "word": "通常どおり",
+    "reading": "つうじょうどおり",
+    "meaning": "as usual",
+    "context": "shopping",
+    "frequencyRank": 49
+  },
+  {
+    "word": "特徴",
+    "reading": "とくちょう",
+    "meaning": "feature",
+    "context": "shopping",
+    "frequencyRank": 50,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "届く",
+    "reading": "とどく",
+    "meaning": "to be handed in",
+    "context": "shopping",
+    "frequencyRank": 51,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "とる",
+    "reading": "とる",
+    "meaning": "to steal",
+    "context": "shopping",
+    "frequencyRank": 52,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "なくす",
+    "reading": "なくす",
+    "meaning": "to lose",
+    "context": "shopping",
+    "frequencyRank": 53,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "meaning": "to steal",
+    "context": "shopping",
+    "frequencyRank": 54,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "値段",
+    "reading": "ねだん",
+    "meaning": "price",
+    "context": "shopping",
+    "frequencyRank": 55,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ピンク",
+    "reading": "ピンク",
+    "meaning": "pink",
+    "context": "shopping",
+    "frequencyRank": 56,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "フードコート",
+    "reading": "フードコート",
+    "meaning": "food court",
+    "context": "shopping",
+    "frequencyRank": 57
+  },
+  {
+    "word": "婦人服",
+    "reading": "ふじんふく",
+    "meaning": "women's clothing",
+    "context": "shopping",
+    "frequencyRank": 58
+  },
+  {
+    "word": "フリー",
+    "reading": "フリー",
+    "meaning": "one size fits all",
+    "context": "shopping",
+    "frequencyRank": 59
+  },
+  {
+    "word": "ベージュ",
+    "reading": "ベージュ",
+    "meaning": "beige",
+    "context": "shopping",
+    "frequencyRank": 60
+  },
+  {
+    "word": "変更",
+    "reading": "へんこう",
+    "meaning": "change",
+    "context": "shopping",
+    "frequencyRank": 61,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ポイントカード",
+    "reading": "ポイントカード",
+    "meaning": "point card",
+    "context": "shopping",
+    "frequencyRank": 62
+  },
+  {
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meaning": "to find",
+    "context": "shopping",
+    "frequencyRank": 63
+  },
+  {
+    "word": "レシート",
+    "reading": "レシート",
+    "meaning": "receipt",
+    "context": "shopping",
+    "frequencyRank": 64
+  },
+  {
+    "word": "レストラン街",
+    "reading": "れすとらんがい",
+    "meaning": "restaurant area",
+    "context": "shopping",
+    "frequencyRank": 65
+  },
+  {
+    "word": "お伝えしたいことがございます",
+    "reading": "おつたえしたいことがございます",
+    "meaning": "I have some information for you.",
+    "context": "shopping",
+    "frequencyRank": 66
+  },
+  {
+    "word": "お持ちください",
+    "reading": "おもちください",
+    "meaning": "Please bring (it).",
+    "context": "shopping",
+    "frequencyRank": 67
+  },
+  {
+    "word": "お呼び出しを申し上げます",
+    "reading": "およびだしをもうしあげます",
+    "meaning": "I would like to call (a customer).",
+    "context": "shopping",
+    "frequencyRank": 68
+  },
+  {
+    "word": "くり返しご案内いたします",
+    "reading": "くりかえしごあんないいたします",
+    "meaning": "To repeat the information.",
+    "context": "shopping",
+    "frequencyRank": 69
+  },
+  {
+    "word": "ご案内いたします",
+    "reading": "ごあんないいたします",
+    "meaning": "I'll show you where it is.",
+    "context": "shopping",
+    "frequencyRank": 70
+  },
+  {
+    "word": "ごゆっくりごらんください",
+    "reading": "ごゆっくりごらんください",
+    "meaning": "Please take your time looking around.",
+    "context": "shopping",
+    "frequencyRank": 71
+  },
+  {
+    "word": "どうなさいましたか？",
+    "reading": "どうなさいましたか？",
+    "meaning": "Is something the matter?",
+    "context": "shopping",
+    "frequencyRank": 72
+  },
+  {
+    "word": "どうなさいますか？",
+    "reading": "どうなさいますか？",
+    "meaning": "What would you like to do?",
+    "context": "shopping",
+    "frequencyRank": 73
+  },
+  {
+    "word": "名前と連絡先をお書きください",
+    "reading": "なまえとれんらくさきをおかきください",
+    "meaning": "Please write your name and contact information.",
+    "context": "shopping",
+    "frequencyRank": 74
+  },
+  {
+    "word": "よろしければ",
+    "reading": "よろしければ",
+    "meaning": "if you want",
+    "context": "shopping",
+    "frequencyRank": 75
+  },
+  {
+    "word": "アイロン",
+    "reading": "アイロン",
+    "meaning": "iron",
+    "context": "shopping",
+    "frequencyRank": 76
+  },
+  {
+    "word": "合わせて",
+    "reading": "あわせて",
+    "meaning": "to add up to",
+    "context": "shopping",
+    "frequencyRank": 77
+  },
+  {
+    "word": "イヤホン",
+    "reading": "イヤホン",
+    "meaning": "earphones",
+    "context": "shopping",
+    "frequencyRank": 78
+  },
+  {
+    "word": "動かす",
+    "reading": "うごかす",
+    "meaning": "to move around",
+    "context": "shopping",
+    "frequencyRank": 79,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "エコモード",
+    "reading": "エコモード",
+    "meaning": "eco mode",
+    "context": "shopping",
+    "frequencyRank": 80
+  },
+  {
+    "word": "音",
+    "reading": "おと",
+    "meaning": "sound",
+    "context": "shopping",
+    "frequencyRank": 81,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "重い",
+    "reading": "おもい",
+    "meaning": "heavy",
+    "context": "shopping",
+    "frequencyRank": 82,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "重さ",
+    "reading": "おもさ",
+    "meaning": "weight",
+    "context": "shopping",
+    "frequencyRank": 83,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "カーペット",
+    "reading": "カーペット",
+    "meaning": "carpet",
+    "context": "shopping",
+    "frequencyRank": 84
+  },
+  {
+    "word": "開店",
+    "reading": "かいてん",
+    "meaning": "opening",
+    "context": "shopping",
+    "frequencyRank": 85
+  },
+  {
+    "word": "価格",
+    "reading": "かかく",
+    "meaning": "price",
+    "context": "shopping",
+    "frequencyRank": 86,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "かかる",
+    "reading": "かかる",
+    "meaning": "to cost",
+    "context": "shopping",
+    "frequencyRank": 87,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "軽い",
+    "reading": "かるい",
+    "meaning": "lightweight",
+    "context": "shopping",
+    "frequencyRank": 88,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "変わる",
+    "reading": "かわる",
+    "meaning": "to change",
+    "context": "shopping",
+    "frequencyRank": 89,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "傷",
+    "reading": "きず",
+    "meaning": "scratch",
+    "context": "shopping",
+    "frequencyRank": 90,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "機能",
+    "reading": "きのう",
+    "meaning": "function",
+    "context": "shopping",
+    "frequencyRank": 91,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaning": "to compare",
+    "context": "shopping",
+    "frequencyRank": 92,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "車を出す",
+    "reading": "くるまをだす",
+    "meaning": "to give a ride",
+    "context": "shopping",
+    "frequencyRank": 93
+  },
+  {
+    "word": "～合",
+    "reading": "～ごう",
+    "meaning": "～ cups (unit of volume for rice, about 180 ml)",
+    "context": "shopping",
+    "frequencyRank": 94
+  },
+  {
+    "word": "購入する",
+    "reading": "こうにゅうする",
+    "meaning": "to buy",
+    "context": "shopping",
+    "frequencyRank": 95
+  },
+  {
+    "word": "国道沿い",
+    "reading": "こくどうぞい",
+    "meaning": "along the National Route",
+    "context": "shopping",
+    "frequencyRank": 96
+  },
+  {
+    "word": "～込み",
+    "reading": "～こみ",
+    "meaning": "including ～",
+    "context": "shopping",
+    "frequencyRank": 97
+  },
+  {
+    "word": "しっかり",
+    "reading": "しっかり",
+    "meaning": "thoroughly",
+    "context": "shopping",
+    "frequencyRank": 98,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "絞り込み",
+    "reading": "しぼりこみ",
+    "meaning": "narrow down",
+    "context": "shopping",
+    "frequencyRank": 99
+  },
+  {
+    "word": "重視する",
+    "reading": "じゅうしする",
+    "meaning": "to prioritize",
+    "context": "shopping",
+    "frequencyRank": 100
+  },
+  {
+    "word": "充電",
+    "reading": "じゅうでん",
+    "meaning": "charge",
+    "context": "shopping",
+    "frequencyRank": 101
+  },
+  {
+    "word": "～順",
+    "reading": "～じゅん",
+    "meaning": "in ～ order",
+    "context": "shopping",
+    "frequencyRank": 102
+  },
+  {
+    "word": "使用",
+    "reading": "しよう",
+    "meaning": "use",
+    "context": "shopping",
+    "frequencyRank": 103,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "状態",
+    "reading": "じょうたい",
+    "meaning": "condition",
+    "context": "shopping",
+    "frequencyRank": 104,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "消費税",
+    "reading": "しょうひぜい",
+    "meaning": "consumption tax",
+    "context": "shopping",
+    "frequencyRank": 105
+  },
+  {
+    "word": "商品",
+    "reading": "しょうひん",
+    "meaning": "products",
+    "context": "shopping",
+    "frequencyRank": 106,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "シンプル",
+    "reading": "シンプル",
+    "meaning": "simple",
+    "context": "shopping",
+    "frequencyRank": 107,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "炊飯器",
+    "reading": "すいはんき",
+    "meaning": "rice cooker",
+    "context": "shopping",
+    "frequencyRank": 108
+  },
+  {
+    "word": "ストーブ",
+    "reading": "ストーブ",
+    "meaning": "heating stove",
+    "context": "shopping",
+    "frequencyRank": 109
+  },
+  {
+    "word": "税別",
+    "reading": "ぜいべつ",
+    "meaning": "price before tax",
+    "context": "shopping",
+    "frequencyRank": 110
+  },
+  {
+    "word": "説明書",
+    "reading": "せつめいしょ",
+    "meaning": "manual",
+    "context": "shopping",
+    "frequencyRank": 111
+  },
+  {
+    "word": "洗濯機",
+    "reading": "せんたくき",
+    "meaning": "washing machine",
+    "context": "shopping",
+    "frequencyRank": 112
+  },
+  {
+    "word": "扇風機",
+    "reading": "せんぷうき",
+    "meaning": "electric fan",
+    "context": "shopping",
+    "frequencyRank": 113
+  },
+  {
+    "word": "掃除機",
+    "reading": "そうじき",
+    "meaning": "vacuum cleaner",
+    "context": "shopping",
+    "frequencyRank": 114
+  },
+  {
+    "word": "相談",
+    "reading": "そうだん",
+    "meaning": "negotiate",
+    "context": "shopping",
+    "frequencyRank": 115,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "送料",
+    "reading": "そうりょう",
+    "meaning": "shipping cost",
+    "context": "shopping",
+    "frequencyRank": 116
+  },
+  {
+    "word": "送料込み",
+    "reading": "そうりょうこみ",
+    "meaning": "includes shipping cost",
+    "context": "shopping",
+    "frequencyRank": 117
+  },
+  {
+    "word": "畳",
+    "reading": "たたみ",
+    "meaning": "tatami",
+    "context": "shopping",
+    "frequencyRank": 118,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "タブレット",
+    "reading": "タブレット",
+    "meaning": "tablet",
+    "context": "shopping",
+    "frequencyRank": 119
+  },
+  {
+    "word": "貯まる",
+    "reading": "たまる",
+    "meaning": "to accumulate",
+    "context": "shopping",
+    "frequencyRank": 120
+  },
+  {
+    "word": "～つき",
+    "reading": "～つき",
+    "meaning": "with ～",
+    "context": "shopping",
+    "frequencyRank": 121
+  },
+  {
+    "word": "つく",
+    "reading": "つく",
+    "meaning": "to attach / to include",
+    "context": "shopping",
+    "frequencyRank": 122,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "デザイン",
+    "reading": "デザイン",
+    "meaning": "design",
+    "context": "shopping",
+    "frequencyRank": 123,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "手続き",
+    "reading": "てつづき",
+    "meaning": "process",
+    "context": "shopping",
+    "frequencyRank": 124,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "手元",
+    "reading": "てもと",
+    "meaning": "at hand / me",
+    "context": "shopping",
+    "frequencyRank": 125,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "テレビ",
+    "reading": "テレビ",
+    "meaning": "TV",
+    "context": "shopping",
+    "frequencyRank": 126,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning": "store staff",
+    "context": "shopping",
+    "frequencyRank": 127,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "電気屋",
+    "reading": "でんきや",
+    "meaning": "electric appliance store",
+    "context": "shopping",
+    "frequencyRank": 128
+  },
+  {
+    "word": "電子レンジ",
+    "reading": "でんしレンジ",
+    "meaning": "microwave oven",
+    "context": "shopping",
+    "frequencyRank": 129
+  },
+  {
+    "word": "ドライヤー",
+    "reading": "ドライヤー",
+    "meaning": "dryer",
+    "context": "shopping",
+    "frequencyRank": 130
+  },
+  {
+    "word": "～抜き",
+    "reading": "～ぬき",
+    "meaning": "without ～",
+    "context": "shopping",
+    "frequencyRank": 131
+  },
+  {
+    "word": "～のみ",
+    "reading": "～のみ",
+    "meaning": "～ only",
+    "context": "shopping",
+    "frequencyRank": 132
+  },
+  {
+    "word": "配送",
+    "reading": "はいそう",
+    "meaning": "delivery",
+    "context": "shopping",
+    "frequencyRank": 133
+  },
+  {
+    "word": "配送料",
+    "reading": "はいそうりょう",
+    "meaning": "delivery charges",
+    "context": "shopping",
+    "frequencyRank": 134
+  },
+  {
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning": "computer",
+    "context": "shopping",
+    "frequencyRank": 135,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "パワフル",
+    "reading": "パワフル",
+    "meaning": "powerful",
+    "context": "shopping",
+    "frequencyRank": 136
+  },
+  {
+    "word": "販売中",
+    "reading": "はんばいちゅう",
+    "meaning": "on sale",
+    "context": "shopping",
+    "frequencyRank": 137
+  },
+  {
+    "word": "ヒーター",
+    "reading": "ヒーター",
+    "meaning": "heater",
+    "context": "shopping",
+    "frequencyRank": 138
+  },
+  {
+    "word": "～引き",
+    "reading": "～びき",
+    "meaning": "～ discount",
+    "context": "shopping",
+    "frequencyRank": 139
+  },
+  {
+    "word": "表示",
+    "reading": "ひょうじ",
+    "meaning": "show",
+    "context": "shopping",
+    "frequencyRank": 140,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "meaning": "complicated",
+    "context": "shopping",
+    "frequencyRank": 141,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "フリマサイト",
+    "reading": "フリマサイト",
+    "meaning": "flea market website",
+    "context": "shopping",
+    "frequencyRank": 142
+  },
+  {
+    "word": "別に",
+    "reading": "べつに",
+    "meaning": "separately",
+    "context": "shopping",
+    "frequencyRank": 143,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ポイント",
+    "reading": "ポイント",
+    "meaning": "point",
+    "context": "shopping",
+    "frequencyRank": 144,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ポット",
+    "reading": "ポット",
+    "meaning": "hot water dispenser",
+    "context": "shopping",
+    "frequencyRank": 145
+  },
+  {
+    "word": "メーカー",
+    "reading": "メーカー",
+    "meaning": "manufacturer",
+    "context": "shopping",
+    "frequencyRank": 146,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "持つ",
+    "reading": "もつ",
+    "meaning": "to carry",
+    "context": "shopping",
+    "frequencyRank": 147,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "モデル",
+    "reading": "モデル",
+    "meaning": "model",
+    "context": "shopping",
+    "frequencyRank": 148,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "安い順",
+    "reading": "やすいじゅん",
+    "meaning": "price in ascending order",
+    "context": "shopping",
+    "frequencyRank": 149
+  },
+  {
+    "word": "容量",
+    "reading": "ようりょう",
+    "meaning": "capacity",
+    "context": "shopping",
+    "frequencyRank": 150
+  },
+  {
+    "word": "汚れ",
+    "reading": "よごれ",
+    "meaning": "dirt",
+    "context": "shopping",
+    "frequencyRank": 151,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "予算オーバー",
+    "reading": "よさんオーバー",
+    "meaning": "over budget",
+    "context": "shopping",
+    "frequencyRank": 152
+  },
+  {
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "meaning": "refrigerator",
+    "context": "shopping",
+    "frequencyRank": 153,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "連続する",
+    "reading": "れんぞくする",
+    "meaning": "to continue",
+    "context": "shopping",
+    "frequencyRank": 154
+  },
+  {
+    "word": "ワイヤレス",
+    "reading": "ワイヤレス",
+    "meaning": "wireless",
+    "context": "shopping",
+    "frequencyRank": 155
+  },
+  {
+    "word": "割引",
+    "reading": "わりびき",
+    "meaning": "discount",
+    "context": "shopping",
+    "frequencyRank": 156
+  },
+  {
+    "word": "おいくらぐらいでお探しですか？",
+    "reading": "おいくらぐらいでおさがしですか？",
+    "meaning": "How much is your budget?",
+    "context": "shopping",
+    "frequencyRank": 157
+  },
+  {
+    "word": "どちらにお住まいですか？",
+    "reading": "どちらにおすまいですか？",
+    "meaning": "Where do you live?",
+    "context": "shopping",
+    "frequencyRank": 158
+  },
+  {
+    "word": "ポイント、ご利用になりますか？",
+    "reading": "ポイント、ごりようになりますか？",
+    "meaning": "Will you be using your points?",
+    "context": "shopping",
+    "frequencyRank": 159
+  },
+  {
+    "word": "安くなりますか？",
+    "reading": "やすくなりますか？",
+    "meaning": "Can you lower the price?",
+    "context": "shopping",
+    "frequencyRank": 160
+  },
+  {
+    "word": "地下",
+    "reading": "ちか",
+    "meaning": "Basement",
+    "context": "shopping",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning": "Food (groceries/provisions)",
+    "context": "shopping",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "化粧品",
+    "reading": "けしょうひん",
+    "meaning": "Cosmetics",
+    "context": "shopping",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紳士服",
+    "reading": "しんしふく",
+    "meaning": "Men's wear",
+    "context": "shopping",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電気製品",
+    "reading": "でんきせいひん",
+    "meaning": "Electrical Appliances",
+    "context": "shopping",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子ども服",
+    "reading": "こどもふく",
+    "meaning": "Children's clothes",
+    "context": "shopping",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "文房具",
+    "reading": "ぶんぼうぐ",
+    "meaning": "Stationary; writing accessories",
+    "context": "shopping",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スポーツ用品",
+    "reading": "スポーツようひん",
+    "meaning": "Sporting goods",
+    "context": "shopping",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "屋上",
+    "reading": "おくじょ",
+    "meaning": "Roof (rooftop terrace)",
+    "context": "shopping",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "買います",
+    "reading": "かいます",
+    "meaning": "Buy",
+    "context": "shopping",
+    "frequencyRank": 170,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "本屋",
+    "reading": "ほんや",
+    "meaning": "Book Shop",
+    "context": "shopping",
+    "frequencyRank": 171,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "買い物します",
+    "reading": "かいものします",
+    "meaning": "Do shopping",
+    "context": "shopping",
+    "frequencyRank": 172,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "肉や",
+    "reading": "にくや",
+    "meaning": "Butcher's Shop",
+    "context": "shopping",
+    "frequencyRank": 173,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "魚屋",
+    "reading": "さかなや",
+    "meaning": "Fishmonger's",
+    "context": "shopping",
+    "frequencyRank": 174,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "酒屋",
+    "reading": "さかや",
+    "meaning": "Liquor Shop",
+    "context": "shopping",
+    "frequencyRank": 175,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "八百屋",
+    "reading": "やおや",
+    "meaning": "Vegetable Shop",
+    "context": "shopping",
+    "frequencyRank": 176,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "売ります",
+    "reading": "うります",
+    "meaning": "Sell",
+    "context": "shopping",
+    "frequencyRank": 177,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "自動販売機",
+    "reading": "じどうはんばいき",
+    "meaning": "Vending Machine",
+    "context": "shopping",
+    "frequencyRank": 178,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning": "Goods",
+    "context": "shopping",
+    "frequencyRank": 179,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "洋服",
+    "reading": "ようふく",
+    "meaning": "Western clothes",
+    "context": "shopping",
+    "frequencyRank": 180,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "模様",
+    "reading": "もよう",
+    "meaning": "Pattern, Figure, Design",
+    "context": "shopping",
+    "frequencyRank": 181,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "縦じま",
+    "reading": "たてじま",
+    "meaning": "Vertical Stripes",
+    "context": "shopping",
+    "frequencyRank": 182,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "横じま",
+    "reading": "よこじま",
+    "meaning": "Horizontal Strips",
+    "context": "shopping",
+    "frequencyRank": 183,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "水玉",
+    "reading": "みずたま",
+    "meaning": "Polka-dot",
+    "context": "shopping",
+    "frequencyRank": 184,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "花柄",
+    "reading": "はながら",
+    "meaning": "Floral (flower) Print",
+    "context": "shopping",
+    "frequencyRank": 185,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "無地",
+    "reading": "むじ",
+    "meaning": "Plain",
+    "context": "shopping",
+    "frequencyRank": 186,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "取り替えます",
+    "reading": "とりかえます",
+    "meaning": "Exchange",
+    "context": "shopping",
+    "frequencyRank": 187,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "靴下",
+    "reading": "くつした",
+    "meaning": "Socks, Stockings",
+    "context": "shopping",
+    "frequencyRank": 188,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「値段が」上がります",
+    "reading": "「ねだんが」あがります",
+    "meaning": "Rise (prices)",
+    "context": "shopping",
+    "frequencyRank": 189,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "「値段が」下がります",
+    "reading": "「ねだんが」さがります",
+    "meaning": "Fall (Prices)",
+    "context": "shopping",
+    "frequencyRank": 190,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "保証書",
+    "reading": "ほしょうしょ",
+    "meaning": "Guarantee",
+    "context": "shopping",
+    "frequencyRank": 191,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "閉店します",
+    "reading": "へいてんします",
+    "meaning": "To close a store",
+    "context": "shopping",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "開店します",
+    "reading": "かいてんします",
+    "meaning": "To open a store",
+    "context": "shopping",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "腕時計",
+    "reading": "うでどけい",
+    "meaning": "wristwatch",
+    "context": "shopping",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ジーンズ",
+    "reading": "ジーンズ",
+    "meaning": "jeans",
+    "context": "shopping",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サイズ",
+    "reading": "サイズ",
+    "meaning": "size",
+    "context": "shopping",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ヒール",
+    "reading": "ヒール",
+    "meaning": "(high) heels",
+    "context": "shopping",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ファスナー",
+    "reading": "ファスナー",
+    "meaning": "fastener",
+    "context": "shopping",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "もっと大きいかばんがほしい",
+    "reading": "もっとおおきいかばんがほしい",
+    "meaning": "“I want a larger bag”",
+    "context": "shopping",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "定休日",
+    "reading": "ていきゅうび",
+    "meaning": "regular holiday",
+    "context": "shopping",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "期間限定",
+    "reading": "きかんげんてい",
+    "meaning": "limited period",
+    "context": "shopping",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイムサービス",
+    "reading": "タイムサービス",
+    "meaning": "limited time offer",
+    "context": "shopping",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "半額",
+    "reading": "はんがく",
+    "meaning": "half-price",
+    "context": "shopping",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フロアガイド",
+    "reading": "フロアガイド",
+    "meaning": "floor guide",
+    "context": "shopping",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "割引券",
+    "reading": "わりびきけん",
+    "meaning": "discount ticket",
+    "context": "shopping",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "割引する",
+    "reading": "わりびきする",
+    "meaning": "discount",
+    "context": "shopping",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ショッピングセンター",
+    "reading": "ショッピングセンター",
+    "meaning": "shopping center, mall",
+    "context": "shopping",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発売する",
+    "reading": "はつばいする",
+    "meaning": "sell (release for sale, dictionary form)",
+    "context": "shopping",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "値段が下がる",
+    "reading": "ねだんがさがる",
+    "meaning": "the price drops",
+    "context": "shopping",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ポスター",
+    "reading": "ポスター",
+    "meaning": "poster",
+    "context": "shopping",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  }
+]

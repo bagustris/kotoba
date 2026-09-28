@@ -1,0 +1,300 @@
+[
+  {
+    "word": "疲れました",
+    "reading": "つかれました",
+    "meaning": "(I'm) tired.",
+    "context": "emotions-reactions",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "疲れます",
+    "reading": "つかれます",
+    "meaning": "Get tired",
+    "context": "emotions-reactions",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "欲しい",
+    "reading": "ほしい",
+    "meaning": "Want",
+    "context": "emotions-reactions",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "困ったなあ",
+    "reading": "こまっなあ",
+    "meaning": "What shall I do?",
+    "context": "emotions-reactions",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "怖い",
+    "reading": "こわい",
+    "meaning": "Be afraid of",
+    "context": "emotions-reactions",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "困ります",
+    "reading": "こまります",
+    "meaning": "Be in trouble, have a Problem",
+    "context": "emotions-reactions",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "meaning": "Pleasure, enjoyment, expectation",
+    "context": "emotions-reactions",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "びっくりします",
+    "reading": "びっくりします",
+    "meaning": "Be surprised",
+    "context": "emotions-reactions",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "がっかりします",
+    "reading": "がっかりします",
+    "meaning": "Be disappointed",
+    "context": "emotions-reactions",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "安心します",
+    "reading": "あんしんします",
+    "meaning": "Be relieved",
+    "context": "emotions-reactions",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "悲しい",
+    "reading": "かなしい",
+    "meaning": "Sad",
+    "context": "emotions-reactions",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "meaning": "Embarrassed, Ashamed",
+    "context": "emotions-reactions",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "うっとりします",
+    "reading": "うっとりします",
+    "meaning": "Be enchanted",
+    "context": "emotions-reactions",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いらいらします",
+    "reading": "いらいらします",
+    "meaning": "Be irritated",
+    "context": "emotions-reactions",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "はらはらします",
+    "reading": "はらはらします",
+    "meaning": "Feel uneasy",
+    "context": "emotions-reactions",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "楽しく",
+    "reading": "たのしく",
+    "meaning": "Happily, Merrily",
+    "context": "emotions-reactions",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "楽しみです",
+    "reading": "たのしみです",
+    "meaning": "Enjoy one's self",
+    "context": "emotions-reactions",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "緊張します",
+    "reading": "きんちょうします",
+    "meaning": "Become tense, Be strained",
+    "context": "emotions-reactions",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "苛々します",
+    "reading": "いらいらします",
+    "meaning": "Be irritated, Getting nervous",
+    "context": "emotions-reactions",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "悩む",
+    "reading": "なやむ",
+    "meaning": "be troubled over, be worried about",
+    "context": "emotions-reactions",
+    "frequencyRank": 20,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "迷う",
+    "reading": "まよう",
+    "meaning": "waver, hesitate",
+    "context": "emotions-reactions",
+    "frequencyRank": 21,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "心配する",
+    "reading": "しんぱいする",
+    "meaning": "worry (dictionary form)",
+    "context": "emotions-reactions",
+    "frequencyRank": 22,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "安心する",
+    "reading": "あんしんする",
+    "meaning": "relieve (someone’s fears), give peace of mind",
+    "context": "emotions-reactions",
+    "frequencyRank": 23,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "苦労",
+    "reading": "くろう",
+    "meaning": "trouble, burden",
+    "context": "emotions-reactions",
+    "frequencyRank": 24,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気にする",
+    "reading": "きにする",
+    "meaning": "feel uneasy, be worried (about)",
+    "context": "emotions-reactions",
+    "frequencyRank": 25,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不利",
+    "reading": "ふり",
+    "meaning": "disadvantageous",
+    "context": "emotions-reactions",
+    "frequencyRank": 26,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "昨日、悪い夢を見た",
+    "reading": "きのう、わるいゆめをみた",
+    "meaning": "“I had a bad dream yesterday.”",
+    "context": "emotions-reactions",
+    "frequencyRank": 27,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自信",
+    "reading": "じしん",
+    "meaning": "confidence",
+    "context": "emotions-reactions",
+    "frequencyRank": 28,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気になる",
+    "reading": "きになる",
+    "meaning": "worry about, care about, be interested in, feel like doing",
+    "context": "emotions-reactions",
+    "frequencyRank": 29,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  }
+]

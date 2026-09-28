@@ -1,0 +1,736 @@
+[
+  {
+    "word": "延期する",
+    "reading": "えんきする",
+    "meaning": "to postpone",
+    "context": "community-events",
+    "frequencyRank": 1
+  },
+  {
+    "word": "演奏",
+    "reading": "えんそう",
+    "meaning": "musical performance",
+    "context": "community-events",
+    "frequencyRank": 2,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "行う",
+    "reading": "おこなう",
+    "meaning": "to hold / to do",
+    "context": "community-events",
+    "frequencyRank": 3
+  },
+  {
+    "word": "踊る",
+    "reading": "おどる",
+    "meaning": "to dance",
+    "context": "community-events",
+    "frequencyRank": 4,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "おみこし",
+    "reading": "おみこし",
+    "meaning": "portable shrine",
+    "context": "community-events",
+    "frequencyRank": 5
+  },
+  {
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "meaning": "toy",
+    "context": "community-events",
+    "frequencyRank": 6,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "音楽に合わせて",
+    "reading": "おんがくにあわせて",
+    "meaning": "to the music",
+    "context": "community-events",
+    "frequencyRank": 7
+  },
+  {
+    "word": "開催する",
+    "reading": "かいさいする",
+    "meaning": "to hold (an event)",
+    "context": "community-events",
+    "frequencyRank": 8
+  },
+  {
+    "word": "貸し出し",
+    "reading": "かしだし",
+    "meaning": "rental",
+    "context": "community-events",
+    "frequencyRank": 9
+  },
+  {
+    "word": "ガス点検",
+    "reading": "ガスてんけん",
+    "meaning": "gas inspection",
+    "context": "community-events",
+    "frequencyRank": 10
+  },
+  {
+    "word": "かつぐ",
+    "reading": "かつぐ",
+    "meaning": "to carry over the shoulder",
+    "context": "community-events",
+    "frequencyRank": 11
+  },
+  {
+    "word": "カラオケ大会",
+    "reading": "カラオケたいかい",
+    "meaning": "karaoke competition",
+    "context": "community-events",
+    "frequencyRank": 12
+  },
+  {
+    "word": "協力",
+    "reading": "きょうりょく",
+    "meaning": "cooperation",
+    "context": "community-events",
+    "frequencyRank": 13,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "軍手",
+    "reading": "ぐんて",
+    "meaning": "cotton work gloves",
+    "context": "community-events",
+    "frequencyRank": 14
+  },
+  {
+    "word": "訓練",
+    "reading": "くんれん",
+    "meaning": "drill",
+    "context": "community-events",
+    "frequencyRank": 15,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "見学する",
+    "reading": "けんがくする",
+    "meaning": "to observe",
+    "context": "community-events",
+    "frequencyRank": 16
+  },
+  {
+    "word": "校庭",
+    "reading": "こうてい",
+    "meaning": "school field",
+    "context": "community-events",
+    "frequencyRank": 17
+  },
+  {
+    "word": "公民館",
+    "reading": "こうみんかん",
+    "meaning": "community center",
+    "context": "community-events",
+    "frequencyRank": 18
+  },
+  {
+    "word": "ごみ",
+    "reading": "ごみ",
+    "meaning": "trash",
+    "context": "community-events",
+    "frequencyRank": 19,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "市民センター",
+    "reading": "しみんセンター",
+    "meaning": "civic center",
+    "context": "community-events",
+    "frequencyRank": 20
+  },
+  {
+    "word": "水道工事",
+    "reading": "すいどうこうじ",
+    "meaning": "water-service work",
+    "context": "community-events",
+    "frequencyRank": 21
+  },
+  {
+    "word": "断水",
+    "reading": "だんすい",
+    "meaning": "water outage",
+    "context": "community-events",
+    "frequencyRank": 22
+  },
+  {
+    "word": "中止",
+    "reading": "ちゅうし",
+    "meaning": "cancel",
+    "context": "community-events",
+    "frequencyRank": 23,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "どなたでも",
+    "reading": "どなたでも",
+    "meaning": "anyone (polite)",
+    "context": "community-events",
+    "frequencyRank": 24
+  },
+  {
+    "word": "隣近所の人",
+    "reading": "となりきんじょのひと",
+    "meaning": "neighbors",
+    "context": "community-events",
+    "frequencyRank": 25
+  },
+  {
+    "word": "入場券",
+    "reading": "にゅうじょうけん",
+    "meaning": "entrance ticket",
+    "context": "community-events",
+    "frequencyRank": 26
+  },
+  {
+    "word": "はっぴ",
+    "reading": "はっぴ",
+    "meaning": "happi coat",
+    "context": "community-events",
+    "frequencyRank": 27
+  },
+  {
+    "word": "花火大会",
+    "reading": "はなびたいかい",
+    "meaning": "fireworks display",
+    "context": "community-events",
+    "frequencyRank": 28
+  },
+  {
+    "word": "販売会",
+    "reading": "はんばいかい",
+    "meaning": "marketing event",
+    "context": "community-events",
+    "frequencyRank": 29
+  },
+  {
+    "word": "開く",
+    "reading": "ひらく",
+    "meaning": "to hold / to open",
+    "context": "community-events",
+    "frequencyRank": 30,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ブラスバンド",
+    "reading": "ブラスバンド",
+    "meaning": "brass band",
+    "context": "community-events",
+    "frequencyRank": 31
+  },
+  {
+    "word": "フリーマーケット",
+    "reading": "フリーマーケット",
+    "meaning": "flea market",
+    "context": "community-events",
+    "frequencyRank": 32
+  },
+  {
+    "word": "盆踊り",
+    "reading": "ぼんおどり",
+    "meaning": "Bon Odori dance",
+    "context": "community-events",
+    "frequencyRank": 33
+  },
+  {
+    "word": "申し込む",
+    "reading": "もうしこむ",
+    "meaning": "to sign up",
+    "context": "community-events",
+    "frequencyRank": 34,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "持ち物",
+    "reading": "もちもの",
+    "meaning": "what to bring",
+    "context": "community-events",
+    "frequencyRank": 35,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "浴衣",
+    "reading": "ゆかた",
+    "meaning": "yukata (light summer kimono)",
+    "context": "community-events",
+    "frequencyRank": 36,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "輪になる",
+    "reading": "わになる",
+    "meaning": "to form a circle",
+    "context": "community-events",
+    "frequencyRank": 37
+  },
+  {
+    "word": "お気軽にお越しください",
+    "reading": "おきがるにおこしください",
+    "meaning": "Please feel free to stop by",
+    "context": "community-events",
+    "frequencyRank": 38
+  },
+  {
+    "word": "お誘い合わせの上、お出かけください",
+    "reading": "おさそいあわせのうえ、おでかけください",
+    "meaning": "Please feel free to join us with family and friends",
+    "context": "community-events",
+    "frequencyRank": 39
+  },
+  {
+    "word": "～からお知らせします",
+    "reading": "からおしらせします",
+    "meaning": "We have an announcement from ~",
+    "context": "community-events",
+    "frequencyRank": 40
+  },
+  {
+    "word": "～についてお知らせします",
+    "reading": "についておしらせします",
+    "meaning": "We are pleased to announce that ~",
+    "context": "community-events",
+    "frequencyRank": 41
+  },
+  {
+    "word": "皆様のご来場をお待ちしています",
+    "reading": "みなさまのごらいじょうをおまちしています",
+    "meaning": "We look forward to your visit",
+    "context": "community-events",
+    "frequencyRank": 42
+  },
+  {
+    "word": "合気道デモンストレーション",
+    "reading": "あいきどうデモンストレーション",
+    "meaning": "aikido demonstration",
+    "context": "community-events",
+    "frequencyRank": 43
+  },
+  {
+    "word": "飲食",
+    "reading": "いんしょく",
+    "meaning": "eating and drinking",
+    "context": "community-events",
+    "frequencyRank": 44
+  },
+  {
+    "word": "受け付け",
+    "reading": "うけつけ",
+    "meaning": "reception desk",
+    "context": "community-events",
+    "frequencyRank": 45,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "お子様",
+    "reading": "おこさま",
+    "meaning": "small children",
+    "context": "community-events",
+    "frequencyRank": 46
+  },
+  {
+    "word": "観光紹介コーナー",
+    "reading": "かんこうしょうかいコーナー",
+    "meaning": "tourist information corner",
+    "context": "community-events",
+    "frequencyRank": 47
+  },
+  {
+    "word": "協力する",
+    "reading": "きょうりょくする",
+    "meaning": "to cooperate",
+    "context": "community-events",
+    "frequencyRank": 48
+  },
+  {
+    "word": "公園内",
+    "reading": "こうえんない",
+    "meaning": "inside the park",
+    "context": "community-events",
+    "frequencyRank": 49
+  },
+  {
+    "word": "～コーナー",
+    "reading": "コーナー",
+    "meaning": "~ corner",
+    "context": "community-events",
+    "frequencyRank": 50
+  },
+  {
+    "word": "国際交流",
+    "reading": "こくさいこうりゅう",
+    "meaning": "international exchange",
+    "context": "community-events",
+    "frequencyRank": 51
+  },
+  {
+    "word": "～コンテスト",
+    "reading": "コンテスト",
+    "meaning": "~ contest",
+    "context": "community-events",
+    "frequencyRank": 52
+  },
+  {
+    "word": "撮影",
+    "reading": "さつえい",
+    "meaning": "photograph / video (filming)",
+    "context": "community-events",
+    "frequencyRank": 53,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "参加費",
+    "reading": "さんかひ",
+    "meaning": "entry fee",
+    "context": "community-events",
+    "frequencyRank": 54,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "終了する",
+    "reading": "しゅうりょうする",
+    "meaning": "to end",
+    "context": "community-events",
+    "frequencyRank": 55
+  },
+  {
+    "word": "賞品",
+    "reading": "しょうひん",
+    "meaning": "award / prize",
+    "context": "community-events",
+    "frequencyRank": 56
+  },
+  {
+    "word": "賞品が出る",
+    "reading": "しょうひんがでる",
+    "meaning": "awards are offered",
+    "context": "community-events",
+    "frequencyRank": 57
+  },
+  {
+    "word": "～ショー",
+    "reading": "ショー",
+    "meaning": "~ show",
+    "context": "community-events",
+    "frequencyRank": 58
+  },
+  {
+    "word": "スタンプラリー",
+    "reading": "スタンプラリー",
+    "meaning": "stamp collecting / rally",
+    "context": "community-events",
+    "frequencyRank": 59
+  },
+  {
+    "word": "ステージ",
+    "reading": "ステージ",
+    "meaning": "stage",
+    "context": "community-events",
+    "frequencyRank": 60,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "スピーチコンテスト",
+    "reading": "スピーチコンテスト",
+    "meaning": "speech contest",
+    "context": "community-events",
+    "frequencyRank": 61
+  },
+  {
+    "word": "スピーチのテーマ",
+    "reading": "スピーチのテーマ",
+    "meaning": "speech topic",
+    "context": "community-events",
+    "frequencyRank": 62
+  },
+  {
+    "word": "世界の遊び体験",
+    "reading": "せかいのあそびたいけん",
+    "meaning": "hands-on games from around the world",
+    "context": "community-events",
+    "frequencyRank": 63
+  },
+  {
+    "word": "先着順",
+    "reading": "せんちゃくじゅん",
+    "meaning": "first-come first-served basis",
+    "context": "community-events",
+    "frequencyRank": 64
+  },
+  {
+    "word": "～大会",
+    "reading": "たいかい",
+    "meaning": "~ competition",
+    "context": "community-events",
+    "frequencyRank": 65
+  },
+  {
+    "word": "～体験",
+    "reading": "たいけん",
+    "meaning": "hands-on ~",
+    "context": "community-events",
+    "frequencyRank": 66
+  },
+  {
+    "word": "太鼓",
+    "reading": "たいこ",
+    "meaning": "drums",
+    "context": "community-events",
+    "frequencyRank": 67
+  },
+  {
+    "word": "たたく",
+    "reading": "たたく",
+    "meaning": "to beat",
+    "context": "community-events",
+    "frequencyRank": 68,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "ダンス",
+    "reading": "ダンス",
+    "meaning": "dancing",
+    "context": "community-events",
+    "frequencyRank": 69,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "中国ゴマ",
+    "reading": "ちゅうごくゴマ",
+    "meaning": "diabolo",
+    "context": "community-events",
+    "frequencyRank": 70
+  },
+  {
+    "word": "抽選",
+    "reading": "ちゅうせん",
+    "meaning": "lottery",
+    "context": "community-events",
+    "frequencyRank": 71,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "つきあたり",
+    "reading": "つきあたり",
+    "meaning": "at the end of (the road)",
+    "context": "community-events",
+    "frequencyRank": 72
+  },
+  {
+    "word": "～デモンストレーション",
+    "reading": "デモンストレーション",
+    "meaning": "~ demonstration",
+    "context": "community-events",
+    "frequencyRank": 73
+  },
+  {
+    "word": "電源を切る",
+    "reading": "でんげんをきる",
+    "meaning": "to turn off the power",
+    "context": "community-events",
+    "frequencyRank": 74
+  },
+  {
+    "word": "日時",
+    "reading": "にちじ",
+    "meaning": "date and time",
+    "context": "community-events",
+    "frequencyRank": 75,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "入場料",
+    "reading": "にゅうじょうりょう",
+    "meaning": "admission fee",
+    "context": "community-events",
+    "frequencyRank": 76
+  },
+  {
+    "word": "パフォーマンス",
+    "reading": "パフォーマンス",
+    "meaning": "performance",
+    "context": "community-events",
+    "frequencyRank": 77
+  },
+  {
+    "word": "必要事項",
+    "reading": "ひつようじこう",
+    "meaning": "necessary information",
+    "context": "community-events",
+    "frequencyRank": 78
+  },
+  {
+    "word": "ピニャータ",
+    "reading": "ピニャータ",
+    "meaning": "pinata",
+    "context": "community-events",
+    "frequencyRank": 79
+  },
+  {
+    "word": "ファッションショー",
+    "reading": "ファッションショー",
+    "meaning": "fashion show",
+    "context": "community-events",
+    "frequencyRank": 80
+  },
+  {
+    "word": "フラダンスショー",
+    "reading": "フラダンスショー",
+    "meaning": "hula dance show",
+    "context": "community-events",
+    "frequencyRank": 81
+  },
+  {
+    "word": "マナーモード",
+    "reading": "マナーモード",
+    "meaning": "silent mode",
+    "context": "community-events",
+    "frequencyRank": 82
+  },
+  {
+    "word": "民族衣装",
+    "reading": "みんぞくいしょう",
+    "meaning": "traditional dress",
+    "context": "community-events",
+    "frequencyRank": 83
+  },
+  {
+    "word": "持ち込み",
+    "reading": "もちこみ",
+    "meaning": "bring in",
+    "context": "community-events",
+    "frequencyRank": 84
+  },
+  {
+    "word": "屋台",
+    "reading": "やたい",
+    "meaning": "food stalls",
+    "context": "community-events",
+    "frequencyRank": 85
+  },
+  {
+    "word": "優勝する",
+    "reading": "ゆうしょうする",
+    "meaning": "to win first prize",
+    "context": "community-events",
+    "frequencyRank": 86
+  },
+  {
+    "word": "列",
+    "reading": "れつ",
+    "meaning": "line",
+    "context": "community-events",
+    "frequencyRank": 87,
+    "tags": [
+      "5000"
+    ]
+  },
+  {
+    "word": "お見えです",
+    "reading": "おみえです",
+    "meaning": "to be present (polite)",
+    "context": "community-events",
+    "frequencyRank": 88
+  },
+  {
+    "word": "お求めの",
+    "reading": "おもとめの",
+    "meaning": "who would like to purchase",
+    "context": "community-events",
+    "frequencyRank": 89
+  },
+  {
+    "word": "ご遠慮くださいませ",
+    "reading": "ごえんりょくださいませ",
+    "meaning": "Please refrain",
+    "context": "community-events",
+    "frequencyRank": 90
+  },
+  {
+    "word": "ご協力よろしくお願いいたします",
+    "reading": "ごきょうりょくよろしくおねがいいたします",
+    "meaning": "We ask for your kind cooperation",
+    "context": "community-events",
+    "frequencyRank": 91
+  },
+  {
+    "word": "皆様にお願いいたします",
+    "reading": "みなさまにおねがいいたします",
+    "meaning": "We would like to request everyone",
+    "context": "community-events",
+    "frequencyRank": 92
+  },
+  {
+    "word": "催し物会場",
+    "reading": "もよおしものかいじょう",
+    "meaning": "Event hall",
+    "context": "community-events",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "参加します",
+    "reading": "さんかします",
+    "meaning": "Attend (participate)",
+    "context": "community-events",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "集まります「人が～」",
+    "reading": "あつまります「ひとが～」",
+    "meaning": "Gather (people)",
+    "context": "community-events",
+    "frequencyRank": 95,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  }
+]

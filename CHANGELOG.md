@@ -9,6 +9,25 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [2026.09.29]
+
+### Changed
+- Split the two contexts that had grown into outliers (`neighborhood` 381
+  words, `outings` 427 words — the previous entry's migration had appended
+  onto already-large lesson-derived contexts) into finer-grained contexts by
+  scene:
+  - `neighborhood` (381 → 109) → new `shopping` (210: department store
+    floors, electronics/clothing retail, price/discount phrases, lost &
+    found) and `streets-traffic` (48: road types, traffic signs,
+    direction-giving), plus 14 haircut/salon words folded into the existing
+    `errands` context (which already covered barbershops).
+  - `outings` (427 → 197) → new `travel-trip` (133: trains, hotels,
+    sightseeing, trip-planning) and `community-events` (95: festivals,
+    community-center announcements, contest/registration phrases), plus one
+    word each folded into `errands` (市役所) and `disaster-prep` (防災).
+  - `frequencyRank` renumbered per context; no words or (non-duplicate)
+    sentences dropped.
+
 ## [2026.09.22]
 
 ### Changed

@@ -1,0 +1,467 @@
+[
+  {
+    "word": "木",
+    "reading": "き",
+    "meaning": "Tree",
+    "context": "nature-world",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "世界",
+    "reading": "せかい",
+    "meaning": "World",
+    "context": "nature-world",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning": "Economy",
+    "context": "nature-world",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "国際~",
+    "reading": "こくさい~",
+    "meaning": "International ~",
+    "context": "nature-world",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "とうぶつ",
+    "reading": "とうぶつ",
+    "meaning": "Animal",
+    "context": "nature-world",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "馬",
+    "reading": "うま",
+    "meaning": "Horse",
+    "context": "nature-world",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "物価",
+    "reading": "ぶっか",
+    "meaning": "Commodity prices",
+    "context": "nature-world",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "首相",
+    "reading": "しゅしょう",
+    "meaning": "Prime minister",
+    "context": "nature-world",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大統領",
+    "reading": "だいとりょう",
+    "meaning": "President",
+    "context": "nature-world",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning": "Politics",
+    "context": "nature-world",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "宇宙",
+    "reading": "うちゅう",
+    "meaning": "Space, Universe",
+    "context": "nature-world",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "宇宙船",
+    "reading": "うちゅうせん",
+    "meaning": "Spaceship",
+    "context": "nature-world",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宇宙飛行士",
+    "reading": "うちゅうひこうし",
+    "meaning": "Astronaut",
+    "context": "nature-world",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "枝",
+    "reading": "えだ",
+    "meaning": "Branch",
+    "context": "nature-world",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "機会",
+    "reading": "きかい",
+    "meaning": "Chance, Opportunity",
+    "context": "nature-world",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "操作",
+    "reading": "そうさ",
+    "meaning": "Operation",
+    "context": "nature-world",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "方法",
+    "reading": "ほうほう",
+    "meaning": "Method",
+    "context": "nature-world",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "石油",
+    "reading": "せきゆ",
+    "meaning": "Petroleum",
+    "context": "nature-world",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "科学者",
+    "reading": "かがくしゃ",
+    "meaning": "Scientist",
+    "context": "nature-world",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ねずみ",
+    "reading": "ねずみ",
+    "meaning": "Mouse",
+    "context": "nature-world",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "西洋化します",
+    "reading": "せいようかします",
+    "meaning": "Be westernized",
+    "context": "nature-world",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "猿",
+    "reading": "さる",
+    "meaning": "Ape, Monkey",
+    "context": "nature-world",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "えさ",
+    "reading": "えさ",
+    "meaning": "Feed, Bait",
+    "context": "nature-world",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "亀",
+    "reading": "かめ",
+    "meaning": "Turtle",
+    "context": "nature-world",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "社会",
+    "reading": "しゃかい",
+    "meaning": "Society",
+    "context": "nature-world",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "目的",
+    "reading": "もくてき",
+    "meaning": "Purpose, Aim, objective, intention",
+    "context": "nature-world",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "石",
+    "reading": "いし",
+    "meaning": "Stone",
+    "context": "nature-world",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "国連",
+    "reading": "こくれん",
+    "meaning": "United Nations",
+    "context": "nature-world",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "薔薇",
+    "reading": "ばら",
+    "meaning": "Rose",
+    "context": "nature-world",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宝庫",
+    "reading": "ほうこ",
+    "meaning": "Treasury",
+    "context": "nature-world",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "世界的に",
+    "reading": "せかいてきに",
+    "meaning": "World wide",
+    "context": "nature-world",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "麒麟",
+    "reading": "きりん",
+    "meaning": "Giraffe",
+    "context": "nature-world",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "象",
+    "reading": "ぞう",
+    "meaning": "Elephant",
+    "context": "nature-world",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "虫",
+    "reading": "むし",
+    "meaning": "bugs, insects",
+    "context": "nature-world",
+    "frequencyRank": 34,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "シカ",
+    "reading": "しか",
+    "meaning": "deer",
+    "context": "nature-world",
+    "frequencyRank": 35,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国際",
+    "reading": "こくさい",
+    "meaning": "international",
+    "context": "nature-world",
+    "frequencyRank": 36,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "トラ",
+    "reading": "とら",
+    "meaning": "tiger",
+    "context": "nature-world",
+    "frequencyRank": 37,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "江戸時代",
+    "reading": "えどじだい",
+    "meaning": "Edo period",
+    "context": "nature-world",
+    "frequencyRank": 38,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "メジャー",
+    "reading": "メジャー",
+    "meaning": "major",
+    "context": "nature-world",
+    "frequencyRank": 39,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "カメ",
+    "reading": "かめ",
+    "meaning": "turtle, tortoise",
+    "context": "nature-world",
+    "frequencyRank": 40,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "菊",
+    "reading": "きく",
+    "meaning": "chrysanthemum",
+    "context": "nature-world",
+    "frequencyRank": 41,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "事情",
+    "reading": "じじょう",
+    "meaning": "situation, circumstances, conditions",
+    "context": "nature-world",
+    "frequencyRank": 42,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "南極",
+    "reading": "なんきょく",
+    "meaning": "south pole",
+    "context": "nature-world",
+    "frequencyRank": 43,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "北極",
+    "reading": "ほっきょく",
+    "meaning": "north pole",
+    "context": "nature-world",
+    "frequencyRank": 44,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  }
+]

@@ -2333,5 +2333,155 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "どうなさいますか",
+    "reading": "どうなさいますか",
+    "meaning": "What can I do for you?",
+    "context": "errands",
+    "frequencyRank": 274,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どういうふうになさいますか",
+    "reading": "どういうふうになさいますか",
+    "meaning": "How would you like it done?",
+    "context": "errands",
+    "frequencyRank": 275,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～みたいにしてください",
+    "reading": "～みたいにしてください",
+    "meaning": "Do it like~.",
+    "context": "errands",
+    "frequencyRank": 276,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これでよろしいでしょうか",
+    "reading": "これでよろしいでしょうか",
+    "meaning": "Would this be alright?",
+    "context": "errands",
+    "frequencyRank": 277,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "剃る「髭、顔を～」",
+    "reading": "そる「ひげ、かおを～」",
+    "meaning": "Shave [Moustache, Face]",
+    "context": "errands",
+    "frequencyRank": 278,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "耳が見えるくらいに切ってください",
+    "reading": "みみがみえるくらいにきってください",
+    "meaning": "Please cut it so that you can see my ears",
+    "context": "errands",
+    "frequencyRank": 279,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "肩にかかるくらいにきってください",
+    "reading": "かたにかかるくらいにきってください",
+    "meaning": "Please cut it to shoulder length",
+    "context": "errands",
+    "frequencyRank": 280,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "眉が隠れるくらいにきってください",
+    "reading": "まゆがかくれるくらいにきってください",
+    "meaning": "Please cut it so that my eyebrows are covered",
+    "context": "errands",
+    "frequencyRank": 281,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "１センチくらいきってください",
+    "reading": "１センチくらいきってください",
+    "meaning": "Please cut it about one centimeter",
+    "context": "errands",
+    "frequencyRank": 282,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "この写真みたいに切ってください",
+    "reading": "このしゃしんみたいにきってください",
+    "meaning": "Please cut it so that it looks like this photograph",
+    "context": "errands",
+    "frequencyRank": 283,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おかっぱ",
+    "reading": "おかっぱ",
+    "meaning": "Bobbed Hair",
+    "context": "errands",
+    "frequencyRank": 284,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "三つ編み",
+    "reading": "みつあみ",
+    "meaning": "Braids",
+    "context": "errands",
+    "frequencyRank": 285,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "丸刈り",
+    "reading": "まるがり",
+    "meaning": "Close-cropped cut",
+    "context": "errands",
+    "frequencyRank": 286,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "長髪",
+    "reading": "ちょうはつ",
+    "meaning": "Long hair",
+    "context": "errands",
+    "frequencyRank": 287,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "市役所",
+    "reading": "しやくしょ",
+    "meaning": "city hall",
+    "context": "errands",
+    "frequencyRank": 288,
+    "tags": [
+      "5000"
+    ]
   }
 ]

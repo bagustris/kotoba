@@ -2156,5 +2156,12 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "防災",
+    "reading": "ぼうさい",
+    "meaning": "disaster preparedness",
+    "context": "disaster-prep",
+    "frequencyRank": 258
   }
 ]

@@ -1,0 +1,1033 @@
+[
+  {
+    "word": "今",
+    "reading": "いま",
+    "meaning": "Now",
+    "context": "calendar-time",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～分",
+    "reading": "～ふん",
+    "meaning": "～Minute",
+    "context": "calendar-time",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "半",
+    "reading": "はん",
+    "meaning": "Half",
+    "context": "calendar-time",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何時",
+    "reading": "なんじ",
+    "meaning": "What time?",
+    "context": "calendar-time",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "何分",
+    "reading": "なんぷん",
+    "meaning": "What minute",
+    "context": "calendar-time",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "午前",
+    "reading": "ごぜん",
+    "meaning": "Morning, a.m. (For saying time)",
+    "context": "calendar-time",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "午後",
+    "reading": "ごご",
+    "meaning": "Afternoon, p.m. (For saying time)",
+    "context": "calendar-time",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "朝",
+    "reading": "あさ",
+    "meaning": "Morning",
+    "context": "calendar-time",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "昼",
+    "reading": "ひる",
+    "meaning": "Noon",
+    "context": "calendar-time",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "夜",
+    "reading": "よる",
+    "meaning": "Evening",
+    "context": "calendar-time",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "晩",
+    "reading": "ばん",
+    "meaning": "Night",
+    "context": "calendar-time",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "きのう",
+    "reading": "きのう",
+    "meaning": "Yesterday",
+    "context": "calendar-time",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "きょう",
+    "reading": "きょう",
+    "meaning": "Today",
+    "context": "calendar-time",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "あした",
+    "reading": "あした",
+    "meaning": "Tomorrow",
+    "context": "calendar-time",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あさって",
+    "reading": "あさって",
+    "meaning": "The day after tomorrow",
+    "context": "calendar-time",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "今朝",
+    "reading": "けさ",
+    "meaning": "This morning",
+    "context": "calendar-time",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "今晩",
+    "reading": "こんばん",
+    "meaning": "This evening, Tonight",
+    "context": "calendar-time",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "meaning": "Every Morning",
+    "context": "calendar-time",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "毎晩",
+    "reading": "まいばん",
+    "meaning": "Every Night",
+    "context": "calendar-time",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "月曜日",
+    "reading": "げつようび",
+    "meaning": "Monday",
+    "context": "calendar-time",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "火曜日",
+    "reading": "かようび",
+    "meaning": "Tuesday",
+    "context": "calendar-time",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "水曜日",
+    "reading": "すいようび",
+    "meaning": "Wednesday",
+    "context": "calendar-time",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "木曜日",
+    "reading": "もくようび",
+    "meaning": "Thursday",
+    "context": "calendar-time",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "金曜日",
+    "reading": "きんようび",
+    "meaning": "Friday",
+    "context": "calendar-time",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "土曜日",
+    "reading": "どようび",
+    "meaning": "Saturday",
+    "context": "calendar-time",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "日曜日",
+    "reading": "にちようび",
+    "meaning": "Sunday",
+    "context": "calendar-time",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "今週",
+    "reading": "こんしゅう",
+    "meaning": "This week",
+    "context": "calendar-time",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "来週",
+    "reading": "らいしゅう",
+    "meaning": "Next week",
+    "context": "calendar-time",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～月",
+    "reading": "～がつ",
+    "meaning": "～th month of the year",
+    "context": "calendar-time",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何月",
+    "reading": "なんがつ",
+    "meaning": "What month",
+    "context": "calendar-time",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一日",
+    "reading": "ついたち",
+    "meaning": "First day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "二日",
+    "reading": "ふつか",
+    "meaning": "Second, Second day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "三日",
+    "reading": "みっか",
+    "meaning": "Third, Third day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "四日",
+    "reading": "よっか",
+    "meaning": "Fourth, Fourth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "五日",
+    "reading": "いつか",
+    "meaning": "Fifth, Fifth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "六日",
+    "reading": "むいか",
+    "meaning": "Sixth, Sixth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "七日",
+    "reading": "なのか",
+    "meaning": "Seventh, Seventh day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 37,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "八日",
+    "reading": "ようか",
+    "meaning": "Eighth, Eighth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 38,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "九日",
+    "reading": "ここのか",
+    "meaning": "Ninth, ninth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "十日",
+    "reading": "とおか",
+    "meaning": "Tenth, Tenth day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 40,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "十四日",
+    "reading": "じゅうよっか",
+    "meaning": "14th, 14th day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "二十日",
+    "reading": "はつか",
+    "meaning": "20th, 20th day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "二十四日",
+    "reading": "にじゅよっか",
+    "meaning": "24th, 24th day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "何日",
+    "reading": "なんにち",
+    "meaning": "Which day of the month",
+    "context": "calendar-time",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いつ",
+    "reading": "いつ",
+    "meaning": "When",
+    "context": "calendar-time",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "次の",
+    "reading": "つぎの",
+    "meaning": "Next (adjectival, 次の〜)",
+    "context": "calendar-time",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いつも",
+    "reading": "いつも",
+    "meaning": "Always, usually",
+    "context": "calendar-time",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "時々",
+    "reading": "ときどき",
+    "meaning": "Sometimes",
+    "context": "calendar-time",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～時間",
+    "reading": "～じかん",
+    "meaning": "… hours",
+    "context": "calendar-time",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～週間",
+    "reading": "～しゅうかん",
+    "meaning": "… weeks",
+    "context": "calendar-time",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～か月",
+    "reading": "～かげつ",
+    "meaning": "… months",
+    "context": "calendar-time",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～年",
+    "reading": "～ねん",
+    "meaning": "… years",
+    "context": "calendar-time",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～ぐらい",
+    "reading": "～ぐらい",
+    "meaning": "about ~",
+    "context": "calendar-time",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "週末",
+    "reading": "しゅうまつ",
+    "meaning": "Weekend",
+    "context": "calendar-time",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "また",
+    "reading": "また",
+    "meaning": "Again",
+    "context": "calendar-time",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "もう少し",
+    "reading": "もうすこし",
+    "meaning": "A little more",
+    "context": "calendar-time",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一度も",
+    "reading": "いちども",
+    "meaning": "Not Once, Never",
+    "context": "calendar-time",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "初め",
+    "reading": "はじめ",
+    "meaning": "The beginning",
+    "context": "calendar-time",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning": "The end",
+    "context": "calendar-time",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "昼間",
+    "reading": "ひるま",
+    "meaning": "Daytime",
+    "context": "calendar-time",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "しばらく",
+    "reading": "しばらく",
+    "meaning": "A little while",
+    "context": "calendar-time",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "たいてい",
+    "reading": "たいてい",
+    "meaning": "Usually, mostly",
+    "context": "calendar-time",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "月に",
+    "reading": "つきに",
+    "meaning": "Per month",
+    "context": "calendar-time",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "今夜",
+    "reading": "こんや",
+    "meaning": "This evening",
+    "context": "calendar-time",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "遅く",
+    "reading": "おそく",
+    "meaning": "Late (time)",
+    "context": "calendar-time",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "短く",
+    "reading": "みじかく",
+    "meaning": "Shortly, briefly",
+    "context": "calendar-time",
+    "frequencyRank": 66,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "初めに",
+    "reading": "はじめに",
+    "meaning": "First",
+    "context": "calendar-time",
+    "frequencyRank": 67,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やっと",
+    "reading": "やっと",
+    "meaning": "Finally",
+    "context": "calendar-time",
+    "frequencyRank": 68,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "このごろ",
+    "reading": "このごろ",
+    "meaning": "These days",
+    "context": "calendar-time",
+    "frequencyRank": 69,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～世紀",
+    "reading": "～せいき",
+    "meaning": "~th century",
+    "context": "calendar-time",
+    "frequencyRank": 70,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そのあと",
+    "reading": "そのあと",
+    "meaning": "After that",
+    "context": "calendar-time",
+    "frequencyRank": 71,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "時間がたちます",
+    "reading": "じかんがたちます",
+    "meaning": "Time pass by",
+    "context": "calendar-time",
+    "frequencyRank": 72,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "今では",
+    "reading": "いまでは",
+    "meaning": "now (nowadays, in contrast to before)",
+    "context": "calendar-time",
+    "frequencyRank": 73,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おととし",
+    "reading": "おととし",
+    "meaning": "The year before last",
+    "context": "calendar-time",
+    "frequencyRank": 74,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "先日",
+    "reading": "せんじつ",
+    "meaning": "The other day",
+    "context": "calendar-time",
+    "frequencyRank": 75,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "今にも",
+    "reading": "いもにも",
+    "meaning": "At any moment",
+    "context": "calendar-time",
+    "frequencyRank": 76,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "順序",
+    "reading": "じゅんじょ",
+    "meaning": "Order",
+    "context": "calendar-time",
+    "frequencyRank": 77,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "たった今",
+    "reading": "たったいま",
+    "meaning": "Just now",
+    "context": "calendar-time",
+    "frequencyRank": 78,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それまでに",
+    "reading": "それまでに",
+    "meaning": "By that time",
+    "context": "calendar-time",
+    "frequencyRank": 79,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もともと",
+    "reading": "もともと",
+    "meaning": "Originally",
+    "context": "calendar-time",
+    "frequencyRank": 80,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "たまに",
+    "reading": "たまに",
+    "meaning": "Once in a while",
+    "context": "calendar-time",
+    "frequencyRank": 81,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "さ来週",
+    "reading": "さらいしゅう",
+    "meaning": "The week after next",
+    "context": "calendar-time",
+    "frequencyRank": 82,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "さ来月",
+    "reading": "さらいげつ",
+    "meaning": "The month after next",
+    "context": "calendar-time",
+    "frequencyRank": 83,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "さ来年",
+    "reading": "さらいねん",
+    "meaning": "The year after next",
+    "context": "calendar-time",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "最初に",
+    "reading": "さいしょに",
+    "meaning": "First of all",
+    "context": "calendar-time",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "最後に",
+    "reading": "さいごに",
+    "meaning": "Lastly",
+    "context": "calendar-time",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ころ",
+    "reading": "ころ",
+    "meaning": "Times, day",
+    "context": "calendar-time",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "次",
+    "reading": "つぎ",
+    "meaning": "next (noun)",
+    "context": "calendar-time",
+    "frequencyRank": 88,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "もう一度",
+    "reading": "もういちど",
+    "meaning": "one more time, again",
+    "context": "calendar-time",
+    "frequencyRank": 89,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "今日中",
+    "reading": "きょうじゅう",
+    "meaning": "by the end of today",
+    "context": "calendar-time",
+    "frequencyRank": 90,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "最後",
+    "reading": "さいご",
+    "meaning": "last",
+    "context": "calendar-time",
+    "frequencyRank": 91,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "9時頃",
+    "reading": "くじごろ",
+    "meaning": "around 9:00",
+    "context": "calendar-time",
+    "frequencyRank": 92,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "このくらい",
+    "reading": "このくらい",
+    "meaning": "this much",
+    "context": "calendar-time",
+    "frequencyRank": 93,
+    "tags": [
+      "dekiru-nihongo",
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "前の月",
+    "reading": "まえのつき",
+    "meaning": "the previous month",
+    "context": "calendar-time",
+    "frequencyRank": 94,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "少々",
+    "reading": "しょうしょう",
+    "meaning": "a little bit",
+    "context": "calendar-time",
+    "frequencyRank": 95,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "何度も",
+    "reading": "なんども",
+    "meaning": "over and over again, many times",
+    "context": "calendar-time",
+    "frequencyRank": 96,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "この頃",
+    "reading": "このごろ",
+    "meaning": "these days, nowadays",
+    "context": "calendar-time",
+    "frequencyRank": 97,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "頃",
+    "reading": "ころ",
+    "meaning": "when I was ~",
+    "context": "calendar-time",
+    "frequencyRank": 98,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  }
+]

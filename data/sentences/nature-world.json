@@ -1,0 +1,413 @@
+[
+  {
+    "sentence": "料理教室は、毎月第3木曜日にあります。",
+    "target": "木",
+    "reading": "き",
+    "fullReading": "りょうりきょうしつは、まいげつだい3もくようびにあります。",
+    "meaning": "Tree",
+    "translation": "The cooking class is on the third Thursday of each month.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "この歌手は、世界中で人気があります。",
+    "target": "世界",
+    "reading": "せかい",
+    "fullReading": "このかしゅは、せかいじゅうでにんきがあります。",
+    "meaning": "World",
+    "translation": "This singer is popular around the world.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "彼には経済観念がない。",
+    "target": "経済",
+    "reading": "けいざい",
+    "fullReading": "彼には経済観念がない。",
+    "meaning": "Economy",
+    "translation": "He has no sense of economy.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "四月馬鹿だよ！",
+    "target": "馬",
+    "reading": "うま",
+    "fullReading": "四月馬鹿だよ！",
+    "meaning": "Horse",
+    "translation": "April Fool's!",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "物価は上がる一方だ。",
+    "target": "物価",
+    "reading": "ぶっか",
+    "fullReading": "物価は上がる一方だ。",
+    "meaning": "Commodity prices",
+    "translation": "Prices go on rising.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "首相は国会を解散した。",
+    "target": "首相",
+    "reading": "しゅしょう",
+    "fullReading": "首相は国会を解散した。",
+    "meaning": "Prime minister",
+    "translation": "The prime minister dissolved the Diet.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は大統領を辞任した。",
+    "target": "大統領",
+    "reading": "だいとりょう",
+    "fullReading": "彼は大統領を辞任した。",
+    "meaning": "President",
+    "translation": "He resigned as president.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼はたかが政治屋だ。",
+    "target": "政治",
+    "reading": "せいじ",
+    "fullReading": "彼はたかが政治屋だ。",
+    "meaning": "Politics",
+    "translation": "He is not any better than a politician.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "宇宙には限りはない。",
+    "target": "宇宙",
+    "reading": "うちゅう",
+    "fullReading": "宇宙には限りはない。",
+    "meaning": "Space, Universe",
+    "translation": "There is no limit to the universe.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "宇宙船は月を回る軌道を外れている。",
+    "target": "宇宙船",
+    "reading": "うちゅうせん",
+    "fullReading": "宇宙船は月を回る軌道を外れている。",
+    "meaning": "Spaceship",
+    "translation": "The spaceship is out of orbit around the moon.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "宇宙飛行士は宇宙服を着ています。",
+    "target": "宇宙飛行士",
+    "reading": "うちゅうひこうし",
+    "fullReading": "宇宙飛行士は宇宙服を着ています。",
+    "meaning": "Astronaut",
+    "translation": "Astronauts wear spacesuits.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "猫は枝の間に隠れた。",
+    "target": "枝",
+    "reading": "えだ",
+    "fullReading": "猫は枝の間に隠れた。",
+    "meaning": "Branch",
+    "translation": "The cat hid among the branches.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "絶好の機会を逃した。",
+    "target": "機会",
+    "reading": "きかい",
+    "fullReading": "絶好の機会を逃した。",
+    "meaning": "Chance, Opportunity",
+    "translation": "I missed a golden opportunity.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このコンピューターの操作は難しい。",
+    "target": "操作",
+    "reading": "そうさ",
+    "fullReading": "このコンピューターの操作は難しい。",
+    "meaning": "Operation",
+    "translation": "Operating this computer is tricky.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "調理方法はここを見てください。",
+    "target": "方法",
+    "reading": "ほうほう",
+    "fullReading": "ちょうりほうほうはここをみてください。",
+    "meaning": "Method",
+    "translation": "Please look here for cooking instructions.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "この国には石油が乏しい。",
+    "target": "石油",
+    "reading": "せきゆ",
+    "fullReading": "この国には石油が乏しい。",
+    "meaning": "Petroleum",
+    "translation": "Oil is scarce in this country.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あの科学者たちは選り抜きだ。",
+    "target": "科学者",
+    "reading": "かがくしゃ",
+    "fullReading": "あの科学者たちは選り抜きだ。",
+    "meaning": "Scientist",
+    "translation": "Those scientists are the cream of the crop.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ねずみはペスト菌を運ぶ。",
+    "target": "ねずみ",
+    "reading": "ねずみ",
+    "fullReading": "ねずみはペスト菌を運ぶ。",
+    "meaning": "Mouse",
+    "translation": "Rats carry the plague.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "猿まねはやめろ。",
+    "target": "猿",
+    "reading": "さる",
+    "fullReading": "猿まねはやめろ。",
+    "meaning": "Ape, Monkey",
+    "translation": "Don't be a copycat.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "パンダはささをえさにする。",
+    "target": "えさ",
+    "reading": "えさ",
+    "fullReading": "パンダはささをえさにする。",
+    "meaning": "Feed, Bait",
+    "translation": "Pandas feed on bamboo grass.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "亀の甲より年の功。",
+    "target": "亀",
+    "reading": "かめ",
+    "fullReading": "亀の甲より年の功。",
+    "meaning": "Turtle",
+    "translation": "Experience without learning is better than learning without experience.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "社会が変化している。",
+    "target": "社会",
+    "reading": "しゃかい",
+    "fullReading": "社会が変化している。",
+    "meaning": "Society",
+    "translation": "Society is changing.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "入国の目的は何ですか。",
+    "target": "目的",
+    "reading": "もくてき",
+    "fullReading": "入国の目的は何ですか。",
+    "meaning": "Purpose, Aim, objective, intention",
+    "translation": "What's the purpose of your visit?",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "石井さん、注文は決まりましたか。",
+    "target": "石",
+    "reading": "いし",
+    "fullReading": "いしいさん、ちゅうもんはきまりましたか。",
+    "meaning": "Stone",
+    "translation": "Ishii-san, have you decided on your order?",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "ＵＮは「国連」を表します。",
+    "target": "国連",
+    "reading": "こくれん",
+    "fullReading": "ＵＮは「国連」を表します。",
+    "meaning": "United Nations",
+    "translation": "UN stands for the United Nations.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "薔薇の花びらはとても繊細だ。",
+    "target": "薔薇",
+    "reading": "ばら",
+    "fullReading": "薔薇の花びらはとても繊細だ。",
+    "meaning": "Rose",
+    "translation": "A rose's petals are very delicate.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "インターネットはこの上なく貴重な情報の宝庫だ。",
+    "target": "宝庫",
+    "reading": "ほうこ",
+    "fullReading": "インターネットはこの上なく貴重な情報の宝庫だ。",
+    "meaning": "Treasury",
+    "translation": "The Internet is an invaluable source of information.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "世界的に過大に評価された中国書といえば、『孫子』ですかね。",
+    "target": "世界的に",
+    "reading": "せかいてきに",
+    "fullReading": "世界的に過大に評価された中国書といえば、『孫子』ですかね。",
+    "meaning": "World wide",
+    "translation": "When it comes to Chinese books that are overvalued worldwide I suppose it's Sun Tzu, isn't it?",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "王を得た麒麟もまた寿命を持たない生き物だが、この病ばかりは治癒の方法がない。",
+    "target": "麒麟",
+    "reading": "きりん",
+    "fullReading": "王を得た麒麟もまた寿命を持たない生き物だが、この病ばかりは治癒の方法がない。",
+    "meaning": "Giraffe",
+    "translation": "A qilin with a king too has no limit on its lifespan, but this illness alone admits of no remedy.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "貴方は、象が好き。",
+    "target": "象",
+    "reading": "ぞう",
+    "fullReading": "貴方は、象が好き。",
+    "meaning": "Elephant",
+    "translation": "You like elephants.",
+    "context": "nature-world",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "夜になると、虫が鳴く。",
+    "fullReading": "よるになると、むしがなく。",
+    "translation": "When night falls, insects chirp.",
+    "target": "虫",
+    "reading": "むし",
+    "meaning": "bugs, insects",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "サーカスのアシカは曲芸を見せた。",
+    "fullReading": "サーカスのアシカは曲芸を見せた。",
+    "translation": "The circus sea lion did a trick.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "シカ",
+    "reading": "しか",
+    "meaning": "deer",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "国際線のカウンターはあちらです。",
+    "fullReading": "こくさいせんのカウンターはあちらです。",
+    "translation": "The international flight counter is over there.",
+    "target": "国際",
+    "reading": "こくさい",
+    "meaning": "international",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "レストランを予約する。",
+    "fullReading": "レストランをよやくする。",
+    "translation": "I make a reservation at the restaurant.",
+    "target": "トラ",
+    "reading": "とら",
+    "meaning": "tiger",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "カメラをこちらに向けてください。",
+    "fullReading": "カメラをこちらにむけてください。",
+    "translation": "Please point the camera this way.",
+    "target": "カメ",
+    "reading": "かめ",
+    "meaning": "turtle, tortoise",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "菊はよい香りがする。",
+    "fullReading": "菊はよい香りがする。",
+    "translation": "Chrysanthemums smell sweet.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "菊",
+    "reading": "きく",
+    "meaning": "chrysanthemum",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "交通事情が気にいらない。",
+    "fullReading": "交通事情が気にいらない。",
+    "translation": "I don't like the traffic.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "事情",
+    "reading": "じじょう",
+    "meaning": "situation, circumstances, conditions",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "彼らは南極探検に行った。",
+    "fullReading": "彼らは南極探検に行った。",
+    "translation": "They went on an expedition to the Antarctic.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "南極",
+    "reading": "なんきょく",
+    "meaning": "south pole",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "北極星は、とても簡単に見つかります。",
+    "fullReading": "北極星は、とても簡単に見つかります。",
+    "translation": "The North Star is very easy to find.",
+    "target": "北極",
+    "reading": "ほっきょく",
+    "meaning": "north pole",
+    "context": "nature-world"
+  }
+]

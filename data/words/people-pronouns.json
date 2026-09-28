@@ -1,0 +1,223 @@
+[
+  {
+    "word": "私",
+    "reading": "わたし",
+    "meaning": "I",
+    "context": "people-pronouns",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "あなた",
+    "reading": "あなた",
+    "meaning": "You",
+    "context": "people-pronouns",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "あの人",
+    "reading": "あのひと",
+    "meaning": "That person",
+    "context": "people-pronouns",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あの方",
+    "reading": "あのかた",
+    "meaning": "That person (polite)",
+    "context": "people-pronouns",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "皆さん",
+    "reading": "みなさん",
+    "meaning": "Everyone, ladies and gentlemen",
+    "context": "people-pronouns",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "だれ",
+    "reading": "だれ",
+    "meaning": "Who",
+    "context": "people-pronouns",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どなた",
+    "reading": "どなた",
+    "meaning": "Polite equivalent of だれ",
+    "context": "people-pronouns",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "女の人",
+    "reading": "おんなのひと",
+    "meaning": "Woman",
+    "context": "people-pronouns",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning": "Informal way of saying I (for men)",
+    "context": "people-pronouns",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "君",
+    "reading": "きみ",
+    "meaning": "Informal way of saying you (for men)",
+    "context": "people-pronouns",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～君",
+    "reading": "～くん",
+    "meaning": "Informal way of saying Mr. (for men)",
+    "context": "people-pronouns",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そっち",
+    "reading": "そっち",
+    "meaning": "Informal of そちら",
+    "context": "people-pronouns",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "みんなで",
+    "reading": "みんなで",
+    "meaning": "All together",
+    "context": "people-pronouns",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お金持ち",
+    "reading": "おかねもち",
+    "meaning": "Rich person",
+    "context": "people-pronouns",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人々",
+    "reading": "ひとびと",
+    "meaning": "People",
+    "context": "people-pronouns",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "これら",
+    "reading": "これら",
+    "meaning": "These things",
+    "context": "people-pronouns",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "こちら",
+    "reading": "こちら",
+    "meaning": "My place, my side",
+    "context": "people-pronouns",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "男性",
+    "reading": "だんせい",
+    "meaning": "Male, man",
+    "context": "people-pronouns",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "誰か",
+    "reading": "だれか",
+    "meaning": "someone",
+    "context": "people-pronouns",
+    "frequencyRank": 19,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "王様",
+    "reading": "おうさま",
+    "meaning": "king",
+    "context": "people-pronouns",
+    "frequencyRank": 20,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "誰でも",
+    "reading": "だれでも",
+    "meaning": "anyone",
+    "context": "people-pronouns",
+    "frequencyRank": 21,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  }
+]

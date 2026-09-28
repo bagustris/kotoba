@@ -1,0 +1,280 @@
+[
+  {
+    "sentence": "この工場では自動車を生産する。",
+    "target": "自動車",
+    "reading": "じどうしゃ",
+    "fullReading": "このこうじょうではじどうしゃをせいさんする。",
+    "meaning": "Car, automobile",
+    "translation": "This factory produces cars.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "電話による通訳は有料です。",
+    "target": "電話",
+    "reading": "でんわ",
+    "fullReading": "でんわによるつうやくはゆうりょうです。",
+    "meaning": "Telephone",
+    "translation": "Interpretation by phone is fee-based.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "玄関で靴を脱ぎました。",
+    "target": "靴",
+    "reading": "くつ",
+    "fullReading": "げんかんでくつをぬぎました。",
+    "meaning": "Shoe",
+    "translation": "I took off my shoes at the entryway.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "車で家まで送るよ。",
+    "target": "車",
+    "reading": "くるま",
+    "fullReading": "くるまでいえまでおくるよ。",
+    "meaning": "Car, vehicle",
+    "translation": "I'll drive you home in my car.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "台所で料理を作りました。",
+    "target": "所",
+    "reading": "ところ",
+    "fullReading": "だいどころでりょうりをつくりました。",
+    "meaning": "Place",
+    "translation": "I cooked in the kitchen.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "この荷物は重いです。",
+    "target": "物",
+    "reading": "もの",
+    "fullReading": "このにもつはおもいです。",
+    "meaning": "Thing",
+    "translation": "This luggage is heavy.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "この箱の中身が見えません。",
+    "target": "箱",
+    "reading": "はこ",
+    "fullReading": "このはこのなかみがみえません。",
+    "meaning": "Box",
+    "translation": "I can't see the contents of this box.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "合気道の服は必要ですか?",
+    "target": "服",
+    "reading": "ふく",
+    "fullReading": "あいきどうのふくはひつようですか?",
+    "meaning": "Clothes",
+    "translation": ": Are the clothes for aikido required?",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "田中さんは、髪が長いです。",
+    "target": "髪",
+    "reading": "かみ",
+    "fullReading": "たなかさんは、かみがながいです。",
+    "meaning": "Hear",
+    "translation": "Tanaka-san is long-haired.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "信号故障で、電車は30分遅れています。",
+    "target": "故障",
+    "reading": "こしょう",
+    "fullReading": "しんごうこしょうで、でんしゃは30ぷんおくれています。",
+    "meaning": "Breakdown",
+    "translation": "The train is 30 minutes late due to an out of order signal.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "夏の朝、セミの声で目が覚めました。",
+    "target": "声",
+    "reading": "こえ",
+    "fullReading": "なつのあさ、セミのこえでめがさめました。",
+    "meaning": "Voice",
+    "translation": "On a summer morning, I woke up to the sound of cicadas.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "娘に人形をプレゼントした。",
+    "target": "形",
+    "reading": "かたち",
+    "fullReading": "むすめににんぎょうをプレゼントした。",
+    "meaning": "Shape",
+    "translation": "I gave my daughter a doll as a present.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "この棚の高さは２mぐらいです。",
+    "target": "高さ",
+    "reading": "たかさ",
+    "fullReading": "このたなのたかさは2めーとるぐらいです。",
+    "meaning": "Height",
+    "translation": "This shelf is about 2 meters tall.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "煙の中を低い姿勢で進みました。",
+    "target": "姿",
+    "reading": "すがた",
+    "fullReading": "けむりのなかをひくいしせいですすみました。",
+    "meaning": "Figure, Appearance",
+    "translation": "I moved forward through the smoke in a low posture.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "何か心当たりはありますか？",
+    "target": "心",
+    "reading": "こころ",
+    "fullReading": "なにかこころあたりはありますか？",
+    "meaning": "Heart, mind",
+    "translation": "Do you have any idea?",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "スマホ修理店で画面を直してもらいました。",
+    "fullReading": "スマホしゅうりてんでがめんをなおしてもらいました。",
+    "translation": "I had my smartphone screen fixed at the repair shop.",
+    "target": "画面",
+    "reading": "がめん",
+    "meaning": "screen",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "募金はまだ目標額に達しない。",
+    "fullReading": "募金はまだ目標額に達しない。",
+    "translation": "The amount donated still falls short of the goal.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "目標",
+    "reading": "もくひょう",
+    "meaning": "goal, target",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "ICカードで改札を通りました。",
+    "fullReading": "アイシーカードでかいさつをとおりました。",
+    "translation": "I went through the gate with my IC card.",
+    "target": "カード",
+    "reading": "カード",
+    "meaning": "card",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "彼女はハート型のイヤリングをしていた。",
+    "fullReading": "彼女はハート型のイヤリングをしていた。",
+    "translation": "She wore heart-shaped earrings.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ハート",
+    "reading": "ハート",
+    "meaning": "heart",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "そのチョコレートバニラクリームラテ、革そうですね。",
+    "fullReading": "そのちょこれーとばにらくりーむらて、かわそうですね。",
+    "translation": "That chocolate vanilla cream latte looks sweet.",
+    "target": "革",
+    "reading": "かわ",
+    "meaning": "leather",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "手荷物受取所でスーツケースを待ちます。",
+    "fullReading": "てにもつうけとりじょでスーツケースをまちます。",
+    "translation": "I wait for my suitcase at baggage claim.",
+    "target": "ケース",
+    "reading": "ケース",
+    "meaning": "case",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "会議の内容をふと思い出す。",
+    "fullReading": "かいぎのないようをふとおもいだす。",
+    "translation": "I suddenly recall the content of the meeting.",
+    "target": "内容",
+    "reading": "ないよう",
+    "meaning": "details",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "この公園には平和な雰囲気がある。",
+    "fullReading": "このこうえんにはへいわなふんいきがある。",
+    "translation": "This park has a peaceful atmosphere.",
+    "target": "雰囲気",
+    "reading": "ふんいき",
+    "meaning": "atmosphere, mood",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "この本は間違いだらけだ。",
+    "fullReading": "この本は間違いだらけだ。",
+    "translation": "This book is full of mistakes.",
+    "target": "違い",
+    "reading": "ちがい",
+    "meaning": "difference",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "このルールは、医療安全のために設けています。",
+    "fullReading": "このルールは、いりょうあんぜんのためにもうけています。",
+    "translation": "This rule exists for patient safety.",
+    "target": "ルール",
+    "reading": "ルール",
+    "meaning": "rule",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "懐中電灯、新しい電池、モバイルバッテリーなども準備したほうがいいです。",
+    "fullReading": "かいちゅうでんとう、あたらしいでんち、モバイルバッテリーなどもじゅんびしたほうがいいです。",
+    "translation": "You should also prepare a flashlight, new batteries, and portable charger, among others.",
+    "target": "バッテリー",
+    "reading": "バッテリー",
+    "meaning": "battery (esp. rechargeable battery)",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "彼らは雨が止むまでポーチで待った。",
+    "fullReading": "彼らは雨が止むまでポーチで待った。",
+    "translation": "They waited on the porch until it stopped raining.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "ポーチ",
+    "reading": "ポーチ",
+    "meaning": "pouch",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "ハトは平和のシンボルである。",
+    "fullReading": "ハトは平和のシンボルである。",
+    "translation": "The dove is a symbol of peace.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "シンボル",
+    "reading": "シンボル",
+    "meaning": "symbol",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "新しくグループに参加した人は、自己紹介をお願いします。",
+    "fullReading": "あたらしくグループにさんかしたひとは、じこしょうかいをおねがいします。",
+    "translation": "For those who have just joined the group, please introduce yourself.",
+    "target": "グループ",
+    "reading": "グループ",
+    "meaning": "group",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "フリマサイトで古いカメラを売りました。",
+    "fullReading": "フリマサイトでふるいカメラをうりました。",
+    "translation": "I sold an old camera on the flea market website.",
+    "target": "サイト",
+    "reading": "サイト",
+    "meaning": "website",
+    "context": "everyday-objects"
+  }
+]

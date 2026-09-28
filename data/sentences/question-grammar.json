@@ -1,0 +1,216 @@
+[
+  {
+    "sentence": "それ、何ですか？",
+    "target": "何",
+    "reading": "なん",
+    "fullReading": "それ、なんですか？",
+    "meaning": "What",
+    "translation": "What's that?",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "まず、野菜をいためます。それから、肉を入れます。",
+    "target": "それから",
+    "reading": "それから",
+    "fullReading": "まず、やさいをいためます。それから、にくをいれます。",
+    "meaning": "After that, and then",
+    "translation": "Fry the vegetables first. Then, add the meat.",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "お茶をどうぞ。",
+    "target": "どう",
+    "reading": "どう",
+    "fullReading": "おちゃをどうぞ。",
+    "meaning": "How",
+    "translation": "Please have some tea.",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "A:どちらにお住まいですか？",
+    "target": "どちら",
+    "reading": "どちら",
+    "fullReading": "A:どちらにおすまいですか？",
+    "meaning": "Which one (between two things)?",
+    "translation": "A: Where do you live?",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "私はそのふたごのどちらも知らない。",
+    "target": "どちらも",
+    "reading": "どちらも",
+    "fullReading": "私はそのふたごのどちらも知らない。",
+    "meaning": "Both",
+    "translation": "I don't know either twin.",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "明日までもちますか?",
+    "target": "でも",
+    "reading": "でも",
+    "fullReading": "あしたまでもちますか?",
+    "meaning": "But",
+    "translation": "Will this soba keep until tomorrow?",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "もうこれよりほかに手はない。",
+    "target": "ほかに",
+    "reading": "ほかに",
+    "fullReading": "もうこれよりほかに手はない。",
+    "meaning": "Besides",
+    "translation": "There's no other way than this now.",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "またいつでも遊びに来てくださいね。",
+    "target": "いつでも",
+    "reading": "いつでも",
+    "fullReading": "またいつでもあそびにきてくださいね。",
+    "meaning": "Anytime",
+    "translation": "Please come back for a visit anytime.",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "特技はどこでも寝られることです。",
+    "target": "どこでも",
+    "reading": "どこでも",
+    "fullReading": "特技はどこでも寝られることです。",
+    "meaning": "Anywhere",
+    "translation": "My special skill is being able to sleep anywhere.",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "着る服は、何でもいいですか？",
+    "target": "何でも",
+    "reading": "なんでも",
+    "fullReading": "きるふくは、なんでもいいですか？",
+    "meaning": "Anything",
+    "translation": "For clothes to wear, can I wear anything I like?",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "その日は都合が悪いので、別の日にしましょう。",
+    "target": "別の",
+    "reading": "べつの",
+    "fullReading": "そのひはつごうがわるいので、べつのひにしましょう。",
+    "meaning": "Another",
+    "translation": "That day is inconvenient for me, so let's choose another day.",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "普段こんなに無口なの？",
+    "target": "こんなに",
+    "reading": "こんなに",
+    "fullReading": "普段こんなに無口なの？",
+    "meaning": "Like this",
+    "translation": "Are you normally this quiet?",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "スキーをすると日焼けする。",
+    "target": "すると",
+    "reading": "すると",
+    "fullReading": "スキーをするとひやけする。",
+    "meaning": "And, then",
+    "translation": "If you go skiing, you get sunburned.",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "なぜ就職を断られたのか。",
+    "target": "なぜ",
+    "reading": "なぜ",
+    "fullReading": "なぜ就職を断られたのか。",
+    "meaning": "Why",
+    "translation": "Why was I turned down for the job?",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は利口でそのうえ正直で時間を厳守する。",
+    "target": "そのうえ",
+    "reading": "そのうえ",
+    "fullReading": "彼は利口でそのうえ正直で時間を厳守する。",
+    "meaning": "In addition to that, more over",
+    "translation": "He is smart, and what is more, honest and punctual.",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "は？グダグダ抜かすんじゃねぇ。それでもオトコか。",
+    "target": "それでも",
+    "reading": "それでも",
+    "fullReading": "は？グダグダ抜かすんじゃねぇ。それでもオトコか。",
+    "meaning": "Nevertheless, for all that",
+    "translation": "Huh? Don't be so whiny! And you call yourself a man!",
+    "context": "question-grammar",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "なしはこの工場で缶詰にされます。",
+    "fullReading": "なしはこの工場で缶詰にされます。",
+    "translation": "Nashi are tinned in this factory.",
+    "target": "なし",
+    "reading": "なし",
+    "meaning": "none",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "危ないですから、窓から離れてください。",
+    "fullReading": "あぶないですから、まどからはなれてください。",
+    "translation": "It's dangerous, so please move away from the window.",
+    "target": "ですから",
+    "reading": "ですから",
+    "meaning": "therefore",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "ご飯のお代わりは無料です。",
+    "fullReading": "ごはんのおかわりはむりょうです。",
+    "translation": "Rice refills are free.",
+    "target": "代わり",
+    "reading": "かわり",
+    "meaning": "in place of",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "野球、したことある?",
+    "fullReading": "やきゅう、したことある?",
+    "translation": "Have you ever played baseball?",
+    "target": "こと",
+    "reading": "こと",
+    "meaning": "matters about ~, things about ~",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "そういうことは口にするな。",
+    "fullReading": "そういうことは口にするな。",
+    "translation": "Don't talk about such a thing.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "そういう",
+    "reading": "そういう",
+    "meaning": "that kind of ~, like that, such",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "もしかしたら、雨が降るかもしれません。",
+    "fullReading": "もしかしたら、あめがふるかもしれません。",
+    "translation": "It might rain.",
+    "target": "しかし",
+    "reading": "しかし",
+    "meaning": "however, but",
+    "context": "question-grammar"
+  }
+]

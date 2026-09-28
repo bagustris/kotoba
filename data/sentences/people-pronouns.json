@@ -1,0 +1,204 @@
+[
+  {
+    "sentence": "私はそう思う。",
+    "target": "私",
+    "reading": "わたし",
+    "fullReading": "わたしはそうおもう。",
+    "meaning": "I",
+    "translation": "I think so.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "あなたがいなくてさびしいです。",
+    "target": "あなた",
+    "reading": "あなた",
+    "fullReading": "あなたがいなくてさびしいです。",
+    "meaning": "You",
+    "translation": "I miss you now that you're gone.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "あの人は煙たい。",
+    "target": "あの人",
+    "reading": "あのひと",
+    "fullReading": "あの人は煙たい。",
+    "meaning": "That person",
+    "translation": "I feel awkward in his presence.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あの方をご存知ですか？",
+    "target": "あの方",
+    "reading": "あのかた",
+    "fullReading": "あの方をご存知ですか？",
+    "meaning": "That person (polite)",
+    "translation": "Are you familiar with that person?",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "時々、皆さんは単細胞だ。",
+    "target": "皆さん",
+    "reading": "みなさん",
+    "fullReading": "時々、皆さんは単細胞だ。",
+    "meaning": "Everyone, ladies and gentlemen",
+    "translation": "Sometimes, everyone is simple minded.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あそこに立つ人はだれですか。",
+    "target": "だれ",
+    "reading": "だれ",
+    "fullReading": "あそこにたつひとはだれですか。",
+    "meaning": "Who",
+    "translation": "Who is the person standing over there?",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "どなたでも、自由に参加できます。",
+    "target": "どなた",
+    "reading": "どなた",
+    "fullReading": "どなたでも、じゆうにさんかできます。",
+    "meaning": "Polite equivalent of だれ",
+    "translation": "Anyone can participate freely.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "あすこの女の人見て！",
+    "target": "女の人",
+    "reading": "おんなのひと",
+    "fullReading": "あすこの女の人見て！",
+    "meaning": "Woman",
+    "translation": "Check out that woman!",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "僕は朝起きるのが苦手で、目覚まし時計を三つ使っています。",
+    "target": "僕",
+    "reading": "ぼく",
+    "fullReading": "ぼくはあさおきるのがにがてで、めざましどけいをみっつつかっています。",
+    "meaning": "Informal way of saying I (for men)",
+    "translation": "I am bad at waking up in the morning - I use three alarm clocks.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "みんなが君の成功を期待する。",
+    "target": "君",
+    "reading": "きみ",
+    "fullReading": "みんながきみのせいこうをきたいする。",
+    "meaning": "Informal way of saying you (for men)",
+    "translation": "Everyone expects your success.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "速攻でそっちに行くよ。",
+    "target": "そっち",
+    "reading": "そっち",
+    "fullReading": "速攻でそっちに行くよ。",
+    "meaning": "Informal of そちら",
+    "translation": "I'll be there in a minute.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "みんなで楽しく踊る。",
+    "target": "みんなで",
+    "reading": "みんなで",
+    "fullReading": "みんなでたのしくおどる。",
+    "meaning": "All together",
+    "translation": "Everyone dances happily together.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "ポールはお金持ちだったが高慢にはならなかった。",
+    "target": "お金持ち",
+    "reading": "おかねもち",
+    "fullReading": "ポールはお金持ちだったが高慢にはならなかった。",
+    "meaning": "Rich person",
+    "translation": "Paul didn't become arrogant even though he was rich.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "人々は犬が好きだ。",
+    "target": "人々",
+    "reading": "ひとびと",
+    "fullReading": "人々は犬が好きだ。",
+    "meaning": "People",
+    "translation": "People love dogs.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "これらは長袖です。",
+    "target": "これら",
+    "reading": "これら",
+    "fullReading": "これらは長袖です。",
+    "meaning": "These things",
+    "translation": "These blouses are long sleeved.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "こちらの傘をお持ちください。",
+    "target": "こちら",
+    "reading": "こちら",
+    "fullReading": "こちらのかさをおもちください。",
+    "meaning": "My place, my side",
+    "translation": "Please take this umbrella.",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "メアリーは男性恐怖症だ。",
+    "target": "男性",
+    "reading": "だんせい",
+    "fullReading": "メアリーは男性恐怖症だ。",
+    "meaning": "Male, man",
+    "translation": "Mary is androphobic.",
+    "context": "people-pronouns",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今、誰か係りの者を差し向けます。",
+    "fullReading": "今、誰か係りの者を差し向けます。",
+    "translation": "I'll send someone up to help you now.",
+    "target": "誰か",
+    "reading": "だれか",
+    "meaning": "someone",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "女王様に万歳三唱。",
+    "fullReading": "女王様に万歳三唱。",
+    "translation": "Three cheers for my Queen!",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "王様",
+    "reading": "おうさま",
+    "meaning": "king",
+    "context": "people-pronouns"
+  },
+  {
+    "sentence": "命は誰でも惜しい。",
+    "fullReading": "命は誰でも惜しい。",
+    "translation": "Life is dear to everybody.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "誰でも",
+    "reading": "だれでも",
+    "meaning": "anyone",
+    "context": "people-pronouns"
+  }
+]

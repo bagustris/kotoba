@@ -1,0 +1,477 @@
+[
+  {
+    "word": "何歳",
+    "reading": "なんさい",
+    "meaning": "How old",
+    "context": "numbers-counters",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～階",
+    "reading": "～かい",
+    "meaning": "～Floor",
+    "context": "numbers-counters",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～円",
+    "reading": "～えん",
+    "meaning": "～Yen",
+    "context": "numbers-counters",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いくら",
+    "reading": "いくら",
+    "meaning": "How much (price)",
+    "context": "numbers-counters",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "百",
+    "reading": "ひゃく",
+    "meaning": "Hundred",
+    "context": "numbers-counters",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "千",
+    "reading": "せん",
+    "meaning": "Thousand",
+    "context": "numbers-counters",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "万",
+    "reading": "まん",
+    "meaning": "Ten Thousand",
+    "context": "numbers-counters",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "番号",
+    "reading": "ばんごう",
+    "meaning": "Number",
+    "context": "numbers-counters",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "何番",
+    "reading": "なんばん",
+    "meaning": "What number",
+    "context": "numbers-counters",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一つ",
+    "reading": "ひとつ",
+    "meaning": "One (universal counting of one)",
+    "context": "numbers-counters",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "二つ",
+    "reading": "ふたつ",
+    "meaning": "Two of…",
+    "context": "numbers-counters",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "三つ",
+    "reading": "みっつ",
+    "meaning": "Three of…",
+    "context": "numbers-counters",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "四つ",
+    "reading": "よっつ",
+    "meaning": "Four of …",
+    "context": "numbers-counters",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "五つ",
+    "reading": "いつつ",
+    "meaning": "Five of …",
+    "context": "numbers-counters",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "六つ",
+    "reading": "むっつ",
+    "meaning": "Six of …",
+    "context": "numbers-counters",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "七つ",
+    "reading": "ななつ",
+    "meaning": "Seven of…",
+    "context": "numbers-counters",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "八つ",
+    "reading": "やっつ",
+    "meaning": "Eight of …",
+    "context": "numbers-counters",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "九つ",
+    "reading": "ここのつ",
+    "meaning": "Nine of …",
+    "context": "numbers-counters",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "十",
+    "reading": "とお",
+    "meaning": "Ten of …",
+    "context": "numbers-counters",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いくつ",
+    "reading": "いくつ",
+    "meaning": "How many",
+    "context": "numbers-counters",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一人",
+    "reading": "ひとり",
+    "meaning": "One person",
+    "context": "numbers-counters",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "二人",
+    "reading": "ふたり",
+    "meaning": "Two persons",
+    "context": "numbers-counters",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～人",
+    "reading": "～にん",
+    "meaning": "Some number of people",
+    "context": "numbers-counters",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～台",
+    "reading": "～だい",
+    "meaning": "Counter of machines, cars …",
+    "context": "numbers-counters",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～枚",
+    "reading": "～まい",
+    "meaning": "Counter of papers, stamps …",
+    "context": "numbers-counters",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～回",
+    "reading": "～かい",
+    "meaning": "Counter of period, number of times",
+    "context": "numbers-counters",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どのくらい",
+    "reading": "どのくらい",
+    "meaning": "How long?",
+    "context": "numbers-counters",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "全部で",
+    "reading": "ぜんぶで",
+    "meaning": "In total",
+    "context": "numbers-counters",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "億",
+    "reading": "おく",
+    "meaning": "Hundred million",
+    "context": "numbers-counters",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～以内",
+    "reading": "～いない",
+    "meaning": "Within ~",
+    "context": "numbers-counters",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よんぶんのいち",
+    "reading": "４ぶんの１",
+    "meaning": "One fourth",
+    "context": "numbers-counters",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～代",
+    "reading": "～だい",
+    "meaning": "Charge, Fare, fee",
+    "context": "numbers-counters",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～号室",
+    "reading": "～ごうしつ",
+    "meaning": "Room number ～",
+    "context": "numbers-counters",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～個",
+    "reading": "～こ",
+    "meaning": "Counter for small objects",
+    "context": "numbers-counters",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～本",
+    "reading": "～ほん、～ぽん、～ぼん",
+    "meaning": "Counter for long objects",
+    "context": "numbers-counters",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～以上",
+    "reading": "～いじょう",
+    "meaning": "Not less than~, Over~",
+    "context": "numbers-counters",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～以下",
+    "reading": "～いか",
+    "meaning": "Not more than~, Under~",
+    "context": "numbers-counters",
+    "frequencyRank": 37,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一部分",
+    "reading": "いちぶぶん",
+    "meaning": "One part",
+    "context": "numbers-counters",
+    "frequencyRank": 38,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "秒",
+    "reading": "びょう",
+    "meaning": "Second",
+    "context": "numbers-counters",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～メートル",
+    "reading": "～メートル",
+    "meaning": "meter (units of measurement)",
+    "context": "numbers-counters",
+    "frequencyRank": 40,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～キロ",
+    "reading": "～キロ",
+    "meaning": "~ kilometers, ~ kilograms",
+    "context": "numbers-counters",
+    "frequencyRank": 41,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "20個ずつ",
+    "reading": "にじゅっこずつ",
+    "meaning": "20 each",
+    "context": "numbers-counters",
+    "frequencyRank": 42,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "数",
+    "reading": "かず",
+    "meaning": "number (quantity/count)",
+    "context": "numbers-counters",
+    "frequencyRank": 43,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "年",
+    "reading": "とし",
+    "meaning": "age, year",
+    "context": "numbers-counters",
+    "frequencyRank": 44,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "パクさんの年",
+    "reading": "パクさんのとし",
+    "meaning": "Pak’s age",
+    "context": "numbers-counters",
+    "frequencyRank": 45,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "回数",
+    "reading": "かいすう",
+    "meaning": "number of times",
+    "context": "numbers-counters",
+    "frequencyRank": 46,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  }
+]

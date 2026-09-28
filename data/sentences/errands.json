@@ -2822,5 +2822,36 @@
     "reading": "ガソリン",
     "meaning": "gasoline",
     "context": "errands"
+  },
+  {
+    "sentence": "B:どうなさいますか？",
+    "target": "どうなさいますか",
+    "reading": "どうなさいますか",
+    "fullReading": "B:どうなさいますか？",
+    "meaning": "What can I do for you?",
+    "translation": "B: What would you like to do?",
+    "context": "errands"
+  },
+  {
+    "sentence": "あの長髪の青年は粗野だ。",
+    "target": "長髪",
+    "reading": "ちょうはつ",
+    "fullReading": "あの長髪の青年は粗野だ。",
+    "meaning": "Long hair",
+    "translation": "That long-haired youth is rude.",
+    "context": "errands",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "市役所でフリーマーケットがあるそうですね。",
+    "target": "市役所",
+    "reading": "しやくしょ",
+    "fullReading": "しやくしょでふりーまーけっとがあるそうですね。",
+    "meaning": "city hall",
+    "translation": "It seems that there is a flea market at the city hall.",
+    "context": "errands",
+    "source": "irodori2-l7",
+    "note": "verbatim"
   }
 ]

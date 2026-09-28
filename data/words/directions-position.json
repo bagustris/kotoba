@@ -1,0 +1,286 @@
+[
+  {
+    "word": "上",
+    "reading": "うえ",
+    "meaning": "On, above, over",
+    "context": "directions-position",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "下",
+    "reading": "した",
+    "meaning": "Under, below, beneath",
+    "context": "directions-position",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "前",
+    "reading": "まえ",
+    "meaning": "Front, before",
+    "context": "directions-position",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "うしろ",
+    "reading": "うしろ",
+    "meaning": "Back, Behind",
+    "context": "directions-position",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中",
+    "reading": "なか",
+    "meaning": "In, inside",
+    "context": "directions-position",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "横",
+    "reading": "よこ",
+    "meaning": "Side",
+    "context": "directions-position",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～辺",
+    "reading": "～へん",
+    "meaning": "The place around ~",
+    "context": "directions-position",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "元の所",
+    "reading": "もとのところ",
+    "meaning": "Original Place",
+    "context": "directions-position",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "周り",
+    "reading": "まわり",
+    "meaning": "Round, Around",
+    "context": "directions-position",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "真ん中",
+    "reading": "まんなか",
+    "meaning": "Center",
+    "context": "directions-position",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "隅",
+    "reading": "すみ",
+    "meaning": "Corner",
+    "context": "directions-position",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "位置",
+    "reading": "いち",
+    "meaning": "Location",
+    "context": "directions-position",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "上から二段目",
+    "reading": "うえからにだんめ",
+    "meaning": "The second from top",
+    "context": "directions-position",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～の横",
+    "reading": "～のよこ",
+    "meaning": "Beside",
+    "context": "directions-position",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "奥",
+    "reading": "おく",
+    "meaning": "Inner part",
+    "context": "directions-position",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "手前",
+    "reading": "てまえ",
+    "meaning": "This side",
+    "context": "directions-position",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "前から二列目",
+    "reading": "まえからにれつめ",
+    "meaning": "The second row",
+    "context": "directions-position",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "斜め前",
+    "reading": "ななめまえ",
+    "meaning": "Diagonally ahead",
+    "context": "directions-position",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "斜め後ろ",
+    "reading": "ななめうしろ",
+    "meaning": "Diagonally Behind",
+    "context": "directions-position",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～のそば",
+    "reading": "～のそば",
+    "meaning": "Next to, beside",
+    "context": "directions-position",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "二行目",
+    "reading": "にぎょうめ",
+    "meaning": "The second line",
+    "context": "directions-position",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "向こう",
+    "reading": "むこう",
+    "meaning": "Over there, the other side",
+    "context": "directions-position",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "遠く",
+    "reading": "とおく",
+    "meaning": "Far, Remote place",
+    "context": "directions-position",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "途中で",
+    "reading": "とちゅうで",
+    "meaning": "On the way, in the midst of",
+    "context": "directions-position",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "表",
+    "reading": "おもて",
+    "meaning": "Face, Front",
+    "context": "directions-position",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "裏",
+    "reading": "うら",
+    "meaning": "Back (side)",
+    "context": "directions-position",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "離れた",
+    "reading": "はなれた",
+    "meaning": "Remote",
+    "context": "directions-position",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  }
+]

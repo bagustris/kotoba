@@ -1,0 +1,884 @@
+[
+  {
+    "word": "一人で",
+    "reading": "ひとりで",
+    "meaning": "Alone, By oneself",
+    "context": "descriptive-qualities",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "静か",
+    "reading": "しずか",
+    "meaning": "Quiet",
+    "context": "descriptive-qualities",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "暇",
+    "reading": "ひま",
+    "meaning": "Free (time)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大きい",
+    "reading": "おおきい",
+    "meaning": "Big, large",
+    "context": "descriptive-qualities",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "小さい",
+    "reading": "ちいさい",
+    "meaning": "Small, little",
+    "context": "descriptive-qualities",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "新しい",
+    "reading": "あたらしい",
+    "meaning": "New",
+    "context": "descriptive-qualities",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "古い",
+    "reading": "ふるい",
+    "meaning": "Old",
+    "context": "descriptive-qualities",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いい（よい）",
+    "reading": "いい（よい）",
+    "meaning": "Good",
+    "context": "descriptive-qualities",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "易しい",
+    "reading": "やさしい",
+    "meaning": "Easy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "高い",
+    "reading": "たかい",
+    "meaning": "Expensive, tall",
+    "context": "descriptive-qualities",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "低い",
+    "reading": "ひくい",
+    "meaning": "Low",
+    "context": "descriptive-qualities",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "紫",
+    "reading": "むらさき",
+    "meaning": "Purple",
+    "context": "descriptive-qualities",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "茶色い",
+    "reading": "ちゃいろい",
+    "meaning": "Brown",
+    "context": "descriptive-qualities",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "好き",
+    "reading": "すき",
+    "meaning": "Like",
+    "context": "descriptive-qualities",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "嫌い",
+    "reading": "きらい",
+    "meaning": "Dislike",
+    "context": "descriptive-qualities",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "よく",
+    "reading": "よく",
+    "meaning": "Well, much",
+    "context": "descriptive-qualities",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "少し",
+    "reading": "すこし",
+    "meaning": "A little, a few",
+    "context": "descriptive-qualities",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "meaning": "Not at all (used with negatives)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "近い",
+    "reading": "ちかい",
+    "meaning": "Near",
+    "context": "descriptive-qualities",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いい",
+    "reading": "いい",
+    "meaning": "Prefer (Coffee)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "広い",
+    "reading": "ひろい",
+    "meaning": "Wide, Spacious",
+    "context": "descriptive-qualities",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "狭い",
+    "reading": "せまい",
+    "meaning": "Narrow, Small",
+    "context": "descriptive-qualities",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "頭がいい",
+    "reading": "あたまがいい",
+    "meaning": "Clever, Smart",
+    "context": "descriptive-qualities",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "弱い",
+    "reading": "よわい",
+    "meaning": "Weak",
+    "context": "descriptive-qualities",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "むだ",
+    "reading": "むだ",
+    "meaning": "Wasteful",
+    "context": "descriptive-qualities",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すごい",
+    "reading": "すごい",
+    "meaning": "Great, Awful",
+    "context": "descriptive-qualities",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "都合がいい",
+    "reading": "つごうがいい",
+    "meaning": "Convenient [time]",
+    "context": "descriptive-qualities",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ずいぶん",
+    "reading": "ずいぶん",
+    "meaning": "Pretty, very",
+    "context": "descriptive-qualities",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "meaning": "Almost all (in positive sent.), Hardly, scarcely (in negative sent.)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "熱心",
+    "reading": "ねっしん",
+    "meaning": "Earnest",
+    "context": "descriptive-qualities",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ちょうどいい",
+    "reading": "ちょうどいい",
+    "meaning": "Proper, just right",
+    "context": "descriptive-qualities",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "針",
+    "reading": "はり",
+    "meaning": "Hands (of a clock）",
+    "context": "descriptive-qualities",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "膨らんでいる",
+    "reading": "ふくらんでいる",
+    "meaning": "Bulging",
+    "context": "descriptive-qualities",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "曲がっている",
+    "reading": "まがっている",
+    "meaning": "Bent",
+    "context": "descriptive-qualities",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ゆがんでいる",
+    "reading": "ゆがんでいる",
+    "meaning": "Disordered",
+    "context": "descriptive-qualities",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "へこんでいる",
+    "reading": "へこんでいる",
+    "meaning": "Dented",
+    "context": "descriptive-qualities",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ねじれている",
+    "reading": "ねじれている",
+    "meaning": "Twisted",
+    "context": "descriptive-qualities",
+    "frequencyRank": 37,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "欠けている",
+    "reading": "かけている",
+    "meaning": "Chipped off",
+    "context": "descriptive-qualities",
+    "frequencyRank": 38,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ひびが入っている",
+    "reading": "ひびがはいっている",
+    "meaning": "Cracked",
+    "context": "descriptive-qualities",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "普通の",
+    "reading": "ふつうの",
+    "meaning": "Ordinary, common, usual",
+    "context": "descriptive-qualities",
+    "frequencyRank": 40,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すばらしさ",
+    "reading": "すばらしさ",
+    "meaning": "Goodness, virtue",
+    "context": "descriptive-qualities",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おかしい",
+    "reading": "おかしい",
+    "meaning": "Strange, funny",
+    "context": "descriptive-qualities",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "だめ",
+    "reading": "だめ",
+    "meaning": "Not good, not permitted",
+    "context": "descriptive-qualities",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "細い",
+    "reading": "ほそい",
+    "meaning": "Thin (of small diameter)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "太い",
+    "reading": "ふとい",
+    "meaning": "Thick (of large diameter)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "矢印",
+    "reading": "やじるし",
+    "meaning": "Arrow",
+    "context": "descriptive-qualities",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紺",
+    "reading": "こん",
+    "meaning": "Navy blue, dark blue",
+    "context": "descriptive-qualities",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "楽",
+    "reading": "らく",
+    "meaning": "Comfortable, Easy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "正しい",
+    "reading": "ただしい",
+    "meaning": "Correct, right",
+    "context": "descriptive-qualities",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning": "Rare, uncommon",
+    "context": "descriptive-qualities",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "丸",
+    "reading": "まる",
+    "meaning": "Circle (round shape, colloquial)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "詳しい",
+    "reading": "くわしい",
+    "meaning": "Detailed",
+    "context": "descriptive-qualities",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "朱",
+    "reading": "しゅ",
+    "meaning": "Red",
+    "context": "descriptive-qualities",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "硬い",
+    "reading": "かたい",
+    "meaning": "Hard, tough, solid",
+    "context": "descriptive-qualities",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "軟らかい",
+    "reading": "やわらかい",
+    "meaning": "Soft, tender",
+    "context": "descriptive-qualities",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "上手に",
+    "reading": "じょうずに",
+    "meaning": "Skillfully, well",
+    "context": "descriptive-qualities",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "豪華",
+    "reading": "ごうか",
+    "meaning": "Gorgeous",
+    "context": "descriptive-qualities",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気持ちがいい",
+    "reading": "きもちがいい",
+    "meaning": "Pleasant, Agreeable",
+    "context": "descriptive-qualities",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "気持ちが悪い",
+    "reading": "きもちがわるい",
+    "meaning": "Unpleasant, disgusting",
+    "context": "descriptive-qualities",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "きちんと",
+    "reading": "きちんと",
+    "meaning": "Neatly, Tidily",
+    "context": "descriptive-qualities",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "おとなしい",
+    "reading": "おとなしい",
+    "meaning": "quiet (calm/gentle temperament)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaning": "Obstructive, in the way",
+    "context": "descriptive-qualities",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "汚い",
+    "reading": "きたない",
+    "meaning": "Dirty",
+    "context": "descriptive-qualities",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "真っ白",
+    "reading": "まっしろ",
+    "meaning": "Pure white",
+    "context": "descriptive-qualities",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "詰まらない",
+    "reading": "つまらない",
+    "meaning": "Boring, Dull",
+    "context": "descriptive-qualities",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "適当",
+    "reading": "てきとう",
+    "meaning": "Suitable, Proper",
+    "context": "descriptive-qualities",
+    "frequencyRank": 66,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ぴったり",
+    "reading": "ぴったり",
+    "meaning": "Exactly, Neatly, Sharp",
+    "context": "descriptive-qualities",
+    "frequencyRank": 67,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "細かい",
+    "reading": "こまかい",
+    "meaning": "Small, Fine",
+    "context": "descriptive-qualities",
+    "frequencyRank": 68,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "最新",
+    "reading": "さいしん",
+    "meaning": "latest, newest",
+    "context": "descriptive-qualities",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "得",
+    "reading": "とく",
+    "meaning": "good at (something)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "横長",
+    "reading": "よこなが",
+    "meaning": "long from side to side",
+    "context": "descriptive-qualities",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気持ちいい",
+    "reading": "きもちいい",
+    "meaning": "comfortable, pleasant",
+    "context": "descriptive-qualities",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いろんな",
+    "reading": "いろんな",
+    "meaning": "various",
+    "context": "descriptive-qualities",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "大切さ",
+    "reading": "たいせつさ",
+    "meaning": "importance",
+    "context": "descriptive-qualities",
+    "frequencyRank": 74,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning": "clearly",
+    "context": "descriptive-qualities",
+    "frequencyRank": 75,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "いっぱい",
+    "reading": "いっぱい",
+    "meaning": "full",
+    "context": "descriptive-qualities",
+    "frequencyRank": 76,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "多く",
+    "reading": "おおく",
+    "meaning": "many",
+    "context": "descriptive-qualities",
+    "frequencyRank": 77,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "あんまり",
+    "reading": "あんまり",
+    "meaning": "not much, not very",
+    "context": "descriptive-qualities",
+    "frequencyRank": 78,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自由",
+    "reading": "じゆう",
+    "meaning": "free, at will",
+    "context": "descriptive-qualities",
+    "frequencyRank": 79,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "素晴らしい",
+    "reading": "すばらしい",
+    "meaning": "magnificent, incredible",
+    "context": "descriptive-qualities",
+    "frequencyRank": 80,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "積極的",
+    "reading": "せっきょくてき",
+    "meaning": "proactive, positive",
+    "context": "descriptive-qualities",
+    "frequencyRank": 81,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "全体",
+    "reading": "ぜんたい",
+    "meaning": "overall",
+    "context": "descriptive-qualities",
+    "frequencyRank": 82,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "気楽",
+    "reading": "きらく",
+    "meaning": "carefree",
+    "context": "descriptive-qualities",
+    "frequencyRank": 83,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  }
+]

@@ -1,0 +1,490 @@
+[
+  {
+    "sentence": "郵便局は、横断歩道を渡って、すぐ右に曲がったところにあります。",
+    "target": "曲がったところ",
+    "reading": "まがったところ",
+    "fullReading": "ゆうびんきょくは、おうだんほどうをわたって、すぐみぎにまがったところにあります。",
+    "meaning": "after turning",
+    "translation": "The post office can be reached if you go across the pedestrian crossing and turn right immediately.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "科学博物館は、ここここをまっすぐ行って、橋を渡って、すぐ右に曲がったところにあります。",
+    "target": "曲がったところ",
+    "reading": "まがったところ",
+    "fullReading": "かがくはくぶつかんは、ここここをまっすぐいって、はしをわたって、すぐみぎにまがったところにあります。",
+    "meaning": "after turning",
+    "translation": "To get to the Science Museum, go straight on this road. Cross the bridge and take an immediate right.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今、私はさくら駅の北口にいます。",
+    "target": "北口",
+    "reading": "きたぐち",
+    "fullReading": "いま、わたしはさくらえきのきたぐちにいます。",
+    "meaning": "north exit / entrance",
+    "translation": "I'm now at the north entrance of Sakura Station.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その道をまっすぐ行って、2つ目の角を左に曲がってください。そうすると、黒いビルが見えます。",
+    "target": "そうすると",
+    "reading": "そうすると",
+    "fullReading": "そのみちをまっすぐいって、2つめのかくをひだりにまがってください。そうすると、くろいびるがみえます。",
+    "meaning": "after that",
+    "translation": "Please go straight down that road and turn left at the second corner. Then, you will see a black building.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "駅の前の道を渡って、銀行とコンビニの間の道をまっすぐ行ってください。",
+    "target": "まっすぐ",
+    "reading": "まっすぐ",
+    "fullReading": "えきのまえのみちをわたって、ぎんこうとこんびにのまのみちをまっすぐいってください。",
+    "meaning": "straight",
+    "translation": "Please cross the street in front of the station, then go straight down the street between the bank and convenience store.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "科学博物館は、ここをまっすぐ行って、橋を渡って、すぐ右に曲がったところにあります。",
+    "target": "曲がったところ",
+    "reading": "まがったところ",
+    "fullReading": "かがくはくぶつかんは、ここをまっすぐいって、はしをわたって、すぐみぎにまがったところにあります。",
+    "meaning": "after turning",
+    "translation": "To get to the Science Museum, go straight on this road. Cross the bridge and take an immediate right.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "すみません、駐車場はどこですか?",
+    "target": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "fullReading": "すみません、ちゅうしゃじょうはどこですか?",
+    "meaning": "parking lot",
+    "translation": "Excuse me, where is the parking lot?",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "すみません。バス停はどこですか?",
+    "target": "バス停",
+    "reading": "ばすてい",
+    "fullReading": "すみません。ばすていはどこですか?",
+    "meaning": "bus stop",
+    "translation": "Excuse me. Where is the bus stop?",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その道をまつすぐ行って、2つ目の角を左に曲がってください。そうすると、時いビルが見えます。",
+    "target": "そうすると",
+    "reading": "そうすると",
+    "fullReading": "そのみちをまつすぐいって、2つめのかくをひだりにまがってください。そうすると、ときいびるがみえます。",
+    "meaning": "after that",
+    "translation": "Please go straight down that road and turn left at the second corner. Then, you will see a black building.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その道をまっすぐ行って、2つ目の角をたに曲がってください。そうすると、黒いビルが見えます。",
+    "target": "そうすると",
+    "reading": "そうすると",
+    "fullReading": "そのみちをまっすぐいって、2つめのかくをたにまがってください。そうすると、くろいびるがみえます。",
+    "meaning": "after that",
+    "translation": "Please go straight down that road and turn left at the second corner. Then, you will see a black building.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この道をまっすぐ行って、2つ目の信号を左に曲がっつてください。",
+    "target": "まっすぐ",
+    "reading": "まっすぐ",
+    "fullReading": "このみちをまっすぐいって、2つめのしんごうをひだりにまがっつてください。",
+    "meaning": "straight",
+    "translation": "Go straight on this road. When you get to the second light turn left.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "A:次の信号を左に曲がって、2つ目の角を右に曲がってください。",
+    "target": "2つ目",
+    "reading": "2つめ",
+    "fullReading": "A:つぎのしんごうをひだりにまがって、2つめのかくをみぎにまがってください。",
+    "meaning": "the second",
+    "translation": "A: Please turn left at the next traffic light, then turn right at the second corner.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "A:ここでいいです。ありがとうございました。",
+    "target": "ここでいいです",
+    "reading": "ここでいいです",
+    "fullReading": "A:ここでいいです。ありがとうございました。",
+    "meaning": "Here is fine.",
+    "translation": "A: Here is fine. Thank you very much.",
+    "context": "streets-traffic",
+    "source": "irodori-l6",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は青が好きです。",
+    "target": "青",
+    "reading": "あお",
+    "fullReading": "わたしはあおがすきです。",
+    "meaning": "blue",
+    "translation": "I like blue.",
+    "context": "streets-traffic",
+    "source": "irodori2-l11",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "B:赤、青、黒、白があります。",
+    "target": "赤",
+    "reading": "あか",
+    "fullReading": "B:あか、あお、くろ、しろがあります。",
+    "meaning": "red",
+    "translation": "B: It's available in red, blue, black, and white.",
+    "context": "streets-traffic",
+    "source": "irodori2-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "自転車は、あっちの駐輪場に移動されたかもしれません。",
+    "target": "駐輪場",
+    "reading": "ちゅうりんじょう",
+    "fullReading": "じてんしゃは、あっちのちゅうりんじょうにいどうされたかもしれません。",
+    "meaning": "bicycle parking area",
+    "translation": "The bicycle may have been moved to that bicycle parking area.",
+    "context": "streets-traffic",
+    "source": "irodori2-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "横断歩道を渡って、まっすぐ行ってください。",
+    "target": "横断歩道",
+    "reading": "おうだんほどう",
+    "fullReading": "おうだんほどうをわたって、まっすぐいってください。",
+    "meaning": "pedestrian crossing",
+    "translation": "Cross the pedestrian crossing and go straight.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "その角を右に曲がってください。",
+    "target": "角",
+    "reading": "かど",
+    "fullReading": "そのかどをみぎにまがってください。",
+    "meaning": "corner",
+    "translation": "Please turn right at that corner.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "次の交差点を左に曲がります。",
+    "target": "交差点",
+    "reading": "こうさてん",
+    "fullReading": "つぎのこうさてんをひだりにまがります。",
+    "meaning": "intersection",
+    "translation": "I'll turn left at the next intersection.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "信号を渡って、右に曲がってください。",
+    "target": "信号",
+    "reading": "しんごう",
+    "fullReading": "しんごうをわたって、みぎにまがってください。",
+    "meaning": "traffic lights",
+    "translation": "Cross at the traffic lights and turn right.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "この道をずっと行くと、公園があります。",
+    "target": "ずっと",
+    "reading": "ずっと",
+    "fullReading": "このみちをずっといくと、こうえんがあります。",
+    "meaning": "all the way / without turning",
+    "translation": "If you keep going straight along this road, there's a park.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "二つ目の角を左に入ると、郵便局があります。",
+    "target": "入る",
+    "reading": "はいる",
+    "fullReading": "ふたつめのかどをひだりにはいると、ゆうびんきょくがあります。",
+    "meaning": "to turn",
+    "translation": "If you turn left at the second corner, there's a post office.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "その橋を渡ると、神社が見えます。",
+    "target": "橋",
+    "reading": "はし",
+    "fullReading": "そのはしをわたると、じんじゃがみえます。",
+    "meaning": "bridge",
+    "translation": "If you cross that bridge, you'll see the shrine.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "その角を左に曲がってください。",
+    "target": "左",
+    "reading": "ひだり",
+    "fullReading": "そのかどをひだりにまがってください。",
+    "meaning": "left",
+    "translation": "Please turn left at that corner.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "1つ目の信号を右に曲がってください。",
+    "target": "1つ目",
+    "reading": "ひとつめ",
+    "fullReading": "1つめのしんごうをみぎにまがってください。",
+    "meaning": "the first",
+    "translation": "Please turn right at the first traffic light.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "次の角を右に曲がると、公園が見えます。",
+    "target": "曲がる",
+    "reading": "まがる",
+    "fullReading": "つぎのかどをみぎにまがると、こうえんがみえます。",
+    "meaning": "to turn",
+    "translation": "If you turn right at the next corner, you'll see the park.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "ここから海が見えるんです。",
+    "target": "見える",
+    "reading": "みえる",
+    "fullReading": "ここからうみがみえるんです。",
+    "meaning": "to see",
+    "translation": "You can see the ocean from here.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "その信号を右に曲がってください。",
+    "target": "右",
+    "reading": "みぎ",
+    "fullReading": "そのしんごうをみぎにまがってください。",
+    "meaning": "right",
+    "translation": "Please turn right at that traffic light.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "この道をまっすぐ行ってください。",
+    "target": "道",
+    "reading": "みち",
+    "fullReading": "このみちをまっすぐいってください。",
+    "meaning": "road",
+    "translation": "Please go straight down this road.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "駅までの道案内をお願いできますか。",
+    "target": "道案内",
+    "reading": "みちあんない",
+    "fullReading": "えきまでのみちあんないをおねがいできますか。",
+    "meaning": "directions",
+    "translation": "Could you give me directions to the station?",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "橋を渡ると、右に神社が見えます。",
+    "target": "渡る",
+    "reading": "わたる",
+    "fullReading": "はしをわたると、みぎにじんじゃがみえます。",
+    "meaning": "to cross / to go across",
+    "translation": "If you cross the bridge, you'll see the shrine on the right.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "この道の角に、自転車を停めることができます。",
+    "target": "停める",
+    "reading": "とめる",
+    "fullReading": "このみちのかどに、じてんしゃをとめることができます。",
+    "meaning": "to park",
+    "translation": "You can park your bicycle at the corner of this street.",
+    "context": "streets-traffic",
+    "source": "irodori2-l11",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "次の交差点を左に曲がります。",
+    "target": "曲がります",
+    "reading": "まがります",
+    "fullReading": "つぎのこうさてんをひだりにまがります。",
+    "meaning": "Turn to a direction",
+    "translation": "I'll turn left at the next intersection.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "交通手段は、バスと電車があります。",
+    "target": "交通",
+    "reading": "こうつう",
+    "fullReading": "こうつうしゅだんは、ばすとでんしゃがあります。",
+    "meaning": "Transportation, Traffic",
+    "translation": "The means of transportation include the bus and train.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "私は清水の舞台から飛び降りる気持ちで南米に渡ります。",
+    "target": "渡ります",
+    "reading": "わたります",
+    "fullReading": "私は清水の舞台から飛び降りる気持ちで南米に渡ります。",
+    "meaning": "Cross, pass [a bridge]",
+    "translation": "I am going to take a big chance by migrating to South America.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "横断歩道を渡って、まっすぐ行ってください。",
+    "target": "歩道",
+    "reading": "ほどう",
+    "fullReading": "おうだんほどうをわたって、まっすぐいってください。",
+    "meaning": "Sidewalk",
+    "translation": "Cross the pedestrian crossing and go straight.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "車道の向こう側にあるバリケードは、「入れない」ということである。",
+    "target": "車道",
+    "reading": "しゃどう",
+    "fullReading": "車道の向こう側にあるバリケードは、「入れない」ということである。",
+    "meaning": "Road",
+    "translation": "Barricades across driveways say \"Keep Out.\"",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "警察は盗難車を追って高速道路を走った。",
+    "target": "高速道路",
+    "reading": "こうそくどうろ",
+    "fullReading": "警察は盗難車を追って高速道路を走った。",
+    "meaning": "Expressway, motorway",
+    "translation": "The police pursued the stolen vehicle along the motorway.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "改札を通ります。",
+    "target": "通り",
+    "reading": "とおり",
+    "fullReading": "かいさつをとおります。",
+    "meaning": "Street",
+    "translation": "I go through the ticket gate.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "旅客は歩道橋を使って路線を渡ってください。",
+    "target": "歩道橋",
+    "reading": "ほどうきょう",
+    "fullReading": "旅客は歩道橋を使って路線を渡ってください。",
+    "meaning": "Pedestrian bridge",
+    "translation": "Passengers must take the footbridge to cross the railroad tracks.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "道は上り坂になってその村に出る。",
+    "target": "坂",
+    "reading": "さか",
+    "fullReading": "道は上り坂になってその村に出る。",
+    "meaning": "Slope",
+    "translation": "The road ascends to the village.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "止まれの標識は日本では３角形だが、アメリカでは８角形だ。",
+    "target": "止まれ",
+    "reading": "とまれ",
+    "fullReading": "止まれの標識は日本では３角形だが、アメリカでは８角形だ。",
+    "meaning": "Stop",
+    "translation": "A stop sign in Japan has 3 sides, whereas a stop sign in the U.S. has 8 sides.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ここは一方通行ですか？",
+    "target": "一方通行",
+    "reading": "いっぽうつうこう",
+    "fullReading": "ここは一方通行ですか？",
+    "meaning": "One way",
+    "translation": "Is this a one-way street?",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "駐車禁止区域に車を止めてはいけません。",
+    "target": "駐車禁止",
+    "reading": "ちゅうしゃきんし",
+    "fullReading": "駐車禁止区域に車を止めてはいけません。",
+    "meaning": "No parking",
+    "translation": "You must not park your car in a no parking zone.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "一番右側の車線は現在工事中である。",
+    "target": "工事中",
+    "reading": "こうじちゅう",
+    "fullReading": "一番右側の車線は現在工事中である。",
+    "meaning": "Under construction",
+    "translation": "The rightmost lane is now under construction.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この霧では道路標識は見えない。",
+    "target": "標識",
+    "reading": "ひょうしき",
+    "fullReading": "この霧では道路標識は見えない。",
+    "meaning": "Signs",
+    "translation": "I can't see the road signs in this fog.",
+    "context": "streets-traffic",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "改札を通ります。",
+    "target": "通ります",
+    "reading": "とおります",
+    "fullReading": "かいさつをとおります。",
+    "meaning": "Pass (along a street)",
+    "translation": "I go through the ticket gate.",
+    "context": "streets-traffic"
+  },
+  {
+    "sentence": "あそこに駐車するのは違法です。",
+    "fullReading": "あそこに駐車するのは違法です。",
+    "translation": "It is illegal to park a car there.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "駐車する",
+    "reading": "ちゅうしゃする",
+    "meaning": "park (a vehicle)",
+    "context": "streets-traffic"
+  }
+]

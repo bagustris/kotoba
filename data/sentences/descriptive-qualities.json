@@ -1,0 +1,748 @@
+[
+  {
+    "sentence": "週末は一人でのんびり過ごします。",
+    "target": "一人で",
+    "reading": "ひとりで",
+    "fullReading": "しゅうまつはひとりでのんびりすごします。",
+    "meaning": "Alone, By oneself",
+    "translation": "On weekends I take it easy by myself.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "グリーン車は静かで快適です。",
+    "target": "静か",
+    "reading": "しずか",
+    "fullReading": "グリーンしゃはしずかでかいてきです。",
+    "meaning": "Quiet",
+    "translation": "The green car is quiet and comfortable.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "休暇届を提出してください。",
+    "target": "暇",
+    "reading": "ひま",
+    "fullReading": "きゅうかとどけをていしゅつしてください。",
+    "meaning": "Free (time)",
+    "translation": "Please submit the vacation request form.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "この湖は、とても大きいです。",
+    "target": "大きい",
+    "reading": "おおきい",
+    "fullReading": "このみずうみは、とてもおおきいです。",
+    "meaning": "Big, large",
+    "translation": "This lake is very big.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "小さいお子様もお見えですので、公園内でのおたばこは、ご遠慮くださいませ。",
+    "target": "小さい",
+    "reading": "ちいさい",
+    "fullReading": "ちいさいおこさまもおみえですので、こうえんないでのおたばこは、ごえんりょくださいませ。",
+    "meaning": "Small, little",
+    "translation": "Please refrain from smoking inside the park as there are small children present.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "それ、新しい教科書ですか?",
+    "target": "新しい",
+    "reading": "あたらしい",
+    "fullReading": "それ、あたらしいきょうかしょですか?",
+    "meaning": "New",
+    "translation": "Is that a new textbook?",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "京都の古い町並みが好きです。",
+    "target": "古い",
+    "reading": "ふるい",
+    "fullReading": "きょうとのふるいまちなみがすきです。",
+    "meaning": "Old",
+    "translation": "I like Kyoto's old streetscapes.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "富んでいるものが神の国に入るよりは、らくだが針の穴を通る方がもっと易しい。",
+    "target": "易しい",
+    "reading": "やさしい",
+    "fullReading": "富んでいるものが神の国に入るよりは、らくだが針の穴を通る方がもっと易しい。",
+    "meaning": "Easy",
+    "translation": "It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この区間の運賃は高いです。",
+    "target": "高い",
+    "reading": "たかい",
+    "fullReading": "このくかんのうんちんはたかいです。",
+    "meaning": "Expensive, tall",
+    "translation": "The fare for this section is expensive.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "煙の中を低い姿勢で進みました。",
+    "target": "低い",
+    "reading": "ひくい",
+    "fullReading": "けむりのなかをひくいしせいですすみました。",
+    "meaning": "Low",
+    "translation": "I moved forward through the smoke in a low posture.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "紫芋を食べたいよ。",
+    "target": "紫",
+    "reading": "むらさき",
+    "fullReading": "紫芋を食べたいよ。",
+    "meaning": "Purple",
+    "translation": "I want to eat purple potatoes.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この辺で茶色い財布を見ませんでしたか。",
+    "target": "茶色い",
+    "reading": "ちゃいろい",
+    "fullReading": "この辺で茶色い財布を見ませんでしたか。",
+    "meaning": "Brown",
+    "translation": "Did you see a brown wallet around here?",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は青が好きです。",
+    "target": "好き",
+    "reading": "すき",
+    "fullReading": "わたしはあおがすきです。",
+    "meaning": "Like",
+    "translation": "I like blue.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "彼は女嫌いだ。",
+    "target": "嫌い",
+    "reading": "きらい",
+    "fullReading": "彼は女嫌いだ。",
+    "meaning": "Dislike",
+    "translation": "He is a woman hater.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "毎日、よく降りますね。",
+    "target": "よく",
+    "reading": "よく",
+    "fullReading": "まいにち、よくふりますね。",
+    "meaning": "Well, much",
+    "translation": "It's raining a lot every day, isn't it?",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "バスが少し遅れる。",
+    "target": "少し",
+    "reading": "すこし",
+    "fullReading": "バスがすこしおくれる。",
+    "meaning": "A little, a few",
+    "translation": "The bus will be a little late.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "地元の言葉が全然分かりません。",
+    "target": "全然",
+    "reading": "ぜんぜん",
+    "fullReading": "じもとのことばがぜんぜんわかりません。",
+    "meaning": "Not at all (used with negatives)",
+    "translation": "I can't understand the local dialect at all.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "決断の日は近い。",
+    "target": "近い",
+    "reading": "ちかい",
+    "fullReading": "決断の日は近い。",
+    "meaning": "Near",
+    "translation": "The day of decision is at hand.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "いいでしょう?",
+    "target": "いい",
+    "reading": "いい",
+    "fullReading": "いいでしょう?",
+    "meaning": "Prefer (Coffee)",
+    "translation": "Isn't it nice?",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "この島には、広い草原があります。",
+    "target": "広い",
+    "reading": "ひろい",
+    "fullReading": "このしまには、ひろいそうげんがあります。",
+    "meaning": "Wide, Spacious",
+    "translation": "This island has a vast grassland.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "世間は狭いですね。",
+    "target": "狭い",
+    "reading": "せまい",
+    "fullReading": "世間は狭いですね。",
+    "meaning": "Narrow, Small",
+    "translation": "It is a small world!",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "姉はすごく頭がいい。",
+    "target": "頭がいい",
+    "reading": "あたまがいい",
+    "fullReading": "姉はすごく頭がいい。",
+    "meaning": "Clever, Smart",
+    "translation": "My sister has a very good brain.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "トムは胃腸が弱い。",
+    "target": "弱い",
+    "reading": "よわい",
+    "fullReading": "トムは胃腸が弱い。",
+    "meaning": "Break",
+    "translation": "Tom has a weak stomach.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あなたと言い争ってもむだだ。",
+    "target": "むだ",
+    "reading": "むだ",
+    "fullReading": "あなたと言い争ってもむだだ。",
+    "meaning": "Wasteful",
+    "translation": "It is no good arguing with you.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:すごいですね。",
+    "target": "すごい",
+    "reading": "すごい",
+    "fullReading": "B:すごいですね。",
+    "meaning": "Great, Awful",
+    "translation": "B : That's amazing.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "何時がご都合がいいですか。",
+    "target": "都合がいい",
+    "reading": "つごうがいい",
+    "fullReading": "何時がご都合がいいですか。",
+    "meaning": "Convenient [time]",
+    "translation": "When is it convenient for you?",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "それはずいぶん気の長い話だ。",
+    "target": "ずいぶん",
+    "reading": "ずいぶん",
+    "fullReading": "それはずいぶん気の長い話だ。",
+    "meaning": "Pretty, very",
+    "translation": "It's a very slow business.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "乾季には雨がほとんど降りません。",
+    "target": "ほとんど",
+    "reading": "ほとんど",
+    "fullReading": "かんきにはあめがほとんどふりません。",
+    "meaning": "Almost all (in positive sent.), Hardly, scarcely (in negative sent.)",
+    "translation": "During the dry season, it hardly rains.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "勉強熱心だね！",
+    "target": "熱心",
+    "reading": "ねっしん",
+    "fullReading": "勉強熱心だね！",
+    "meaning": "Earnest",
+    "translation": "You really study hard!",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この柔らかい毛布は赤ちゃんにちょうどいい。",
+    "target": "ちょうどいい",
+    "reading": "ちょうどいい",
+    "fullReading": "この柔らかい毛布は赤ちゃんにちょうどいい。",
+    "meaning": "Proper, just right",
+    "translation": "This soft blanket is just right for babies.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "避雷針って何？",
+    "target": "針",
+    "reading": "はり",
+    "fullReading": "避雷針って何？",
+    "meaning": "Hands (of a clock）",
+    "translation": "What's a lightning rod?",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は決断力に欠けている。",
+    "target": "欠けている",
+    "reading": "かけている",
+    "fullReading": "彼は決断力に欠けている。",
+    "meaning": "Chipped off",
+    "translation": "He lacks decisiveness.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "そのコップにはひびが入っている。",
+    "target": "ひびが入っている",
+    "reading": "ひびがはいっている",
+    "fullReading": "そのコップにはひびが入っている。",
+    "meaning": "Cracked",
+    "translation": "There is a crack in the glass.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:うーんと、まあ、普通の人。",
+    "target": "普通の",
+    "reading": "ふつうの",
+    "fullReading": "B:うーんと、まあ、ふつうのにん。",
+    "meaning": "Ordinary, common, usual",
+    "translation": "B : Well he's just an ordinary person.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "私たちはその少年のデッサンのすばらしさに驚嘆した。",
+    "target": "すばらしさ",
+    "reading": "すばらしさ",
+    "fullReading": "私たちはその少年のデッサンのすばらしさに驚嘆した。",
+    "meaning": "Goodness, virtue",
+    "translation": "We were amazed at the excellence of the boy's drawings.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "洗濯機の調子がどこかおかしい。",
+    "target": "おかしい",
+    "reading": "おかしい",
+    "fullReading": "洗濯機の調子がどこかおかしい。",
+    "meaning": "Strange, funny",
+    "translation": "Something is wrong with the washing machine.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ベジタリアンなので、肉とか魚はだめなんです。",
+    "target": "だめ",
+    "reading": "だめ",
+    "fullReading": "ベジタリアンなので、にくとかさかなはだめなんです。",
+    "meaning": "Not good, not permitted",
+    "translation": "I'm vegetarian, so I don't eat meat or fish.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "彼は太っているくせに声は細い。",
+    "target": "細い",
+    "reading": "ほそい",
+    "fullReading": "彼は太っているくせに声は細い。",
+    "meaning": "Thin (of small diameter)",
+    "translation": "His voice is thin even though he is fat.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は太い首をしている。",
+    "target": "太い",
+    "reading": "ふとい",
+    "fullReading": "彼は太い首をしている。",
+    "meaning": "Thick (of large diameter)",
+    "translation": "He has a thick neck.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "矢印が進むべき方向を指示する。",
+    "target": "矢印",
+    "reading": "やじるし",
+    "fullReading": "矢印が進むべき方向を指示する。",
+    "meaning": "Arrow",
+    "translation": "The arrow indicates the way to go.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "紺屋の白袴。",
+    "target": "紺",
+    "reading": "こん",
+    "fullReading": "紺屋の白袴。",
+    "meaning": "Navy blue, dark blue",
+    "translation": "Shoemakers' children go barefoot.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "みんなで楽しく踊る。",
+    "target": "楽",
+    "reading": "らく",
+    "fullReading": "みんなでたのしくおどる。",
+    "meaning": "Comfortable, Easy",
+    "translation": "Everyone dances happily together.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "規則正しい生活が大切です。",
+    "target": "正しい",
+    "reading": "ただしい",
+    "fullReading": "きそくただしいせいかつがたいせつです。",
+    "meaning": "Correct, right",
+    "translation": "A regular lifestyle is important.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "この店には珍しいものがたくさんあります。",
+    "target": "珍しい",
+    "reading": "めずらしい",
+    "fullReading": "このみせにはめずらしいものがたくさんあります。",
+    "meaning": "Rare, uncommon",
+    "translation": "This shop has a lot of unusual things.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "丸いテーブルは会議室にあります。",
+    "target": "丸",
+    "reading": "まる",
+    "fullReading": "まるいテーブルはかいぎしつにあります。",
+    "meaning": "Circle",
+    "translation": "The round table is in the meeting room.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "詳しい内容は、電話で問い合わせてください。",
+    "target": "詳しい",
+    "reading": "くわしい",
+    "fullReading": "くわしいないようは、でんわでといあわせてください。",
+    "meaning": "Detailed",
+    "translation": "Please inquire about details by phone.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "朱に交われば赤くなる。",
+    "target": "朱",
+    "reading": "しゅ",
+    "fullReading": "朱に交われば赤くなる。",
+    "meaning": "Red",
+    "translation": "He who touches pitch shall be defiled therewith.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "身体、硬いね。",
+    "target": "硬い",
+    "reading": "かたい",
+    "fullReading": "身体、硬いね。",
+    "meaning": "Hard, tough, solid",
+    "translation": "My body is stiff.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "くり返し練習すれば、上手になります。",
+    "target": "上手に",
+    "reading": "じょうずに",
+    "fullReading": "くりかえしれんしゅうすれば、じょうずになります。",
+    "meaning": "Skillfully, well",
+    "translation": "If you practice repeatedly, you will get better.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "豪華客船が港に入った。",
+    "target": "豪華",
+    "reading": "ごうか",
+    "fullReading": "豪華客船が港に入った。",
+    "meaning": "Gorgeous",
+    "translation": "A luxury liner arrived in the harbor.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この海域を航行するのはとても気持ちがいい。",
+    "target": "気持ちがいい",
+    "reading": "きもちがいい",
+    "fullReading": "この海域を航行するのはとても気持ちがいい。",
+    "meaning": "Pleasant, Agreeable",
+    "translation": "It is very pleasant to sail these waters.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あの水を飲むと気持ちが悪い。",
+    "target": "気持ちが悪い",
+    "reading": "きもちがわるい",
+    "fullReading": "あの水を飲むと気持ちが悪い。",
+    "meaning": "Unpleasant, disgusting",
+    "translation": "I don't feel well after drinking that water.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私の時計はきちんと動いている。",
+    "target": "きちんと",
+    "reading": "きちんと",
+    "fullReading": "私の時計はきちんと動いている。",
+    "meaning": "Neatly, Tidily",
+    "translation": "My watch is running all right.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "おとなしいものもあれば、急進的なものもある。",
+    "target": "おとなしい",
+    "reading": "おとなしい",
+    "fullReading": "おとなしいものもあれば、急進的なものもある。",
+    "meaning": "Quiet",
+    "translation": "Some are moderate; some are radical.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お邪魔じゃないでしょうか。",
+    "target": "邪魔",
+    "reading": "じゃま",
+    "fullReading": "お邪魔じゃないでしょうか。",
+    "meaning": "Obstructive, in the way",
+    "translation": "I hope I'm not disturbing you.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "汚い手口ね。",
+    "target": "汚い",
+    "reading": "きたない",
+    "fullReading": "汚い手口ね。",
+    "meaning": "Dirty",
+    "translation": "It's a dirty trick.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "見渡す限り、野原は真っ白だった。",
+    "target": "真っ白",
+    "reading": "まっしろ",
+    "fullReading": "見渡す限り、野原は真っ白だった。",
+    "meaning": "Pure white",
+    "translation": "The field was white as far as the eye could see.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その水は飲むのに不適当だ。",
+    "target": "適当",
+    "reading": "てきとう",
+    "fullReading": "その水は飲むのに不適当だ。",
+    "meaning": "Suitable, Proper",
+    "translation": "The water is not fit to drink.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "虎にぴったりねらいをつけなさい。",
+    "target": "ぴったり",
+    "reading": "ぴったり",
+    "fullReading": "虎にぴったりねらいをつけなさい。",
+    "meaning": "Exactly, Neatly, Sharp",
+    "translation": "Take steady aim at the tiger.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼はひどく金に細かい。",
+    "target": "細かい",
+    "reading": "こまかい",
+    "fullReading": "彼はひどく金に細かい。",
+    "meaning": "Small, Fine",
+    "translation": "He is very careful with his money.",
+    "context": "descriptive-qualities",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この病院には最新の医療機器がそろっています。",
+    "fullReading": "このびょういんにはさいしんのいりょうききがそろっています。",
+    "translation": "This hospital is equipped with the latest medical equipment.",
+    "target": "最新",
+    "reading": "さいしん",
+    "meaning": "latest, newest",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "彼女は博士号を取得した。",
+    "fullReading": "彼女は博士号を取得した。",
+    "translation": "She received a doctor's degree.",
+    "target": "得",
+    "reading": "とく",
+    "meaning": "good at (something)",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "朝早くの散歩は、鳥の声が聞こえてとても気持ちいいです。",
+    "fullReading": "あさはやくのさんぽは、とりのこえがきこえてとてもきもちいいです。",
+    "translation": "An early-morning walk feels wonderful - you can hear the birds singing.",
+    "target": "気持ちいい",
+    "reading": "きもちいい",
+    "meaning": "comfortable, pleasant",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "日本はいろんな原料に乏しい。",
+    "fullReading": "日本はいろんな原料に乏しい。",
+    "translation": "Japan is lacking in raw materials.",
+    "target": "いろんな",
+    "reading": "いろんな",
+    "meaning": "various",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "先生は毎日の練習の大切さを強調した。",
+    "fullReading": "先生は毎日の練習の大切さを強調した。",
+    "translation": "The teacher stressed the importance of daily practice.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "大切さ",
+    "reading": "たいせつさ",
+    "meaning": "importance",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "イエスかノーかはっきりしろ。",
+    "fullReading": "イエスかノーかはっきりしろ。",
+    "translation": "Just say yes or no.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "はっきり",
+    "reading": "はっきり",
+    "meaning": "clearly",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "金曜日のクラスは、もういっぱいです。",
+    "fullReading": "きんようびのくらすは、もういっぱいです。",
+    "translation": "The Friday class is already full.",
+    "target": "いっぱい",
+    "reading": "いっぱい",
+    "meaning": "full",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "多くの乗客が並んでいます。",
+    "fullReading": "おおくのじょうきゃくがならんでいます。",
+    "translation": "Many passengers are lined up.",
+    "target": "多く",
+    "reading": "おおく",
+    "meaning": "many",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "小便器を使うとあんまり恥ずかしくないんだ。",
+    "fullReading": "小便器を使うとあんまり恥ずかしくないんだ。",
+    "translation": "I'm not really shy about using urinals.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "あんまり",
+    "reading": "あまり",
+    "meaning": "not much, not very",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "ご飯は、おかわり自由です。",
+    "fullReading": "ごはんは、おかわりじゆうです。",
+    "translation": "Free refills of rice are available.",
+    "target": "自由",
+    "reading": "じゆう",
+    "meaning": "free, at will",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "なんと素晴らしい発明だろう。",
+    "fullReading": "なんと素晴らしい発明だろう。",
+    "translation": "What a wonderful invention!",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "素晴らしい",
+    "reading": "すばらしい",
+    "meaning": "magnificent, incredible",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "当院では母乳育児支援を積極的に行っています。",
+    "fullReading": "とういんではぼにゅういくじしえんをせっきょくてきにおこなっています。",
+    "translation": "Our hospital actively supports breastfeeding.",
+    "target": "積極的",
+    "reading": "せっきょくてき",
+    "meaning": "proactive, positive",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "展望台から町全体が見えます。",
+    "fullReading": "てんぼうだいからまちぜんたいがみえます。",
+    "translation": "You can see the whole town from the observation platform.",
+    "target": "全体",
+    "reading": "ぜんたい",
+    "meaning": "overall",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "ほんの気楽なパーティーだった。",
+    "fullReading": "ほんの気楽なパーティーだった。",
+    "translation": "It was only an informal party.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "気楽",
+    "reading": "きらく",
+    "meaning": "carefree",
+    "context": "descriptive-qualities"
+  }
+]

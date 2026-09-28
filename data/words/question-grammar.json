@@ -1,0 +1,455 @@
+[
+  {
+    "word": "何",
+    "reading": "なん",
+    "meaning": "What",
+    "context": "question-grammar",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～から",
+    "reading": "～から",
+    "meaning": "From ~",
+    "context": "question-grammar",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～まで",
+    "reading": "～まで",
+    "meaning": "Up to ~, Until ~",
+    "context": "question-grammar",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～と～",
+    "reading": "～と～",
+    "meaning": "And",
+    "context": "question-grammar",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それから",
+    "reading": "それから",
+    "meaning": "After that, and then",
+    "context": "question-grammar",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "どう",
+    "reading": "どう",
+    "meaning": "How",
+    "context": "question-grammar",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "どんな～",
+    "reading": "どんな～",
+    "meaning": "What kind of ~ (casual)",
+    "context": "question-grammar",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どちら",
+    "reading": "どちら",
+    "meaning": "Which one (between two things)?",
+    "context": "question-grammar",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "どちらも",
+    "reading": "どちらも",
+    "meaning": "Both (either one)",
+    "context": "question-grammar",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "でも",
+    "reading": "でも",
+    "meaning": "But",
+    "context": "question-grammar",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～けど",
+    "reading": "～けど",
+    "meaning": "Informal of ~, but",
+    "context": "question-grammar",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ほかに",
+    "reading": "ほかに",
+    "meaning": "Besides",
+    "context": "question-grammar",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もし「～たら」",
+    "reading": "もし「～たら」",
+    "meaning": "If ~",
+    "context": "question-grammar",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いくら「～ても」",
+    "reading": "いくら「～でも」",
+    "meaning": "However~, even if~",
+    "context": "question-grammar",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いつでも",
+    "reading": "いつでも",
+    "meaning": "Anytime",
+    "context": "question-grammar",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どこでも",
+    "reading": "どこでも",
+    "meaning": "Anywhere",
+    "context": "question-grammar",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何でも",
+    "reading": "なんでも",
+    "meaning": "Anything",
+    "context": "question-grammar",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "別の",
+    "reading": "べつの",
+    "meaning": "Another",
+    "context": "question-grammar",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "こんなに",
+    "reading": "こんなに",
+    "meaning": "Like this",
+    "context": "question-grammar",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どういう～",
+    "reading": "どういう～",
+    "meaning": "what kind of ~ (formal/analytical)",
+    "context": "question-grammar",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～か～",
+    "reading": "～か～",
+    "meaning": "~or~",
+    "context": "question-grammar",
+    "frequencyRank": 21,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そのほうが～",
+    "reading": "そのほうが～",
+    "meaning": "That is more~",
+    "context": "question-grammar",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～とか、～とか",
+    "reading": "～とか、～とか",
+    "meaning": "～、～、and so on",
+    "context": "question-grammar",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大勢の～",
+    "reading": "おおぜいの～",
+    "meaning": "Many (people)",
+    "context": "question-grammar",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～によって",
+    "reading": "～によって",
+    "meaning": "By ~",
+    "context": "question-grammar",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大きな～",
+    "reading": "おおきな～",
+    "meaning": "Large ~",
+    "context": "question-grammar",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "小さな～",
+    "reading": "ちいさな～",
+    "meaning": "Small ~",
+    "context": "question-grammar",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ある～",
+    "reading": "ある～",
+    "meaning": "A certain ~, One ~",
+    "context": "question-grammar",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すると",
+    "reading": "すると",
+    "meaning": "And, then",
+    "context": "question-grammar",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "なぜ",
+    "reading": "なぜ",
+    "meaning": "Why",
+    "context": "question-grammar",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～の代わりに",
+    "reading": "～のかわりに",
+    "meaning": "In place of~, Instead of ~",
+    "context": "question-grammar",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どこででも",
+    "reading": "どこででも",
+    "meaning": "In any place",
+    "context": "question-grammar",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そのうえ",
+    "reading": "そのうえ",
+    "meaning": "In addition to that, more over",
+    "context": "question-grammar",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それでも",
+    "reading": "それでも",
+    "meaning": "Nevertheless, for all that",
+    "context": "question-grammar",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～にとって",
+    "reading": "～にとって",
+    "meaning": "For~",
+    "context": "question-grammar",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "多くの～",
+    "reading": "おおくの～",
+    "meaning": "Many~, Much~",
+    "context": "question-grammar",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "なし",
+    "reading": "なし",
+    "meaning": "none",
+    "context": "question-grammar",
+    "frequencyRank": 37,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ですから",
+    "reading": "ですから",
+    "meaning": "therefore",
+    "context": "question-grammar",
+    "frequencyRank": 38,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "代わり",
+    "reading": "かわり",
+    "meaning": "in place of",
+    "context": "question-grammar",
+    "frequencyRank": 39,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "こと",
+    "reading": "こと",
+    "meaning": "matters about ~, things about ~",
+    "context": "question-grammar",
+    "frequencyRank": 40,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～とも",
+    "reading": "～とも",
+    "meaning": "both (~ and ~, suffix)",
+    "context": "question-grammar",
+    "frequencyRank": 41,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そういう",
+    "reading": "そういう",
+    "meaning": "that kind of ~, like that, such",
+    "context": "question-grammar",
+    "frequencyRank": 42,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しかし",
+    "reading": "しかし",
+    "meaning": "however, but",
+    "context": "question-grammar",
+    "frequencyRank": 43,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～によると",
+    "reading": "～によると",
+    "meaning": "according to ~",
+    "context": "question-grammar",
+    "frequencyRank": 44,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  }
+]

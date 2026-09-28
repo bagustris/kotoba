@@ -46,7 +46,7 @@ const ProgressManager = (() => {
   }
 
   function emptyProgress() {
-    return { version: VERSION, lastUpdated: null, contexts: {}, questions: {}, history: [] };
+    return { version: VERSION, lastUpdated: null, contexts: {}, questions: {}, history: [], contextRenameVersion: 0 };
   }
 
   // Defensive shaping: older stored blobs may predate any of these keys, so
@@ -59,6 +59,7 @@ const ProgressManager = (() => {
       contexts: parsed.contexts || {},
       questions: parsed.questions || {},
       history: parsed.history || [],
+      contextRenameVersion: parsed.contextRenameVersion || 0,
     };
   }
 
@@ -109,6 +110,68 @@ const ProgressManager = (() => {
     } catch {
       // localStorage unavailable (private mode, quota, etc.) — fail silently
     }
+  }
+
+  // A qId is `${prefix}:${context}:${text}`; context ids never contain ':',
+  // so its end is the second colon regardless of what's in text.
+  function contextKeyFromQuestionId(qId) {
+    const second = qId.indexOf(':', qId.indexOf(':') + 1);
+    return qId.slice(0, second);
+  }
+
+  // One-time content migration, distinct from the shape-defaulting `normalize()`
+  // does: two vocabulary reorganizations (see CHANGELOG 2026-09-22/2026-09-29)
+  // moved words and sentences to new context ids without changing their
+  // surface text. Progress is namespaced by mode:context:text (see
+  // contextKey/questionId above), so left alone that rename would silently
+  // orphan every moved word's spaced-repetition history — it'd read as
+  // never-seen under its new context while the old key rots in storage.
+  // PROGRESS_CONTEXT_RENAMES (js/progress-context-renames.js) records exactly
+  // which (old context, text) pairs moved to which new context; this walks
+  // every stored question once and re-keys it, then rebuilds the per-context
+  // answered/correct aggregates from the (now current) question stats, since
+  // those aggregates can't otherwise be split between an old and new context.
+  const CONTEXT_RENAME_VERSION = 1;
+  function migrateContextRenames() {
+    const progress = load();
+    if (progress.contextRenameVersion >= CONTEXT_RENAME_VERSION) return;
+
+    const renames = typeof PROGRESS_CONTEXT_RENAMES !== 'undefined' ? PROGRESS_CONTEXT_RENAMES : {};
+    let changed = false;
+    for (const oldContext of Object.keys(renames)) {
+      const renameMap = renames[oldContext];
+      for (const prefix of Object.values(MODE_PREFIX)) {
+        const oldPrefix = `${prefix}:${oldContext}:`;
+        for (const qId of Object.keys(progress.questions)) {
+          if (!qId.startsWith(oldPrefix)) continue;
+          const text = qId.slice(oldPrefix.length);
+          const newContext = renameMap[text];
+          if (!newContext) continue;
+          const newQId = `${prefix}:${newContext}:${text}`;
+          if (!progress.questions[newQId]) {
+            progress.questions[newQId] = progress.questions[qId];
+          }
+          delete progress.questions[qId];
+          changed = true;
+        }
+      }
+    }
+
+    if (changed) {
+      const rebuilt = {};
+      for (const qId of Object.keys(progress.questions)) {
+        const cKey = contextKeyFromQuestionId(qId);
+        const stat = progress.questions[qId];
+        const agg = rebuilt[cKey] || { answered: 0, correct: 0 };
+        agg.answered += stat.seen || 0;
+        agg.correct += stat.correct || 0;
+        rebuilt[cKey] = agg;
+      }
+      progress.contexts = rebuilt;
+    }
+
+    progress.contextRenameVersion = CONTEXT_RENAME_VERSION;
+    save(progress);
   }
 
   // `selectedAnswer` is the wrong answer the learner actually clicked
@@ -374,6 +437,11 @@ const ProgressManager = (() => {
     const progress = readSnapshot();
     return progress.history.slice(-limit);
   }
+
+  // Runs once per stored blob (guarded by contextRenameVersion above), before
+  // any other module reads progress — readSnapshot()'s cache is still empty
+  // at this point, so it's guaranteed to see the migrated data below.
+  migrateContextRenames();
 
   return {
     load,

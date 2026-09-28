@@ -1,0 +1,1102 @@
+[
+  {
+    "sentence": "消火器の噴射は、20秒ぐらいで終わります。",
+    "target": "終わります",
+    "reading": "おわります",
+    "fullReading": "しょうかきのふんしゃは、20びょうぐらいでおわります。",
+    "meaning": "Finish",
+    "translation": "The fire extinguisher spray ends after about 20 seconds.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "私が先に行きます。",
+    "target": "行きます",
+    "reading": "いきます",
+    "fullReading": "わたしがさきにいきます。",
+    "meaning": "Go",
+    "translation": "I'll go ahead first.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "セブ島には、観光客が大勢来ます。",
+    "target": "来ます",
+    "reading": "きます",
+    "fullReading": "セブとうには、かんこうきゃくがおおぜいきます。",
+    "meaning": "Come",
+    "translation": "Many tourists come to the island of Cebu.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "砂浜を歩いて、海まで行きました。",
+    "target": "歩いて",
+    "reading": "あるいて",
+    "fullReading": "すなはまをあるいて、うみまでいきました。",
+    "meaning": "On foot",
+    "translation": "I walked along the sandy beach to the sea.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "どんなアニメを見ますか。",
+    "target": "見ます",
+    "reading": "みます",
+    "fullReading": "どんなアニメをみますか。",
+    "meaning": "See, look at, watch",
+    "translation": "What kind of anime do you watch?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "どうしていますか?",
+    "target": "います",
+    "reading": "います",
+    "fullReading": "どうしていますか?",
+    "meaning": "Have (a child), Stay, be",
+    "translation": "How do you deal with it?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "会議は約1時間かかります。",
+    "target": "かかります",
+    "reading": "かかります",
+    "fullReading": "かいぎはやく1じかんかかります。",
+    "meaning": "Take (referring to time or money)",
+    "translation": "The meeting takes about one hour.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "手荷物受取所でスーツケースを待ちます。",
+    "target": "待ちます",
+    "reading": "まちます",
+    "fullReading": "てにもつうけとりじょでスーツケースをまちます。",
+    "meaning": "Wait",
+    "translation": "I wait for my suitcase at baggage claim.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ロシアや中国は多くの自治区を持ちます。",
+    "target": "持ちます",
+    "reading": "もちます",
+    "fullReading": "ロシアや中国は多くの自治区を持ちます。",
+    "meaning": "Hold",
+    "translation": "Russia and China have many autonomous regions.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "心電図を取りますので、楽な姿勢で横になってください。",
+    "target": "取ります",
+    "reading": "とります",
+    "fullReading": "しんでんずをとりますので、らくなしせいでよこになってください。",
+    "meaning": "Take, Pass",
+    "translation": "We'll take an ECG, so please lie down comfortably.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "私は恋人を「ダーリン」と呼びます。",
+    "target": "呼びます",
+    "reading": "よびます",
+    "fullReading": "私は恋人を「ダーリン」と呼びます。",
+    "meaning": "Call",
+    "translation": "I call my sweetheart darling.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "１週間以内に電話します。",
+    "target": "話します",
+    "reading": "はなします",
+    "fullReading": "１週間以内に電話します。",
+    "meaning": "Speak, Talk",
+    "translation": "I'll call you within a week.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "入国審査でパスポートを見せます。",
+    "target": "見せます",
+    "reading": "みせます",
+    "fullReading": "にゅうこくしんさでパスポートをみせます。",
+    "meaning": "Show",
+    "translation": "I show my passport at immigration.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "これから会議を始めます。",
+    "target": "始めます",
+    "reading": "はじめます",
+    "fullReading": "これからかいぎをはじめます。",
+    "meaning": "Start, Begin",
+    "translation": "We will start the meeting from now.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "寒い日は使い捨てカイロが役に立ちます。",
+    "target": "立ちます",
+    "reading": "たちます",
+    "fullReading": "さむいひはつかいすてカイロがやくにたちます。",
+    "meaning": "Stand Up",
+    "translation": "Disposable heating pads are useful on cold days.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "茶碗蒸しは、だしを使います。",
+    "target": "使います",
+    "reading": "つかいます",
+    "fullReading": "ちゃわんむしは、だしをつかいます。",
+    "meaning": "Use",
+    "translation": "Chawan-mushi uses dashi.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "みそ汁はだしから作ります。",
+    "target": "作ります",
+    "reading": "つくります",
+    "fullReading": "みそしるはだしからつくります。",
+    "meaning": "Make, Produce",
+    "translation": "Miso soup is made starting from dashi stock.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "このジムは何時に閉まるか知っていますか。",
+    "target": "知っています",
+    "reading": "しっています",
+    "fullReading": "このジムはなんじにしまるかしっていますか。",
+    "meaning": "Know",
+    "translation": "Do you know what time this gym closes?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "お名前は忘れてしまいましたが、お顔を見ればきっと思い出します。",
+    "target": "思い出します",
+    "reading": "おもいだします",
+    "fullReading": "おなまえはわすれてしまいましたが、おかおをみればきっとおもいだします。",
+    "meaning": "Remember",
+    "translation": "I have forgotten your name, but seeing your face will surely jog my memory.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "皮の内側に具を入れます。",
+    "target": "入れます",
+    "reading": "いれます",
+    "fullReading": "かわのうちがわにぐをいれます。",
+    "meaning": "Put in, Insert",
+    "translation": "Put the filling on the inside of the wrapper.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "原稿が片面のときは、ここのボタンを押します。",
+    "target": "押します",
+    "reading": "おします",
+    "fullReading": "げんこうがかためんのときは、ここのぼたんをおします。",
+    "meaning": "Push, Press",
+    "translation": "If the original is one-sided, press this button.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "発信音の後にメッセージをお願いしますが、できるだけ早く折り返します。",
+    "target": "返します",
+    "reading": "かえします",
+    "fullReading": "発信音の後にメッセージをお願いしますが、できるだけ早く折り返します。",
+    "meaning": "Give Back, Return",
+    "translation": "Please leave a message after the beep and I will get back to you as soon as possible.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "旅行にドライヤーを持っていきます。",
+    "target": "持っていきます",
+    "reading": "もっていきます",
+    "fullReading": "りょこうにドライヤーをもっていきます。",
+    "meaning": "Take (Something)",
+    "translation": "I'll bring a hairdryer on my trip.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "canは助動詞ですので、疑問文では文頭に持ってきます。",
+    "target": "持ってきます",
+    "reading": "もってきます",
+    "fullReading": "canは助動詞ですので、疑問文では文頭に持ってきます。",
+    "meaning": "Bring (Something)",
+    "translation": "'can' is an auxiliary verb, so in question sentences it is brought to the start of the phrase.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "2色で印刷できますか。",
+    "target": "できます",
+    "reading": "できます",
+    "fullReading": "2しょくでいんさつできますか。",
+    "meaning": "Be able to, can",
+    "translation": "Can you print in two colors?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "現在のバージョンは、アップグレード版で置き換えます。",
+    "target": "換えます",
+    "reading": "かえます",
+    "fullReading": "現在のバージョンは、アップグレード版で置き換えます。",
+    "meaning": "Exchange, Change",
+    "translation": "We will replace the current version with the upgrade.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "蜂は花から花に飛ぶ。",
+    "target": "飛ぶ",
+    "reading": "とぶ",
+    "fullReading": "蜂は花から花に飛ぶ。",
+    "meaning": "Fly",
+    "translation": "Bees fly from flower to flower.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私はうつぶせに寝た。",
+    "target": "はう",
+    "reading": "はう",
+    "fullReading": "私はうつぶせに寝た。",
+    "meaning": "Crawl",
+    "translation": "I lay on my face.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "傍若無人の振る舞いだね。",
+    "target": "振る",
+    "reading": "ふる",
+    "fullReading": "傍若無人の振る舞いだね。",
+    "meaning": "Wave",
+    "translation": "They are cutting loose.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この箱、持ち上げるとズシッと重いね。中に何が入ってるんだ。",
+    "target": "持ち上げる",
+    "reading": "もちあげる",
+    "fullReading": "この箱、持ち上げるとズシッと重いね。中に何が入ってるんだ。",
+    "meaning": "Lift",
+    "translation": "This box weighs a ton. What's inside?",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このレバーを引くとドアが開きます。",
+    "target": "引く",
+    "reading": "ひく",
+    "fullReading": "このレバーをひくとドアがひらきます。",
+    "meaning": "Pull",
+    "translation": "Pulling this lever opens the door.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "暗闇の中、俺は遠ざかる後姿に必死に手を伸ばす。",
+    "target": "伸ばす",
+    "reading": "のばす",
+    "fullReading": "暗闇の中、俺は遠ざかる後姿に必死に手を伸ばす。",
+    "meaning": "Extend",
+    "translation": "In the darkness, I frantically reach out towards the receding figure.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "振り向くなよ、なにが見えるかは見当つくんだから。",
+    "target": "振り向く",
+    "reading": "ふりむく",
+    "fullReading": "振り向くなよ、なにが見えるかは見当つくんだから。",
+    "meaning": "Look Back",
+    "translation": "Don't look back cause you know what you might see.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "嫌になりますね。",
+    "target": "なります",
+    "reading": "なります",
+    "fullReading": "いやになりますね。",
+    "meaning": "Become",
+    "translation": "It gets annoying.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "分からない単語は辞書で調べます。",
+    "target": "調べます",
+    "reading": "しらべます",
+    "fullReading": "わからないたんごはじしょでしらべます。",
+    "meaning": "Check, Investigate",
+    "translation": "I look up words I don't know in the dictionary.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "この仕事はすぐ済むと思います。",
+    "target": "思います",
+    "reading": "おもいます",
+    "fullReading": "このしごとはすぐすむとおもいます。",
+    "meaning": "Think",
+    "translation": "I think this work will be finished soon.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "この動物は日本語で何と言いますか。",
+    "target": "言います",
+    "reading": "いいます",
+    "fullReading": "この動物は日本語で何と言いますか。",
+    "meaning": "Say",
+    "translation": "What do you call this animal in Japanese?",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "寒い日は使い捨てカイロが役に立ちます。",
+    "target": "役に立ちます",
+    "reading": "やくにたちます",
+    "fullReading": "さむいひはつかいすてカイロがやくにたちます。",
+    "meaning": "be useful",
+    "translation": "Disposable heating pads are useful on cold days.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "お正月には、大人も着物を着ます。",
+    "target": "着ます",
+    "reading": "きます",
+    "fullReading": "おしょうがつには、おとなもきものをきます。",
+    "meaning": "Put on (a shirt, etc)",
+    "translation": "For New Year, adults wear kimono too.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "仕事のときは、黒いくつをはきます。",
+    "target": "はきます",
+    "reading": "はきます",
+    "fullReading": "しごとのときは、くろいくつをはきます。",
+    "meaning": "Put on (shoes, trousers, etc)",
+    "translation": "I wear black shoes for work.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "チームごとに違う色のヘルメットをかぶります。",
+    "target": "かぶります",
+    "reading": "かぶります",
+    "fullReading": "チームごとにちがういろのヘルメットをかぶります。",
+    "meaning": "Put on (a hat, etc)",
+    "translation": "Each team wears a different colored helmet.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "社長に電話を回します。",
+    "target": "回します",
+    "reading": "まわします",
+    "fullReading": "社長に電話を回します。",
+    "meaning": "Turn",
+    "translation": "I'll put you through to the president.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "定規でまっすぐな線を引きます。",
+    "target": "引きます",
+    "reading": "ひきます",
+    "fullReading": "じょうぎでまっすぐなせんをひきます。",
+    "meaning": "Pull",
+    "translation": "I draw a straight line with a ruler.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "動詞は述語動詞のことです。述語動詞は、主語や表す時によって形を変えます。",
+    "target": "変えます",
+    "reading": "かえます",
+    "fullReading": "動詞は述語動詞のことです。述語動詞は、主語や表す時によって形を変えます。",
+    "meaning": "Change",
+    "translation": "'Verb' refers to the predicate verb. Predicate verbs change their form depending on the subject and the time expressed.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "肩関節は、単独で動くほか、腕の動きにも連動して動きます。",
+    "target": "動きます",
+    "reading": "うごきます",
+    "fullReading": "肩関節は、単独で動くほか、腕の動きにも連動して動きます。",
+    "meaning": "Moving or working (like a watch)",
+    "translation": "The shoulder joints, as well as moving on their own, also move in conjunction with arm movements.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "消しゴムを貸してくれますか。",
+    "target": "くれます",
+    "reading": "くれます",
+    "fullReading": "けしゴムをかしてくれますか。",
+    "meaning": "Give (me)",
+    "translation": "Can you lend me an eraser?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "私用のため、少し遅れます。",
+    "target": "遅れます",
+    "reading": "おくれます",
+    "fullReading": "しようのため、すこしおくれます。",
+    "meaning": "Be late",
+    "translation": "I will be a little late due to a personal matter.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "さしあたり、我々にはこれで間に合います。",
+    "target": "間に合います",
+    "reading": "まにあいます",
+    "fullReading": "さしあたり、我々にはこれで間に合います。",
+    "meaning": "Be in time",
+    "translation": "This will do us for the present.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ひと騒動起こしてやります。",
+    "target": "やります",
+    "reading": "やります",
+    "fullReading": "ひと騒動起こしてやります。",
+    "meaning": "Do",
+    "translation": "I'm going to rock the boat.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "遠くで雷が鳴る音が聞こえます。",
+    "target": "聞こえます",
+    "reading": "きこえます",
+    "fullReading": "とおくでかみなりがなるおとがきこえます。",
+    "meaning": "[a sound] can be heard",
+    "translation": "I can hear the sound of thunder rolling in the distance.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "勉強の前に机の上を片付けます。",
+    "target": "付けます",
+    "reading": "つけます",
+    "fullReading": "べんきょうのまえにつくえのうえをかたづけます。",
+    "meaning": "Attach, Put on",
+    "translation": "I clear off my desk before studying.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼はサラリーだけによって仕事を選びます。",
+    "target": "選びます",
+    "reading": "えらびます",
+    "fullReading": "彼はサラリーだけによって仕事を選びます。",
+    "meaning": "Choose",
+    "translation": "He chooses his job only in term of salary.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "先着順なので、早く申し込んだ人から順番に決めます。",
+    "target": "決めます",
+    "reading": "きめます",
+    "fullReading": "せんちゃくじゅんなので、はやくもうしこんだひとからじゅんばんにきめます。",
+    "meaning": "Decide",
+    "translation": "Since it is on a first-come, first-served basis, we will decide in order from the person who applied first.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "一生懸命勉強しなさい、そうすれば成功します。",
+    "target": "成功します",
+    "reading": "せいこうします",
+    "fullReading": "一生懸命勉強しなさい、そうすれば成功します。",
+    "meaning": "Succeed",
+    "translation": "Study hard, and you'll succeed.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "15分で戻ります。",
+    "target": "戻ります",
+    "reading": "もどります",
+    "fullReading": "15ふんでもどります。",
+    "meaning": "Return",
+    "translation": "I'll be back in 15 minutes.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "お客様のお呼び出しを申し上げます。",
+    "target": "上げます",
+    "reading": "あげます",
+    "fullReading": "おきゃくさまのおよびだしをもうしあげます。",
+    "meaning": "Raise, Lift",
+    "translation": "We would like to call on a customer.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "多勢に無勢。私の企画は残念ながら取り下げますよ。",
+    "target": "下げます",
+    "reading": "さげます",
+    "fullReading": "多勢に無勢。私の企画は残念ながら取り下げますよ。",
+    "meaning": "Lower, Pull down",
+    "translation": "It looks like I'm outnumbered here. I hate to do it but I'll withdraw my plan.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "北極星は、とても簡単に見つかります。",
+    "target": "見つかります",
+    "reading": "みつかります",
+    "fullReading": "北極星は、とても簡単に見つかります。",
+    "meaning": "Be found",
+    "translation": "The North Star is very easy to find.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "何を注文しますか。",
+    "target": "します",
+    "reading": "します",
+    "fullReading": "なにをちゅうもんしますか。",
+    "meaning": "Put on (a tie)",
+    "translation": "What will you order?",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "日本語学校の学期は半年ごとに変わります。",
+    "target": "変わります",
+    "reading": "かわります",
+    "fullReading": "にほんごがっこうのがっきははんとしごとにかわります。",
+    "meaning": "Change (color)",
+    "translation": "The Japanese-language school term changes every six months.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "「危ないですから、俺が拾いますよ」「大丈夫だから・・・いたっ！」「ほら、いわんこっちゃない」",
+    "target": "拾います",
+    "reading": "ひろいます",
+    "fullReading": "「危ないですから、俺が拾いますよ」「大丈夫だから・・・いたっ！」「ほら、いわんこっちゃない」",
+    "meaning": "Pick up",
+    "translation": "\"That's dangerous, I'll clear it up.\" \"It's OK ... Ouch!\" \"Look, didn't I tell you so?\"",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ロスにコレクト・コールを頼みます。",
+    "target": "頼みます",
+    "reading": "たのみます",
+    "fullReading": "ロスにコレクト・コールを頼みます。",
+    "meaning": "Ask, Request",
+    "translation": "I'd like to make a collect call to Los Angeles.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "脳波をとります。",
+    "target": "とります",
+    "reading": "とります",
+    "fullReading": "脳波をとります。",
+    "meaning": "Rob, Steal",
+    "translation": "I'll take your EEG.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "物取りなので、物を盗ったら帰ります。通報したら刺します。",
+    "target": "刺します",
+    "reading": "さします",
+    "fullReading": "物取りなので、物を盗ったら帰ります。通報したら刺します。",
+    "meaning": "To Stab (with knife)",
+    "translation": "I'm a thief, I'll go back when I've taken the stuff. Report me and I'll stab you.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このおかずはご飯によく合います。",
+    "target": "合います",
+    "reading": "あいます",
+    "fullReading": "このおかずはごはんによくあいます。",
+    "meaning": "Fit, suit",
+    "translation": "This side dish goes really well with rice.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "この本は間違いだらけだ。",
+    "target": "間違い",
+    "reading": "まちがい",
+    "fullReading": "この本は間違いだらけだ。",
+    "meaning": "Mistake",
+    "translation": "This book is full of mistakes.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "音楽は気持ちを動かします。",
+    "target": "動かします",
+    "reading": "うごかします",
+    "fullReading": "音楽は気持ちを動かします。",
+    "meaning": "Start, Operate, Move",
+    "translation": "Music moves the feelings.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "もう一度言ってくださいますか。",
+    "target": "くださいます",
+    "reading": "くださいます",
+    "fullReading": "もう一度言ってくださいますか。",
+    "meaning": "Give (respectful equivalent of くれます）",
+    "translation": "Could you repeat that, please?",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "近くにコンビニがあって助かります。",
+    "target": "助かります",
+    "reading": "たずかります",
+    "fullReading": "ちかくにコンビニがあってたすかります。",
+    "meaning": "Be of help",
+    "translation": "It's helpful that there's a convenience store nearby.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ウィッチヘーゼルは、乾燥させずに毛穴を引き締めます。",
+    "target": "締めます",
+    "reading": "しめます",
+    "fullReading": "ウィッチヘーゼルは、乾燥させずに毛穴を引き締めます。",
+    "meaning": "Tighten",
+    "translation": "Witch hazel tightens pores without drying skin.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "お勤め先やご自宅近くの郵便局でも受け取れます。",
+    "target": "取れます",
+    "reading": "とれます",
+    "fullReading": "おつとめさきやごじたくちかくのゆうびんきょくでもうけとれます。",
+    "meaning": "[a button] Come off",
+    "translation": "You can receive it at your place of work or at a post office near your home.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "書道の道具は全部こちらで用意しますから、だいじょうぶですよ。",
+    "target": "用意します",
+    "reading": "よいします",
+    "fullReading": "しょどうのどうぐはぜんぶこちらでよういしますから、だいじょうぶですよ。",
+    "meaning": "Prepare",
+    "translation": "It's okay, because all the calligraphy tooIs will be provided here.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "始発で空港へ向かいます。",
+    "target": "向かいます",
+    "reading": "むかいます",
+    "fullReading": "しはつでくうこうへむかいます。",
+    "meaning": "Head for",
+    "translation": "I'll head to the airport on the first train.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "週末は一人でのんびり過ごします。",
+    "target": "過ごします",
+    "reading": "すごします",
+    "fullReading": "しゅうまつはひとりでのんびりすごします。",
+    "meaning": "Spend (time), Pass (time)",
+    "translation": "On weekends I take it easy by myself.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "帰りに、コンビニに寄りました。",
+    "target": "帰りに",
+    "reading": "かえりに",
+    "fullReading": "かえりに、こんびにによりました。",
+    "meaning": "On the way back",
+    "translation": "I stopped by the convenience store on my way home.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "どうぞ遠慮なく電話してくださいね。",
+    "target": "遠慮なく",
+    "reading": "えんりょなく",
+    "fullReading": "どうぞ遠慮なく電話してくださいね。",
+    "meaning": "Without hesitation",
+    "translation": "Please feel free to call me up.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は心から彼女を迎えた。",
+    "target": "心から",
+    "reading": "こころから",
+    "fullReading": "彼は心から彼女を迎えた。",
+    "meaning": "From my heart",
+    "translation": "He greeted her with cordiality.",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "「どんなことでも直ぐに分かります、・・・ググれば」「ググれば？」",
+    "target": "分かります",
+    "reading": "わかります",
+    "fullReading": "「どんなことでも直ぐに分かります、・・・ググれば」「ググれば？」",
+    "meaning": "To understand",
+    "translation": "\"You can know anything instantly ... if you Google it.\" \"Google?\"",
+    "context": "daily-actions",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "近所のコインランドリーをよく利用します。",
+    "target": "利用します",
+    "reading": "りようします",
+    "fullReading": "きんじょのコインランドリーをよくりようします。",
+    "meaning": "To use",
+    "translation": "I often use a laundromat nearby.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "お葬式には、お香典を持って行きます。",
+    "target": "持って行きます",
+    "reading": "もっていきます",
+    "fullReading": "おそうしきには、おこうでんをもっていきます。",
+    "meaning": "Take (Something)",
+    "translation": "You bring condolence money to a funeral.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "この授業の履修を希望する人は、必ず初回の授業に出席してください。",
+    "fullReading": "この授業の履修を希望する人は、必ず初回の授業に出席してください。",
+    "translation": "To anyone who wishes to participate in this class, please ensure you attend the first lesson.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "希望する",
+    "reading": "きぼうする",
+    "meaning": "desire",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "毎日少しずつ、自分のペースで続けるのが大事です。",
+    "fullReading": "まいにちすこしずつ、じぶんのペースでつづけるのがだいじです。",
+    "translation": "Little by little every day - continuing at your own pace is what matters.",
+    "target": "続ける",
+    "reading": "つづける",
+    "meaning": "continue",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "思い残すことがないように頑張るぞ。",
+    "fullReading": "思い残すことがないように頑張るぞ。",
+    "translation": "I'll do my best to have no regrets.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "頑張る",
+    "reading": "がんばる",
+    "meaning": "do one’s best",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "現地企業でのインターンシップを体験する。",
+    "fullReading": "現地企業でのインターンシップを体験する。",
+    "translation": "I'm going to do an internship at a local company.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "体験する",
+    "reading": "たいけんする",
+    "meaning": "experience",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "富んでいるものが神の国に入るよりは、らくだが針の穴を通る方がもっと易しい。",
+    "fullReading": "富んでいるものが神の国に入るよりは、らくだが針の穴を通る方がもっと易しい。",
+    "translation": "It is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.",
+    "target": "通る",
+    "reading": "とおる",
+    "meaning": "pass through",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "その車は修理する価値がない。",
+    "fullReading": "その車は修理する価値がない。",
+    "translation": "The car isn't worth repairing.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "修理する",
+    "reading": "しゅうりする",
+    "meaning": "repair",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "初めてマシンを利用するときは、トレーナーから30分ほどのオリエンテーションを受けていただきます。",
+    "fullReading": "はじめてマシンをりようするときは、トレーナーから30ぷんほどのオリエンテーションをうけていただきます。",
+    "translation": "When using the machine for the first time, you will receive an orientation for about 30 minutes from the trainer.",
+    "target": "利用する",
+    "reading": "りようする",
+    "meaning": "use",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼は立ち上るように言われ、ゆっくりとそうした。",
+    "fullReading": "彼は立ち上るように言われ、ゆっくりとそうした。",
+    "translation": "He was told to stand up, and he did so slowly.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "上る",
+    "reading": "のぼる",
+    "meaning": "move upward",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "両天秤をかけると失敗する。",
+    "fullReading": "両天秤をかけると失敗する。",
+    "translation": "You can't have it both ways.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "失敗する",
+    "reading": "しっぱいする",
+    "meaning": "fail, make a mistake",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼は飛ぶ鳥を落とす勢いである。",
+    "fullReading": "彼は飛ぶ鳥を落とす勢いである。",
+    "translation": "He nods and shakes the spheres.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "落とす",
+    "reading": "おとす",
+    "meaning": "drop",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼の政権はきっと崩壊する。",
+    "fullReading": "彼の政権はきっと崩壊する。",
+    "translation": "His regime is bound to collapse.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "壊す",
+    "reading": "こわす",
+    "meaning": "break, destroy",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "この商品にはおまけが付く。",
+    "fullReading": "この商品にはおまけが付く。",
+    "translation": "This article comes with a free gift.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "付く",
+    "reading": "つく",
+    "meaning": "attach",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "一つ間違えると君は失敗者になる。",
+    "fullReading": "一つ間違えると君は失敗者になる。",
+    "translation": "A single mistake, and you are a failure.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "間違える",
+    "reading": "まちがえる",
+    "meaning": "make a mistake",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "電気がつくと、部屋が明るくなります。",
+    "fullReading": "でんきがつくと、へやがあかるくなります。",
+    "translation": "When the light turns on, the room becomes bright.",
+    "target": "気がつく",
+    "reading": "きがつく",
+    "meaning": "notice, realize",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "熱は水を水蒸気に変える。",
+    "fullReading": "熱は水を水蒸気に変える。",
+    "translation": "Heat turns water into steam.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "変える",
+    "reading": "かえる",
+    "meaning": "change",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ねずみはペスト菌を運ぶ。",
+    "fullReading": "ねずみはペスト菌を運ぶ。",
+    "translation": "Rats carry the plague.",
+    "target": "運ぶ",
+    "reading": "はこぶ",
+    "meaning": "carry",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "見渡す限り、野原は真っ白だった。",
+    "fullReading": "見渡す限り、野原は真っ白だった。",
+    "translation": "The field was white as far as the eye could see.",
+    "target": "渡す",
+    "reading": "わたす",
+    "meaning": "hand over",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "零細小売店などは新年度には利益を上げるでしょう。",
+    "fullReading": "零細小売店などは新年度には利益を上げるでしょう。",
+    "translation": "Mom-and-pop stores will turn a profit in the new fiscal year.",
+    "target": "上げる",
+    "reading": "あげる",
+    "meaning": "raise",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "これだけの量の食料で一週間のキャンプに足りるでしょうか。",
+    "fullReading": "これだけの量の食料で一週間のキャンプに足りるでしょうか。",
+    "translation": "Will this much food do for a week's camping?",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "足りる",
+    "reading": "たりる",
+    "meaning": "be enough",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "備蓄品は、賞味期限が切れる前に、定期的に入れ替えます。",
+    "fullReading": "びちくひんは、しょうみきげんがきれるまえに、ていきてきにいれかえます。",
+    "translation": "I periodically replace stockpiled goods before their expiration date passes.",
+    "target": "切れる",
+    "reading": "きれる",
+    "meaning": "run out of",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ペダルを踏むたびごとに、車輪が一回転する。",
+    "fullReading": "ペダルを踏むたびごとに、車輪が一回転する。",
+    "translation": "Each time you step on the pedal, the wheel turns once.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "踏む",
+    "reading": "ふむ",
+    "meaning": "step on",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼は自分がいつか新発見すると確信していた。",
+    "fullReading": "彼は自分がいつか新発見すると確信していた。",
+    "translation": "He was sure that he would make a new discovery some day.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "発見する",
+    "reading": "はっけんする",
+    "meaning": "find, discover",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "音読は彼にとってたいへん骨の折れる仕事であった。",
+    "fullReading": "音読は彼にとってたいへん骨の折れる仕事であった。",
+    "translation": "Reading aloud was a great effort for him.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "折れる",
+    "reading": "おれる",
+    "meaning": "break",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "直筆サイン入りボールを手に入れることができた。",
+    "fullReading": "直筆サイン入りボールを手に入れることができた。",
+    "translation": "I was able to obtain a personally signed ball.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "手に入れる",
+    "reading": "てにいれる",
+    "meaning": "obtain, acquire",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "鉄は金より遥かに役に立つ。",
+    "fullReading": "鉄は金より遥かに役に立つ。",
+    "translation": "Iron is much more useful than gold.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "役に立つ",
+    "reading": "やくにたつ",
+    "meaning": "be useful",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "彼を待つより仕方がない。",
+    "fullReading": "彼を待つより仕方がない。",
+    "translation": "All we can do is to wait for him.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "仕方がない",
+    "reading": "しかたがない",
+    "meaning": "no choice, have no alternative",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ダーウィンというと「種の起源」を連想する。",
+    "fullReading": "ダーウィンというと「種の起源」を連想する。",
+    "translation": "We associate the name of Darwin with The Origin of Species.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "連想する",
+    "reading": "れんそうする",
+    "meaning": "make an association of ideas",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "パーティーは大成功だった。",
+    "fullReading": "パーティーは大成功だった。",
+    "translation": "The party went off beautifully.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "大成功",
+    "reading": "だいせいこう",
+    "meaning": "great success",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "国債発行が高水準なので、それらの元利支払コストが増加するだろう。",
+    "fullReading": "国債発行が高水準なので、それらの元利支払コストが増加するだろう。",
+    "translation": "Given a high level of bond issues, the cost to service them will increase.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "増加する",
+    "reading": "ぞうかする",
+    "meaning": "increase",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "タイヤはゴムと路面の摩擦によってすり減る。",
+    "fullReading": "タイヤはゴムと路面の摩擦によってすり減る。",
+    "translation": "Tires wear down because of friction between the rubber and the road surface.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "減る",
+    "reading": "へる",
+    "meaning": "decrease, reduce in number",
+    "context": "daily-actions"
+  }
+]

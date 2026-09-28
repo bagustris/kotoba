@@ -684,69 +684,35 @@
     "frequencyRank": 81
   },
   {
-    "word": "行き先",
-    "reading": "いきさき",
-    "meaning": "destination",
-    "context": "outings",
-    "frequencyRank": 82
-  },
-  {
     "word": "いつか",
     "reading": "いつか",
     "meaning": "one day",
     "context": "outings",
-    "frequencyRank": 83,
+    "frequencyRank": 82,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "上着",
-    "reading": "うわぎ",
-    "meaning": "jacket",
-    "context": "outings",
-    "frequencyRank": 84
   },
   {
     "word": "オルゴール",
     "reading": "オルゴール",
     "meaning": "music box",
     "context": "outings",
-    "frequencyRank": 85
-  },
-  {
-    "word": "海外",
-    "reading": "かいがい",
-    "meaning": "overseas",
-    "context": "outings",
-    "frequencyRank": 86,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 83
   },
   {
     "word": "回転ずし",
     "reading": "かいてんずし",
     "meaning": "conveyor belt sushi",
     "context": "outings",
-    "frequencyRank": 87
+    "frequencyRank": 84
   },
   {
     "word": "かなり",
     "reading": "かなり",
     "meaning": "quite",
     "context": "outings",
-    "frequencyRank": 88,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "観光客",
-    "reading": "かんこうきゃく",
-    "meaning": "tourist",
-    "context": "outings",
-    "frequencyRank": 89,
+    "frequencyRank": 85,
     "tags": [
       "5000"
     ]
@@ -756,106 +722,24 @@
     "reading": "くわしい",
     "meaning": "knowledgeable (about something)",
     "context": "outings",
-    "frequencyRank": 90
-  },
-  {
-    "word": "計画",
-    "reading": "けいかく",
-    "meaning": "plan",
-    "context": "outings",
-    "frequencyRank": 91,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "交通手段",
-    "reading": "こうつうしゅだん",
-    "meaning": "means of transportation",
-    "context": "outings",
-    "frequencyRank": 92
-  },
-  {
-    "word": "紅葉",
-    "reading": "こうよう",
-    "meaning": "autumn leaves",
-    "context": "outings",
-    "frequencyRank": 93,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "混んでいる",
-    "reading": "こんでいる",
-    "meaning": "crowded",
-    "context": "outings",
-    "frequencyRank": 94
-  },
-  {
-    "word": "サングラス",
-    "reading": "サングラス",
-    "meaning": "sunglasses",
-    "context": "outings",
-    "frequencyRank": 95
-  },
-  {
-    "word": "時期",
-    "reading": "じき",
-    "meaning": "time period / season",
-    "context": "outings",
-    "frequencyRank": 96,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "自然",
-    "reading": "しぜん",
-    "meaning": "nature",
-    "context": "outings",
-    "frequencyRank": 97,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 86
   },
   {
     "word": "自転車",
     "reading": "じてんしゃ",
     "meaning": "bicycle",
     "context": "outings",
-    "frequencyRank": 98,
+    "frequencyRank": 87,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "出発する",
-    "reading": "しゅっぱつする",
-    "meaning": "to depart",
-    "context": "outings",
-    "frequencyRank": 99
-  },
-  {
-    "word": "シュノーケリング",
-    "reading": "シュノーケリング",
-    "meaning": "snorkeling",
-    "context": "outings",
-    "frequencyRank": 100
-  },
-  {
-    "word": "準備する",
-    "reading": "じゅんびする",
-    "meaning": "to prepare",
-    "context": "outings",
-    "frequencyRank": 101
   },
   {
     "word": "調べる",
     "reading": "しらべる",
     "meaning": "to check / to look up",
     "context": "outings",
-    "frequencyRank": 102,
+    "frequencyRank": 88,
     "tags": [
       "5000"
     ]
@@ -865,7 +749,7 @@
     "reading": "しんせん",
     "meaning": "fresh",
     "context": "outings",
-    "frequencyRank": 103,
+    "frequencyRank": 89,
     "tags": [
       "5000"
     ]
@@ -875,38 +759,14 @@
     "reading": "すいぞくかん",
     "meaning": "aquarium",
     "context": "outings",
-    "frequencyRank": 104
-  },
-  {
-    "word": "スキー板",
-    "reading": "スキーいた",
-    "meaning": "skis",
-    "context": "outings",
-    "frequencyRank": 105
-  },
-  {
-    "word": "スキーウェア",
-    "reading": "スキーウェア",
-    "meaning": "skiwear",
-    "context": "outings",
-    "frequencyRank": 106
-  },
-  {
-    "word": "スキー場",
-    "reading": "スキーじょう",
-    "meaning": "ski resort",
-    "context": "outings",
-    "frequencyRank": 107,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 90
   },
   {
     "word": "先輩",
     "reading": "せんぱい",
     "meaning": "senior co-worker",
     "context": "outings",
-    "frequencyRank": 108,
+    "frequencyRank": 91,
     "tags": [
       "5000"
     ]
@@ -916,7 +776,7 @@
     "reading": "たのしむ",
     "meaning": "to enjoy",
     "context": "outings",
-    "frequencyRank": 109,
+    "frequencyRank": 92,
     "tags": [
       "5000"
     ]
@@ -926,24 +786,7 @@
     "reading": "ちいさな",
     "meaning": "small",
     "context": "outings",
-    "frequencyRank": 110,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "手袋",
-    "reading": "てぶくろ",
-    "meaning": "gloves",
-    "context": "outings",
-    "frequencyRank": 111
-  },
-  {
-    "word": "泊まる",
-    "reading": "とまる",
-    "meaning": "to stay (at a hotel/inn)",
-    "context": "outings",
-    "frequencyRank": 112,
+    "frequencyRank": 93,
     "tags": [
       "5000"
     ]
@@ -953,7 +796,7 @@
     "reading": "ならぶ",
     "meaning": "to line up",
     "context": "outings",
-    "frequencyRank": 113,
+    "frequencyRank": 94,
     "tags": [
       "5000"
     ]
@@ -963,103 +806,45 @@
     "reading": "にんきがある",
     "meaning": "popular",
     "context": "outings",
-    "frequencyRank": 114
+    "frequencyRank": 95
   },
   {
     "word": "速い",
     "reading": "はやい",
     "meaning": "fast",
     "context": "outings",
-    "frequencyRank": 115
+    "frequencyRank": 96
   },
   {
     "word": "番組",
     "reading": "ばんぐみ",
     "meaning": "program (TV)",
     "context": "outings",
-    "frequencyRank": 116,
+    "frequencyRank": 97,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "日帰り",
-    "reading": "ひがえり",
-    "meaning": "day trip",
-    "context": "outings",
-    "frequencyRank": 117
-  },
-  {
-    "word": "日焼けする",
-    "reading": "ひやけする",
-    "meaning": "to get a suntan",
-    "context": "outings",
-    "frequencyRank": 118
   },
   {
     "word": "ボート",
     "reading": "ボート",
     "meaning": "boat",
     "context": "outings",
-    "frequencyRank": 119
-  },
-  {
-    "word": "ホテル",
-    "reading": "ホテル",
-    "meaning": "hotel",
-    "context": "outings",
-    "frequencyRank": 120,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 98
   },
   {
     "word": "まったく～ない",
     "reading": "まったく～ない",
     "meaning": "not ~ at all",
     "context": "outings",
-    "frequencyRank": 121
-  },
-  {
-    "word": "湖",
-    "reading": "みずうみ",
-    "meaning": "lake",
-    "context": "outings",
-    "frequencyRank": 122,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "水着",
-    "reading": "みずぎ",
-    "meaning": "swimsuit",
-    "context": "outings",
-    "frequencyRank": 123
-  },
-  {
-    "word": "民宿",
-    "reading": "みんしゅく",
-    "meaning": "private lodging",
-    "context": "outings",
-    "frequencyRank": 124
+    "frequencyRank": 99
   },
   {
     "word": "やっぱり",
     "reading": "やっぱり",
     "meaning": "as expected",
     "context": "outings",
-    "frequencyRank": 125,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "宿",
-    "reading": "やど",
-    "meaning": "inn",
-    "context": "outings",
-    "frequencyRank": 126,
+    "frequencyRank": 100,
     "tags": [
       "5000"
     ]
@@ -1069,7 +854,7 @@
     "reading": "ゆうえんち",
     "meaning": "amusement park",
     "context": "outings",
-    "frequencyRank": 127,
+    "frequencyRank": 101,
     "tags": [
       "5000"
     ]
@@ -1079,7 +864,7 @@
     "reading": "ゆたか",
     "meaning": "abundant",
     "context": "outings",
-    "frequencyRank": 128,
+    "frequencyRank": 102,
     "tags": [
       "5000"
     ]
@@ -1089,48 +874,17 @@
     "reading": "よる",
     "meaning": "to stop by",
     "context": "outings",
-    "frequencyRank": 129,
+    "frequencyRank": 103,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "ラッシュ",
-    "reading": "ラッシュ",
-    "meaning": "rush hour",
-    "context": "outings",
-    "frequencyRank": 130
-  },
-  {
-    "word": "旅館",
-    "reading": "りょかん",
-    "meaning": "Japanese inn",
-    "context": "outings",
-    "frequencyRank": 131,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "レンタサイクル",
-    "reading": "レンタサイクル",
-    "meaning": "bicycle rental",
-    "context": "outings",
-    "frequencyRank": 132
-  },
-  {
-    "word": "ロープウェイ",
-    "reading": "ロープウェイ",
-    "meaning": "ropeway",
-    "context": "outings",
-    "frequencyRank": 133
   },
   {
     "word": "ごめんなさい",
     "reading": "ごめんなさい",
     "meaning": "Sorry / I'm sorry",
     "context": "outings",
-    "frequencyRank": 134,
+    "frequencyRank": 104,
     "tags": [
       "5000"
     ]
@@ -1140,247 +894,72 @@
     "reading": "あきらめる",
     "meaning": "to give up",
     "context": "outings",
-    "frequencyRank": 135
-  },
-  {
-    "word": "アナウンス",
-    "reading": "アナウンス",
-    "meaning": "announcement",
-    "context": "outings",
-    "frequencyRank": 136
+    "frequencyRank": 105
   },
   {
     "word": "あの辺",
     "reading": "あのへん",
     "meaning": "around there",
     "context": "outings",
-    "frequencyRank": 137
+    "frequencyRank": 106
   },
   {
     "word": "イルミネーション",
     "reading": "イルミネーション",
     "meaning": "illumination",
     "context": "outings",
-    "frequencyRank": 138
+    "frequencyRank": 107
   },
   {
     "word": "インスタントラーメン",
     "reading": "インスタントラーメン",
     "meaning": "instant noodles",
     "context": "outings",
-    "frequencyRank": 139
-  },
-  {
-    "word": "ウミネコ",
-    "reading": "ウミネコ",
-    "meaning": "black-tailed gull",
-    "context": "outings",
-    "frequencyRank": 140
-  },
-  {
-    "word": "運転見合わせ",
-    "reading": "うんてんみあわせ",
-    "meaning": "suspended (train service)",
-    "context": "outings",
-    "frequencyRank": 141
+    "frequencyRank": 108
   },
   {
     "word": "絵を描く",
     "reading": "えをかく",
     "meaning": "to draw a picture",
     "context": "outings",
-    "frequencyRank": 142
-  },
-  {
-    "word": "おいしかった",
-    "reading": "おいしかった",
-    "meaning": "it was delicious",
-    "context": "outings",
-    "frequencyRank": 143
-  },
-  {
-    "word": "大阪城",
-    "reading": "おおさかじょう",
-    "meaning": "Osaka Castle",
-    "context": "outings",
-    "frequencyRank": 144
-  },
-  {
-    "word": "遅れ",
-    "reading": "おくれ",
-    "meaning": "delay",
-    "context": "outings",
-    "frequencyRank": 145
-  },
-  {
-    "word": "驚いた",
-    "reading": "おどろいた",
-    "meaning": "it was unexpected / surprising",
-    "context": "outings",
-    "frequencyRank": 146
-  },
-  {
-    "word": "おもしろかった",
-    "reading": "おもしろかった",
-    "meaning": "it was interesting",
-    "context": "outings",
-    "frequencyRank": 147
+    "frequencyRank": 109
   },
   {
     "word": "外国",
     "reading": "がいこく",
     "meaning": "foreign country",
     "context": "outings",
-    "frequencyRank": 148,
+    "frequencyRank": 110,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "感動した",
-    "reading": "かんどうした",
-    "meaning": "it was deeply moving",
-    "context": "outings",
-    "frequencyRank": 149
-  },
-  {
-    "word": "気持ちよかった",
-    "reading": "きもちよかった",
-    "meaning": "it felt great",
-    "context": "outings",
-    "frequencyRank": 150
-  },
-  {
-    "word": "きらきら",
-    "reading": "きらきら",
-    "meaning": "sparkling",
-    "context": "outings",
-    "frequencyRank": 151
-  },
-  {
-    "word": "きれいだった",
-    "reading": "きれいだった",
-    "meaning": "it was beautiful",
-    "context": "outings",
-    "frequencyRank": 152
-  },
-  {
-    "word": "串カツ",
-    "reading": "くしカツ",
-    "meaning": "kushi-katsu (skewered cutlet)",
-    "context": "outings",
-    "frequencyRank": 153
-  },
-  {
-    "word": "グリーン車",
-    "reading": "グリーンしゃ",
-    "meaning": "green car (first class car)",
-    "context": "outings",
-    "frequencyRank": 154
-  },
-  {
-    "word": "ケーブルカー",
-    "reading": "ケーブルカー",
-    "meaning": "cable car",
-    "context": "outings",
-    "frequencyRank": 155
-  },
-  {
-    "word": "～号",
-    "reading": "ごう",
-    "meaning": "train number ~",
-    "context": "outings",
-    "frequencyRank": 156
-  },
-  {
-    "word": "～号車",
-    "reading": "ごうしゃ",
-    "meaning": "train car number ~",
-    "context": "outings",
-    "frequencyRank": 157
-  },
-  {
-    "word": "乗車",
-    "reading": "じょうしゃ",
-    "meaning": "to board / get on (a train)",
-    "context": "outings",
-    "frequencyRank": 158
   },
   {
     "word": "困る",
     "reading": "こまる",
     "meaning": "to be troubled",
     "context": "outings",
-    "frequencyRank": 159,
+    "frequencyRank": 111,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "こわかった",
-    "reading": "こわかった",
-    "meaning": "it was scary",
-    "context": "outings",
-    "frequencyRank": 160
   },
   {
     "word": "壊れる",
     "reading": "こわれる",
     "meaning": "to break",
     "context": "outings",
-    "frequencyRank": 161,
+    "frequencyRank": 112,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "残念だった",
-    "reading": "ざんねんだった",
-    "meaning": "it was disappointing",
-    "context": "outings",
-    "frequencyRank": 162
-  },
-  {
-    "word": "指定席",
-    "reading": "していせき",
-    "meaning": "reserved seat",
-    "context": "outings",
-    "frequencyRank": 163
-  },
-  {
-    "word": "自由席",
-    "reading": "じゆうせき",
-    "meaning": "non-reserved seat",
-    "context": "outings",
-    "frequencyRank": 164
-  },
-  {
-    "word": "出発時間",
-    "reading": "しゅっぱつじかん",
-    "meaning": "departure time",
-    "context": "outings",
-    "frequencyRank": 165
-  },
-  {
-    "word": "出発地",
-    "reading": "しゅっぱつち",
-    "meaning": "departing station",
-    "context": "outings",
-    "frequencyRank": 166
-  },
-  {
-    "word": "出発日",
-    "reading": "しゅっぱつび",
-    "meaning": "departure date",
-    "context": "outings",
-    "frequencyRank": 167
   },
   {
     "word": "順",
     "reading": "じゅん",
     "meaning": "in order of",
     "context": "outings",
-    "frequencyRank": 168,
+    "frequencyRank": 113,
     "tags": [
       "5000"
     ]
@@ -1390,383 +969,86 @@
     "reading": "ショー",
     "meaning": "show",
     "context": "outings",
-    "frequencyRank": 169,
+    "frequencyRank": 114,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "新幹線",
-    "reading": "しんかんせん",
-    "meaning": "Shinkansen / bullet train",
-    "context": "outings",
-    "frequencyRank": 170,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "信号故障",
-    "reading": "しんごうこしょう",
-    "meaning": "signal failure",
-    "context": "outings",
-    "frequencyRank": 171
-  },
-  {
-    "word": "人身事故",
-    "reading": "じんしんじこ",
-    "meaning": "fatal or serious accident",
-    "context": "outings",
-    "frequencyRank": 172
-  },
-  {
-    "word": "すてきだった",
-    "reading": "すてきだった",
-    "meaning": "it was lovely",
-    "context": "outings",
-    "frequencyRank": 173
-  },
-  {
-    "word": "～席",
-    "reading": "せき",
-    "meaning": "~ seat",
-    "context": "outings",
-    "frequencyRank": 174
-  },
-  {
-    "word": "～線",
-    "reading": "せん",
-    "meaning": "~ line",
-    "context": "outings",
-    "frequencyRank": 175
   },
   {
     "word": "空",
     "reading": "そら",
     "meaning": "sky",
     "context": "outings",
-    "frequencyRank": 176,
+    "frequencyRank": 115,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "台風",
-    "reading": "たいふう",
-    "meaning": "typhoon",
-    "context": "outings",
-    "frequencyRank": 177,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "大変だった",
-    "reading": "たいへんだった",
-    "meaning": "it was tough",
-    "context": "outings",
-    "frequencyRank": 178
   },
   {
     "word": "だから",
     "reading": "だから",
     "meaning": "that is why",
     "context": "outings",
-    "frequencyRank": 179,
+    "frequencyRank": 116,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "滝",
-    "reading": "たき",
-    "meaning": "waterfall",
-    "context": "outings",
-    "frequencyRank": 180,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "たこ焼き",
-    "reading": "たこやき",
-    "meaning": "takoyaki (octopus dumpling balls)",
-    "context": "outings",
-    "frequencyRank": 181
-  },
-  {
-    "word": "楽しかった",
-    "reading": "たのしかった",
-    "meaning": "it was fun",
-    "context": "outings",
-    "frequencyRank": 182
-  },
-  {
-    "word": "～着",
-    "reading": "ちゃく",
-    "meaning": "arrive at ~",
-    "context": "outings",
-    "frequencyRank": 183
-  },
-  {
-    "word": "中禅寺湖",
-    "reading": "ちゅうぜんじこ",
-    "meaning": "Chuzenji Lake",
-    "context": "outings",
-    "frequencyRank": 184
-  },
-  {
-    "word": "頂上",
-    "reading": "ちょうじょう",
-    "meaning": "summit",
-    "context": "outings",
-    "frequencyRank": 185,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "通天閣",
-    "reading": "つうてんかく",
-    "meaning": "Tsutenkaku Tower",
-    "context": "outings",
-    "frequencyRank": 186
-  },
-  {
-    "word": "疲れた",
-    "reading": "つかれた",
-    "meaning": "it was tiring",
-    "context": "outings",
-    "frequencyRank": 187
   },
   {
     "word": "つり",
     "reading": "つり",
     "meaning": "fishing",
     "context": "outings",
-    "frequencyRank": 188
-  },
-  {
-    "word": "東照宮",
-    "reading": "とうしょうぐう",
-    "meaning": "Toshogu Shrine",
-    "context": "outings",
-    "frequencyRank": 189
-  },
-  {
-    "word": "到着時間",
-    "reading": "とうちゃくじかん",
-    "meaning": "arrival time",
-    "context": "outings",
-    "frequencyRank": 190
-  },
-  {
-    "word": "到着する",
-    "reading": "とうちゃくする",
-    "meaning": "to arrive",
-    "context": "outings",
-    "frequencyRank": 191
+    "frequencyRank": 117
   },
   {
     "word": "特急",
     "reading": "とっきゅう",
     "meaning": "limited express",
     "context": "outings",
-    "frequencyRank": 192
-  },
-  {
-    "word": "乗り換える",
-    "reading": "のりかえる",
-    "meaning": "to transfer",
-    "context": "outings",
-    "frequencyRank": 193,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "乗り場",
-    "reading": "のりば",
-    "meaning": "platform",
-    "context": "outings",
-    "frequencyRank": 194
-  },
-  {
-    "word": "～泊",
-    "reading": "はく",
-    "meaning": "~ night(s) stay",
-    "context": "outings",
-    "frequencyRank": 195
-  },
-  {
-    "word": "～発",
-    "reading": "はつ",
-    "meaning": "depart at ~",
-    "context": "outings",
-    "frequencyRank": 196
-  },
-  {
-    "word": "発車する",
-    "reading": "はっしゃする",
-    "meaning": "to depart",
-    "context": "outings",
-    "frequencyRank": 197
-  },
-  {
-    "word": "花畑",
-    "reading": "はなばたけ",
-    "meaning": "field of flowers",
-    "context": "outings",
-    "frequencyRank": 198
-  },
-  {
-    "word": "～番線",
-    "reading": "ばんせん",
-    "meaning": "track number ~",
-    "context": "outings",
-    "frequencyRank": 199
-  },
-  {
-    "word": "～番乗り場",
-    "reading": "ばんのりば",
-    "meaning": "platform number ~",
-    "context": "outings",
-    "frequencyRank": 200
-  },
-  {
-    "word": "光る",
-    "reading": "ひかる",
-    "meaning": "to shine",
-    "context": "outings",
-    "frequencyRank": 201,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "びっくりした",
-    "reading": "びっくりした",
-    "meaning": "it was surprising",
-    "context": "outings",
-    "frequencyRank": 202
-  },
-  {
-    "word": "～方面",
-    "reading": "ほうめん",
-    "meaning": "towards ~",
-    "context": "outings",
-    "frequencyRank": 203
-  },
-  {
-    "word": "まあまあだった",
-    "reading": "まあまあだった",
-    "meaning": "it was okay",
-    "context": "outings",
-    "frequencyRank": 204
-  },
-  {
-    "word": "町並み",
-    "reading": "まちなみ",
-    "meaning": "streetscape",
-    "context": "outings",
-    "frequencyRank": 205,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 118
   },
   {
     "word": "名物",
     "reading": "めいぶつ",
     "meaning": "local specialty",
     "context": "outings",
-    "frequencyRank": 206
+    "frequencyRank": 119
   },
   {
     "word": "もうすぐ",
     "reading": "もうすぐ",
     "meaning": "soon",
     "context": "outings",
-    "frequencyRank": 207
+    "frequencyRank": 120
   },
   {
     "word": "約～",
     "reading": "やく",
     "meaning": "about ~",
     "context": "outings",
-    "frequencyRank": 208
-  },
-  {
-    "word": "～行き",
-    "reading": "ゆき",
-    "meaning": "bound for ~",
-    "context": "outings",
-    "frequencyRank": 209
-  },
-  {
-    "word": "ゆば",
-    "reading": "ゆば",
-    "meaning": "yuba (tofu skin)",
-    "context": "outings",
-    "frequencyRank": 210
+    "frequencyRank": 121
   },
   {
     "word": "よかった",
     "reading": "よかった",
     "meaning": "it was good",
     "context": "outings",
-    "frequencyRank": 211
+    "frequencyRank": 122
   },
   {
     "word": "リス",
     "reading": "リス",
     "meaning": "squirrel",
     "context": "outings",
-    "frequencyRank": 212
-  },
-  {
-    "word": "～両",
-    "reading": "りょう",
-    "meaning": "~ -car train",
-    "context": "outings",
-    "frequencyRank": 213
-  },
-  {
-    "word": "料金",
-    "reading": "りょうきん",
-    "meaning": "fare",
-    "context": "outings",
-    "frequencyRank": 214,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "ご迷惑をおかけします",
-    "reading": "ごめいわくをおかけします",
-    "meaning": "Sorry for the inconvenience",
-    "context": "outings",
-    "frequencyRank": 215
-  },
-  {
-    "word": "ご利用ください",
-    "reading": "ごりようください",
-    "meaning": "Please use",
-    "context": "outings",
-    "frequencyRank": 216
-  },
-  {
-    "word": "何て言ってましたか？",
-    "reading": "なんていってましたか？",
-    "meaning": "What was it saying?",
-    "context": "outings",
-    "frequencyRank": 217
+    "frequencyRank": 123
   },
   {
     "word": "間",
     "reading": "あいだ",
     "meaning": "between",
     "context": "outings",
-    "frequencyRank": 218,
+    "frequencyRank": 124,
     "tags": [
       "5000"
     ]
@@ -1776,7 +1058,7 @@
     "reading": "あす",
     "meaning": "tomorrow",
     "context": "outings",
-    "frequencyRank": 219,
+    "frequencyRank": 125,
     "tags": [
       "5000"
     ]
@@ -1786,7 +1068,7 @@
     "reading": "いざかや",
     "meaning": "Japanese pub",
     "context": "outings",
-    "frequencyRank": 220,
+    "frequencyRank": 126,
     "tags": [
       "5000"
     ]
@@ -1796,196 +1078,45 @@
     "reading": "うごきやすい",
     "meaning": "easy to move around in",
     "context": "outings",
-    "frequencyRank": 221
+    "frequencyRank": 127
   },
   {
     "word": "雨天",
     "reading": "うてん",
     "meaning": "rain",
     "context": "outings",
-    "frequencyRank": 222
+    "frequencyRank": 128
   },
   {
     "word": "運動靴",
     "reading": "うんどうぐつ",
     "meaning": "athletic shoes",
     "context": "outings",
-    "frequencyRank": 223
-  },
-  {
-    "word": "延期する",
-    "reading": "えんきする",
-    "meaning": "to postpone",
-    "context": "outings",
-    "frequencyRank": 224
-  },
-  {
-    "word": "演奏",
-    "reading": "えんそう",
-    "meaning": "musical performance",
-    "context": "outings",
-    "frequencyRank": 225,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "行う",
-    "reading": "おこなう",
-    "meaning": "to hold / to do",
-    "context": "outings",
-    "frequencyRank": 226
-  },
-  {
-    "word": "踊る",
-    "reading": "おどる",
-    "meaning": "to dance",
-    "context": "outings",
-    "frequencyRank": 227,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "おみこし",
-    "reading": "おみこし",
-    "meaning": "portable shrine",
-    "context": "outings",
-    "frequencyRank": 228
-  },
-  {
-    "word": "おもちゃ",
-    "reading": "おもちゃ",
-    "meaning": "toy",
-    "context": "outings",
-    "frequencyRank": 229,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "音楽に合わせて",
-    "reading": "おんがくにあわせて",
-    "meaning": "to the music",
-    "context": "outings",
-    "frequencyRank": 230
+    "frequencyRank": 129
   },
   {
     "word": "海岸",
     "reading": "かいがん",
     "meaning": "beach",
     "context": "outings",
-    "frequencyRank": 231,
+    "frequencyRank": 130,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "開催する",
-    "reading": "かいさいする",
-    "meaning": "to hold (an event)",
-    "context": "outings",
-    "frequencyRank": 232
-  },
-  {
-    "word": "貸し出し",
-    "reading": "かしだし",
-    "meaning": "rental",
-    "context": "outings",
-    "frequencyRank": 233
-  },
-  {
-    "word": "ガス点検",
-    "reading": "ガスてんけん",
-    "meaning": "gas inspection",
-    "context": "outings",
-    "frequencyRank": 234
-  },
-  {
-    "word": "かつぐ",
-    "reading": "かつぐ",
-    "meaning": "to carry over the shoulder",
-    "context": "outings",
-    "frequencyRank": 235
-  },
-  {
-    "word": "カラオケ大会",
-    "reading": "カラオケたいかい",
-    "meaning": "karaoke competition",
-    "context": "outings",
-    "frequencyRank": 236
   },
   {
     "word": "寄付",
     "reading": "きふ",
     "meaning": "donation",
     "context": "outings",
-    "frequencyRank": 237
+    "frequencyRank": 131
   },
   {
     "word": "希望",
     "reading": "きぼう",
     "meaning": "wish",
     "context": "outings",
-    "frequencyRank": 238,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "協力",
-    "reading": "きょうりょく",
-    "meaning": "cooperation",
-    "context": "outings",
-    "frequencyRank": 239,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "軍手",
-    "reading": "ぐんて",
-    "meaning": "cotton work gloves",
-    "context": "outings",
-    "frequencyRank": 240
-  },
-  {
-    "word": "訓練",
-    "reading": "くんれん",
-    "meaning": "drill",
-    "context": "outings",
-    "frequencyRank": 241,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "見学する",
-    "reading": "けんがくする",
-    "meaning": "to observe",
-    "context": "outings",
-    "frequencyRank": 242
-  },
-  {
-    "word": "校庭",
-    "reading": "こうてい",
-    "meaning": "school field",
-    "context": "outings",
-    "frequencyRank": 243
-  },
-  {
-    "word": "公民館",
-    "reading": "こうみんかん",
-    "meaning": "community center",
-    "context": "outings",
-    "frequencyRank": 244
-  },
-  {
-    "word": "ごみ",
-    "reading": "ごみ",
-    "meaning": "trash",
-    "context": "outings",
-    "frequencyRank": 245,
+    "frequencyRank": 132,
     "tags": [
       "5000"
     ]
@@ -1995,34 +1126,17 @@
     "reading": "こんげつ",
     "meaning": "this month",
     "context": "outings",
-    "frequencyRank": 246,
+    "frequencyRank": 133,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "市民センター",
-    "reading": "しみんセンター",
-    "meaning": "civic center",
-    "context": "outings",
-    "frequencyRank": 247
   },
   {
     "word": "地元",
     "reading": "じもと",
     "meaning": "local",
     "context": "outings",
-    "frequencyRank": 248,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "市役所",
-    "reading": "しやくしょ",
-    "meaning": "city hall",
-    "context": "outings",
-    "frequencyRank": 249,
+    "frequencyRank": 134,
     "tags": [
       "5000"
     ]
@@ -2032,14 +1146,14 @@
     "reading": "じゆうに",
     "meaning": "as one likes",
     "context": "outings",
-    "frequencyRank": 250
+    "frequencyRank": 135
   },
   {
     "word": "小学校",
     "reading": "しょうがっこう",
     "meaning": "elementary school",
     "context": "outings",
-    "frequencyRank": 251,
+    "frequencyRank": 136,
     "tags": [
       "5000"
     ]
@@ -2049,7 +1163,7 @@
     "reading": "じょうけん",
     "meaning": "conditions",
     "context": "outings",
-    "frequencyRank": 252,
+    "frequencyRank": 137,
     "tags": [
       "5000"
     ]
@@ -2059,111 +1173,66 @@
     "reading": "しようする",
     "meaning": "to use",
     "context": "outings",
-    "frequencyRank": 253
-  },
-  {
-    "word": "水道工事",
-    "reading": "すいどうこうじ",
-    "meaning": "water-service work",
-    "context": "outings",
-    "frequencyRank": 254
+    "frequencyRank": 138
   },
   {
     "word": "生産する",
     "reading": "せいさんする",
     "meaning": "to produce",
     "context": "outings",
-    "frequencyRank": 255
+    "frequencyRank": 139
   },
   {
     "word": "～だけ",
     "reading": "だけ",
     "meaning": "only ~",
     "context": "outings",
-    "frequencyRank": 256
+    "frequencyRank": 140
   },
   {
     "word": "～たち",
     "reading": "たち",
     "meaning": "plural for people",
     "context": "outings",
-    "frequencyRank": 257
+    "frequencyRank": 141
   },
   {
     "word": "だれでも",
     "reading": "だれでも",
     "meaning": "anyone",
     "context": "outings",
-    "frequencyRank": 258
-  },
-  {
-    "word": "断水",
-    "reading": "だんすい",
-    "meaning": "water outage",
-    "context": "outings",
-    "frequencyRank": 259
-  },
-  {
-    "word": "中止",
-    "reading": "ちゅうし",
-    "meaning": "cancel",
-    "context": "outings",
-    "frequencyRank": 260,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 142
   },
   {
     "word": "手紙",
     "reading": "てがみ",
     "meaning": "letter",
     "context": "outings",
-    "frequencyRank": 261,
+    "frequencyRank": 143,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "どなたでも",
-    "reading": "どなたでも",
-    "meaning": "anyone (polite)",
-    "context": "outings",
-    "frequencyRank": 262
-  },
-  {
-    "word": "隣近所の人",
-    "reading": "となりきんじょのひと",
-    "meaning": "neighbors",
-    "context": "outings",
-    "frequencyRank": 263
   },
   {
     "word": "～において",
     "reading": "において",
     "meaning": "in ~",
     "context": "outings",
-    "frequencyRank": 264
+    "frequencyRank": 144
   },
   {
     "word": "～について",
     "reading": "について",
     "meaning": "about ~",
     "context": "outings",
-    "frequencyRank": 265
-  },
-  {
-    "word": "入場券",
-    "reading": "にゅうじょうけん",
-    "meaning": "entrance ticket",
-    "context": "outings",
-    "frequencyRank": 266
+    "frequencyRank": 145
   },
   {
     "word": "農家",
     "reading": "のうか",
     "meaning": "farmer",
     "context": "outings",
-    "frequencyRank": 267,
+    "frequencyRank": 146,
     "tags": [
       "5000"
     ]
@@ -2173,55 +1242,24 @@
     "reading": "ばあい",
     "meaning": "in case of",
     "context": "outings",
-    "frequencyRank": 268,
+    "frequencyRank": 147,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "はっぴ",
-    "reading": "はっぴ",
-    "meaning": "happi coat",
-    "context": "outings",
-    "frequencyRank": 269
-  },
-  {
-    "word": "花火大会",
-    "reading": "はなびたいかい",
-    "meaning": "fireworks display",
-    "context": "outings",
-    "frequencyRank": 270
-  },
-  {
-    "word": "販売会",
-    "reading": "はんばいかい",
-    "meaning": "marketing event",
-    "context": "outings",
-    "frequencyRank": 271
   },
   {
     "word": "１人で",
     "reading": "ひとりで",
     "meaning": "by oneself",
     "context": "outings",
-    "frequencyRank": 272
-  },
-  {
-    "word": "開く",
-    "reading": "ひらく",
-    "meaning": "to hold / to open",
-    "context": "outings",
-    "frequencyRank": 273,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 148
   },
   {
     "word": "拾う",
     "reading": "ひろう",
     "meaning": "to pick up",
     "context": "outings",
-    "frequencyRank": 274,
+    "frequencyRank": 149,
     "tags": [
       "5000"
     ]
@@ -2231,7 +1269,7 @@
     "reading": "ひろば",
     "meaning": "plaza",
     "context": "outings",
-    "frequencyRank": 275,
+    "frequencyRank": 150,
     "tags": [
       "5000"
     ]
@@ -2241,52 +1279,24 @@
     "reading": "ふうとう",
     "meaning": "envelope",
     "context": "outings",
-    "frequencyRank": 276
-  },
-  {
-    "word": "ブラスバンド",
-    "reading": "ブラスバンド",
-    "meaning": "brass band",
-    "context": "outings",
-    "frequencyRank": 277
-  },
-  {
-    "word": "フリーマーケット",
-    "reading": "フリーマーケット",
-    "meaning": "flea market",
-    "context": "outings",
-    "frequencyRank": 278
-  },
-  {
-    "word": "防災",
-    "reading": "ぼうさい",
-    "meaning": "disaster preparedness",
-    "context": "outings",
-    "frequencyRank": 279
+    "frequencyRank": 151
   },
   {
     "word": "ポスト",
     "reading": "ポスト",
     "meaning": "mailbox",
     "context": "outings",
-    "frequencyRank": 280,
+    "frequencyRank": 152,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "盆踊り",
-    "reading": "ぼんおどり",
-    "meaning": "Bon Odori dance",
-    "context": "outings",
-    "frequencyRank": 281
   },
   {
     "word": "本日",
     "reading": "ほんじつ",
     "meaning": "today",
     "context": "outings",
-    "frequencyRank": 282,
+    "frequencyRank": 153,
     "tags": [
       "5000"
     ]
@@ -2296,58 +1306,21 @@
     "reading": "にごる",
     "meaning": "to become cloudy (water)",
     "context": "outings",
-    "frequencyRank": 283
-  },
-  {
-    "word": "道の駅",
-    "reading": "みちのえき",
-    "meaning": "Michi-no-eki (roadside station)",
-    "context": "outings",
-    "frequencyRank": 284
+    "frequencyRank": 154
   },
   {
     "word": "娘たち",
     "reading": "むすめたち",
     "meaning": "my daughters",
     "context": "outings",
-    "frequencyRank": 285
+    "frequencyRank": 155
   },
   {
     "word": "迷惑",
     "reading": "めいわく",
     "meaning": "inconvenience",
     "context": "outings",
-    "frequencyRank": 286,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "申し込む",
-    "reading": "もうしこむ",
-    "meaning": "to sign up",
-    "context": "outings",
-    "frequencyRank": 287,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "持ち物",
-    "reading": "もちもの",
-    "meaning": "what to bring",
-    "context": "outings",
-    "frequencyRank": 288,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "浴衣",
-    "reading": "ゆかた",
-    "meaning": "yukata (light summer kimono)",
-    "context": "outings",
-    "frequencyRank": 289,
+    "frequencyRank": 156,
     "tags": [
       "5000"
     ]
@@ -2357,125 +1330,38 @@
     "reading": "よごれる",
     "meaning": "to get dirty",
     "context": "outings",
-    "frequencyRank": 290,
+    "frequencyRank": 157,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "輪になる",
-    "reading": "わになる",
-    "meaning": "to form a circle",
-    "context": "outings",
-    "frequencyRank": 291
-  },
-  {
-    "word": "お気軽にお越しください",
-    "reading": "おきがるにおこしください",
-    "meaning": "Please feel free to stop by",
-    "context": "outings",
-    "frequencyRank": 292
-  },
-  {
-    "word": "お誘い合わせの上、お出かけください",
-    "reading": "おさそいあわせのうえ、おでかけください",
-    "meaning": "Please feel free to join us with family and friends",
-    "context": "outings",
-    "frequencyRank": 293
-  },
-  {
-    "word": "～からお知らせします",
-    "reading": "からおしらせします",
-    "meaning": "We have an announcement from ~",
-    "context": "outings",
-    "frequencyRank": 294
-  },
-  {
-    "word": "～についてお知らせします",
-    "reading": "についておしらせします",
-    "meaning": "We are pleased to announce that ~",
-    "context": "outings",
-    "frequencyRank": 295
-  },
-  {
-    "word": "皆様のご来場をお待ちしています",
-    "reading": "みなさまのごらいじょうをおまちしています",
-    "meaning": "We look forward to your visit",
-    "context": "outings",
-    "frequencyRank": 296
-  },
-  {
-    "word": "合気道デモンストレーション",
-    "reading": "あいきどうデモンストレーション",
-    "meaning": "aikido demonstration",
-    "context": "outings",
-    "frequencyRank": 297
   },
   {
     "word": "あっち",
     "reading": "あっち",
     "meaning": "over there",
     "context": "outings",
-    "frequencyRank": 298
-  },
-  {
-    "word": "飲食",
-    "reading": "いんしょく",
-    "meaning": "eating and drinking",
-    "context": "outings",
-    "frequencyRank": 299
-  },
-  {
-    "word": "受け付け",
-    "reading": "うけつけ",
-    "meaning": "reception desk",
-    "context": "outings",
-    "frequencyRank": 300,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 158
   },
   {
     "word": "遠慮する",
     "reading": "えんりょする",
     "meaning": "to refrain (from doing something)",
     "context": "outings",
-    "frequencyRank": 301
-  },
-  {
-    "word": "お子様",
-    "reading": "おこさま",
-    "meaning": "small children",
-    "context": "outings",
-    "frequencyRank": 302
-  },
-  {
-    "word": "観光紹介コーナー",
-    "reading": "かんこうしょうかいコーナー",
-    "meaning": "tourist information corner",
-    "context": "outings",
-    "frequencyRank": 303
-  },
-  {
-    "word": "協力する",
-    "reading": "きょうりょくする",
-    "meaning": "to cooperate",
-    "context": "outings",
-    "frequencyRank": 304
+    "frequencyRank": 159
   },
   {
     "word": "限られている",
     "reading": "かぎられている",
     "meaning": "to be limited",
     "context": "outings",
-    "frequencyRank": 305
+    "frequencyRank": 160
   },
   {
     "word": "曲",
     "reading": "きょく",
     "meaning": "song",
     "context": "outings",
-    "frequencyRank": 306,
+    "frequencyRank": 161,
     "tags": [
       "5000"
     ]
@@ -2485,214 +1371,52 @@
     "reading": "きるふく",
     "meaning": "clothes to wear",
     "context": "outings",
-    "frequencyRank": 307
+    "frequencyRank": 162
   },
   {
     "word": "禁止",
     "reading": "きんし",
     "meaning": "prohibited",
     "context": "outings",
-    "frequencyRank": 308,
+    "frequencyRank": 163,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "公園内",
-    "reading": "こうえんない",
-    "meaning": "inside the park",
-    "context": "outings",
-    "frequencyRank": 309
-  },
-  {
-    "word": "～コーナー",
-    "reading": "コーナー",
-    "meaning": "~ corner",
-    "context": "outings",
-    "frequencyRank": 310
-  },
-  {
-    "word": "国際交流",
-    "reading": "こくさいこうりゅう",
-    "meaning": "international exchange",
-    "context": "outings",
-    "frequencyRank": 311
   },
   {
     "word": "個数",
     "reading": "こすう",
     "meaning": "quantity",
     "context": "outings",
-    "frequencyRank": 312
-  },
-  {
-    "word": "～コンテスト",
-    "reading": "コンテスト",
-    "meaning": "~ contest",
-    "context": "outings",
-    "frequencyRank": 313
-  },
-  {
-    "word": "撮影",
-    "reading": "さつえい",
-    "meaning": "photograph / video (filming)",
-    "context": "outings",
-    "frequencyRank": 314,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "参加費",
-    "reading": "さんかひ",
-    "meaning": "entry fee",
-    "context": "outings",
-    "frequencyRank": 315,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "終了する",
-    "reading": "しゅうりょうする",
-    "meaning": "to end",
-    "context": "outings",
-    "frequencyRank": 316
+    "frequencyRank": 164
   },
   {
     "word": "順番に",
     "reading": "じゅんばんに",
     "meaning": "in order",
     "context": "outings",
-    "frequencyRank": 317
-  },
-  {
-    "word": "賞品",
-    "reading": "しょうひん",
-    "meaning": "award / prize",
-    "context": "outings",
-    "frequencyRank": 318
-  },
-  {
-    "word": "賞品が出る",
-    "reading": "しょうひんがでる",
-    "meaning": "awards are offered",
-    "context": "outings",
-    "frequencyRank": 319
-  },
-  {
-    "word": "～ショー",
-    "reading": "ショー",
-    "meaning": "~ show",
-    "context": "outings",
-    "frequencyRank": 320
-  },
-  {
-    "word": "スタンプラリー",
-    "reading": "スタンプラリー",
-    "meaning": "stamp collecting / rally",
-    "context": "outings",
-    "frequencyRank": 321
-  },
-  {
-    "word": "ステージ",
-    "reading": "ステージ",
-    "meaning": "stage",
-    "context": "outings",
-    "frequencyRank": 322,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "スピーチコンテスト",
-    "reading": "スピーチコンテスト",
-    "meaning": "speech contest",
-    "context": "outings",
-    "frequencyRank": 323
-  },
-  {
-    "word": "スピーチのテーマ",
-    "reading": "スピーチのテーマ",
-    "meaning": "speech topic",
-    "context": "outings",
-    "frequencyRank": 324
-  },
-  {
-    "word": "世界の遊び体験",
-    "reading": "せかいのあそびたいけん",
-    "meaning": "hands-on games from around the world",
-    "context": "outings",
-    "frequencyRank": 325
+    "frequencyRank": 165
   },
   {
     "word": "設定する",
     "reading": "せっていする",
     "meaning": "to set",
     "context": "outings",
-    "frequencyRank": 326
-  },
-  {
-    "word": "先着順",
-    "reading": "せんちゃくじゅん",
-    "meaning": "first-come first-served basis",
-    "context": "outings",
-    "frequencyRank": 327
+    "frequencyRank": 166
   },
   {
     "word": "相談する",
     "reading": "そうだんする",
     "meaning": "to consult",
     "context": "outings",
-    "frequencyRank": 328
-  },
-  {
-    "word": "～大会",
-    "reading": "たいかい",
-    "meaning": "~ competition",
-    "context": "outings",
-    "frequencyRank": 329
-  },
-  {
-    "word": "～体験",
-    "reading": "たいけん",
-    "meaning": "hands-on ~",
-    "context": "outings",
-    "frequencyRank": 330
-  },
-  {
-    "word": "太鼓",
-    "reading": "たいこ",
-    "meaning": "drums",
-    "context": "outings",
-    "frequencyRank": 331
-  },
-  {
-    "word": "たたく",
-    "reading": "たたく",
-    "meaning": "to beat",
-    "context": "outings",
-    "frequencyRank": 332,
-    "tags": [
-      "5000"
-    ]
+    "frequencyRank": 167
   },
   {
     "word": "たぶん",
     "reading": "たぶん",
     "meaning": "probably",
     "context": "outings",
-    "frequencyRank": 333,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "ダンス",
-    "reading": "ダンス",
-    "meaning": "dancing",
-    "context": "outings",
-    "frequencyRank": 334,
+    "frequencyRank": 168,
     "tags": [
       "5000"
     ]
@@ -2702,24 +1426,7 @@
     "reading": "ちゅうがくせい",
     "meaning": "junior high school student",
     "context": "outings",
-    "frequencyRank": 335,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "中国ゴマ",
-    "reading": "ちゅうごくゴマ",
-    "meaning": "diabolo",
-    "context": "outings",
-    "frequencyRank": 336
-  },
-  {
-    "word": "抽選",
-    "reading": "ちゅうせん",
-    "meaning": "lottery",
-    "context": "outings",
-    "frequencyRank": 337,
+    "frequencyRank": 169,
     "tags": [
       "5000"
     ]
@@ -2729,166 +1436,48 @@
     "reading": "つうわする",
     "meaning": "to talk on the phone",
     "context": "outings",
-    "frequencyRank": 338
-  },
-  {
-    "word": "つきあたり",
-    "reading": "つきあたり",
-    "meaning": "at the end of (the road)",
-    "context": "outings",
-    "frequencyRank": 339
-  },
-  {
-    "word": "～デモンストレーション",
-    "reading": "デモンストレーション",
-    "meaning": "~ demonstration",
-    "context": "outings",
-    "frequencyRank": 340
+    "frequencyRank": 170
   },
   {
     "word": "電源",
     "reading": "でんげん",
     "meaning": "power",
     "context": "outings",
-    "frequencyRank": 341,
+    "frequencyRank": 171,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "電源を切る",
-    "reading": "でんげんをきる",
-    "meaning": "to turn off the power",
-    "context": "outings",
-    "frequencyRank": 342
   },
   {
     "word": "動画",
     "reading": "どうが",
     "meaning": "video",
     "context": "outings",
-    "frequencyRank": 343
+    "frequencyRank": 172
   },
   {
     "word": "～内",
     "reading": "ない",
     "meaning": "inside ~",
     "context": "outings",
-    "frequencyRank": 344
-  },
-  {
-    "word": "日時",
-    "reading": "にちじ",
-    "meaning": "date and time",
-    "context": "outings",
-    "frequencyRank": 345,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "入場料",
-    "reading": "にゅうじょうりょう",
-    "meaning": "admission fee",
-    "context": "outings",
-    "frequencyRank": 346
-  },
-  {
-    "word": "パフォーマンス",
-    "reading": "パフォーマンス",
-    "meaning": "performance",
-    "context": "outings",
-    "frequencyRank": 347
-  },
-  {
-    "word": "必要事項",
-    "reading": "ひつようじこう",
-    "meaning": "necessary information",
-    "context": "outings",
-    "frequencyRank": 348
-  },
-  {
-    "word": "ピニャータ",
-    "reading": "ピニャータ",
-    "meaning": "pinata",
-    "context": "outings",
-    "frequencyRank": 349
-  },
-  {
-    "word": "ファッションショー",
-    "reading": "ファッションショー",
-    "meaning": "fashion show",
-    "context": "outings",
-    "frequencyRank": 350
-  },
-  {
-    "word": "フラダンスショー",
-    "reading": "フラダンスショー",
-    "meaning": "hula dance show",
-    "context": "outings",
-    "frequencyRank": 351
+    "frequencyRank": 173
   },
   {
     "word": "プロ",
     "reading": "プロ",
     "meaning": "professional",
     "context": "outings",
-    "frequencyRank": 352,
+    "frequencyRank": 174,
     "tags": [
       "5000"
     ]
-  },
-  {
-    "word": "マナーモード",
-    "reading": "マナーモード",
-    "meaning": "silent mode",
-    "context": "outings",
-    "frequencyRank": 353
-  },
-  {
-    "word": "民族衣装",
-    "reading": "みんぞくいしょう",
-    "meaning": "traditional dress",
-    "context": "outings",
-    "frequencyRank": 354
-  },
-  {
-    "word": "持ち込み",
-    "reading": "もちこみ",
-    "meaning": "bring in",
-    "context": "outings",
-    "frequencyRank": 355
-  },
-  {
-    "word": "屋台",
-    "reading": "やたい",
-    "meaning": "food stalls",
-    "context": "outings",
-    "frequencyRank": 356
-  },
-  {
-    "word": "優勝する",
-    "reading": "ゆうしょうする",
-    "meaning": "to win first prize",
-    "context": "outings",
-    "frequencyRank": 357
   },
   {
     "word": "来年",
     "reading": "らいねん",
     "meaning": "next year",
     "context": "outings",
-    "frequencyRank": 358,
-    "tags": [
-      "5000"
-    ]
-  },
-  {
-    "word": "列",
-    "reading": "れつ",
-    "meaning": "line",
-    "context": "outings",
-    "frequencyRank": 359,
+    "frequencyRank": 175,
     "tags": [
       "5000"
     ]
@@ -2898,87 +1487,21 @@
     "reading": "ロールケーキ",
     "meaning": "roll cake",
     "context": "outings",
-    "frequencyRank": 360
-  },
-  {
-    "word": "お見えです",
-    "reading": "おみえです",
-    "meaning": "to be present (polite)",
-    "context": "outings",
-    "frequencyRank": 361
-  },
-  {
-    "word": "お求めの",
-    "reading": "おもとめの",
-    "meaning": "who would like to purchase",
-    "context": "outings",
-    "frequencyRank": 362
-  },
-  {
-    "word": "ご遠慮くださいませ",
-    "reading": "ごえんりょくださいませ",
-    "meaning": "Please refrain",
-    "context": "outings",
-    "frequencyRank": 363
-  },
-  {
-    "word": "ご協力よろしくお願いいたします",
-    "reading": "ごきょうりょくよろしくおねがいいたします",
-    "meaning": "We ask for your kind cooperation",
-    "context": "outings",
-    "frequencyRank": 364
-  },
-  {
-    "word": "皆様にお願いいたします",
-    "reading": "みなさまにおねがいいたします",
-    "meaning": "We would like to request everyone",
-    "context": "outings",
-    "frequencyRank": 365
+    "frequencyRank": 176
   },
   {
     "word": "もう無理ですか？",
     "reading": "もうむりですか？",
     "meaning": "Is there no way?",
     "context": "outings",
-    "frequencyRank": 366
-  },
-  {
-    "word": "旅行用品",
-    "reading": "りょこうようひん",
-    "meaning": "Leisure goods",
-    "context": "outings",
-    "frequencyRank": 367,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "催し物会場",
-    "reading": "もよおしものかいじょう",
-    "meaning": "Event hall",
-    "context": "outings",
-    "frequencyRank": 368,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "船",
-    "reading": "ふね",
-    "meaning": "Ship",
-    "context": "outings",
-    "frequencyRank": 369,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
+    "frequencyRank": 177
   },
   {
     "word": "撮ります",
     "reading": "とります",
     "meaning": "Take (a photograph)",
     "context": "outings",
-    "frequencyRank": 370,
+    "frequencyRank": 178,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2988,7 +1511,7 @@
     "reading": "おはなみ",
     "meaning": "Cherry blossom viewing",
     "context": "outings",
-    "frequencyRank": 371,
+    "frequencyRank": 179,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2998,7 +1521,7 @@
     "reading": "やくそく",
     "meaning": "Appointment, promise",
     "context": "outings",
-    "frequencyRank": 372,
+    "frequencyRank": 180,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -3009,7 +1532,7 @@
     "reading": "むかえます",
     "meaning": "Go to meet, Welcome",
     "context": "outings",
-    "frequencyRank": 373,
+    "frequencyRank": 181,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3019,7 +1542,7 @@
     "reading": "しょくぶつえん",
     "meaning": "Botanical Garden",
     "context": "outings",
-    "frequencyRank": 374,
+    "frequencyRank": 182,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3029,7 +1552,7 @@
     "reading": "でかけます",
     "meaning": "Go out",
     "context": "outings",
-    "frequencyRank": 375,
+    "frequencyRank": 183,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3039,7 +1562,7 @@
     "reading": "うんてんします",
     "meaning": "Driving",
     "context": "outings",
-    "frequencyRank": 376,
+    "frequencyRank": 184,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3049,17 +1572,7 @@
     "reading": "ぼくじょう",
     "meaning": "Ranch, stock farm",
     "context": "outings",
-    "frequencyRank": 377,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "泊まります",
-    "reading": "とまります",
-    "meaning": "Stay (at a hotel)",
-    "context": "outings",
-    "frequencyRank": 378,
+    "frequencyRank": 185,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3069,7 +1582,7 @@
     "reading": "つれていきます",
     "meaning": "Take (someone）",
     "context": "outings",
-    "frequencyRank": 379,
+    "frequencyRank": 186,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3079,7 +1592,7 @@
     "reading": "つれてきます",
     "meaning": "Bring (someone)",
     "context": "outings",
-    "frequencyRank": 380,
+    "frequencyRank": 187,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3089,17 +1602,7 @@
     "reading": "あんないします",
     "meaning": "Show around, show the way",
     "context": "outings",
-    "frequencyRank": 381,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "参加します",
-    "reading": "さんかします",
-    "meaning": "Attend (participate)",
-    "context": "outings",
-    "frequencyRank": 382,
+    "frequencyRank": 188,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3109,59 +1612,7 @@
     "reading": "みえます",
     "meaning": "[a mountain] can be seen",
     "context": "outings",
-    "frequencyRank": 383,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "景色",
-    "reading": "けしき",
-    "meaning": "Scenery, view",
-    "context": "outings",
-    "frequencyRank": 384,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "案内書",
-    "reading": "あんないしょ",
-    "meaning": "Guide book",
-    "context": "outings",
-    "frequencyRank": 385,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "温泉",
-    "reading": "おんせん",
-    "meaning": "Hot spring, spa",
-    "context": "outings",
-    "frequencyRank": 386,
-    "tags": [
-      "minna-no-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "夜行バス",
-    "reading": "やこうバス",
-    "meaning": "Night bus",
-    "context": "outings",
-    "frequencyRank": 387,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "旅行者",
-    "reading": "りょこうしゃ",
-    "meaning": "Traveler",
-    "context": "outings",
-    "frequencyRank": 388,
+    "frequencyRank": 189,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3171,7 +1622,7 @@
     "reading": "よいます",
     "meaning": "Get drunk",
     "context": "outings",
-    "frequencyRank": 389,
+    "frequencyRank": 190,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3181,17 +1632,7 @@
     "reading": "にじかい",
     "meaning": "Second Party",
     "context": "outings",
-    "frequencyRank": 390,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "絵はがき",
-    "reading": "えはがき",
-    "meaning": "Picture post card",
-    "context": "outings",
-    "frequencyRank": 391,
+    "frequencyRank": 191,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3201,27 +1642,7 @@
     "reading": "たのしみにしています",
     "meaning": "Be looking forward to, be expecting",
     "context": "outings",
-    "frequencyRank": 392,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "集まります「人が～」",
-    "reading": "あつまります「ひとが～」",
-    "meaning": "Gather (people)",
-    "context": "outings",
-    "frequencyRank": 393,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "上京します",
-    "reading": "じょうきょうします",
-    "meaning": "To go up to Tokyo",
-    "context": "outings",
-    "frequencyRank": 394,
+    "frequencyRank": 192,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -3231,183 +1652,9 @@
     "reading": "がいしゅします",
     "meaning": "To go out",
     "context": "outings",
-    "frequencyRank": 395,
+    "frequencyRank": 193,
     "tags": [
       "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "宿泊します",
-    "reading": "しゅくはくします",
-    "meaning": "To stay",
-    "context": "outings",
-    "frequencyRank": 396,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "旅行します",
-    "reading": "りょこうします",
-    "meaning": "To travel",
-    "context": "outings",
-    "frequencyRank": 397,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "来日します",
-    "reading": "らいにちします",
-    "meaning": "To visit Japan",
-    "context": "outings",
-    "frequencyRank": 398,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "渡米します",
-    "reading": "とべいします",
-    "meaning": "To visit USA",
-    "context": "outings",
-    "frequencyRank": 399,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "荷作りします",
-    "reading": "につくりします",
-    "meaning": "To pack",
-    "context": "outings",
-    "frequencyRank": 400,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "見物します",
-    "reading": "けんぶつします",
-    "meaning": "To go sightseeing",
-    "context": "outings",
-    "frequencyRank": 401,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
-    "word": "リュックサック",
-    "reading": "リュックサック",
-    "meaning": "rucksack, backpack",
-    "context": "outings",
-    "frequencyRank": 402,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "旅行会社",
-    "reading": "りょこうがいしゃ",
-    "meaning": "travel agency",
-    "context": "outings",
-    "frequencyRank": 403,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "タクシー",
-    "reading": "タクシー",
-    "meaning": "taxi",
-    "context": "outings",
-    "frequencyRank": 404,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "ラベンダー畑",
-    "reading": "ラベンダーばたけ",
-    "meaning": "Lavender Farm",
-    "context": "outings",
-    "frequencyRank": 405,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "宿泊",
-    "reading": "しゅくはく",
-    "meaning": "lodging",
-    "context": "outings",
-    "frequencyRank": 406,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "朝食",
-    "reading": "ちょうしょく",
-    "meaning": "breakfast (formal)",
-    "context": "outings",
-    "frequencyRank": 407,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "夕食",
-    "reading": "ゆうしょく",
-    "meaning": "dinner (formal)",
-    "context": "outings",
-    "frequencyRank": 408,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "プラン",
-    "reading": "プラン",
-    "meaning": "plan",
-    "context": "outings",
-    "frequencyRank": 409,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "朝食付き",
-    "reading": "ちょうしょくつき",
-    "meaning": "with breakfast included",
-    "context": "outings",
-    "frequencyRank": 410,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "2泊3日",
-    "reading": "にはくみっか",
-    "meaning": "two nights, three days",
-    "context": "outings",
-    "frequencyRank": 411,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "交通費",
-    "reading": "こうつうひ",
-    "meaning": "transportation costs",
-    "context": "outings",
-    "frequencyRank": 412,
-    "tags": [
-      "dekiru-nihongo"
     ]
   },
   {
@@ -3415,47 +1662,7 @@
     "reading": "まちあわせる",
     "meaning": "meet with",
     "context": "outings",
-    "frequencyRank": 413,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ガイドする",
-    "reading": "ガイドする",
-    "meaning": "guide",
-    "context": "outings",
-    "frequencyRank": 414,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "観光する",
-    "reading": "かんこうする",
-    "meaning": "go sightseeing, tour",
-    "context": "outings",
-    "frequencyRank": 415,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "チェックインする",
-    "reading": "チェックインする",
-    "meaning": "check in (at a hotel)",
-    "context": "outings",
-    "frequencyRank": 416,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "レンタルする",
-    "reading": "レンタルする",
-    "meaning": "rent (a car, office, etc.)",
-    "context": "outings",
-    "frequencyRank": 417,
+    "frequencyRank": 194,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3465,57 +1672,7 @@
     "reading": "いるか",
     "meaning": "dolphin",
     "context": "outings",
-    "frequencyRank": 418,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ガイドブック",
-    "reading": "ガイドブック",
-    "meaning": "guidebook",
-    "context": "outings",
-    "frequencyRank": 419,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "旅行中",
-    "reading": "りょこうちゅう",
-    "meaning": "during travel",
-    "context": "outings",
-    "frequencyRank": 420,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "シングル",
-    "reading": "シングル",
-    "meaning": "single",
-    "context": "outings",
-    "frequencyRank": 421,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ツイン",
-    "reading": "ツイン",
-    "meaning": "twin",
-    "context": "outings",
-    "frequencyRank": 422,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "フロント",
-    "reading": "フロント",
-    "meaning": "front desk",
-    "context": "outings",
-    "frequencyRank": 423,
+    "frequencyRank": 195,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3525,28 +1682,7 @@
     "reading": "おばけやしき",
     "meaning": "haunted house",
     "context": "outings",
-    "frequencyRank": 424,
-    "tags": [
-      "dekiru-nihongo"
-    ]
-  },
-  {
-    "word": "ヨーロッパ",
-    "reading": "ヨーロッパ",
-    "meaning": "Europe",
-    "context": "outings",
-    "frequencyRank": 425,
-    "tags": [
-      "dekiru-nihongo",
-      "5000"
-    ]
-  },
-  {
-    "word": "ロープウエー",
-    "reading": "ロープウエー",
-    "meaning": "ropeway",
-    "context": "outings",
-    "frequencyRank": 426,
+    "frequencyRank": 196,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -3556,7 +1692,7 @@
     "reading": "まわる",
     "meaning": "go around",
     "context": "outings",
-    "frequencyRank": 427,
+    "frequencyRank": 197,
     "tags": [
       "dekiru-nihongo",
       "5000"

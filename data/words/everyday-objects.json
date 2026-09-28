@@ -1,0 +1,407 @@
+[
+  {
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "meaning": "Car, automobile",
+    "context": "everyday-objects",
+    "frequencyRank": 1,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "電話",
+    "reading": "でんわ",
+    "meaning": "Telephone",
+    "context": "everyday-objects",
+    "frequencyRank": 2,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "靴",
+    "reading": "くつ",
+    "meaning": "Shoe",
+    "context": "everyday-objects",
+    "frequencyRank": 3,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "車",
+    "reading": "くるま",
+    "meaning": "Car, vehicle",
+    "context": "everyday-objects",
+    "frequencyRank": 4,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "所",
+    "reading": "ところ",
+    "meaning": "Place",
+    "context": "everyday-objects",
+    "frequencyRank": 5,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "物",
+    "reading": "もの",
+    "meaning": "Thing",
+    "context": "everyday-objects",
+    "frequencyRank": 6,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "箱",
+    "reading": "はこ",
+    "meaning": "Box",
+    "context": "everyday-objects",
+    "frequencyRank": 7,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "服",
+    "reading": "ふく",
+    "meaning": "Clothes",
+    "context": "everyday-objects",
+    "frequencyRank": 8,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "髪",
+    "reading": "かみ",
+    "meaning": "Hear",
+    "context": "everyday-objects",
+    "frequencyRank": 9,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "故障",
+    "reading": "こしょう",
+    "meaning": "Breakdown",
+    "context": "everyday-objects",
+    "frequencyRank": 10,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "声",
+    "reading": "こえ",
+    "meaning": "Voice",
+    "context": "everyday-objects",
+    "frequencyRank": 11,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "形",
+    "reading": "かたち",
+    "meaning": "Shape",
+    "context": "everyday-objects",
+    "frequencyRank": 12,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "～機",
+    "reading": "～き",
+    "meaning": "machine (suffix, e.g. ~ device)",
+    "context": "everyday-objects",
+    "frequencyRank": 13,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電子～",
+    "reading": "でんし～",
+    "meaning": "Electronic ~",
+    "context": "everyday-objects",
+    "frequencyRank": 14,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "携帯～",
+    "reading": "けいたい～",
+    "meaning": "Portable ~",
+    "context": "everyday-objects",
+    "frequencyRank": 15,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～製",
+    "reading": "～せい",
+    "meaning": "Made in ~",
+    "context": "everyday-objects",
+    "frequencyRank": 16,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "高さ",
+    "reading": "たかさ",
+    "meaning": "Height",
+    "context": "everyday-objects",
+    "frequencyRank": 17,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "螺子",
+    "reading": "ねじ",
+    "meaning": "Screw, Key (of a clock…), Spring of a machine …",
+    "context": "everyday-objects",
+    "frequencyRank": 18,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "姿",
+    "reading": "すがた",
+    "meaning": "Figure, Appearance",
+    "context": "everyday-objects",
+    "frequencyRank": 19,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "心",
+    "reading": "こころ",
+    "meaning": "Heart, mind",
+    "context": "everyday-objects",
+    "frequencyRank": 20,
+    "tags": [
+      "minna-no-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "画面",
+    "reading": "がめん",
+    "meaning": "screen",
+    "context": "everyday-objects",
+    "frequencyRank": 21,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "目標",
+    "reading": "もくひょう",
+    "meaning": "goal, target",
+    "context": "everyday-objects",
+    "frequencyRank": 22,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "カード",
+    "reading": "カード",
+    "meaning": "card",
+    "context": "everyday-objects",
+    "frequencyRank": 23,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "財布にカードが入っている",
+    "reading": "さいふにカードがはいっている",
+    "meaning": "“The card is in my wallet.”",
+    "context": "everyday-objects",
+    "frequencyRank": 24,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハート",
+    "reading": "ハート",
+    "meaning": "heart",
+    "context": "everyday-objects",
+    "frequencyRank": 25,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "革",
+    "reading": "かわ",
+    "meaning": "leather",
+    "context": "everyday-objects",
+    "frequencyRank": 26,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ケース",
+    "reading": "ケース",
+    "meaning": "case",
+    "context": "everyday-objects",
+    "frequencyRank": 27,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ポケットが付いている",
+    "reading": "ポケットがついている",
+    "meaning": "“A pocket is attached.”",
+    "context": "everyday-objects",
+    "frequencyRank": 28,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "内容",
+    "reading": "ないよう",
+    "meaning": "details",
+    "context": "everyday-objects",
+    "frequencyRank": 29,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "雰囲気",
+    "reading": "ふんいき",
+    "meaning": "atmosphere, mood",
+    "context": "everyday-objects",
+    "frequencyRank": 30,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "違い",
+    "reading": "ちがい",
+    "meaning": "difference",
+    "context": "everyday-objects",
+    "frequencyRank": 31,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "ルール",
+    "reading": "ルール",
+    "meaning": "rule",
+    "context": "everyday-objects",
+    "frequencyRank": 32,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "アクセサリーをつける",
+    "reading": "アクセサリーをつける",
+    "meaning": "put on jewelry",
+    "context": "everyday-objects",
+    "frequencyRank": 33,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バッテリー",
+    "reading": "バッテリー",
+    "meaning": "battery (esp. rechargeable battery)",
+    "context": "everyday-objects",
+    "frequencyRank": 34,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ポーチ",
+    "reading": "ポーチ",
+    "meaning": "pouch",
+    "context": "everyday-objects",
+    "frequencyRank": 35,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シンボル",
+    "reading": "シンボル",
+    "meaning": "symbol",
+    "context": "everyday-objects",
+    "frequencyRank": 36,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グループ",
+    "reading": "グループ",
+    "meaning": "group",
+    "context": "everyday-objects",
+    "frequencyRank": 37,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  },
+  {
+    "word": "サイト",
+    "reading": "サイト",
+    "meaning": "website",
+    "context": "everyday-objects",
+    "frequencyRank": 38,
+    "tags": [
+      "dekiru-nihongo",
+      "5000"
+    ]
+  }
+]

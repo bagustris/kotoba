@@ -1,0 +1,736 @@
+[
+  {
+    "sentence": "今、起きました。",
+    "target": "今",
+    "reading": "いま",
+    "fullReading": "いま、おきました。",
+    "meaning": "Now",
+    "translation": "I overslept and just woke up.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "日本に来て、ちょうど半年です。",
+    "target": "半",
+    "reading": "はん",
+    "fullReading": "にほんにきて、ちょうどはんとしです。",
+    "meaning": "Half",
+    "translation": "It has been exactly six months since I came to Japan.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "何時に出発しますか？",
+    "target": "何時",
+    "reading": "なんじ",
+    "fullReading": "なんじにしゅっぱつしますか？",
+    "meaning": "What time?",
+    "translation": "What time does it depart?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "卵をゆでるのに何分かかりますか。",
+    "target": "何分",
+    "reading": "なんぷん",
+    "fullReading": "たまごをゆでるのになんぷんかかりますか。",
+    "meaning": "What minute",
+    "translation": "How many minutes does it take to boil an egg?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "午前中に診察を受けました。",
+    "target": "午前",
+    "reading": "ごぜん",
+    "fullReading": "ごぜんちゅうにしんさつをうけました。",
+    "meaning": "Morning, a.m. (For saying time)",
+    "translation": "I had a medical examination in the morning.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "到着は午後三時の予定です。",
+    "target": "午後",
+    "reading": "ごご",
+    "fullReading": "とうちゃくはごごさんじのよていです。",
+    "meaning": "Afternoon, p.m. (For saying time)",
+    "translation": "Arrival is scheduled for 3 PM.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "朝から頭が痛いです。",
+    "target": "朝",
+    "reading": "あさ",
+    "fullReading": "あさからあたまがいたいです。",
+    "meaning": "Morning",
+    "translation": "My head has hurt since this morning.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "休日は昼まで寝る。",
+    "target": "昼",
+    "reading": "ひる",
+    "fullReading": "きゅうじつはひるまでねる。",
+    "meaning": "Noon",
+    "translation": "On my day off, I sleep until noon.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "夜中に破水しました。",
+    "target": "夜",
+    "reading": "よる",
+    "fullReading": "よなかにはすいしました。",
+    "meaning": "Evening",
+    "translation": "My water broke in the middle of the night.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "朝晩はだいぶすずしいです。",
+    "target": "晩",
+    "reading": "ばん",
+    "fullReading": "あさばんはだいぶすずしいです。",
+    "meaning": "Night",
+    "translation": "Mornings and evenings are quite cool.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "きのう魚を３匹捕った。",
+    "target": "きのう",
+    "reading": "きのう",
+    "fullReading": "きのう魚を３匹捕った。",
+    "meaning": "Yesterday",
+    "translation": "I caught three fish yesterday.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "きょうは、お客さんがたくさん来ました。",
+    "target": "きょう",
+    "reading": "きょう",
+    "fullReading": "きょうは、おきゃくさんがたくさんきました。",
+    "meaning": "Today",
+    "translation": "Many guests came today.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "あしたご。&.そうたい明日の午後、早退してもいいでしょうか?",
+    "target": "あした",
+    "reading": "あした",
+    "fullReading": "あしたご。&.そうたいあしたのごご、そうたいしてもいいでしょうか?",
+    "meaning": "Tomorrow",
+    "translation": "May I leave early tomorrow afternoon?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "あさって彼にここへ来てもらうつもりです。",
+    "target": "あさって",
+    "reading": "あさって",
+    "fullReading": "あさって彼にここへ来てもらうつもりです。",
+    "meaning": "The day after tomorrow",
+    "translation": "I will have him come here the day after tomorrow.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今朝から熱があります。",
+    "target": "今朝",
+    "reading": "けさ",
+    "fullReading": "けさからねつがあります。",
+    "meaning": "This morning",
+    "translation": "I've had a fever since this morning.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "今晩泊まる宿を予約しました。",
+    "target": "今晩",
+    "reading": "こんばん",
+    "fullReading": "こんばんとまるやどをよやくしました。",
+    "meaning": "This evening, Tonight",
+    "translation": "I booked an inn to stay at tonight.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "毎朝、洗濯をします。",
+    "target": "毎朝",
+    "reading": "まいあさ",
+    "fullReading": "まいあさ、せんたくをします。",
+    "meaning": "Every Morning",
+    "translation": "I do the laundry every morning.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "毎晩一時間漢字の勉強をします。",
+    "target": "毎晩",
+    "reading": "まいばん",
+    "fullReading": "まいばんいちじかんかんじのべんきょうをします。",
+    "meaning": "Every Night",
+    "translation": "Every evening I study kanji for an hour.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "毎週月曜日に通院しています。",
+    "target": "月曜日",
+    "reading": "げつようび",
+    "fullReading": "まいしゅうげつようびにつういんしています。",
+    "meaning": "Monday",
+    "translation": "I visit the hospital every Monday.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "来週の火曜日に退院できます。",
+    "target": "火曜日",
+    "reading": "かようび",
+    "fullReading": "らいしゅうのかようびにたいいんできます。",
+    "meaning": "Tuesday",
+    "translation": "You can leave the hospital next Tuesday.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "あの政治家は水曜日が面会日だ。",
+    "target": "水曜日",
+    "reading": "すいようび",
+    "fullReading": "あの政治家は水曜日が面会日だ。",
+    "meaning": "Wednesday",
+    "translation": "The politician receives on Wednesdays.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "料理教室は、毎月第3木曜日にあります。",
+    "target": "木曜日",
+    "reading": "もくようび",
+    "fullReading": "りょうりきょうしつは、まいげつだい3もくようびにあります。",
+    "meaning": "Thursday",
+    "translation": "The cooking class is on the third Thursday of each month.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "毎週金曜日に兄弟と会います。",
+    "target": "金曜日",
+    "reading": "きんようび",
+    "fullReading": "まいしゅうきんようびにきょうだいとあいます。",
+    "meaning": "Friday",
+    "translation": "I see my brothers every Friday.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "土曜日の夜、町で花火大会があると聞きました。",
+    "target": "土曜日",
+    "reading": "どようび",
+    "fullReading": "どようびのよる、まちではなびたいかいがあるとききました。",
+    "meaning": "Saturday",
+    "translation": "I heard that there will be a fireworks display in town on Saturday night.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "日曜日以外は毎日出勤です。",
+    "target": "日曜日",
+    "reading": "にちようび",
+    "fullReading": "にちようびいがいはまいにちしゅっきんです。",
+    "meaning": "Sunday",
+    "translation": "I go to work every day except Sundays.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "それでは、今週の予定を確認しましょう。",
+    "target": "今週",
+    "reading": "こんしゅう",
+    "fullReading": "それでは、こんしゅうのよていをかくにんしましょう。",
+    "meaning": "This week",
+    "translation": "Well then, let us confirm this week's schedule.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "来週、試験があります。",
+    "target": "来週",
+    "reading": "らいしゅう",
+    "fullReading": "らいしゅう、しけんがあります。",
+    "meaning": "Next week",
+    "translation": "There is an exam next week.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "今月は何月ですか？",
+    "target": "何月",
+    "reading": "なんがつ",
+    "fullReading": "今月は何月ですか？",
+    "meaning": "What month",
+    "translation": "What is the current month?",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "東京は、遊ぶところがいろいろあるから、一日中遊べるよ。",
+    "target": "一日",
+    "reading": "ついたち",
+    "fullReading": "とうきょうは、あそぶところがいろいろあるから、いちにちじゅうあそべるよ。",
+    "meaning": "First day of the month",
+    "translation": "There are many different places to have fun in Tokyo. You can have fun all day long.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "二日酔いのときは、どうしていますか?",
+    "target": "二日",
+    "reading": "ふつか",
+    "fullReading": "ふつかよいのときは、どうしていますか?",
+    "meaning": "Second, Second day of the month",
+    "translation": "What do you do when you have a hangover?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "祖父は三日間入院しました。",
+    "target": "三日",
+    "reading": "みっか",
+    "fullReading": "そふはみっかかんにゅういんしました。",
+    "meaning": "Third, Third day of the month",
+    "translation": "My grandfather was hospitalized for three days.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "韓国旅行が三泊四日で三万円だって。激安だよね。",
+    "target": "四日",
+    "reading": "よっか",
+    "fullReading": "韓国旅行が三泊四日で三万円だって。激安だよね。",
+    "meaning": "Fourth, Fourth day of the month",
+    "translation": "A trip to Korea for 3 nights and four days is 30,000 yen. That's super cheap.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "三日から五日で。",
+    "target": "五日",
+    "reading": "いつか",
+    "fullReading": "三日から五日で。",
+    "meaning": "Fifth, Fifth day of the month",
+    "translation": "Maybe three to five days.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は三十日で太平洋を渡った。",
+    "target": "十日",
+    "reading": "とおか",
+    "fullReading": "彼は三十日で太平洋を渡った。",
+    "meaning": "Tenth, Tenth day of the month",
+    "translation": "He crossed the Pacific Ocean in thirty days.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私は二十日までに帰るつもりです。",
+    "target": "二十日",
+    "reading": "はつか",
+    "fullReading": "私は二十日までに帰るつもりです。",
+    "meaning": "20th, 20th day of the month",
+    "translation": "I expect to be back by the 20th.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "「期間」のところは、いつからいつまで何日間休みたいかを書きます。",
+    "target": "何日",
+    "reading": "なんにち",
+    "fullReading": "「きかん」のところは、いつからいつまでなんにちかんやすみたいかをかきます。",
+    "meaning": "Which day of the month",
+    "translation": "In the \"Period\" section, write down from when until when and how many days off you want to take.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "私たちはいつも一緒です。",
+    "target": "いつ",
+    "reading": "いつ",
+    "fullReading": "わたしたちはいつもいっしょです。",
+    "meaning": "When",
+    "translation": "We are always together.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "次の授業は数学です。",
+    "target": "次の",
+    "reading": "つぎの",
+    "fullReading": "つぎのじゅぎょうはすうがくです。",
+    "meaning": "Next",
+    "translation": "The next class is math.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "私たちはいつも一緒です。",
+    "target": "いつも",
+    "reading": "いつも",
+    "fullReading": "わたしたちはいつもいっしょです。",
+    "meaning": "Always, usually",
+    "translation": "We are always together.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "ドアに頭をぶつける人が、時々います。",
+    "target": "時々",
+    "reading": "ときどき",
+    "fullReading": "ドアにあたまをぶつけるひとが、ときどきいます。",
+    "meaning": "Sometimes",
+    "translation": "There are sometimes people who bump their heads on the door.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "週末にギターを習う。",
+    "target": "週末",
+    "reading": "しゅうまつ",
+    "fullReading": "しゅうまつにギターをならう。",
+    "meaning": "Weekend",
+    "translation": "I take guitar lessons on weekends.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "また空いていますか?",
+    "target": "また",
+    "reading": "また",
+    "fullReading": "またあいていますか?",
+    "meaning": "Again",
+    "translation": "Is there still availability?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "A:もう少し食べる?",
+    "target": "もう少し",
+    "reading": "もうすこし",
+    "fullReading": "A:もうすこしたべる?",
+    "meaning": "A little more",
+    "translation": "A: How about a little more?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "馬肉は一度も食べたことがないんだ。",
+    "target": "一度も",
+    "reading": "いちども",
+    "fullReading": "馬肉は一度も食べたことがないんだ。",
+    "meaning": "Not Once, Never",
+    "translation": "I've never eaten horse meat.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "初めまして。リンと申します。",
+    "target": "初め",
+    "reading": "はじめ",
+    "fullReading": "はじめまして。リンともうします。",
+    "meaning": "The beginning",
+    "translation": "How do you do? My name is Rin.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "もう終わりましたか?",
+    "target": "終わり",
+    "reading": "おわり",
+    "fullReading": "もうおわりましたか?",
+    "meaning": "The end",
+    "translation": "Have you finished already?",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "太陽は昼間輝く。",
+    "target": "昼間",
+    "reading": "ひるま",
+    "fullReading": "太陽は昼間輝く。",
+    "meaning": "Daytime",
+    "translation": "The sun shines during the day.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "工事のため、しばらく休館します。ご了承ください。",
+    "target": "しばらく",
+    "reading": "しばらく",
+    "fullReading": "こうじのため、しばらくきゅうかんします。ごりょうしょうください。",
+    "meaning": "A little while",
+    "translation": "The facility will be closed for a while due to construction. Thank you for your understanding.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "子どもが、ドアをたたいています。",
+    "target": "たいてい",
+    "reading": "たいてい",
+    "fullReading": "こどもが、どあをたたいています。",
+    "meaning": "Usually, mostly",
+    "translation": "A child is knocking on the door.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "去年の9月に来ました。",
+    "target": "月に",
+    "reading": "つきに",
+    "fullReading": "きょねんのくがつにきました。",
+    "meaning": "Per month",
+    "translation": "I came in September of last year.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "この店は今夜満席です。",
+    "target": "今夜",
+    "reading": "こんや",
+    "fullReading": "このみせはこんやまんせきです。",
+    "meaning": "This evening",
+    "translation": "This restaurant is fully booked tonight.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "今日は遅くなります。",
+    "target": "遅く",
+    "reading": "おそく",
+    "fullReading": "こんにちはおそくなります。",
+    "meaning": "Late (time)",
+    "translation": "I'm sorry, but I'm running late today.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "全体的に短く切ってください。",
+    "target": "短く",
+    "reading": "みじかく",
+    "fullReading": "ぜんたいてきにみじかくきってください。",
+    "meaning": "Shortly, briefly",
+    "translation": "Please cut my hair short all over.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "初めに注意事項をお読み下さい。",
+    "target": "初めに",
+    "reading": "はじめに",
+    "fullReading": "初めに注意事項をお読み下さい。",
+    "meaning": "First",
+    "translation": "To begin with, please read the warnings.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "やっと出前が来た。",
+    "target": "やっと",
+    "reading": "やっと",
+    "fullReading": "やっと出前が来た。",
+    "meaning": "Finally",
+    "translation": "Finally, the delivery came.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "このごろ少しも見ないです。",
+    "target": "このごろ",
+    "reading": "このごろ",
+    "fullReading": "このごろ少しも見ないです。",
+    "meaning": "These days",
+    "translation": "I have seen nothing of him lately.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "明日は、受付に来てください。そのあと、部屋に案内します。",
+    "target": "そのあと",
+    "reading": "そのあと",
+    "fullReading": "あしたは、うけつけにきてください。そのあと、へやにあんないします。",
+    "meaning": "After that",
+    "translation": "Please come to the reception tomorrow. After that, I will show you to your room.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "私はだんだん慣れてきて、今では気に入って、私もズズズズって食べています。",
+    "target": "今では",
+    "reading": "いまでは",
+    "fullReading": "わたしはだんだんなれてきて、いまではきにいって、わたしもズズズズってたべています。",
+    "meaning": "Now",
+    "translation": "I got used to it gradually, and now I've come to like eating while slurping too.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "先日便に回虫が出ました。",
+    "target": "先日",
+    "reading": "せんじつ",
+    "fullReading": "先日便に回虫が出ました。",
+    "meaning": "The other day",
+    "translation": "He had a roundworm in his stool the other day.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼女は今にも卒倒しそうだった。",
+    "target": "今にも",
+    "reading": "いもにも",
+    "fullReading": "彼女は今にも卒倒しそうだった。",
+    "meaning": "At any moment",
+    "translation": "She was on verge of fainting.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "何をするにも順序を踏んでやりなさい。",
+    "target": "順序",
+    "reading": "じゅんじょ",
+    "fullReading": "何をするにも順序を踏んでやりなさい。",
+    "meaning": "Order",
+    "translation": "No matter what you do, you must follow the correct order.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "時計がたった今十時を打った。",
+    "target": "たった今",
+    "reading": "たったいま",
+    "fullReading": "時計がたった今十時を打った。",
+    "meaning": "Just now",
+    "translation": "The clock has just struck ten.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "私はそれまでにこれほど罵倒にみちた手紙を受け取ったことはなかった。",
+    "target": "それまでに",
+    "reading": "それまでに",
+    "fullReading": "私はそれまでにこれほど罵倒にみちた手紙を受け取ったことはなかった。",
+    "meaning": "By that time",
+    "translation": "I had never received such an abusive letter before.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "漢語はもともと外来語です。",
+    "target": "もともと",
+    "reading": "もともと",
+    "fullReading": "漢語はもともと外来語です。",
+    "meaning": "Originally",
+    "translation": "Kanji compounds are originally loanwords.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "たまには会いに来て下さい。",
+    "target": "たまに",
+    "reading": "たまに",
+    "fullReading": "たまには会いに来て下さい。",
+    "meaning": "Once in a while",
+    "translation": "Come and see me once in a while.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "最初に、彼は学位論文を完成させた。",
+    "target": "最初に",
+    "reading": "さいしょに",
+    "fullReading": "最初に、彼は学位論文を完成させた。",
+    "meaning": "First of all",
+    "translation": "First, he finished his thesis.",
+    "context": "calendar-time",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "空気を入れたら、最後にキャップをかぶせる。",
+    "target": "最後に",
+    "reading": "さいごに",
+    "fullReading": "くうきをいれたら、さいごにキャップをかぶせる。",
+    "meaning": "Lastly",
+    "translation": "After pumping in air, put the cap on at the end.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "静かなところに住みたいです。",
+    "target": "ころ",
+    "reading": "ころ",
+    "fullReading": "しずかなところにすみたいです。",
+    "meaning": "Times, day",
+    "translation": "I want to live in a quiet place.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "次の授業は数学です。",
+    "fullReading": "つぎのじゅぎょうはすうがくです。",
+    "translation": "The next class is math.",
+    "target": "次",
+    "reading": "つぎ",
+    "meaning": "next",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "あとでもう一度確認します。",
+    "fullReading": "あとでもういちどかくにんします。",
+    "translation": "I'll check again later.",
+    "target": "もう一度",
+    "reading": "もういちど",
+    "meaning": "one more time, again",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "彼は最後まで会場に残る。",
+    "fullReading": "かれはさいごまでかいじょうにのこる。",
+    "translation": "He stays at the venue until the end.",
+    "target": "最後",
+    "reading": "さいご",
+    "meaning": "last",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "このくらいの収穫量では、そこの経済を支えるのに十分ではありません。",
+    "fullReading": "このくらいの収穫量では、そこの経済を支えるのに十分ではありません。",
+    "translation": "That amount of crops isn't enough to support their economy.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "このくらい",
+    "reading": "このくらい",
+    "meaning": "this much",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "かしこまりました。少々お待ちください。",
+    "fullReading": "かしこまりました。しょうしょうおまちください。",
+    "translation": "Certainly. Please wait a moment.",
+    "target": "少々",
+    "reading": "しょうしょう",
+    "meaning": "a little bit",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "その本を何度も読みなさい。",
+    "fullReading": "その本を何度も読みなさい。",
+    "translation": "Read the book again and again.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "何度も",
+    "reading": "なんども",
+    "meaning": "over and over again, many times",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "この頃、気分が優れないんだ。",
+    "fullReading": "この頃、気分が優れないんだ。",
+    "translation": "I'm not feeling well lately.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "この頃",
+    "reading": "このごろ",
+    "meaning": "these days, nowadays",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "近頃は就職難だ。",
+    "fullReading": "近頃は就職難だ。",
+    "translation": "Nowadays jobs are hard to come by.",
+    "source": "jed",
+    "note": "verbatim",
+    "target": "頃",
+    "reading": "ころ",
+    "meaning": "when I was ~",
+    "context": "calendar-time"
+  }
+]

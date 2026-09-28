@@ -50,9 +50,29 @@
     "labelEn": "My Town"
   },
   {
+    "id": "shopping",
+    "label": "買い物",
+    "labelEn": "Shopping"
+  },
+  {
+    "id": "streets-traffic",
+    "label": "道路と交通",
+    "labelEn": "Streets & Traffic"
+  },
+  {
     "id": "outings",
     "label": "一緒に出かける",
     "labelEn": "Going Out Together"
+  },
+  {
+    "id": "travel-trip",
+    "label": "旅行",
+    "labelEn": "Travel & Trips"
+  },
+  {
+    "id": "community-events",
+    "label": "地域イベント",
+    "labelEn": "Community Events"
   },
   {
     "id": "japanese-study",

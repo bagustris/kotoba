@@ -1,0 +1,180 @@
+[
+  {
+    "sentence": "日本語、上手ね。",
+    "target": "上",
+    "reading": "うえ",
+    "fullReading": "にほんご、じょうずね。",
+    "meaning": "On, above, over",
+    "translation": "Your Japanese is good.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "お皿を下げてもらえますか。",
+    "target": "下",
+    "reading": "した",
+    "fullReading": "おさらをさげてもらえますか。",
+    "meaning": "Under, below, beneath",
+    "translation": "Could you take away the plates?",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "前菜は何がありますか。",
+    "target": "前",
+    "reading": "まえ",
+    "fullReading": "ぜんさいはなにがありますか。",
+    "meaning": "Front, before",
+    "translation": "What appetizers do you have?",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "河合という友人の家へ行った時、ピストルを河合が放った。装弾していないつもりで、口を私の方へ向けていたが、入っていて、私の耳とすれすれに、うしろの押入れへぶち込んだ。",
+    "target": "うしろ",
+    "reading": "うしろ",
+    "fullReading": "河合という友人の家へ行った時、ピストルを河合が放った。装弾していないつもりで、口を私の方へ向けていたが、入っていて、私の耳とすれすれに、うしろの押入れへぶち込んだ。",
+    "meaning": "Back, Behind",
+    "translation": "Once, when I went to my friend Kawai's house, he fired a pistol. He thought it was not loaded and pointed it at my mouth, but it was and the bullet grazed my ear before hitting the closet.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "背中が痛いです。",
+    "target": "中",
+    "reading": "なか",
+    "fullReading": "せなかがいたいです。",
+    "meaning": "In, inside",
+    "translation": "My back hurts.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "入口の横に受付があります。",
+    "target": "横",
+    "reading": "よこ",
+    "fullReading": "いりぐちのよこにうけつけがあります。",
+    "meaning": "Side",
+    "translation": "There is a reception desk next to the entrance.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "ATMで暗証番号を入力する時は、周りに注意してください。",
+    "target": "周り",
+    "reading": "まわり",
+    "fullReading": "エーティーエムであんしょうばんごうをにゅうりょくするときは、まわりにちゅういしてください。",
+    "meaning": "Round, Around",
+    "translation": "When entering your PIN at the ATM, be careful of your surroundings.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "砂漠の真ん中で私たちの車はガス欠になった。",
+    "target": "真ん中",
+    "reading": "まんなか",
+    "fullReading": "砂漠の真ん中で私たちの車はガス欠になった。",
+    "meaning": "Center",
+    "translation": "We ran out of gas in the middle of the desert.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "その島は隅々まで探索されている。",
+    "target": "隅",
+    "reading": "すみ",
+    "fullReading": "その島は隅々まで探索されている。",
+    "meaning": "Corner",
+    "translation": "Every part of the island has been explored.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼の正位置はサードだ。",
+    "target": "位置",
+    "reading": "いち",
+    "fullReading": "彼の正位置はサードだ。",
+    "meaning": "Location",
+    "translation": "His normal position is third baseman.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "A:トアンさん、うちの奥さんです。",
+    "target": "奥",
+    "reading": "おく",
+    "fullReading": "A:とあんさん、うちのおくさんです。",
+    "meaning": "Inner part",
+    "translation": "A : Toan-san, my wife.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "あの信号の手前で降ろしてください。",
+    "target": "手前",
+    "reading": "てまえ",
+    "fullReading": "あの信号の手前で降ろしてください。",
+    "meaning": "This side",
+    "translation": "Please let me off on this side of that traffic light.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "向こうの思う壷だぞ。",
+    "target": "向こう",
+    "reading": "むこう",
+    "fullReading": "向こうの思う壷だぞ。",
+    "meaning": "Over there, the other side",
+    "translation": "You will play into their hands.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "遠くで雷が鳴る音が聞こえます。",
+    "target": "遠く",
+    "reading": "とおく",
+    "fullReading": "とおくでかみなりがなるおとがきこえます。",
+    "meaning": "Far, Remote place",
+    "translation": "I can hear the sound of thunder rolling in the distance.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "ホースの途中ではなくて、必ず先を持ってください。",
+    "target": "途中で",
+    "reading": "とちゅうで",
+    "fullReading": "ホースのとちゅうではなくて、かならずさきをもってください。",
+    "meaning": "On the way, in the midst of",
+    "translation": "Make sure to hold the tip, not the middle of the hose.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "時刻表を確認しました。",
+    "target": "表",
+    "reading": "おもて",
+    "fullReading": "じこくひょうをかくにんしました。",
+    "meaning": "Face, Front",
+    "translation": "I checked the timetable.",
+    "context": "directions-position"
+  },
+  {
+    "sentence": "裏口が全開だよ。",
+    "target": "裏",
+    "reading": "うら",
+    "fullReading": "裏口が全開だよ。",
+    "meaning": "Back (side)",
+    "translation": "The back door's wide open.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "彼は永久に日本を離れた。",
+    "target": "離れた",
+    "reading": "はなれた",
+    "fullReading": "彼は永久に日本を離れた。",
+    "meaning": "Remote",
+    "translation": "He left Japan for good.",
+    "context": "directions-position",
+    "source": "jed",
+    "note": "verbatim"
+  }
+]
