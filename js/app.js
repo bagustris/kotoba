@@ -391,7 +391,8 @@ async function loadExamplesByWord(context) {
 // Progress is keyed by an item's text, but one sentence can carry several
 // records that quiz different targets. The first keeps the bare sentence (so
 // stored progress still applies); later ones add their target to stay distinct.
-// Run on the raw file, before any filtering, so the key is the same in every mode.
+// Run after any mode filtering: a record the mode never drills must not take
+// the bare key. Keys are namespaced by mode, so they may differ between modes.
 function withProgressText(entries) {
   const seen = new Set();
   return entries.map((e) => {
@@ -432,7 +433,7 @@ async function loadItemList(mode, scope, context) {
     }
     return entries.map((e) => ({ word: e.word, readings: [e.meaning], meaning: e.reading, frequencyRank: e.frequencyRank, examples: examplesByWord.get(e.word) }));
   }
-  const entries = withProgressText(await fetchJSON(`data/sentences/${context}.json`));
+  const entries = await fetchJSON(`data/sentences/${context}.json`);
   // Reading-scope-sentence's hint is the sentence's full translation (not
   // just the target word's meaning) — the question already highlights the
   // target, so the hint's job is to help the reader understand the whole
@@ -442,11 +443,10 @@ async function loadItemList(mode, scope, context) {
   if (mode === 'reading') {
     // Same reasoning as word scope: a kana-only target reads identically to
     // itself, so its reading isn't worth quizzing (see the filter above).
-    return entries
-      .filter((e) => hasKanji(e.target))
+    return withProgressText(entries.filter((e) => hasKanji(e.target)))
       .map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.reading], meaning: e.translation, fullReading: e.fullReading }));
   }
-  return entries.map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.meaning], meaning: e.reading, fullReading: e.fullReading }));
+  return withProgressText(entries).map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.meaning], meaning: e.reading, fullReading: e.fullReading }));
 }
 
 // Adaptive replacement for a plain random sample: builds a pool of
