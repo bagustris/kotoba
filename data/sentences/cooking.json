@@ -762,7 +762,7 @@
     "sentence": "そのお弁当、おいしそうですね。",
     "target": "お弁当",
     "reading": "おべんとう",
-    "fullReading": "そのおべんとうう、おいしそうですね。",
+    "fullReading": "そのおべんとう、おいしそうですね。",
     "meaning": "obento (lunch box)",
     "translation": "Your bento looks delicious.",
     "context": "cooking",
@@ -2105,7 +2105,7 @@
     "sentence": "明日はお弁当を持って行く。",
     "target": "持って行く",
     "reading": "もっていく",
-    "fullReading": "あしたはおべんとううをもっていく。",
+    "fullReading": "あしたはおべんとうをもっていく。",
     "meaning": "to take (something with you)",
     "translation": "Tomorrow I will take a bento with me.",
     "context": "cooking"
@@ -2330,7 +2330,7 @@
     "sentence": "お弁当に卵焼きを入れました。",
     "target": "卵焼き",
     "reading": "たまごやき",
-    "fullReading": "おべんとううにたまごやきをいれました。",
+    "fullReading": "おべんとうにたまごやきをいれました。",
     "meaning": "tamago-yaki (rolled omelet)",
     "translation": "I put a rolled omelet in the bento.",
     "context": "cooking"
@@ -2810,7 +2810,7 @@
     "sentence": "明日はお弁当を持って行く。",
     "target": "弁当",
     "reading": "べんとう",
-    "fullReading": "あしたはおべんとううをもっていく。",
+    "fullReading": "あしたはおべんとうをもっていく。",
     "meaning": "Lunch Box",
     "translation": "Tomorrow I will take a bento with me.",
     "context": "cooking"
