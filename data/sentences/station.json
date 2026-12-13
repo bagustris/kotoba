@@ -539,5 +539,14 @@
     "reading": "むかう",
     "meaning": "leave for, face (a certain direction)",
     "context": "station"
+  },
+  {
+    "sentence": "列車は９両で到着します。",
+    "target": "列車",
+    "reading": "れっしゃ",
+    "fullReading": "れっしゃは9りょうでとうちゃくします。",
+    "meaning": "train (long-distance)",
+    "translation": "The nine-car train will arrive.",
+    "context": "station"
   }
 ]

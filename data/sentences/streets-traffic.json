@@ -486,5 +486,14 @@
     "reading": "ちゅうしゃする",
     "meaning": "park (a vehicle)",
     "context": "streets-traffic"
+  },
+  {
+    "sentence": "バスが少し遅れる。",
+    "target": "バス",
+    "reading": "バス",
+    "fullReading": "バスがすこしおくれる。",
+    "meaning": "bus",
+    "translation": "The bus will be a little late.",
+    "context": "streets-traffic"
   }
 ]

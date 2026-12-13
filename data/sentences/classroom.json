@@ -1113,5 +1113,41 @@
     "reading": "けっか",
     "meaning": "results",
     "context": "classroom"
+  },
+  {
+    "sentence": "レポートの締め切りは金曜日です。",
+    "target": "レポート",
+    "reading": "レポート",
+    "fullReading": "レポートのしめきりはきんようびです。",
+    "meaning": "report",
+    "translation": "The report deadline is Friday.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "テストの日時はまだ決まっていません。",
+    "target": "テスト",
+    "reading": "テスト",
+    "fullReading": "テストのにちじはまだきまっていません。",
+    "meaning": "test, examination",
+    "translation": "The date and time of the test haven't been decided yet.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "放課後にサッカーの部活があります。",
+    "target": "放課後",
+    "reading": "ほうかご",
+    "fullReading": "ほうかごにサッカーのぶかつがあります。",
+    "meaning": "after school",
+    "translation": "There's soccer club after school.",
+    "context": "classroom"
+  },
+  {
+    "sentence": "冬になると、風邪をひく人が増える傾向があります。",
+    "target": "傾向",
+    "reading": "けいこう",
+    "fullReading": "ふゆになると、かぜをひくひとがふえるけいこうがあります。",
+    "meaning": "inclination, tendency, trend",
+    "translation": "There's a tendency for the number of people who catch colds to increase in winter.",
+    "context": "classroom"
   }
 ]

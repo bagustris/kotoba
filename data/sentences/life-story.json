@@ -1272,7 +1272,7 @@
   {
     "sentence": "ここに、住所を書いてください。",
     "target": "住所",
-    "reading": "じゅうしゃ",
+    "reading": "じゅうしょ",
     "fullReading": "ここに、じゅうしょをかいてください。",
     "meaning": "Address",
     "translation": "Please write your address here.",
@@ -1410,5 +1410,74 @@
     "reading": "らいにちする",
     "meaning": "visit Japan",
     "context": "life-story"
+  },
+  {
+    "sentence": "料理に調味料を加える。",
+    "target": "加える",
+    "reading": "くわえる",
+    "fullReading": "りょうりにちょうみりょうをくわえる。",
+    "meaning": "to add, to increase, to let join",
+    "translation": "I add seasoning to the dish.",
+    "context": "life-story"
+  },
+  {
+    "sentence": "規則正しい生活が大切です。",
+    "target": "規則正しい",
+    "reading": "きそくただしい",
+    "fullReading": "きそくただしいせいかつがたいせつです。",
+    "meaning": "well regulated",
+    "translation": "A regular lifestyle is important.",
+    "context": "life-story"
+  },
+  {
+    "sentence": "彼は突然いなくなる。",
+    "target": "突然",
+    "reading": "とつぜん",
+    "fullReading": "かれはとつぜんいなくなる。",
+    "meaning": "suddenly",
+    "translation": "He suddenly leaves.",
+    "context": "life-story"
+  },
+  {
+    "sentence": "母親教室では、新生児ケアの基本を学びます。",
+    "target": "基本",
+    "reading": "きほん",
+    "fullReading": "ははおやきょうしつでは、しんせいじけあのきほんをまなびます。",
+    "meaning": "basic(s), fundamental(s)",
+    "translation": "At the mothers' class, you learn the basics of newborn care.",
+    "context": "life-story"
+  },
+  {
+    "sentence": "個人レッスンがいいときは、先生の紹介もしています。",
+    "target": "個人",
+    "reading": "こじん",
+    "fullReading": "こじんレッスンがいいときは、せんせいのしょうかいもしています。",
+    "meaning": "Individual",
+    "translation": "If you prefer private lessons, we also introduce teachers.",
+    "context": "life-story",
+    "source": "irodori2-l14",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "商品を安い順に並べます。",
+    "target": "順に",
+    "reading": "じゅんに",
+    "fullReading": "しょうひんをやすいじゅんにならべます。",
+    "meaning": "in order, in turn",
+    "translation": "You can list the products by price in ascending order.",
+    "context": "life-story",
+    "source": "irodori2-l12",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "先着順なので、早く申し込んだ人から順番に決めます。",
+    "target": "順番",
+    "reading": "じゅんばん",
+    "fullReading": "せんちゃくじゅんなので、はやくもうしこんだひとからじゅんばんにきめます。",
+    "meaning": "order",
+    "translation": "Since it is on a first-come, first-served basis, we will decide in order from the person who applied first.",
+    "context": "life-story",
+    "source": "irodori2-l8",
+    "note": "verbatim"
   }
 ]

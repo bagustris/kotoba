@@ -9,6 +9,33 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [2026.12.13]
+
+### Added
+- 1,894 words from the English translation lists of できる日本語 初級, 初中級
+  and 中級 that were not yet in kotoba (tagged `dekiru-nihongo`). Full example
+  sentences, dialogue lines and `～X（例：…）` pattern rows are not imported as
+  such; pattern rows are represented by their concrete example.
+- 466 words and set phrases from the per-lesson vocabulary tables of the
+  companion `minna-no-nihongo` repository that were still missing, mostly
+  katakana words, countries, verb phrases and greetings (tagged
+  `minna-no-nihongo`). Obvious typos in those tables were corrected on import.
+- Three contexts for the intermediate book's later lessons: `news-media`
+  (ニュースと情報), `science-medicine` (科学と医療) and `economy-society`
+  (経済と社会).
+- 188 example records: most reuse existing kotoba sentences that literally
+  contain a new word, and the three new contexts also get newly written ones. The other new words are word-only, so they do not appear
+  in sentence-scope or fill-in-the-blank drills.
+
+### Fixed
+- Two sentence records sharing one sentence in a context shared one progress
+  entry, so a round could repeat a question and both targets shared mastery.
+  The first record keeps the old key; later ones now have their own.
+- Older data typos: wrong readings (住所, 大統領, 脱ぎます, 留学生 and others),
+  misspelled headwords (とうぶつ, 卒魚祝い, 働きすき and others) and their
+  misspelled or duplicate twins. Progress saved under a corrected headword
+  starts over.
+
 ## [2026.09.29]
 
 ### Changed

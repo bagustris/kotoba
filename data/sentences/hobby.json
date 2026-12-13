@@ -1482,5 +1482,92 @@
     "reading": "レコード",
     "meaning": "record",
     "context": "hobby"
+  },
+  {
+    "sentence": "私は写真を撮ります。",
+    "target": "写真を撮ります",
+    "reading": "しゃしんをとります",
+    "fullReading": "わたしはしゃしんをとります。",
+    "meaning": "take a picture",
+    "translation": "I take a photo.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "放課後にサッカーの部活があります。",
+    "target": "サッカー",
+    "reading": "サッカー",
+    "fullReading": "ほうかごにサッカーのぶかつがあります。",
+    "meaning": "soccer, football",
+    "translation": "There's soccer club after school.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "コンサートは7時に始まる。",
+    "target": "コンサート",
+    "reading": "コンサート",
+    "fullReading": "コンサートはしちじにはじまる。",
+    "meaning": "concert",
+    "translation": "The concert starts at 7 o'clock.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "その前に、チケットを買っておこう。",
+    "target": "チケット",
+    "reading": "チケット",
+    "fullReading": "そのまえに、チケットをかっておこう。",
+    "meaning": "ticket",
+    "translation": "Before that, let's buy the tickets.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "スキーをすると日焼けする。",
+    "target": "スキー",
+    "reading": "スキー",
+    "fullReading": "スキーをするとひやけする。",
+    "meaning": "skiing",
+    "translation": "If you go skiing, you get sunburned.",
+    "context": "hobby",
+    "source": "irodori2-l5",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "近所の公園でジョギングをします。",
+    "target": "ジョギングをします",
+    "reading": "ジョギングをします",
+    "fullReading": "きんじょのこうえんでジョギングをします。",
+    "meaning": "jog",
+    "translation": "I jog in the park near my house.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "去年、マラソン大会で優勝しました。",
+    "target": "マラソン",
+    "reading": "マラソン",
+    "fullReading": "きょねん、まらそんたいかいでゆうしょうしました。",
+    "meaning": "marathon",
+    "translation": "I won first prize in the marathon last year.",
+    "context": "hobby",
+    "source": "irodori2-l8",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "実況のスピードに慣れるため、アプリの音声を速い設定にしています。",
+    "target": "スピード",
+    "reading": "スピード",
+    "fullReading": "じっきょうのスピードになれるため、アプリのおんせいをはやいせっていにしています。",
+    "meaning": "speed",
+    "translation": "To get used to live-commentary speed, I have set my app audio playback fast.",
+    "context": "hobby"
+  },
+  {
+    "sentence": "外国人向けの書道教室もあります。",
+    "target": "書道教室",
+    "reading": "しょどうきょうしつ",
+    "fullReading": "がいこくじんむけのしょどうきょうしつもあります。",
+    "meaning": "～school (e.g. calligraphy school)",
+    "translation": "There is also a calligraphy class for foreigners.",
+    "context": "hobby",
+    "source": "irodori-l10",
+    "note": "verbatim"
   }
 ]

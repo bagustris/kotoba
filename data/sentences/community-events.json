@@ -910,5 +910,45 @@
     "meaning": "to win first prize",
     "translation": "This team will win first prize this year for sure.",
     "context": "community-events"
+  },
+  {
+    "sentence": "実況のスピードに慣れるため、アプリの音声を速い設定にしています。",
+    "target": "音声",
+    "reading": "おんせい",
+    "fullReading": "じっきょうのスピードになれるため、アプリのおんせいをはやいせっていにしています。",
+    "meaning": "audio",
+    "translation": "To get used to live-commentary speed, I have set my app audio playback fast.",
+    "context": "community-events"
+  },
+  {
+    "sentence": "ここは市の施設なので、安い料金で利用できます。",
+    "target": "施設",
+    "reading": "しせつ",
+    "fullReading": "ここはしのしせつなので、やすいりょうきんでりようできます。",
+    "meaning": "facility",
+    "translation": "This is a city facility, so you can use it for a small fee.",
+    "context": "community-events",
+    "source": "irodori2-l13",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "寮の掲示板でアルバイトのチラシを見つけました。",
+    "target": "掲示板",
+    "reading": "けいじばん",
+    "fullReading": "りょうのけいじばんでアルバイトのチラシをみつけました。",
+    "meaning": "noticeboard",
+    "translation": "I found a part-time job flyer on the dorm notice board.",
+    "context": "community-events"
+  },
+  {
+    "sentence": "B:すみません。急に気分が悪くなって…。",
+    "target": "気分",
+    "reading": "きぶん",
+    "fullReading": "B:すみません。きゅうにきぶんがわるくなって…。",
+    "meaning": "mood",
+    "translation": "B: Excuse me. I suddenly felt sick...",
+    "context": "community-events",
+    "source": "irodori2-l11",
+    "note": "verbatim"
   }
 ]

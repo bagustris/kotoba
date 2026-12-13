@@ -1,0 +1,114 @@
+[
+  {
+    "sentence": "毎日少しずつ、自分のペースで続けるのが大事です。",
+    "target": "ペース",
+    "reading": "ペース",
+    "fullReading": "まいにちすこしずつ、じぶんのペースでつづけるのがだいじです。",
+    "meaning": "pace",
+    "translation": "Little by little every day - continuing at your own pace is what matters.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "電車は通常どおり運転しています。",
+    "target": "通常",
+    "reading": "つうじょう",
+    "fullReading": "でんしゃはつうじょうどおりうんてんしています。",
+    "meaning": "normally",
+    "translation": "The trains are running as usual.",
+    "context": "news-media",
+    "source": "irodori2-l11",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "このATMは、複数の言語で案内を表示する。",
+    "target": "複数",
+    "reading": "ふくすう",
+    "fullReading": "このエーティーエムは、ふくすうのげんごであんないをひょうじする。",
+    "meaning": "multiple, plural",
+    "translation": "This ATM displays information in multiple languages.",
+    "context": "news-media",
+    "source": "irodori2-l14",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "今、妊娠する可能性はありますか。",
+    "target": "可能性",
+    "reading": "かのうせい",
+    "fullReading": "いま、にんしんするかのうせいはありますか。",
+    "meaning": "possibility, potential",
+    "translation": "Is there any possibility you're currently pregnant?",
+    "context": "news-media"
+  },
+  {
+    "sentence": "学校の給食は毎日楽しみです。",
+    "target": "給食",
+    "reading": "きゅうしょく",
+    "fullReading": "がっこうのきゅうしょくはまいにちたのしみです。",
+    "meaning": "lunch (provided at school/company/ hospital, etc.)",
+    "translation": "I look forward to the school lunch every day.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "子供たちの未来について話し合いました。",
+    "target": "未来",
+    "reading": "みらい",
+    "fullReading": "こどもたちのみらいについてはなしあいました。",
+    "meaning": "future",
+    "translation": "We discussed the children's future.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "運動不足は肥満の原因になります。",
+    "target": "肥満",
+    "reading": "ひまん",
+    "fullReading": "うんどうぶそくはひまんのげんいんになります。",
+    "meaning": "obesity",
+    "translation": "Lack of exercise causes obesity.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "この機械の仕組みを教えてください。",
+    "target": "仕組み",
+    "reading": "しくみ",
+    "fullReading": "このきかいのしくみをおしえてください。",
+    "meaning": "system",
+    "translation": "Please tell me how this machine works.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "最近、環境問題に関心があります。",
+    "target": "関心",
+    "reading": "かんしん",
+    "fullReading": "さいきん、かんきょうもんだいにかんしんがあります。",
+    "meaning": "interest",
+    "translation": "Lately I am interested in environmental issues.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "知らない人に話しかけるには勇気がいります。",
+    "target": "勇気",
+    "reading": "ゆうき",
+    "fullReading": "しらないひとにはなしかけるにはゆうきがいります。",
+    "meaning": "courage",
+    "translation": "It takes courage to talk to a stranger.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "先進国では子供の数が減っています。",
+    "target": "先進国",
+    "reading": "せんしんこく",
+    "fullReading": "せんしんこくではこどものかずがへっています。",
+    "meaning": "developed countries",
+    "translation": "The number of children is falling in developed countries.",
+    "context": "news-media"
+  },
+  {
+    "sentence": "世界には食糧が足りない地域があります。",
+    "target": "食糧",
+    "reading": "しょくりょう",
+    "fullReading": "せかいにはしょくりょうがたりないちいきがあります。",
+    "meaning": "food (staple food)",
+    "translation": "Some regions of the world do not have enough food.",
+    "context": "news-media"
+  }
+]

@@ -1763,5 +1763,14 @@
     "reading": "ちいき",
     "meaning": "region, area, zone, locality",
     "context": "neighborhood"
+  },
+  {
+    "sentence": "遠くで雷が鳴る音が聞こえます。",
+    "target": "音が聞こえます",
+    "reading": "おとがきこえます",
+    "fullReading": "とおくでかみなりがなるおとがきこえます。",
+    "meaning": "a sound can be heard",
+    "translation": "I can hear the sound of thunder rolling in the distance.",
+    "context": "neighborhood"
   }
 ]

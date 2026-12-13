@@ -178,5 +178,23 @@
     "reading": "きになる",
     "meaning": "worry about, care about, be interested in, feel like doing",
     "context": "emotions-reactions"
+  },
+  {
+    "sentence": "B:すごいですね。",
+    "target": "すごいですね",
+    "reading": "すごいですね",
+    "fullReading": "B:すごいですね。",
+    "meaning": "That's amazing",
+    "translation": "B : That's amazing.",
+    "context": "emotions-reactions"
+  },
+  {
+    "sentence": "残念ながら不合格でした。",
+    "target": "残念",
+    "reading": "ざんねん",
+    "fullReading": "ざんねんながらふごうかくでした。",
+    "meaning": "That's too bad.",
+    "translation": "Unfortunately, I failed.",
+    "context": "emotions-reactions"
   }
 ]

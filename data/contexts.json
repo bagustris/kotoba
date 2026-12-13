@@ -175,6 +175,21 @@
     "labelEn": "Interjections & Connectors"
   },
   {
+    "id": "news-media",
+    "label": "ニュースと情報",
+    "labelEn": "News & Media"
+  },
+  {
+    "id": "science-medicine",
+    "label": "科学と医療",
+    "labelEn": "Science & Medicine"
+  },
+  {
+    "id": "economy-society",
+    "label": "経済と社会",
+    "labelEn": "Economy & Society"
+  },
+  {
     "id": "particle",
     "label": "助詞",
     "labelEn": "Particles",

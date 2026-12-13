@@ -463,7 +463,7 @@
   },
   {
     "word": "廊下",
-    "reading": "そうか",
+    "reading": "ろうか",
     "meaning": "Hallway",
     "context": "home",
     "frequencyRank": 51,
@@ -474,7 +474,7 @@
   },
   {
     "word": "お帰りなさい",
-    "reading": "おかえになさい",
+    "reading": "おかえりなさい",
     "meaning": "Welcome home",
     "context": "home",
     "frequencyRank": 52,
@@ -534,7 +534,7 @@
   },
   {
     "word": "脱ぎます",
-    "reading": "ねぎます",
+    "reading": "ぬぎます",
     "meaning": "Take off (Clothes)",
     "context": "home",
     "frequencyRank": 58,
@@ -633,8 +633,8 @@
     ]
   },
   {
-    "word": "片つかます",
-    "reading": "かたつきます",
+    "word": "片づきます",
+    "reading": "かたづきます",
     "meaning": "[boxes] be put in order",
     "context": "home",
     "frequencyRank": 68,
@@ -663,8 +663,8 @@
     ]
   },
   {
-    "word": "染みめき",
-    "reading": "しみめき",
+    "word": "染み抜き",
+    "reading": "しみぬき",
     "meaning": "Stain removal",
     "context": "home",
     "frequencyRank": 71,
@@ -695,7 +695,7 @@
   },
   {
     "word": "管理人",
-    "reading": "管理人",
+    "reading": "かんりにん",
     "meaning": "Janitor",
     "context": "home",
     "frequencyRank": 74,
@@ -1413,6 +1413,296 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "スイッチ",
+    "reading": "スイッチ",
+    "meaning": "switch",
+    "context": "home",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ベッド",
+    "reading": "ベッド",
+    "meaning": "bed",
+    "context": "home",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドア",
+    "reading": "ドア",
+    "meaning": "door",
+    "context": "home",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いちばん～",
+    "reading": "いちばん～",
+    "meaning": "the most ~",
+    "context": "home",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いちばんうえ",
+    "reading": "いちばんうえ",
+    "meaning": "the top",
+    "context": "home",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうもすみません",
+    "reading": "どうもすみません",
+    "meaning": "Thank you",
+    "context": "home",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シャワーを浴びます",
+    "reading": "シャワーをあびます",
+    "meaning": "take a shower",
+    "context": "home",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シャワー",
+    "reading": "シャワー",
+    "meaning": "shower",
+    "context": "home",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おふろに入ります",
+    "reading": "おふろにはいります",
+    "meaning": "take a bath",
+    "context": "home",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ダイニングキッチン",
+    "reading": "ダイニングキッチン",
+    "meaning": "kitchen with a dining area",
+    "context": "home",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "アパート",
+    "reading": "アパート",
+    "meaning": "apartment",
+    "context": "home",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドアに触ります",
+    "reading": "ドアにさわります",
+    "meaning": "touch a door",
+    "context": "home",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドアが開きます",
+    "reading": "ドアがあきます",
+    "meaning": "a door opens",
+    "context": "home",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドアが閉まります",
+    "reading": "ドアがしまります",
+    "meaning": "a door closes, shuts",
+    "context": "home",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電気がつきます",
+    "reading": "でんきがつきます",
+    "meaning": "a light comes on",
+    "context": "home",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電気が消えます",
+    "reading": "でんきがきえます",
+    "meaning": "a light goes off, disappears",
+    "context": "home",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ガスレンジ",
+    "reading": "ガスレンジ",
+    "meaning": "gas range, gas cooker",
+    "context": "home",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "SNS",
+    "reading": "エスエヌエス",
+    "meaning": "SNS (Social Networking Site/ Social Networking Service)",
+    "context": "home",
+    "frequencyRank": 162,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ルームメイト",
+    "reading": "ルームメイト",
+    "meaning": "roommate",
+    "context": "home",
+    "frequencyRank": 163,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "それはよかったですね",
+    "reading": "それはよかったですね",
+    "meaning": "That must have been nice.",
+    "context": "home",
+    "frequencyRank": 164,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バスタブ",
+    "reading": "バスタブ",
+    "meaning": "bathtub",
+    "context": "home",
+    "frequencyRank": 165,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カイロ",
+    "reading": "カイロ",
+    "meaning": "pocket/ hand warmer",
+    "context": "home",
+    "frequencyRank": 166,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "こたつ",
+    "reading": "こたつ",
+    "meaning": "table with heater underneath",
+    "context": "home",
+    "frequencyRank": 167,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "風鈴",
+    "reading": "ふうりん",
+    "meaning": "wind bell/ chime",
+    "context": "home",
+    "frequencyRank": 168,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "湯たんぽ",
+    "reading": "ゆたんぽ",
+    "meaning": "hot-water bottle",
+    "context": "home",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食卓",
+    "reading": "しょくたく",
+    "meaning": "dining table",
+    "context": "home",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハンガー",
+    "reading": "ハンガー",
+    "meaning": "hanger",
+    "context": "home",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バケツ",
+    "reading": "バケツ",
+    "meaning": "bucket",
+    "context": "home",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "開きます",
+    "reading": "あきます",
+    "meaning": "to open (by itself)",
+    "context": "home",
+    "frequencyRank": 173,
+    "tags": [
+      "minna-no-nihongo"
     ]
   }
 ]

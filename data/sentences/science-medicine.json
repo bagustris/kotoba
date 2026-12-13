@@ -1,0 +1,101 @@
+[
+  {
+    "sentence": "医療ミスを防ぐために、確認作業を徹底しています。",
+    "target": "医療",
+    "reading": "いりょう",
+    "fullReading": "いりょうミスをふせぐために、かくにんさぎょうをてっていしています。",
+    "meaning": "medical treatment",
+    "translation": "We thoroughly check our work to prevent medical errors.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "いつまでも仲良くしてください。",
+    "target": "仲良く",
+    "reading": "なかよく",
+    "fullReading": "いつまでもなかよくしてください。",
+    "meaning": "in a friendly manner",
+    "translation": "Please stay good friends for many years to come.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "水分はこまめにとってください。",
+    "target": "水分",
+    "reading": "すいぶん",
+    "fullReading": "すいぶんはこまめにとってください。",
+    "meaning": "water content",
+    "translation": "Please stay hydrated by drinking water frequently.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "祖父は今も農業をしています。",
+    "target": "農業",
+    "reading": "のうぎょう",
+    "fullReading": "そふはいまものうぎょうをしています。",
+    "meaning": "agriculture, farming",
+    "translation": "My grandfather still works in farming.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "このいちごは新しい品種です。",
+    "target": "品種",
+    "reading": "ひんしゅ",
+    "fullReading": "このいちごはあたらしいひんしゅです。",
+    "meaning": "type, breed, variety",
+    "translation": "This strawberry is a new variety.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "水は生命にとって欠かせないものです。",
+    "target": "生命",
+    "reading": "せいめい",
+    "fullReading": "みずはせいめいにとってかかせないものです。",
+    "meaning": "life, career",
+    "translation": "Water is essential to life.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "食事の後で洗い物をします。",
+    "target": "洗い物",
+    "reading": "あらいもの",
+    "fullReading": "しょくじのあとであらいものをします。",
+    "meaning": "things to be washed (dishes, laundry, etc.)",
+    "translation": "I do the washing-up after the meal.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "この地方ではいろいろな作物が育ちます。",
+    "target": "作物",
+    "reading": "さくもつ",
+    "fullReading": "このちほうではいろいろなさくもつがそだちます。",
+    "meaning": "crops, agricultural produce",
+    "translation": "Various crops grow in this region.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "油には水に浮くという性質があります。",
+    "target": "性質",
+    "reading": "せいしつ",
+    "fullReading": "あぶらにはみずにうくというせいしつがあります。",
+    "meaning": "property",
+    "translation": "Oil has the property of floating on water.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "兄は航空会社で働いています。",
+    "target": "航空",
+    "reading": "こうくう",
+    "fullReading": "あにはこうくうがいしゃではたらいています。",
+    "meaning": "air",
+    "translation": "My older brother works for an airline.",
+    "context": "science-medicine"
+  },
+  {
+    "sentence": "風の勢いがだんだん強くなりました。",
+    "target": "勢い",
+    "reading": "いきおい",
+    "fullReading": "かぜのいきおいがだんだんつよくなりました。",
+    "meaning": "momentum",
+    "translation": "The force of the wind gradually grew stronger.",
+    "context": "science-medicine"
+  }
+]

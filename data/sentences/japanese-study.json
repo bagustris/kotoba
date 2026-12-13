@@ -1734,7 +1734,7 @@
   {
     "sentence": "留学生は毎日日本語学校で四時間勉強します。",
     "target": "留学生",
-    "reading": "りょうがくせい",
+    "reading": "りゅうがくせい",
     "fullReading": "りゅうがくせいはまいにちにほんごがっこうでよじかんべんきょうします。",
     "meaning": "Foreign Student",
     "translation": "International students study at a Japanese-language school four hours a day.",
@@ -1743,7 +1743,7 @@
   {
     "sentence": "単語をカテゴリーごとに分けて覚えます。",
     "target": "覚えます",
-    "reading": "おばえます",
+    "reading": "おぼえます",
     "fullReading": "たんごをカテゴリーごとにわけておぼえます。",
     "meaning": "Memorize",
     "translation": "I memorize words by sorting them into categories.",
@@ -1852,5 +1852,58 @@
     "reading": "はつおんする",
     "meaning": "pronounce",
     "context": "japanese-study"
+  },
+  {
+    "sentence": "この書類の書き方がよくわかりません。",
+    "target": "よくわかりません",
+    "reading": "よくわかりません",
+    "fullReading": "このしょるいのかきかたがよくわかりません。",
+    "meaning": "I don't quite understand.",
+    "translation": "I do not know how to fill out this paperwork.",
+    "context": "japanese-study",
+    "source": "irodori-l9",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "教科書に旬の野菜についての文章がありました。",
+    "target": "文章",
+    "reading": "ぶんしょう",
+    "fullReading": "きょうかしょにしゅんのやさいについてのぶんしょうがありました。",
+    "meaning": "text, sentence",
+    "translation": "There was a passage about seasonal vegetables in the textbook.",
+    "context": "japanese-study"
+  },
+  {
+    "sentence": "重い荷物は、両手で持つほうが安全だ。",
+    "target": "両手",
+    "reading": "りょうて",
+    "fullReading": "おもいにもつは、りょうてでもつほうがあんぜんだ。",
+    "meaning": "both hands/arms",
+    "translation": "It's safer to carry heavy luggage with both hands.",
+    "context": "japanese-study",
+    "source": "irodori2-l12",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "お祭りの後、若者たちが広場で踊りました。",
+    "target": "若者",
+    "reading": "わかもの",
+    "fullReading": "おまつりのあと、わかものたちがひろばでおどりました。",
+    "meaning": "youth",
+    "translation": "After the festival, the young people danced in the square.",
+    "context": "japanese-study",
+    "source": "irodori2-l9",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "この道を渡ると、町の雰囲気ががらりと変わる。",
+    "target": "がらりと",
+    "reading": "がらりと",
+    "fullReading": "このみちをわたると、まちのふんいきががらりとかわる。",
+    "meaning": "dramatically",
+    "translation": "Once you cross this road, the atmosphere of the town changes completely.",
+    "context": "japanese-study",
+    "source": "irodori2-l12",
+    "note": "reconstructed"
   }
 ]

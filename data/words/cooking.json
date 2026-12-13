@@ -1703,21 +1703,11 @@
     ]
   },
   {
-    "word": "しゃがい芋",
-    "reading": "しゃがいも",
-    "meaning": "Potato",
-    "context": "cooking",
-    "frequencyRank": 210,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
     "word": "大根",
     "reading": "だいこん",
     "meaning": "Japanese radish",
     "context": "cooking",
-    "frequencyRank": 211,
+    "frequencyRank": 210,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1728,7 +1718,7 @@
     "reading": "たまねぎ",
     "meaning": "Onion",
     "context": "cooking",
-    "frequencyRank": 212,
+    "frequencyRank": 211,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1739,7 +1729,7 @@
     "reading": "にんじん",
     "meaning": "Carrot",
     "context": "cooking",
-    "frequencyRank": 213,
+    "frequencyRank": 212,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1750,7 +1740,7 @@
     "reading": "いちご",
     "meaning": "Strawberry",
     "context": "cooking",
-    "frequencyRank": 214,
+    "frequencyRank": 213,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1760,7 +1750,7 @@
     "reading": "もも",
     "meaning": "Peach",
     "context": "cooking",
-    "frequencyRank": 215,
+    "frequencyRank": 214,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1770,7 +1760,7 @@
     "reading": "すいか",
     "meaning": "Watermelon",
     "context": "cooking",
-    "frequencyRank": 216,
+    "frequencyRank": 215,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1780,7 +1770,7 @@
     "reading": "ぶどう",
     "meaning": "Grape",
     "context": "cooking",
-    "frequencyRank": 217,
+    "frequencyRank": 216,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1790,7 +1780,7 @@
     "reading": "かき",
     "meaning": "Persimmon",
     "context": "cooking",
-    "frequencyRank": 218,
+    "frequencyRank": 217,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1801,7 +1791,7 @@
     "reading": "きります",
     "meaning": "Cut, Slice",
     "context": "cooking",
-    "frequencyRank": 219,
+    "frequencyRank": 218,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1811,7 +1801,7 @@
     "reading": "たべもの",
     "meaning": "Food (things to eat, general)",
     "context": "cooking",
-    "frequencyRank": 220,
+    "frequencyRank": 219,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1822,7 +1812,7 @@
     "reading": "しおからい",
     "meaning": "Salty (taste)",
     "context": "cooking",
-    "frequencyRank": 221,
+    "frequencyRank": 220,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1832,7 +1822,7 @@
     "reading": "すっぱい",
     "meaning": "Sour (taste)",
     "context": "cooking",
-    "frequencyRank": 222,
+    "frequencyRank": 221,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1842,7 +1832,7 @@
     "reading": "こい",
     "meaning": "Thick, strong (in taste)",
     "context": "cooking",
-    "frequencyRank": 223,
+    "frequencyRank": 222,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1853,7 +1843,7 @@
     "reading": "うすい",
     "meaning": "Thin, weak (in taste)",
     "context": "cooking",
-    "frequencyRank": 224,
+    "frequencyRank": 223,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1864,7 +1854,7 @@
     "reading": "てんどん",
     "meaning": "a bowl of rice with fried fish and vegetables",
     "context": "cooking",
-    "frequencyRank": 225,
+    "frequencyRank": 224,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1874,7 +1864,7 @@
     "reading": "おやこどん",
     "meaning": "a bowl of rice with chicken and egg",
     "context": "cooking",
-    "frequencyRank": 226,
+    "frequencyRank": 225,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1884,7 +1874,7 @@
     "reading": "ちょうりし",
     "meaning": "Cook",
     "context": "cooking",
-    "frequencyRank": 227,
+    "frequencyRank": 226,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1894,17 +1884,17 @@
     "reading": "かし",
     "meaning": "Sweets, Snacks",
     "context": "cooking",
-    "frequencyRank": 228,
+    "frequencyRank": 227,
     "tags": [
       "minna-no-nihongo"
     ]
   },
   {
     "word": "弁当",
-    "reading": "べんと",
+    "reading": "べんとう",
     "meaning": "Lunch box (the meal, bento)",
     "context": "cooking",
-    "frequencyRank": 229,
+    "frequencyRank": 228,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1915,7 +1905,7 @@
     "reading": "おちゃわん",
     "meaning": "Rice bowl",
     "context": "cooking",
-    "frequencyRank": 230,
+    "frequencyRank": 229,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1925,7 +1915,7 @@
     "reading": "くさっている",
     "meaning": "Rotten",
     "context": "cooking",
-    "frequencyRank": 231,
+    "frequencyRank": 230,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1935,7 +1925,7 @@
     "reading": "ひやします",
     "meaning": "Cool (something, ます form)",
     "context": "cooking",
-    "frequencyRank": 232,
+    "frequencyRank": 231,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1945,7 +1935,7 @@
     "reading": "おやこどんぶり",
     "meaning": "A bowl of cooked rice with chicken and egg",
     "context": "cooking",
-    "frequencyRank": 233,
+    "frequencyRank": 232,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1955,7 +1945,7 @@
     "reading": "とりにく",
     "meaning": "Chicken",
     "context": "cooking",
-    "frequencyRank": 234,
+    "frequencyRank": 233,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1965,7 +1955,7 @@
     "reading": "ひにかけます",
     "meaning": "Put on the stove",
     "context": "cooking",
-    "frequencyRank": 235,
+    "frequencyRank": 234,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1975,7 +1965,7 @@
     "reading": "にます",
     "meaning": "Cook, boil",
     "context": "cooking",
-    "frequencyRank": 236,
+    "frequencyRank": 235,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1985,7 +1975,7 @@
     "reading": "にえます",
     "meaning": "Be cooked, be boiled",
     "context": "cooking",
-    "frequencyRank": 237,
+    "frequencyRank": 236,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1995,7 +1985,7 @@
     "reading": "やきます",
     "meaning": "To Grill, To bake, To roast",
     "context": "cooking",
-    "frequencyRank": 238,
+    "frequencyRank": 237,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2005,7 +1995,7 @@
     "reading": "あげます",
     "meaning": "To Deep fry",
     "context": "cooking",
-    "frequencyRank": 239,
+    "frequencyRank": 238,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2015,7 +2005,7 @@
     "reading": "いためます",
     "meaning": "To Shallow fry",
     "context": "cooking",
-    "frequencyRank": 240,
+    "frequencyRank": 239,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2025,7 +2015,7 @@
     "reading": "ゆでます",
     "meaning": "To Boil",
     "context": "cooking",
-    "frequencyRank": 241,
+    "frequencyRank": 240,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2035,7 +2025,7 @@
     "reading": "むします",
     "meaning": "To steam",
     "context": "cooking",
-    "frequencyRank": 242,
+    "frequencyRank": 241,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2045,7 +2035,7 @@
     "reading": "たきます",
     "meaning": "To cook rice",
     "context": "cooking",
-    "frequencyRank": 243,
+    "frequencyRank": 242,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2055,7 +2045,7 @@
     "reading": "むきます",
     "meaning": "To peal, to pare",
     "context": "cooking",
-    "frequencyRank": 244,
+    "frequencyRank": 243,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2065,7 +2055,7 @@
     "reading": "きざみます",
     "meaning": "To Chop, Mince",
     "context": "cooking",
-    "frequencyRank": 245,
+    "frequencyRank": 244,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2075,7 +2065,7 @@
     "reading": "かきまぜます",
     "meaning": "To stir",
     "context": "cooking",
-    "frequencyRank": 246,
+    "frequencyRank": 245,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2085,7 +2075,7 @@
     "reading": "だいどころようひん",
     "meaning": "Cookware & Kitchen Utensils",
     "context": "cooking",
-    "frequencyRank": 247,
+    "frequencyRank": 246,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2095,7 +2085,7 @@
     "reading": "やかん",
     "meaning": "Kettle",
     "context": "cooking",
-    "frequencyRank": 248,
+    "frequencyRank": 247,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2105,7 +2095,7 @@
     "reading": "ふた",
     "meaning": "Lid",
     "context": "cooking",
-    "frequencyRank": 249,
+    "frequencyRank": 248,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2115,7 +2105,7 @@
     "reading": "おたま",
     "meaning": "Ladle",
     "context": "cooking",
-    "frequencyRank": 250,
+    "frequencyRank": 249,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2125,7 +2115,7 @@
     "reading": "まないた",
     "meaning": "Cutting board",
     "context": "cooking",
-    "frequencyRank": 251,
+    "frequencyRank": 250,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2135,7 +2125,7 @@
     "reading": "ほうちょう",
     "meaning": "Kitchen knife",
     "context": "cooking",
-    "frequencyRank": 252,
+    "frequencyRank": 251,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2146,7 +2136,7 @@
     "reading": "ふきん",
     "meaning": "Kitchen towel",
     "context": "cooking",
-    "frequencyRank": 253,
+    "frequencyRank": 252,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2156,7 +2146,7 @@
     "reading": "しゃもじ",
     "meaning": "Rice paddle",
     "context": "cooking",
-    "frequencyRank": 254,
+    "frequencyRank": 253,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2166,7 +2156,7 @@
     "reading": "かんきり",
     "meaning": "Can opener",
     "context": "cooking",
-    "frequencyRank": 255,
+    "frequencyRank": 254,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2176,7 +2166,7 @@
     "reading": "ざる",
     "meaning": "Colander",
     "context": "cooking",
-    "frequencyRank": 256,
+    "frequencyRank": 255,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2186,7 +2176,7 @@
     "reading": "ガスだい",
     "meaning": "Gas Stove",
     "context": "cooking",
-    "frequencyRank": 257,
+    "frequencyRank": 256,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2196,7 +2186,7 @@
     "reading": "ながし「だい」",
     "meaning": "Sink",
     "context": "cooking",
-    "frequencyRank": 258,
+    "frequencyRank": 257,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2206,7 +2196,7 @@
     "reading": "かんきせん",
     "meaning": "Ventilation fan",
     "context": "cooking",
-    "frequencyRank": 259,
+    "frequencyRank": 258,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2216,7 +2206,7 @@
     "reading": "いも",
     "meaning": "Potatoes",
     "context": "cooking",
-    "frequencyRank": 260,
+    "frequencyRank": 259,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2226,7 +2216,7 @@
     "reading": "かいそう",
     "meaning": "Seaweed",
     "context": "cooking",
-    "frequencyRank": 261,
+    "frequencyRank": 260,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2236,7 +2226,7 @@
     "reading": "むぎ",
     "meaning": "Barely, wheat",
     "context": "cooking",
-    "frequencyRank": 262,
+    "frequencyRank": 261,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2246,7 +2236,7 @@
     "reading": "つつみます",
     "meaning": "Wrap, Pack up, Cover, Conceal",
     "context": "cooking",
-    "frequencyRank": 263,
+    "frequencyRank": 262,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2256,7 +2246,7 @@
     "reading": "わかします",
     "meaning": "To boil, Ferment, uproar, breed",
     "context": "cooking",
-    "frequencyRank": 264,
+    "frequencyRank": 263,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2266,7 +2256,7 @@
     "reading": "まぜます",
     "meaning": "To Mix, To Blend",
     "context": "cooking",
-    "frequencyRank": 265,
+    "frequencyRank": 264,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2276,7 +2266,7 @@
     "reading": "せんぬき",
     "meaning": "Cap opener",
     "context": "cooking",
-    "frequencyRank": 266,
+    "frequencyRank": 265,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2286,7 +2276,7 @@
     "reading": "かんづめ",
     "meaning": "Canned food, Tinned Food",
     "context": "cooking",
-    "frequencyRank": 267,
+    "frequencyRank": 266,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2297,7 +2287,7 @@
     "reading": "なべ",
     "meaning": "Pan, pot",
     "context": "cooking",
-    "frequencyRank": 268,
+    "frequencyRank": 267,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2308,7 +2298,7 @@
     "reading": "どんぶり",
     "meaning": "Ceramic Bowl",
     "context": "cooking",
-    "frequencyRank": 269,
+    "frequencyRank": 268,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2318,7 +2308,7 @@
     "reading": "しょくひん",
     "meaning": "food (processed/packaged products)",
     "context": "cooking",
-    "frequencyRank": 270,
+    "frequencyRank": 269,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2329,7 +2319,7 @@
     "reading": "うまい",
     "meaning": "Tasty, delicious",
     "context": "cooking",
-    "frequencyRank": 271,
+    "frequencyRank": 270,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2339,7 +2329,7 @@
     "reading": "まずい",
     "meaning": "Unpleasant, unappetising",
     "context": "cooking",
-    "frequencyRank": 272,
+    "frequencyRank": 271,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2349,7 +2339,7 @@
     "reading": "わしょく",
     "meaning": "Japanese dish",
     "context": "cooking",
-    "frequencyRank": 273,
+    "frequencyRank": 272,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2359,7 +2349,7 @@
     "reading": "ようしょく",
     "meaning": "Western dish",
     "context": "cooking",
-    "frequencyRank": 274,
+    "frequencyRank": 273,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2369,7 +2359,7 @@
     "reading": "します「あじが～」",
     "meaning": "To Taste",
     "context": "cooking",
-    "frequencyRank": 275,
+    "frequencyRank": 274,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2379,7 +2369,7 @@
     "reading": "します「においが～」",
     "meaning": "To smell",
     "context": "cooking",
-    "frequencyRank": 276,
+    "frequencyRank": 275,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2389,7 +2379,7 @@
     "reading": "におい",
     "meaning": "Smell",
     "context": "cooking",
-    "frequencyRank": 277,
+    "frequencyRank": 276,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2399,7 +2389,7 @@
     "reading": "します「においが～」,「あじが～」,「おと・こえが～」",
     "meaning": "To smell (a smell), To Taste, To hear (sound, voice)",
     "context": "cooking",
-    "frequencyRank": 278,
+    "frequencyRank": 277,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2409,7 +2399,7 @@
     "reading": "かきまぜます",
     "meaning": "To stir, To Mix",
     "context": "cooking",
-    "frequencyRank": 279,
+    "frequencyRank": 278,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2419,7 +2409,7 @@
     "reading": "りょうりします",
     "meaning": "To cook",
     "context": "cooking",
-    "frequencyRank": 280,
+    "frequencyRank": 279,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2429,7 +2419,7 @@
     "reading": "つけます",
     "meaning": "Put (in soy sauce)",
     "context": "cooking",
-    "frequencyRank": 281,
+    "frequencyRank": 280,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2439,7 +2429,7 @@
     "reading": "とんかつにソースをかける",
     "meaning": "“put sauce on pork cutlet”",
     "context": "cooking",
-    "frequencyRank": 282,
+    "frequencyRank": 281,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2449,7 +2439,7 @@
     "reading": "ソースをかける",
     "meaning": "put sauce on (something)",
     "context": "cooking",
-    "frequencyRank": 283,
+    "frequencyRank": 282,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2459,7 +2449,7 @@
     "reading": "パティシエ",
     "meaning": "pastry baker (from the French word pâtissier)",
     "context": "cooking",
-    "frequencyRank": 284,
+    "frequencyRank": 283,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2469,7 +2459,7 @@
     "reading": "たこ",
     "meaning": "octopus",
     "context": "cooking",
-    "frequencyRank": 285,
+    "frequencyRank": 284,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2479,7 +2469,7 @@
     "reading": "てんぷら",
     "meaning": "tempura (battered and deep-fried vegetables and seafood)",
     "context": "cooking",
-    "frequencyRank": 286,
+    "frequencyRank": 285,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2489,7 +2479,7 @@
     "reading": "うに",
     "meaning": "sea urchin",
     "context": "cooking",
-    "frequencyRank": 287,
+    "frequencyRank": 286,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2499,7 +2489,7 @@
     "reading": "じゃがいも",
     "meaning": "potato (katakana spelling)",
     "context": "cooking",
-    "frequencyRank": 288,
+    "frequencyRank": 287,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2509,7 +2499,7 @@
     "reading": "とうもろこし",
     "meaning": "corn",
     "context": "cooking",
-    "frequencyRank": 289,
+    "frequencyRank": 288,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2519,7 +2509,7 @@
     "reading": "キャベツ",
     "meaning": "cabbage",
     "context": "cooking",
-    "frequencyRank": 290,
+    "frequencyRank": 289,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2530,7 +2520,7 @@
     "reading": "たまねぎ",
     "meaning": "onion (katakana spelling)",
     "context": "cooking",
-    "frequencyRank": 291,
+    "frequencyRank": 290,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2540,7 +2530,7 @@
     "reading": "にんじん",
     "meaning": "carrot (katakana spelling)",
     "context": "cooking",
-    "frequencyRank": 292,
+    "frequencyRank": 291,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2550,7 +2540,7 @@
     "reading": "ねぎ",
     "meaning": "green onion",
     "context": "cooking",
-    "frequencyRank": 293,
+    "frequencyRank": 292,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2560,7 +2550,7 @@
     "reading": "クリーム",
     "meaning": "cream",
     "context": "cooking",
-    "frequencyRank": 294,
+    "frequencyRank": 293,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2570,7 +2560,7 @@
     "reading": "こしょう",
     "meaning": "black pepper",
     "context": "cooking",
-    "frequencyRank": 295,
+    "frequencyRank": 294,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2580,7 +2570,7 @@
     "reading": "す",
     "meaning": "vinegar",
     "context": "cooking",
-    "frequencyRank": 296,
+    "frequencyRank": 295,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2591,7 +2581,7 @@
     "reading": "ゼリー",
     "meaning": "jello, gelatin",
     "context": "cooking",
-    "frequencyRank": 297,
+    "frequencyRank": 296,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2601,7 +2591,7 @@
     "reading": "パスタのソースをつくる",
     "meaning": "make pasta sauce",
     "context": "cooking",
-    "frequencyRank": 298,
+    "frequencyRank": 297,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2611,7 +2601,7 @@
     "reading": "パスタ",
     "meaning": "pasta",
     "context": "cooking",
-    "frequencyRank": 299,
+    "frequencyRank": 298,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2622,7 +2612,7 @@
     "reading": "はちみつ",
     "meaning": "honey",
     "context": "cooking",
-    "frequencyRank": 300,
+    "frequencyRank": 299,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2632,7 +2622,7 @@
     "reading": "ひ",
     "meaning": "heat",
     "context": "cooking",
-    "frequencyRank": 301,
+    "frequencyRank": 300,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2643,7 +2633,7 @@
     "reading": "つよび",
     "meaning": "strong heat",
     "context": "cooking",
-    "frequencyRank": 302,
+    "frequencyRank": 301,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2653,7 +2643,7 @@
     "reading": "よわび",
     "meaning": "low heat",
     "context": "cooking",
-    "frequencyRank": 303,
+    "frequencyRank": 302,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2663,7 +2653,7 @@
     "reading": "ルー",
     "meaning": "roux, thickening agent for soup or sauce",
     "context": "cooking",
-    "frequencyRank": 304,
+    "frequencyRank": 303,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2673,7 +2663,7 @@
     "reading": "ローリエ",
     "meaning": "bay leaf (from the French word laurier)",
     "context": "cooking",
-    "frequencyRank": 305,
+    "frequencyRank": 304,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2683,7 +2673,7 @@
     "reading": "～グラム",
     "meaning": "~gram",
     "context": "cooking",
-    "frequencyRank": 306,
+    "frequencyRank": 305,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2693,7 +2683,7 @@
     "reading": "ひやす",
     "meaning": "cool (something, dictionary form)",
     "context": "cooking",
-    "frequencyRank": 307,
+    "frequencyRank": 306,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2704,7 +2694,7 @@
     "reading": "わかす",
     "meaning": "boil (water)",
     "context": "cooking",
-    "frequencyRank": 308,
+    "frequencyRank": 307,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2714,7 +2704,7 @@
     "reading": "いためる",
     "meaning": "fry",
     "context": "cooking",
-    "frequencyRank": 309,
+    "frequencyRank": 308,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2725,7 +2715,7 @@
     "reading": "ふっとうする",
     "meaning": "bring to a boil",
     "context": "cooking",
-    "frequencyRank": 310,
+    "frequencyRank": 309,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2735,7 +2725,7 @@
     "reading": "うすくきる",
     "meaning": "“Cut thinly.”",
     "context": "cooking",
-    "frequencyRank": 311,
+    "frequencyRank": 310,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2745,7 +2735,7 @@
     "reading": "にくじゃが",
     "meaning": "(simmered) meat and potatoes",
     "context": "cooking",
-    "frequencyRank": 312,
+    "frequencyRank": 311,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2755,7 +2745,7 @@
     "reading": "チヂミ",
     "meaning": "chijimi (Korean-style pancake)",
     "context": "cooking",
-    "frequencyRank": 313,
+    "frequencyRank": 312,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2765,7 +2755,7 @@
     "reading": "オーブン",
     "meaning": "oven",
     "context": "cooking",
-    "frequencyRank": 314,
+    "frequencyRank": 313,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2776,7 +2766,7 @@
     "reading": "こげる",
     "meaning": "get burned",
     "context": "cooking",
-    "frequencyRank": 315,
+    "frequencyRank": 314,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2786,7 +2776,7 @@
     "reading": "あめ",
     "meaning": "candy, sweets",
     "context": "cooking",
-    "frequencyRank": 316,
+    "frequencyRank": 315,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2796,7 +2786,7 @@
     "reading": "くるみ",
     "meaning": "walnut",
     "context": "cooking",
-    "frequencyRank": 317,
+    "frequencyRank": 316,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2806,7 +2796,7 @@
     "reading": "ごま",
     "meaning": "sesame",
     "context": "cooking",
-    "frequencyRank": 318,
+    "frequencyRank": 317,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2816,7 +2806,7 @@
     "reading": "アイスクリーム",
     "meaning": "ice cream",
     "context": "cooking",
-    "frequencyRank": 319,
+    "frequencyRank": 318,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2826,7 +2816,7 @@
     "reading": "おやき",
     "meaning": "oyaki (Japanese dumpling popular in Nagano prefecture)",
     "context": "cooking",
-    "frequencyRank": 320,
+    "frequencyRank": 319,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2836,7 +2826,7 @@
     "reading": "べんとうばこ",
     "meaning": "lunch box (the container)",
     "context": "cooking",
-    "frequencyRank": 321,
+    "frequencyRank": 320,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2846,7 +2836,7 @@
     "reading": "インスタント",
     "meaning": "instant",
     "context": "cooking",
-    "frequencyRank": 322,
+    "frequencyRank": 321,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2856,7 +2846,7 @@
     "reading": "れいとうする",
     "meaning": "freeze",
     "context": "cooking",
-    "frequencyRank": 323,
+    "frequencyRank": 322,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2866,7 +2856,7 @@
     "reading": "こおり",
     "meaning": "ice",
     "context": "cooking",
-    "frequencyRank": 324,
+    "frequencyRank": 323,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2877,7 +2867,7 @@
     "reading": "ドレッシング",
     "meaning": "dressing",
     "context": "cooking",
-    "frequencyRank": 325,
+    "frequencyRank": 324,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2887,7 +2877,7 @@
     "reading": "ジューサー",
     "meaning": "juicer",
     "context": "cooking",
-    "frequencyRank": 326,
+    "frequencyRank": 325,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2897,7 +2887,7 @@
     "reading": "しょうが",
     "meaning": "ginger",
     "context": "cooking",
-    "frequencyRank": 327,
+    "frequencyRank": 326,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2907,7 +2897,7 @@
     "reading": "グレープフルーツ",
     "meaning": "grapefruit",
     "context": "cooking",
-    "frequencyRank": 328,
+    "frequencyRank": 327,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2917,7 +2907,7 @@
     "reading": "うなぎ",
     "meaning": "eel",
     "context": "cooking",
-    "frequencyRank": 329,
+    "frequencyRank": 328,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2927,7 +2917,7 @@
     "reading": "かぼちゃ",
     "meaning": "pumpkin",
     "context": "cooking",
-    "frequencyRank": 330,
+    "frequencyRank": 329,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2938,7 +2928,7 @@
     "reading": "ギョーザ",
     "meaning": "dumpling, potstickers",
     "context": "cooking",
-    "frequencyRank": 331,
+    "frequencyRank": 330,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2948,7 +2938,7 @@
     "reading": "すいか",
     "meaning": "watermelon (katakana spelling)",
     "context": "cooking",
-    "frequencyRank": 332,
+    "frequencyRank": 331,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2958,7 +2948,7 @@
     "reading": "みかん",
     "meaning": "tangerine",
     "context": "cooking",
-    "frequencyRank": 333,
+    "frequencyRank": 332,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2968,7 +2958,257 @@
     "reading": "ゆず",
     "meaning": "yuzu (Chinese lemon)",
     "context": "cooking",
+    "frequencyRank": 333,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "パン",
+    "reading": "パン",
+    "meaning": "bread",
+    "context": "cooking",
     "frequencyRank": 334,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "酒",
+    "reading": "さけ",
+    "meaning": "alcohol, Japanese rice wine",
+    "context": "cooking",
+    "frequencyRank": 335,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スプーン",
+    "reading": "スプーン",
+    "meaning": "spoon",
+    "context": "cooking",
+    "frequencyRank": 336,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "meaning": "knife",
+    "context": "cooking",
+    "frequencyRank": 337,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "フォーク",
+    "reading": "フォーク",
+    "meaning": "fork",
+    "context": "cooking",
+    "frequencyRank": 338,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コーヒーをいれます",
+    "reading": "コーヒーをいれます",
+    "meaning": "make coffee",
+    "context": "cooking",
+    "frequencyRank": 339,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パンが焼けます",
+    "reading": "パンがやけます",
+    "meaning": "bake bread",
+    "context": "cooking",
+    "frequencyRank": 340,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "肉が焼けます",
+    "reading": "にくがやけます",
+    "meaning": "roast or grill meat",
+    "context": "cooking",
+    "frequencyRank": 341,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ミキサー",
+    "reading": "ミキサー",
+    "meaning": "mixer",
+    "context": "cooking",
+    "frequencyRank": 342,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カップラーメン",
+    "reading": "カップラーメン",
+    "meaning": "instant Chinese noodles sold in a ready-to-use disposable container",
+    "context": "cooking",
+    "frequencyRank": 343,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そば",
+    "reading": "そば",
+    "meaning": "soba (buckwheat noodles)",
+    "context": "cooking",
+    "frequencyRank": 344,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "唐辛子",
+    "reading": "とうがらし",
+    "meaning": "red pepper powder",
+    "context": "cooking",
+    "frequencyRank": 345,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "くむ",
+    "reading": "くむ",
+    "meaning": "to draw (water), to scoop up",
+    "context": "cooking",
+    "frequencyRank": 346,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食材",
+    "reading": "しょくざい",
+    "meaning": "ingredients",
+    "context": "cooking",
+    "frequencyRank": 347,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "レシピ",
+    "reading": "レシピ",
+    "meaning": "recipe",
+    "context": "cooking",
+    "frequencyRank": 348,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "調理する",
+    "reading": "ちょうりする",
+    "meaning": "to prepare food",
+    "context": "cooking",
+    "frequencyRank": 349,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食パン",
+    "reading": "しょくパン",
+    "meaning": "sandwich loaf",
+    "context": "cooking",
+    "frequencyRank": 350,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "煮魚",
+    "reading": "にざかな",
+    "meaning": "stewed fish",
+    "context": "cooking",
+    "frequencyRank": 351,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焼き魚",
+    "reading": "やきざかな",
+    "meaning": "grilled fish",
+    "context": "cooking",
+    "frequencyRank": 352,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ドーナツ",
+    "reading": "ドーナツ",
+    "meaning": "donut",
+    "context": "cooking",
+    "frequencyRank": 353,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カツサンド",
+    "reading": "カツサンド",
+    "meaning": "(breaded) pork cutlet sandwich",
+    "context": "cooking",
+    "frequencyRank": 354,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハンバーガー",
+    "reading": "ハンバーガー",
+    "meaning": "hamburger",
+    "context": "cooking",
+    "frequencyRank": 355,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "原材料",
+    "reading": "げんざいりょう",
+    "meaning": "raw materials",
+    "context": "cooking",
+    "frequencyRank": 356,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ゴーヤ",
+    "reading": "ゴーヤ",
+    "meaning": "bitter gourd",
+    "context": "cooking",
+    "frequencyRank": 357,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "卵黄",
+    "reading": "らんおう",
+    "meaning": "egg yolk",
+    "context": "cooking",
+    "frequencyRank": 358,
     "tags": [
       "dekiru-nihongo"
     ]

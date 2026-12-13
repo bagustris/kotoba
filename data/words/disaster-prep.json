@@ -1953,21 +1953,11 @@
     ]
   },
   {
-    "word": "助けります",
-    "reading": "たすけります",
-    "meaning": "To rescue",
-    "context": "disaster-prep",
-    "frequencyRank": 238,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
     "word": "沈没します",
     "reading": "ちんぼつします",
     "meaning": "To sink",
     "context": "disaster-prep",
-    "frequencyRank": 239,
+    "frequencyRank": 238,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1977,7 +1967,7 @@
     "reading": "やけます",
     "meaning": "Burn down (a building), Be baked (bread), Be roasted, grilled (meat)",
     "context": "disaster-prep",
-    "frequencyRank": 240,
+    "frequencyRank": 239,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -1987,7 +1977,7 @@
     "reading": "じけん",
     "meaning": "Incident, Case",
     "context": "disaster-prep",
-    "frequencyRank": 241,
+    "frequencyRank": 240,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -1998,7 +1988,7 @@
     "reading": "ばくだん",
     "meaning": "Bomb",
     "context": "disaster-prep",
-    "frequencyRank": 242,
+    "frequencyRank": 241,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2008,7 +1998,7 @@
     "reading": "はんにん",
     "meaning": "Suspect, Criminal",
     "context": "disaster-prep",
-    "frequencyRank": 243,
+    "frequencyRank": 242,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2016,10 +2006,10 @@
   },
   {
     "word": "助けます",
-    "reading": "たずけます",
+    "reading": "たすけます",
     "meaning": "Save, Help",
     "context": "disaster-prep",
-    "frequencyRank": 244,
+    "frequencyRank": 243,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2029,7 +2019,7 @@
     "reading": "りく",
     "meaning": "Land, Shore",
     "context": "disaster-prep",
-    "frequencyRank": 245,
+    "frequencyRank": 244,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2039,7 +2029,7 @@
     "reading": "けむり",
     "meaning": "smoke (noun, from fire)",
     "context": "disaster-prep",
-    "frequencyRank": 246,
+    "frequencyRank": 245,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2050,7 +2040,7 @@
     "reading": "せんそう",
     "meaning": "War",
     "context": "disaster-prep",
-    "frequencyRank": 247,
+    "frequencyRank": 246,
     "tags": [
       "minna-no-nihongo",
       "5000"
@@ -2061,7 +2051,7 @@
     "reading": "すべります",
     "meaning": "Slip",
     "context": "disaster-prep",
-    "frequencyRank": 248,
+    "frequencyRank": 247,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2071,7 +2061,7 @@
     "reading": "おきます「じこが～」",
     "meaning": "Happen (an accident)",
     "context": "disaster-prep",
-    "frequencyRank": 249,
+    "frequencyRank": 248,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2081,7 +2071,7 @@
     "reading": "あいます「じこに」",
     "meaning": "Encounter [an accident]",
     "context": "disaster-prep",
-    "frequencyRank": 250,
+    "frequencyRank": 249,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2091,7 +2081,7 @@
     "reading": "ひじょうのばあい",
     "meaning": "Emergency",
     "context": "disaster-prep",
-    "frequencyRank": 251,
+    "frequencyRank": 250,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2101,7 +2091,7 @@
     "reading": "はねます",
     "meaning": "hit (by car, ます form)",
     "context": "disaster-prep",
-    "frequencyRank": 252,
+    "frequencyRank": 251,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2111,7 +2101,7 @@
     "reading": "ひきます",
     "meaning": "Run over",
     "context": "disaster-prep",
-    "frequencyRank": 253,
+    "frequencyRank": 252,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -2121,7 +2111,7 @@
     "reading": "しつげん",
     "meaning": "marsh",
     "context": "disaster-prep",
-    "frequencyRank": 254,
+    "frequencyRank": 253,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2131,7 +2121,7 @@
     "reading": "ちゅういする",
     "meaning": "pay attention",
     "context": "disaster-prep",
-    "frequencyRank": 255,
+    "frequencyRank": 254,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2141,7 +2131,7 @@
     "reading": "ぶつかる",
     "meaning": "hit, run against",
     "context": "disaster-prep",
-    "frequencyRank": 256,
+    "frequencyRank": 255,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2152,7 +2142,7 @@
     "reading": "おんだんか",
     "meaning": "global warming",
     "context": "disaster-prep",
-    "frequencyRank": 257,
+    "frequencyRank": 256,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2162,6 +2152,786 @@
     "reading": "ぼうさい",
     "meaning": "disaster preparedness",
     "context": "disaster-prep",
-    "frequencyRank": 258
+    "frequencyRank": 257
+  },
+  {
+    "word": "国土",
+    "reading": "こくど",
+    "meaning": "country, (national) territory",
+    "context": "disaster-prep",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "陸地",
+    "reading": "りくち",
+    "meaning": "land",
+    "context": "disaster-prep",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たった",
+    "reading": "たった",
+    "meaning": "only",
+    "context": "disaster-prep",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "2割",
+    "reading": "にわり",
+    "meaning": "percent (20%)",
+    "context": "disaster-prep",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "人間",
+    "reading": "にんげん",
+    "meaning": "human",
+    "context": "disaster-prep",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "被害",
+    "reading": "ひがい",
+    "meaning": "damage",
+    "context": "disaster-prep",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "非常",
+    "reading": "ひじょう",
+    "meaning": "an emergency (unusual event)",
+    "context": "disaster-prep",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "震災",
+    "reading": "しんさい",
+    "meaning": "earthquake disaster",
+    "context": "disaster-prep",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "被災する",
+    "reading": "ひさいする",
+    "meaning": "to be a victim (of a disaster)",
+    "context": "disaster-prep",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "受け入れる",
+    "reading": "うけいれる",
+    "meaning": "to accommodate",
+    "context": "disaster-prep",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "全国",
+    "reading": "ぜんこく",
+    "meaning": "nationwide, all over the country",
+    "context": "disaster-prep",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そこで",
+    "reading": "そこで",
+    "meaning": "there",
+    "context": "disaster-prep",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "普段",
+    "reading": "ふだん",
+    "meaning": "everyday",
+    "context": "disaster-prep",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "別",
+    "reading": "べつ",
+    "meaning": "different",
+    "context": "disaster-prep",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "役割",
+    "reading": "やくわり",
+    "meaning": "role",
+    "context": "disaster-prep",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マンホール",
+    "reading": "マンホール",
+    "meaning": "manhole",
+    "context": "disaster-prep",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "簡易",
+    "reading": "かんい",
+    "meaning": "easy, simple",
+    "context": "disaster-prep",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "便器",
+    "reading": "べんき",
+    "meaning": "urinal, toilet bowl",
+    "context": "disaster-prep",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "下水道",
+    "reading": "げすいどう",
+    "meaning": "sewer",
+    "context": "disaster-prep",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "処理する",
+    "reading": "しょりする",
+    "meaning": "to treat, to process",
+    "context": "disaster-prep",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ベンチ",
+    "reading": "ベンチ",
+    "meaning": "bench",
+    "context": "disaster-prep",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かまど",
+    "reading": "かまど",
+    "meaning": "oven",
+    "context": "disaster-prep",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "貯水槽",
+    "reading": "ちょすいそう",
+    "meaning": "water tank",
+    "context": "disaster-prep",
+    "frequencyRank": 280,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ポンプ",
+    "reading": "ポンプ",
+    "meaning": "pump",
+    "context": "disaster-prep",
+    "frequencyRank": 281,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "くみ上げる",
+    "reading": "くみあげる",
+    "meaning": "to pump",
+    "context": "disaster-prep",
+    "frequencyRank": 282,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "用水",
+    "reading": "ようすい",
+    "meaning": "water for irrigation",
+    "context": "disaster-prep",
+    "frequencyRank": 283,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "防火",
+    "reading": "ぼうか",
+    "meaning": "fire prevention",
+    "context": "disaster-prep",
+    "frequencyRank": 284,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "太陽光",
+    "reading": "たいようこう",
+    "meaning": "Sunlight",
+    "context": "disaster-prep",
+    "frequencyRank": 285,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発電する",
+    "reading": "はつでんする",
+    "meaning": "to generate power",
+    "context": "disaster-prep",
+    "frequencyRank": 286,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "示す",
+    "reading": "しめす",
+    "meaning": "to show",
+    "context": "disaster-prep",
+    "frequencyRank": 287,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目印",
+    "reading": "めじるし",
+    "meaning": "mark, sign",
+    "context": "disaster-prep",
+    "frequencyRank": 288,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "備えあれば憂いなし",
+    "reading": "そなえあればうれいなし",
+    "meaning": "be prepared and have no regrets",
+    "context": "disaster-prep",
+    "frequencyRank": 289,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "緊急",
+    "reading": "きんきゅう",
+    "meaning": "urgent, pressing",
+    "context": "disaster-prep",
+    "frequencyRank": 290,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "事態",
+    "reading": "じたい",
+    "meaning": "state, situation (usually with a negative connotation)",
+    "context": "disaster-prep",
+    "frequencyRank": 291,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "速報",
+    "reading": "そくほう",
+    "meaning": "news flash",
+    "context": "disaster-prep",
+    "frequencyRank": 292,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "震度5弱",
+    "reading": "しんどごじゃく",
+    "meaning": "lower (seismic intensity 5-lower)",
+    "context": "disaster-prep",
+    "frequencyRank": 293,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "念のため",
+    "reading": "ねんのため",
+    "meaning": "just in case",
+    "context": "disaster-prep",
+    "frequencyRank": 294,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "身",
+    "reading": "み",
+    "meaning": "self",
+    "context": "disaster-prep",
+    "frequencyRank": 295,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "確保する",
+    "reading": "かくほする",
+    "meaning": "to ensure",
+    "context": "disaster-prep",
+    "frequencyRank": 296,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "沖",
+    "reading": "おき",
+    "meaning": "open sea",
+    "context": "disaster-prep",
+    "frequencyRank": 297,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "深さ",
+    "reading": "ふかさ",
+    "meaning": "depth",
+    "context": "disaster-prep",
+    "frequencyRank": 298,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マグニチュード",
+    "reading": "マグニチュード",
+    "meaning": "magnitude",
+    "context": "disaster-prep",
+    "frequencyRank": 299,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "記録する",
+    "reading": "きろくする",
+    "meaning": "to register (on the Richter scale)",
+    "context": "disaster-prep",
+    "frequencyRank": 300,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "余震",
+    "reading": "よしん",
+    "meaning": "aftershock",
+    "context": "disaster-prep",
+    "frequencyRank": 301,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "接近する",
+    "reading": "せっきんする",
+    "meaning": "to draw near",
+    "context": "disaster-prep",
+    "frequencyRank": 302,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "影響する",
+    "reading": "えいきょうする",
+    "meaning": "to affect",
+    "context": "disaster-prep",
+    "frequencyRank": 303,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "乾燥する",
+    "reading": "かんそうする",
+    "meaning": "to dry",
+    "context": "disaster-prep",
+    "frequencyRank": 304,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "呼びかける",
+    "reading": "よびかける",
+    "meaning": "to appeal to",
+    "context": "disaster-prep",
+    "frequencyRank": 305,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "固定する",
+    "reading": "こていする",
+    "meaning": "to fix, to secure",
+    "context": "disaster-prep",
+    "frequencyRank": 306,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "雷雨",
+    "reading": "らいう",
+    "meaning": "thunderstorm",
+    "context": "disaster-prep",
+    "frequencyRank": 307,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "状況",
+    "reading": "じょうきょう",
+    "meaning": "circumstances",
+    "context": "disaster-prep",
+    "frequencyRank": 308,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "よろしいでしょうか",
+    "reading": "よろしいでしょうか",
+    "meaning": "would it be all right?",
+    "context": "disaster-prep",
+    "frequencyRank": 309,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "休暇",
+    "reading": "きゅうか",
+    "meaning": "leave, time off",
+    "context": "disaster-prep",
+    "frequencyRank": 310,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "イラスト",
+    "reading": "イラスト",
+    "meaning": "illustration",
+    "context": "disaster-prep",
+    "frequencyRank": 311,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "道路",
+    "reading": "どうろ",
+    "meaning": "road",
+    "context": "disaster-prep",
+    "frequencyRank": 312,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "変化する",
+    "reading": "へんかする",
+    "meaning": "to change",
+    "context": "disaster-prep",
+    "frequencyRank": 313,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "プリント",
+    "reading": "プリント",
+    "meaning": "hand-out",
+    "context": "disaster-prep",
+    "frequencyRank": 314,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "日ごろ",
+    "reading": "ひごろ",
+    "meaning": "daily",
+    "context": "disaster-prep",
+    "frequencyRank": 315,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いざというとき",
+    "reading": "いざというとき",
+    "meaning": "in a crisis",
+    "context": "disaster-prep",
+    "frequencyRank": 316,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "指示する",
+    "reading": "しじする",
+    "meaning": "to instruct",
+    "context": "disaster-prep",
+    "frequencyRank": 317,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "決して",
+    "reading": "けっして",
+    "meaning": "never",
+    "context": "disaster-prep",
+    "frequencyRank": 318,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "覆う",
+    "reading": "おおう",
+    "meaning": "to cover",
+    "context": "disaster-prep",
+    "frequencyRank": 319,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "避難時",
+    "reading": "ひなんじ",
+    "meaning": "when (evacuating), in the event of (evacuation)",
+    "context": "disaster-prep",
+    "frequencyRank": 320,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "災害",
+    "reading": "さいがい",
+    "meaning": "disaster",
+    "context": "disaster-prep",
+    "frequencyRank": 321,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "遭う",
+    "reading": "あう",
+    "meaning": "to encounter",
+    "context": "disaster-prep",
+    "frequencyRank": 322,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "斜面",
+    "reading": "しゃめん",
+    "meaning": "slope",
+    "context": "disaster-prep",
+    "frequencyRank": 323,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "滑り落ちる",
+    "reading": "すべりおちる",
+    "meaning": "to slide",
+    "context": "disaster-prep",
+    "frequencyRank": 324,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "雨上がり",
+    "reading": "あめあがり",
+    "meaning": "after rain",
+    "context": "disaster-prep",
+    "frequencyRank": 325,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飛ばす",
+    "reading": "とばす",
+    "meaning": "to fly/blow (away)",
+    "context": "disaster-prep",
+    "frequencyRank": 326,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "崩す",
+    "reading": "くずす",
+    "meaning": "to give way",
+    "context": "disaster-prep",
+    "frequencyRank": 327,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "擦る",
+    "reading": "こする",
+    "meaning": "to scrape, to scratch, to rub",
+    "context": "disaster-prep",
+    "frequencyRank": 328,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "うずくまる",
+    "reading": "うずくまる",
+    "meaning": "to squat down and curl up",
+    "context": "disaster-prep",
+    "frequencyRank": 329,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "泥",
+    "reading": "どろ",
+    "meaning": "mud",
+    "context": "disaster-prep",
+    "frequencyRank": 330,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "無事",
+    "reading": "ぶじ",
+    "meaning": "safely",
+    "context": "disaster-prep",
+    "frequencyRank": 331,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "元",
+    "reading": "もと",
+    "meaning": "original",
+    "context": "disaster-prep",
+    "frequencyRank": 332,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "溺れる",
+    "reading": "おぼれる",
+    "meaning": "to drown",
+    "context": "disaster-prep",
+    "frequencyRank": 333,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほこり",
+    "reading": "ほこり",
+    "meaning": "dust",
+    "context": "disaster-prep",
+    "frequencyRank": 334,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しわ",
+    "reading": "しわ",
+    "meaning": "wrinkle, crease",
+    "context": "disaster-prep",
+    "frequencyRank": 335,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

@@ -1352,7 +1352,7 @@
   },
   {
     "word": "屋上",
-    "reading": "おくじょ",
+    "reading": "おくじょう",
     "meaning": "Roof (rooftop terrace)",
     "context": "shopping",
     "frequencyRank": 169,
@@ -1774,6 +1774,696 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "ロビー",
+    "reading": "ロビー",
+    "meaning": "lobby",
+    "context": "shopping",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～を見せてください",
+    "reading": "～をみせてください",
+    "meaning": "Please show me ~",
+    "context": "shopping",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～をください",
+    "reading": "～をください",
+    "meaning": "Give me ~, please.",
+    "context": "shopping",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スーパー",
+    "reading": "スーパー",
+    "meaning": "supermarket",
+    "context": "shopping",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シャツ",
+    "reading": "シャツ",
+    "meaning": "shirt",
+    "context": "shopping",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いらっしゃいませ",
+    "reading": "いらっしゃいませ",
+    "meaning": "Welcome, may I help you?",
+    "context": "shopping",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これでお願いします",
+    "reading": "これでおねがいします",
+    "meaning": "I'd like to pay with this",
+    "context": "shopping",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "知りません",
+    "reading": "しりません",
+    "meaning": "don't know",
+    "context": "shopping",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大阪に住んでいます",
+    "reading": "おおさかにすんでいます",
+    "meaning": "live in Osaka",
+    "context": "shopping",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カタログ",
+    "reading": "カタログ",
+    "meaning": "catalog",
+    "context": "shopping",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning": "software",
+    "context": "shopping",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "プレイガイド",
+    "reading": "プレイガイド",
+    "meaning": "(theatre) ticket agency",
+    "context": "shopping",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お釣りが出ます",
+    "reading": "おつりがでます",
+    "meaning": "change comes out",
+    "context": "shopping",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サイズが合います",
+    "reading": "サイズがあいます",
+    "meaning": "the size fits",
+    "context": "shopping",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ズボン",
+    "reading": "ズボン",
+    "meaning": "trousers",
+    "context": "shopping",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コンビニ",
+    "reading": "コンビニ",
+    "meaning": "convenience store",
+    "context": "shopping",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ネックレス",
+    "reading": "ネックレス",
+    "meaning": "necklace",
+    "context": "shopping",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "スカート",
+    "reading": "スカート",
+    "meaning": "skirt",
+    "context": "shopping",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "行列する",
+    "reading": "ぎょうれつする",
+    "meaning": "to line, to queue",
+    "context": "shopping",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "加わる",
+    "reading": "くわわる",
+    "meaning": "to join",
+    "context": "shopping",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "安心感",
+    "reading": "あんしんかん",
+    "meaning": "sense (sense of security)",
+    "context": "shopping",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "関西",
+    "reading": "かんさい",
+    "meaning": "Kansai",
+    "context": "shopping",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "印象",
+    "reading": "いんしょう",
+    "meaning": "impression",
+    "context": "shopping",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "思ったより",
+    "reading": "おもったより",
+    "meaning": "more than I had imagined",
+    "context": "shopping",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おもしろさ",
+    "reading": "おもしろさ",
+    "meaning": "fun, interest, appeal (of)",
+    "context": "shopping",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "拒否する",
+    "reading": "きょひする",
+    "meaning": "to resist",
+    "context": "shopping",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "舌",
+    "reading": "した",
+    "meaning": "tongue",
+    "context": "shopping",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グルメ",
+    "reading": "グルメ",
+    "meaning": "gourmet food, foodie",
+    "context": "shopping",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ランチ",
+    "reading": "ランチ",
+    "meaning": "lunch",
+    "context": "shopping",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リポーター",
+    "reading": "リポーター",
+    "meaning": "reporter",
+    "context": "shopping",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グラタン",
+    "reading": "グラタン",
+    "meaning": "gratin",
+    "context": "shopping",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "meaning": "announcer",
+    "context": "shopping",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "好み",
+    "reading": "このみ",
+    "meaning": "taste, preference",
+    "context": "shopping",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マナー",
+    "reading": "マナー",
+    "meaning": "manners",
+    "context": "shopping",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "異なる",
+    "reading": "ことなる",
+    "meaning": "to differ",
+    "context": "shopping",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お役立ち情報",
+    "reading": "おやくだちじょうほう",
+    "meaning": "useful information",
+    "context": "shopping",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "口コミ",
+    "reading": "くちコミ",
+    "meaning": "word of mouth",
+    "context": "shopping",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "比較する",
+    "reading": "ひかくする",
+    "meaning": "to make a comparison",
+    "context": "shopping",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "参考",
+    "reading": "さんこう",
+    "meaning": "reference",
+    "context": "shopping",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "写真立て",
+    "reading": "しゃしんたて",
+    "meaning": "photo frame",
+    "context": "shopping",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アドレス",
+    "reading": "アドレス",
+    "meaning": "address",
+    "context": "shopping",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バーゲン",
+    "reading": "バーゲン",
+    "meaning": "bargain sale",
+    "context": "shopping",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "品",
+    "reading": "しな",
+    "meaning": "product",
+    "context": "shopping",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お買い得",
+    "reading": "おかいどく",
+    "meaning": "bargain, good buy",
+    "context": "shopping",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイムセール",
+    "reading": "タイムセール",
+    "meaning": "time-limited sale, limited offer",
+    "context": "shopping",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "メンズ",
+    "reading": "メンズ",
+    "meaning": "men's",
+    "context": "shopping",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "薦める",
+    "reading": "すすめる",
+    "meaning": "to recommend",
+    "context": "shopping",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "来店する",
+    "reading": "らいてんする",
+    "meaning": "to visit a shop",
+    "context": "shopping",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "応募する",
+    "reading": "おうぼする",
+    "meaning": "to apply",
+    "context": "shopping",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国内",
+    "reading": "こくない",
+    "meaning": "domestic (in Japan)",
+    "context": "shopping",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "在住する",
+    "reading": "ざいじゅうする",
+    "meaning": "to reside",
+    "context": "shopping",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "よさ",
+    "reading": "よさ",
+    "meaning": "goodness (of), good points, merits",
+    "context": "shopping",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出入り口",
+    "reading": "でいりぐち",
+    "meaning": "door, entrance/exit",
+    "context": "shopping",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "好評",
+    "reading": "こうひょう",
+    "meaning": "popular, well-received",
+    "context": "shopping",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キャンペーン",
+    "reading": "キャンペーン",
+    "meaning": "(sales) campaign",
+    "context": "shopping",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "直し",
+    "reading": "なおし",
+    "meaning": "correction, do over",
+    "context": "shopping",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "裾",
+    "reading": "すそ",
+    "meaning": "hem",
+    "context": "shopping",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "2時間ほど",
+    "reading": "にじかんほど",
+    "meaning": "around (around 2 hours)",
+    "context": "shopping",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "4時以降",
+    "reading": "よじいこう",
+    "meaning": "after (after 4 o'clock)",
+    "context": "shopping",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あいにく",
+    "reading": "あいにく",
+    "meaning": "unfortunately",
+    "context": "shopping",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "待ち",
+    "reading": "まち",
+    "meaning": "waiting (for), waiting time",
+    "context": "shopping",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "福袋",
+    "reading": "ふくぶくろ",
+    "meaning": "lucky bag",
+    "context": "shopping",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ブランド",
+    "reading": "ブランド",
+    "meaning": "brand",
+    "context": "shopping",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フリーサイズ",
+    "reading": "フリーサイズ",
+    "meaning": "one size",
+    "context": "shopping",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交換する",
+    "reading": "こうかんする",
+    "meaning": "to exchange",
+    "context": "shopping",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "家電",
+    "reading": "かでん",
+    "meaning": "consumer electronics",
+    "context": "shopping",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "共有する",
+    "reading": "きょうゆうする",
+    "meaning": "to share",
+    "context": "shopping",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "洋品店",
+    "reading": "ようひんてん",
+    "meaning": "clothing store",
+    "context": "shopping",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ブラウス",
+    "reading": "ブラウス",
+    "meaning": "blouse",
+    "context": "shopping",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

@@ -654,5 +654,195 @@
       "dekiru-nihongo",
       "5000"
     ]
+  },
+  {
+    "word": "電車に乗ります",
+    "reading": "でんしゃにのります",
+    "meaning": "ride, get on a train",
+    "context": "station",
+    "frequencyRank": 76,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電車を降ります",
+    "reading": "でんしゃをおります",
+    "meaning": "get off a train",
+    "context": "station",
+    "frequencyRank": 77,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駅に着きます",
+    "reading": "えきにつきます",
+    "meaning": "arrive at the station",
+    "context": "station",
+    "frequencyRank": 78,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電車に遅れます",
+    "reading": "でんしゃにおくれます",
+    "meaning": "be late for a train",
+    "context": "station",
+    "frequencyRank": 79,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電車に間に合います",
+    "reading": "でんしゃにまにあいます",
+    "meaning": "be on time for a train",
+    "context": "station",
+    "frequencyRank": 80,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "今の電車",
+    "reading": "いまのでんしゃ",
+    "meaning": "the train which has just left",
+    "context": "station",
+    "frequencyRank": 81,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "のぞみ",
+    "reading": "のぞみ",
+    "meaning": "name of a Shinkansen train",
+    "context": "station",
+    "frequencyRank": 82,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "駅弁",
+    "reading": "えきべん",
+    "meaning": "boxed meal sold at train stations",
+    "context": "station",
+    "frequencyRank": 83,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "特急電車",
+    "reading": "とっきゅうでんしゃ",
+    "meaning": "limited express train",
+    "context": "station",
+    "frequencyRank": 84,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "乗り遅れる",
+    "reading": "のりおくれる",
+    "meaning": "to miss (a train/bus), to be left behind",
+    "context": "station",
+    "frequencyRank": 85,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フリー切符",
+    "reading": "フリーきっぷ",
+    "meaning": "unlimited ride ticket",
+    "context": "station",
+    "frequencyRank": 86,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "乗り降りする",
+    "reading": "のりおりする",
+    "meaning": "to hop on and hop off",
+    "context": "station",
+    "frequencyRank": 87,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上り",
+    "reading": "のぼり",
+    "meaning": "northbound",
+    "context": "station",
+    "frequencyRank": 88,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "列車",
+    "reading": "れっしゃ",
+    "meaning": "train (long-distance)",
+    "context": "station",
+    "frequencyRank": 89,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "停車する",
+    "reading": "ていしゃする",
+    "meaning": "to stop (train)",
+    "context": "station",
+    "frequencyRank": 90,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "車両",
+    "reading": "しゃりょう",
+    "meaning": "carriage",
+    "context": "station",
+    "frequencyRank": 91,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "内回り",
+    "reading": "うちまわり",
+    "meaning": "inner circle",
+    "context": "station",
+    "frequencyRank": 92,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見合わせる",
+    "reading": "みあわせる",
+    "meaning": "to postpone",
+    "context": "station",
+    "frequencyRank": 93,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "降ります",
+    "reading": "おります",
+    "meaning": "get off (a vehicle)",
+    "context": "station",
+    "frequencyRank": 94,
+    "tags": [
+      "minna-no-nihongo"
+    ]
   }
 ]

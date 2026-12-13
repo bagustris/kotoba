@@ -878,7 +878,7 @@
   },
   {
     "word": "製品",
-    "reading": "せいひｎ",
+    "reading": "せいひん",
     "meaning": "Products",
     "context": "workplace",
     "frequencyRank": 100,
@@ -1067,7 +1067,7 @@
     ]
   },
   {
-    "word": "し事をやめます",
+    "word": "仕事をやめます",
     "reading": "しごとをやめます",
     "meaning": "Retire",
     "context": "workplace",
@@ -1159,8 +1159,8 @@
     ]
   },
   {
-    "word": "働きすき",
-    "reading": "はたらきすき",
+    "word": "働きすぎ",
+    "reading": "はたらきすぎ",
     "meaning": "Working too much",
     "context": "workplace",
     "frequencyRank": 127,
@@ -1792,6 +1792,916 @@
     "meaning": "export (dictionary form)",
     "context": "workplace",
     "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "エンジニア",
+    "reading": "エンジニア",
+    "meaning": "engineer",
+    "context": "workplace",
+    "frequencyRank": 190,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会社をやめます",
+    "reading": "かいしゃをやめます",
+    "meaning": "quit or retire from a company",
+    "context": "workplace",
+    "frequencyRank": 191,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サラリーマン",
+    "reading": "サラリーマン",
+    "meaning": "salaried worker, office worker",
+    "context": "workplace",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning": "side job",
+    "context": "workplace",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "アルバイトをします",
+    "reading": "アルバイトをします",
+    "meaning": "work part time",
+    "context": "workplace",
+    "frequencyRank": 194,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ミーティング",
+    "reading": "ミーティング",
+    "meaning": "meeting",
+    "context": "workplace",
+    "frequencyRank": 195,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会社に勤めます",
+    "reading": "かいしゃにつとめます",
+    "meaning": "work for a company",
+    "context": "workplace",
+    "frequencyRank": 196,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "出勤する",
+    "reading": "しゅっきんする",
+    "meaning": "to go to work",
+    "context": "workplace",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "通勤する",
+    "reading": "つうきんする",
+    "meaning": "to commute",
+    "context": "workplace",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "職員",
+    "reading": "しょくいん",
+    "meaning": "member of staff",
+    "context": "workplace",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "朝礼",
+    "reading": "ちょうれい",
+    "meaning": "morning meeting",
+    "context": "workplace",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "職場",
+    "reading": "しょくば",
+    "meaning": "place of work",
+    "context": "workplace",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上司",
+    "reading": "じょうし",
+    "meaning": "boss, superior",
+    "context": "workplace",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入社する",
+    "reading": "にゅうしゃする",
+    "meaning": "to join a company",
+    "context": "workplace",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "持ち続ける",
+    "reading": "もちつづける",
+    "meaning": "to hold on to",
+    "context": "workplace",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学内",
+    "reading": "がくない",
+    "meaning": "on-campus",
+    "context": "workplace",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "活動的",
+    "reading": "かつどうてき",
+    "meaning": "active",
+    "context": "workplace",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "クライアント",
+    "reading": "クライアント",
+    "meaning": "client",
+    "context": "workplace",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "意向",
+    "reading": "いこう",
+    "meaning": "wishes",
+    "context": "workplace",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "営業部",
+    "reading": "えいぎょうぶ",
+    "meaning": "sales department",
+    "context": "workplace",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "配属する",
+    "reading": "はいぞくする",
+    "meaning": "to assign",
+    "context": "workplace",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "売り込む",
+    "reading": "うりこむ",
+    "meaning": "to make a sale/pitch",
+    "context": "workplace",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "部署",
+    "reading": "ぶしょ",
+    "meaning": "department",
+    "context": "workplace",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "社会的責任",
+    "reading": "しゃかいてきせきにん",
+    "meaning": "CSR (Corporate Social Responsibility)",
+    "context": "workplace",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "利益",
+    "reading": "りえき",
+    "meaning": "profits",
+    "context": "workplace",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "果たす",
+    "reading": "はたす",
+    "meaning": "to play (a role)",
+    "context": "workplace",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "里山",
+    "reading": "さとやま",
+    "meaning": "woodland in the countryside",
+    "context": "workplace",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "雑木林",
+    "reading": "ぞうきばやし",
+    "meaning": "copse",
+    "context": "workplace",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かつて",
+    "reading": "かつて",
+    "meaning": "in the past",
+    "context": "workplace",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "農村",
+    "reading": "のうそん",
+    "meaning": "farming village",
+    "context": "workplace",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手入れする",
+    "reading": "ていれする",
+    "meaning": "to maintain",
+    "context": "workplace",
+    "frequencyRank": 220,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "保つ",
+    "reading": "たもつ",
+    "meaning": "to preserve",
+    "context": "workplace",
+    "frequencyRank": 221,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "荒れる",
+    "reading": "あれる",
+    "meaning": "to run wild",
+    "context": "workplace",
+    "frequencyRank": 222,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "恵み",
+    "reading": "めぐみ",
+    "meaning": "blessings",
+    "context": "workplace",
+    "frequencyRank": 223,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "植林する",
+    "reading": "しょくりんする",
+    "meaning": "tree planting",
+    "context": "workplace",
+    "frequencyRank": 224,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "草刈り",
+    "reading": "くさかり",
+    "meaning": "grass cutting",
+    "context": "workplace",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "伐採する",
+    "reading": "ばっさいする",
+    "meaning": "tree felling",
+    "context": "workplace",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "作業する",
+    "reading": "さぎょうする",
+    "meaning": "to work",
+    "context": "workplace",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そのうち",
+    "reading": "そのうち",
+    "meaning": "before long, one of these days, soon",
+    "context": "workplace",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かけがえのない",
+    "reading": "かけがえのない",
+    "meaning": "irreplaceable",
+    "context": "workplace",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飛び回る",
+    "reading": "とびまわる",
+    "meaning": "to fly around",
+    "context": "workplace",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "結び付ける",
+    "reading": "むすびつける",
+    "meaning": "to connect",
+    "context": "workplace",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "結ぶ",
+    "reading": "むすぶ",
+    "meaning": "to tie, to fasten, to connect",
+    "context": "workplace",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "親子",
+    "reading": "おやこ",
+    "meaning": "parent and child",
+    "context": "workplace",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "経済的",
+    "reading": "けいざいてき",
+    "meaning": "economically",
+    "context": "workplace",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自立する",
+    "reading": "じりつする",
+    "meaning": "to become independent",
+    "context": "workplace",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一人前",
+    "reading": "いちにんまえ",
+    "meaning": "someone who stands on one's own two feet",
+    "context": "workplace",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自己満足する",
+    "reading": "じこまんぞくする",
+    "meaning": "self-satisfaction",
+    "context": "workplace",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "押し付ける",
+    "reading": "おしつける",
+    "meaning": "to force (responsibility) onto someone",
+    "context": "workplace",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "セミナー",
+    "reading": "セミナー",
+    "meaning": "seminar",
+    "context": "workplace",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取り寄せる",
+    "reading": "とりよせる",
+    "meaning": "to send for",
+    "context": "workplace",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "採用する",
+    "reading": "さいようする",
+    "meaning": "to employ",
+    "context": "workplace",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国籍",
+    "reading": "こくせき",
+    "meaning": "nationality",
+    "context": "workplace",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "優秀",
+    "reading": "ゆうしゅう",
+    "meaning": "talented",
+    "context": "workplace",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "人材",
+    "reading": "じんざい",
+    "meaning": "personnel",
+    "context": "workplace",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "多様性",
+    "reading": "たようせい",
+    "meaning": "diversity",
+    "context": "workplace",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "高める",
+    "reading": "たかめる",
+    "meaning": "to raise, to enhance",
+    "context": "workplace",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "活性化する",
+    "reading": "かっせいかする",
+    "meaning": "to stimulate, to revitalize",
+    "context": "workplace",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "視野",
+    "reading": "しや",
+    "meaning": "(one's) horizons",
+    "context": "workplace",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "語学",
+    "reading": "ごがく",
+    "meaning": "languages",
+    "context": "workplace",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "専門的",
+    "reading": "せんもんてき",
+    "meaning": "specialized, professional, expert",
+    "context": "workplace",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "理解度",
+    "reading": "りかいど",
+    "meaning": "degree of understanding",
+    "context": "workplace",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "プラス",
+    "reading": "プラス",
+    "meaning": "positive",
+    "context": "workplace",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "こうした",
+    "reading": "こうした",
+    "meaning": "this kind of",
+    "context": "workplace",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自己PRする",
+    "reading": "じこピーアールする",
+    "meaning": "to promote oneself",
+    "context": "workplace",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "じっくり",
+    "reading": "じっくり",
+    "meaning": "carefully",
+    "context": "workplace",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "AI",
+    "reading": "エーアイ",
+    "meaning": "AI (artificial intelligence)",
+    "context": "workplace",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "口が悪い",
+    "reading": "くちがわるい",
+    "meaning": "sharp-tongued",
+    "context": "workplace",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "エントリーシート",
+    "reading": "エントリーシート",
+    "meaning": "entry sheet",
+    "context": "workplace",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "動機",
+    "reading": "どうき",
+    "meaning": "motivation",
+    "context": "workplace",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "強み",
+    "reading": "つよみ",
+    "meaning": "strengths",
+    "context": "workplace",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "価値",
+    "reading": "かち",
+    "meaning": "value",
+    "context": "workplace",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "価値観",
+    "reading": "かちかん",
+    "meaning": "sense (sense of values)",
+    "context": "workplace",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "OB",
+    "reading": "オービー",
+    "meaning": "alumnus (Old Boy)",
+    "context": "workplace",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "OG",
+    "reading": "オージー",
+    "meaning": "alumna (Old Girl)",
+    "context": "workplace",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "インターンシップ",
+    "reading": "インターンシップ",
+    "meaning": "internship",
+    "context": "workplace",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実感する",
+    "reading": "じっかんする",
+    "meaning": "to actually feel",
+    "context": "workplace",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "何がなんでも",
+    "reading": "なにがなんでも",
+    "meaning": "whatever happens",
+    "context": "workplace",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "戦う",
+    "reading": "たたかう",
+    "meaning": "to fight",
+    "context": "workplace",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "依頼する",
+    "reading": "いらいする",
+    "meaning": "to request",
+    "context": "workplace",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "宛先",
+    "reading": "あてさき",
+    "meaning": "to (recipient)",
+    "context": "workplace",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "添付する",
+    "reading": "てんぷする",
+    "meaning": "to attach",
+    "context": "workplace",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご無沙汰しております",
+    "reading": "ごぶさたしております",
+    "meaning": "Sorry I haven't been in touch for a long time.",
+    "context": "workplace",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "貴社",
+    "reading": "きしゃ",
+    "meaning": "your company (honorific)",
+    "context": "workplace",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "就職活動する",
+    "reading": "しゅうしょくかつどうする",
+    "meaning": "to job-hunt",
+    "context": "workplace",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "評価する",
+    "reading": "ひょうかする",
+    "meaning": "to appreciate",
+    "context": "workplace",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "完成する",
+    "reading": "かんせいする",
+    "meaning": "to complete",
+    "context": "workplace",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "完成品",
+    "reading": "かんせいひん",
+    "meaning": "item",
+    "context": "workplace",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "品質",
+    "reading": "ひんしつ",
+    "meaning": "quality",
+    "context": "workplace",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "工事する",
+    "reading": "こうじする",
+    "meaning": "to construct",
+    "context": "workplace",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "立てる",
+    "reading": "たてる",
+    "meaning": "to make (noise)",
+    "context": "workplace",
+    "frequencyRank": 280,
     "tags": [
       "dekiru-nihongo"
     ]

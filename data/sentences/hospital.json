@@ -830,8 +830,8 @@
   {
     "sentence": "退院前に、沐浴の練習をする時間を作ります。",
     "target": "沐浴",
-    "reading": "もくよ",
-    "fullReading": "たいいんまえに、もくよのれんしゅうをするじかんをつくります。",
+    "reading": "もくよく",
+    "fullReading": "たいいんまえに、もくよくのれんしゅうをするじかんをつくります。",
     "meaning": "bathing a newborn",
     "translation": "Before discharge, we set aside time to practice bathing the baby.",
     "context": "hospital"
@@ -1034,8 +1034,8 @@
   {
     "sentence": "おなかが痛いんです。胃腸薬をください。",
     "target": "おなかが痛い",
-    "reading": "おなかが痛い",
-    "fullReading": "おなかが痛いんです。胃腸薬をください。",
+    "reading": "おなかがいたい",
+    "fullReading": "おなかがいたいんです。胃腸薬をください。",
     "meaning": "have a Stomachache",
     "translation": "My stomach hurts. Can I have some stomach medicine?",
     "context": "hospital",
@@ -1083,7 +1083,7 @@
   {
     "sentence": "盲腸のようですね。",
     "target": "盲腸",
-    "reading": "むちょう",
+    "reading": "もうちょう",
     "fullReading": "盲腸のようですね。",
     "meaning": "Appendicitis",
     "translation": "I believe you have appendicitis.",
@@ -1105,7 +1105,7 @@
   {
     "sentence": "転んで足を骨折し、外科に通っています。",
     "target": "骨折",
-    "reading": "こつせつ",
+    "reading": "こっせつ",
     "fullReading": "ころんであしをおって、げかにかよっています。",
     "meaning": "Bone Fracture",
     "translation": "I fell and broke my leg; I go to the surgery department.",

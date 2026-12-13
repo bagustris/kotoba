@@ -2809,7 +2809,7 @@
   {
     "sentence": "明日はお弁当を持って行く。",
     "target": "弁当",
-    "reading": "べんと",
+    "reading": "べんとう",
     "fullReading": "あしたはおべんとうをもっていく。",
     "meaning": "Lunch Box",
     "translation": "Tomorrow I will take a bento with me.",
@@ -3425,6 +3425,42 @@
     "target": "ミカン",
     "reading": "みかん",
     "meaning": "tangerine",
+    "context": "cooking"
+  },
+  {
+    "sentence": "あの店でパンを買いました。",
+    "target": "パン",
+    "reading": "パン",
+    "fullReading": "あのみせでパンをかいました。",
+    "meaning": "bread",
+    "translation": "I bought bread at that store.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "インスタントラーメン博物館で、自分のカップラーメンを作りました。",
+    "target": "カップラーメン",
+    "reading": "カップラーメン",
+    "fullReading": "いんすたんとらーめんはくぶつかんで、じぶんのかっぷらーめんをつくりました。",
+    "meaning": "instant Chinese noodles sold in a ready-to-use disposable container",
+    "translation": "I made my own cup of instant noodles at the Instant Noodles Museum.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "この店ではアジア食材が買えます。",
+    "target": "食材",
+    "reading": "しょくざい",
+    "fullReading": "このみせではアジアしょくざいがかえます。",
+    "meaning": "ingredients",
+    "translation": "You can buy Asian ingredients at this store.",
+    "context": "cooking"
+  },
+  {
+    "sentence": "新しいレシピに挑戦するときは、まず材料をそろえます。",
+    "target": "レシピ",
+    "reading": "レシピ",
+    "fullReading": "あたらしいレシピにちょうせんするときは、まずざいりょうをそろえます。",
+    "meaning": "recipe",
+    "translation": "When taking on a new recipe, first you gather the ingredients.",
     "context": "cooking"
   }
 ]

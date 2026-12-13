@@ -1394,8 +1394,8 @@
     ]
   },
   {
-    "word": "おじいさん<br>おじいちゃん",
-    "reading": "おじいさん<br>おじいちゃん",
+    "word": "おじいさん／おじいちゃん",
+    "reading": "おじいさん／おじいちゃん",
     "meaning": "Grandfather / Old man",
     "context": "relationships",
     "frequencyRank": 160,
@@ -1404,8 +1404,8 @@
     ]
   },
   {
-    "word": "おばあさん<br>おばあちゃん",
-    "reading": "おばあさん<br>おばあちゃん",
+    "word": "おばあさん／おばあちゃん",
+    "reading": "おばあさん／おばあちゃん",
     "meaning": "Grandmother/ Old woman",
     "context": "relationships",
     "frequencyRank": 161,
@@ -1456,8 +1456,8 @@
     ]
   },
   {
-    "word": "それわいけませんね",
-    "reading": "それわいけあせんね",
+    "word": "それはいけませんね",
+    "reading": "それはいけませんね",
     "meaning": "That's too bad",
     "context": "relationships",
     "frequencyRank": 166,
@@ -2081,21 +2081,11 @@
     ]
   },
   {
-    "word": "育てります",
-    "reading": "そだてります",
-    "meaning": "To bring up",
-    "context": "relationships",
-    "frequencyRank": 227,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
     "word": "笑顔",
     "reading": "えがお",
     "meaning": "smile",
     "context": "relationships",
-    "frequencyRank": 228,
+    "frequencyRank": 227,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2106,7 +2096,7 @@
     "reading": "こうりゅうかい",
     "meaning": "(cultural) exchange meeting",
     "context": "relationships",
-    "frequencyRank": 229,
+    "frequencyRank": 228,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2116,7 +2106,7 @@
     "reading": "しつれい",
     "meaning": "rude, impolite",
     "context": "relationships",
-    "frequencyRank": 230,
+    "frequencyRank": 229,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2127,7 +2117,7 @@
     "reading": "おじゃまします",
     "meaning": "excuse me for interrupting, excuse me for intruding",
     "context": "relationships",
-    "frequencyRank": 231,
+    "frequencyRank": 230,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2137,7 +2127,7 @@
     "reading": "よくいらっしゃいました",
     "meaning": "thank you for coming",
     "context": "relationships",
-    "frequencyRank": 232,
+    "frequencyRank": 231,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2147,7 +2137,7 @@
     "reading": "くるまでうちまでおくる",
     "meaning": "take someone home by car",
     "context": "relationships",
-    "frequencyRank": 233,
+    "frequencyRank": 232,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2157,7 +2147,7 @@
     "reading": "つれていく",
     "meaning": "take someone along",
     "context": "relationships",
-    "frequencyRank": 234,
+    "frequencyRank": 233,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2167,7 +2157,7 @@
     "reading": "ゆずる",
     "meaning": "pass on, transfer to",
     "context": "relationships",
-    "frequencyRank": 235,
+    "frequencyRank": 234,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2178,7 +2168,7 @@
     "reading": "たすける",
     "meaning": "help, save",
     "context": "relationships",
-    "frequencyRank": 236,
+    "frequencyRank": 235,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2189,7 +2179,7 @@
     "reading": "むかえにくる",
     "meaning": "come get (someone)",
     "context": "relationships",
-    "frequencyRank": 237,
+    "frequencyRank": 236,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2199,7 +2189,7 @@
     "reading": "おれい",
     "meaning": "thanks, appreciation",
     "context": "relationships",
-    "frequencyRank": 238,
+    "frequencyRank": 237,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2209,7 +2199,7 @@
     "reading": "いただく",
     "meaning": "(gratefully) receive (humble language referring to oneself)",
     "context": "relationships",
-    "frequencyRank": 239,
+    "frequencyRank": 238,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2220,7 +2210,7 @@
     "reading": "くださる",
     "meaning": "(gratefully) receive from someone (respectful language referring to someone else)",
     "context": "relationships",
-    "frequencyRank": 240,
+    "frequencyRank": 239,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2231,7 +2221,7 @@
     "reading": "あいさつする",
     "meaning": "greet",
     "context": "relationships",
-    "frequencyRank": 241,
+    "frequencyRank": 240,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2241,7 +2231,7 @@
     "reading": "おじいさん",
     "meaning": "an old man",
     "context": "relationships",
-    "frequencyRank": 242,
+    "frequencyRank": 241,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2251,7 +2241,7 @@
     "reading": "おばあさん",
     "meaning": "an old woman",
     "context": "relationships",
-    "frequencyRank": 243,
+    "frequencyRank": 242,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2261,7 +2251,7 @@
     "reading": "さそう",
     "meaning": "invite, take out",
     "context": "relationships",
-    "frequencyRank": 244,
+    "frequencyRank": 243,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2272,7 +2262,7 @@
     "reading": "けんかする",
     "meaning": "argue",
     "context": "relationships",
-    "frequencyRank": 245,
+    "frequencyRank": 244,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2282,7 +2272,7 @@
     "reading": "しょうたいする",
     "meaning": "invite, ask",
     "context": "relationships",
-    "frequencyRank": 246,
+    "frequencyRank": 245,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2292,7 +2282,7 @@
     "reading": "はなしかける",
     "meaning": "talk to, speak to",
     "context": "relationships",
-    "frequencyRank": 247,
+    "frequencyRank": 246,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2303,7 +2293,7 @@
     "reading": "したしい",
     "meaning": "familiar, intimate",
     "context": "relationships",
-    "frequencyRank": 248,
+    "frequencyRank": 247,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2314,7 +2304,7 @@
     "reading": "くにのかのじょ／かれにあいたい",
     "meaning": "“I miss my girlfriend/boyfriend back home.”",
     "context": "relationships",
-    "frequencyRank": 249,
+    "frequencyRank": 248,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2324,7 +2314,7 @@
     "reading": "そだてる",
     "meaning": "raise (a child), bring up",
     "context": "relationships",
-    "frequencyRank": 250,
+    "frequencyRank": 249,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2335,7 +2325,7 @@
     "reading": "せいちょうする",
     "meaning": "grow, develop",
     "context": "relationships",
-    "frequencyRank": 251,
+    "frequencyRank": 250,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2345,7 +2335,7 @@
     "reading": "おや",
     "meaning": "parent",
     "context": "relationships",
-    "frequencyRank": 252,
+    "frequencyRank": 251,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2356,7 +2346,7 @@
     "reading": "ちちおや",
     "meaning": "father",
     "context": "relationships",
-    "frequencyRank": 253,
+    "frequencyRank": 252,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2367,7 +2357,7 @@
     "reading": "ははおや",
     "meaning": "mother",
     "context": "relationships",
-    "frequencyRank": 254,
+    "frequencyRank": 253,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2378,7 +2368,7 @@
     "reading": "さわぐ",
     "meaning": "be noisy, act up",
     "context": "relationships",
-    "frequencyRank": 255,
+    "frequencyRank": 254,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2389,7 +2379,7 @@
     "reading": "せわする",
     "meaning": "take care of",
     "context": "relationships",
-    "frequencyRank": 256,
+    "frequencyRank": 255,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2399,7 +2389,7 @@
     "reading": "しかる",
     "meaning": "scold",
     "context": "relationships",
-    "frequencyRank": 257,
+    "frequencyRank": 256,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -2410,7 +2400,7 @@
     "reading": "ほめる",
     "meaning": "praise (dictionary form)",
     "context": "relationships",
-    "frequencyRank": 258,
+    "frequencyRank": 257,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2420,7 +2410,7 @@
     "reading": "かんしゃする",
     "meaning": "thank, express appreciation",
     "context": "relationships",
-    "frequencyRank": 259,
+    "frequencyRank": 258,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -2430,10 +2420,1150 @@
     "reading": "おくる",
     "meaning": "give a gift",
     "context": "relationships",
-    "frequencyRank": 260,
+    "frequencyRank": 259,
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "人を送ります",
+    "reading": "ひとをおくります",
+    "meaning": "escort, go with someone",
+    "context": "relationships",
+    "frequencyRank": 260,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "うちのペット",
+    "reading": "うちのペット",
+    "meaning": "family pet",
+    "context": "relationships",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "うさぎ",
+    "reading": "うさぎ",
+    "meaning": "rabbit",
+    "context": "relationships",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "毛",
+    "reading": "け",
+    "meaning": "hair/ fur",
+    "context": "relationships",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しっぽ",
+    "reading": "しっぽ",
+    "meaning": "tail",
+    "context": "relationships",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "羽",
+    "reading": "はね",
+    "meaning": "feathers/ wings",
+    "context": "relationships",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "友達言葉",
+    "reading": "ともだちことば",
+    "meaning": "way of speaking (casual speech, baby talk)",
+    "context": "relationships",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "同年代",
+    "reading": "どうねんだい",
+    "meaning": "the same generation",
+    "context": "relationships",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "返る",
+    "reading": "かえる",
+    "meaning": "to come back",
+    "context": "relationships",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タメ口",
+    "reading": "タメぐち",
+    "meaning": "peer language",
+    "context": "relationships",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "違和感",
+    "reading": "いわかん",
+    "meaning": "uncomfortable feeling",
+    "context": "relationships",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "共通する",
+    "reading": "きょうつうする",
+    "meaning": "to share, to have in common",
+    "context": "relationships",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "対等",
+    "reading": "たいとう",
+    "meaning": "equal",
+    "context": "relationships",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "初対面",
+    "reading": "しょたいめん",
+    "meaning": "first meeting",
+    "context": "relationships",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイミング",
+    "reading": "タイミング",
+    "meaning": "timing",
+    "context": "relationships",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "分野",
+    "reading": "ぶんや",
+    "meaning": "field",
+    "context": "relationships",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "判断する",
+    "reading": "はんだんする",
+    "meaning": "to judge",
+    "context": "relationships",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "思い切って",
+    "reading": "おもいきって",
+    "meaning": "to take the plunge and",
+    "context": "relationships",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "世代",
+    "reading": "せだい",
+    "meaning": "generation",
+    "context": "relationships",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "超える",
+    "reading": "こえる",
+    "meaning": "to cross, to go beyond, to surpass",
+    "context": "relationships",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体験談",
+    "reading": "たいけんだん",
+    "meaning": "a talk, a recounting (of one's experiences)",
+    "context": "relationships",
+    "frequencyRank": 280,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "年代",
+    "reading": "ねんだい",
+    "meaning": "generation, age",
+    "context": "relationships",
+    "frequencyRank": 281,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グループ分け",
+    "reading": "グループわけ",
+    "meaning": "division (division into groups)",
+    "context": "relationships",
+    "frequencyRank": 282,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "年配",
+    "reading": "ねんぱい",
+    "meaning": "older",
+    "context": "relationships",
+    "frequencyRank": 283,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "勉強以外",
+    "reading": "べんきょういがい",
+    "meaning": "other than (other than studying)",
+    "context": "relationships",
+    "frequencyRank": 284,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "景気",
+    "reading": "けいき",
+    "meaning": "the economy",
+    "context": "relationships",
+    "frequencyRank": 285,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "都心",
+    "reading": "としん",
+    "meaning": "city centre",
+    "context": "relationships",
+    "frequencyRank": 286,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "努力する",
+    "reading": "どりょくする",
+    "meaning": "to make an effort",
+    "context": "relationships",
+    "frequencyRank": 287,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "当然",
+    "reading": "とうぜん",
+    "meaning": "reasonable, natural",
+    "context": "relationships",
+    "frequencyRank": 288,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "無駄遣いする",
+    "reading": "むだづかいする",
+    "meaning": "to waste, to squander",
+    "context": "relationships",
+    "frequencyRank": 289,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ブログ",
+    "reading": "ブログ",
+    "meaning": "blog",
+    "context": "relationships",
+    "frequencyRank": 290,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フットサル",
+    "reading": "フットサル",
+    "meaning": "futsal (indoor football)",
+    "context": "relationships",
+    "frequencyRank": 291,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "意外",
+    "reading": "いがい",
+    "meaning": "unexpected",
+    "context": "relationships",
+    "frequencyRank": 292,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "40代",
+    "reading": "よんじゅうだい",
+    "meaning": "generation/decade (40s)",
+    "context": "relationships",
+    "frequencyRank": 293,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お互い",
+    "reading": "おたがい",
+    "meaning": "mutual",
+    "context": "relationships",
+    "frequencyRank": 294,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "チームプレー",
+    "reading": "チームプレー",
+    "meaning": "team play",
+    "context": "relationships",
+    "frequencyRank": 295,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気がする",
+    "reading": "きがする",
+    "meaning": "to get the feeling that ...",
+    "context": "relationships",
+    "frequencyRank": 296,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "掛け声",
+    "reading": "かけごえ",
+    "meaning": "call, shout",
+    "context": "relationships",
+    "frequencyRank": 297,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "瞬間",
+    "reading": "しゅんかん",
+    "meaning": "moment",
+    "context": "relationships",
+    "frequencyRank": 298,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハイタッチする",
+    "reading": "ハイタッチする",
+    "meaning": "high five",
+    "context": "relationships",
+    "frequencyRank": 299,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出会い",
+    "reading": "であい",
+    "meaning": "encounter",
+    "context": "relationships",
+    "frequencyRank": 300,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出店する",
+    "reading": "しゅってんする",
+    "meaning": "to set up a stall",
+    "context": "relationships",
+    "frequencyRank": 301,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "中古",
+    "reading": "ちゅうこ",
+    "meaning": "used, second-hand",
+    "context": "relationships",
+    "frequencyRank": 302,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "介助犬",
+    "reading": "かいじょけん",
+    "meaning": "service dog",
+    "context": "relationships",
+    "frequencyRank": 303,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "育成する",
+    "reading": "いくせいする",
+    "meaning": "to train",
+    "context": "relationships",
+    "frequencyRank": 304,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "寄付金",
+    "reading": "きふきん",
+    "meaning": "money (donation)",
+    "context": "relationships",
+    "frequencyRank": 305,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "売り上げ",
+    "reading": "うりあげ",
+    "meaning": "sales",
+    "context": "relationships",
+    "frequencyRank": 306,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たまたま",
+    "reading": "たまたま",
+    "meaning": "by chance, unexpectedly",
+    "context": "relationships",
+    "frequencyRank": 307,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "今ごろ",
+    "reading": "いまごろ",
+    "meaning": "around this time",
+    "context": "relationships",
+    "frequencyRank": 308,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "団体",
+    "reading": "だんたい",
+    "meaning": "group",
+    "context": "relationships",
+    "frequencyRank": 309,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学園",
+    "reading": "がくえん",
+    "meaning": "school",
+    "context": "relationships",
+    "frequencyRank": 310,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学園祭",
+    "reading": "がくえんさい",
+    "meaning": "~ festival (school festival)",
+    "context": "relationships",
+    "frequencyRank": 311,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "苦しむ",
+    "reading": "くるしむ",
+    "meaning": "to suffer",
+    "context": "relationships",
+    "frequencyRank": 312,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "定年",
+    "reading": "ていねん",
+    "meaning": "retirement age",
+    "context": "relationships",
+    "frequencyRank": 313,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "退職する",
+    "reading": "たいしょくする",
+    "meaning": "to retire",
+    "context": "relationships",
+    "frequencyRank": 314,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "人見知りする",
+    "reading": "ひとみしりする",
+    "meaning": "to be uncomfortable around strangers",
+    "context": "relationships",
+    "frequencyRank": 315,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほう",
+    "reading": "ほう",
+    "meaning": "type (shy type)",
+    "context": "relationships",
+    "frequencyRank": 316,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "男同士",
+    "reading": "おとこどうし",
+    "meaning": "fellow ~s, companions [here: between (us) men]",
+    "context": "relationships",
+    "frequencyRank": 317,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "夢中",
+    "reading": "むちゅう",
+    "meaning": "to be engrossed",
+    "context": "relationships",
+    "frequencyRank": 318,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気象庁",
+    "reading": "きしょうちょう",
+    "meaning": "meteorological agency",
+    "context": "relationships",
+    "frequencyRank": 319,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "暖冬",
+    "reading": "だんとう",
+    "meaning": "mild winter",
+    "context": "relationships",
+    "frequencyRank": 320,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "親孝行する",
+    "reading": "おやこうこうする",
+    "meaning": "to be a good son/ daughter",
+    "context": "relationships",
+    "frequencyRank": 321,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイトル",
+    "reading": "タイトル",
+    "meaning": "title",
+    "context": "relationships",
+    "frequencyRank": 322,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "述べる",
+    "reading": "のべる",
+    "meaning": "to state",
+    "context": "relationships",
+    "frequencyRank": 323,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "包装する",
+    "reading": "ほうそうする",
+    "meaning": "to wrap",
+    "context": "relationships",
+    "frequencyRank": 324,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "仕方",
+    "reading": "しかた",
+    "meaning": "method, way",
+    "context": "relationships",
+    "frequencyRank": 325,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "任せる",
+    "reading": "まかせる",
+    "meaning": "to leave it up to (someone else)",
+    "context": "relationships",
+    "frequencyRank": 326,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ラッピングする",
+    "reading": "ラッピングする",
+    "meaning": "to gift-wrap",
+    "context": "relationships",
+    "frequencyRank": 327,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グッズ",
+    "reading": "グッズ",
+    "meaning": "goods",
+    "context": "relationships",
+    "frequencyRank": 328,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "貴族",
+    "reading": "きぞく",
+    "meaning": "aristocrat",
+    "context": "relationships",
+    "frequencyRank": 329,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "さらす",
+    "reading": "さらす",
+    "meaning": "to immerse",
+    "context": "relationships",
+    "frequencyRank": 330,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "当時",
+    "reading": "とうじ",
+    "meaning": "of the time, at that time",
+    "context": "relationships",
+    "frequencyRank": 331,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "高価",
+    "reading": "こうか",
+    "meaning": "highly-priced",
+    "context": "relationships",
+    "frequencyRank": 332,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "表れ",
+    "reading": "あらわれ",
+    "meaning": "expression",
+    "context": "relationships",
+    "frequencyRank": 333,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "破る",
+    "reading": "やぶる",
+    "meaning": "to rip",
+    "context": "relationships",
+    "frequencyRank": 334,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ブックカバー",
+    "reading": "ブックカバー",
+    "meaning": "book cover",
+    "context": "relationships",
+    "frequencyRank": 335,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あるいは",
+    "reading": "あるいは",
+    "meaning": "or",
+    "context": "relationships",
+    "frequencyRank": 336,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "含める",
+    "reading": "ふくめる",
+    "meaning": "to include",
+    "context": "relationships",
+    "frequencyRank": 337,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぐっと",
+    "reading": "ぐっと",
+    "meaning": "considerably",
+    "context": "relationships",
+    "frequencyRank": 338,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "来月末",
+    "reading": "らいげつまつ",
+    "meaning": "end (end of next month)",
+    "context": "relationships",
+    "frequencyRank": 339,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "全く",
+    "reading": "まったく",
+    "meaning": "(not) at all",
+    "context": "relationships",
+    "frequencyRank": 340,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "回収する",
+    "reading": "かいしゅうする",
+    "meaning": "to collect",
+    "context": "relationships",
+    "frequencyRank": 341,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ごみ置き場",
+    "reading": "ごみおきば",
+    "meaning": "place to put something (trash collection point)",
+    "context": "relationships",
+    "frequencyRank": 342,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "色違い",
+    "reading": "いろちがい",
+    "meaning": "a different color",
+    "context": "relationships",
+    "frequencyRank": 343,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "オープンキャンパス",
+    "reading": "オープンキャンパス",
+    "meaning": "campus open day",
+    "context": "relationships",
+    "frequencyRank": 344,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一時帰国",
+    "reading": "いちじきこく",
+    "meaning": "a trip to one's home country",
+    "context": "relationships",
+    "frequencyRank": 345,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "伝わる",
+    "reading": "つたわる",
+    "meaning": "to communicate",
+    "context": "relationships",
+    "frequencyRank": 346,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "縦",
+    "reading": "たて",
+    "meaning": "length",
+    "context": "relationships",
+    "frequencyRank": 347,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "18センチ",
+    "reading": "じゅうはっセンチ",
+    "meaning": "cm (18cm)",
+    "context": "relationships",
+    "frequencyRank": 348,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "堅い",
+    "reading": "かたい",
+    "meaning": "rigid, stiff, formal (greeting)",
+    "context": "relationships",
+    "frequencyRank": 349,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "本題",
+    "reading": "ほんだい",
+    "meaning": "main theme",
+    "context": "relationships",
+    "frequencyRank": 350,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手書き",
+    "reading": "てがき",
+    "meaning": "handwritten",
+    "context": "relationships",
+    "frequencyRank": 351,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気が利く",
+    "reading": "きがきく",
+    "meaning": "thoughtful",
+    "context": "relationships",
+    "frequencyRank": 352,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "印刷する",
+    "reading": "いんさつする",
+    "meaning": "to print",
+    "context": "relationships",
+    "frequencyRank": 353,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "済ませる",
+    "reading": "すませる",
+    "meaning": "to get something done with, over with",
+    "context": "relationships",
+    "frequencyRank": 354,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "思い",
+    "reading": "おもい",
+    "meaning": "thoughts",
+    "context": "relationships",
+    "frequencyRank": 355,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "近況",
+    "reading": "きんきょう",
+    "meaning": "how you are doing, what you have been doing lately",
+    "context": "relationships",
+    "frequencyRank": 356,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お久しぶりです",
+    "reading": "おひさしぶりです",
+    "meaning": "It's been a long time.",
+    "context": "relationships",
+    "frequencyRank": 357,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "相変わらず",
+    "reading": "あいかわらず",
+    "meaning": "as ever",
+    "context": "relationships",
+    "frequencyRank": 358,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ちょっとした",
+    "reading": "ちょっとした",
+    "meaning": "a little",
+    "context": "relationships",
+    "frequencyRank": 359,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一言",
+    "reading": "ひとこと",
+    "meaning": "a note",
+    "context": "relationships",
+    "frequencyRank": 360,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "添える",
+    "reading": "そえる",
+    "meaning": "to include, to attach",
+    "context": "relationships",
+    "frequencyRank": 361,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "愚痴",
+    "reading": "ぐち",
+    "meaning": "complaint",
+    "context": "relationships",
+    "frequencyRank": 362,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "平気",
+    "reading": "へいき",
+    "meaning": "without giving it a second thought",
+    "context": "relationships",
+    "frequencyRank": 363,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サプライズパーティー",
+    "reading": "サプライズパーティー",
+    "meaning": "surprise party",
+    "context": "relationships",
+    "frequencyRank": 364,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "言葉遣い",
+    "reading": "ことばづかい",
+    "meaning": "use of language",
+    "context": "relationships",
+    "frequencyRank": 365,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "間違う",
+    "reading": "まちがう",
+    "meaning": "to make a mistake",
+    "context": "relationships",
+    "frequencyRank": 366,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "わざわざ",
+    "reading": "わざわざ",
+    "meaning": "purposely",
+    "context": "relationships",
+    "frequencyRank": 367,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "口うるさい",
+    "reading": "くちうるさい",
+    "meaning": "nagging, critical",
+    "context": "relationships",
+    "frequencyRank": 368,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "励ます",
+    "reading": "はげます",
+    "meaning": "to encourage",
+    "context": "relationships",
+    "frequencyRank": 369,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "倒す",
+    "reading": "たおす",
+    "meaning": "to knock over",
+    "context": "relationships",
+    "frequencyRank": 370,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "本気",
+    "reading": "ほんき",
+    "meaning": "for real",
+    "context": "relationships",
+    "frequencyRank": 371,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "わざと",
+    "reading": "わざと",
+    "meaning": "on purpose",
+    "context": "relationships",
+    "frequencyRank": 372,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "詫び",
+    "reading": "わび",
+    "meaning": "apology",
+    "context": "relationships",
+    "frequencyRank": 373,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

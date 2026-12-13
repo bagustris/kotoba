@@ -1099,7 +1099,7 @@
   },
   {
     "word": "かまいません",
-    "reading": "べつにかまいません",
+    "reading": "かまいません",
     "meaning": "No problem.",
     "context": "work-communication",
     "frequencyRank": 133
@@ -1531,7 +1531,7 @@
   },
   {
     "word": "反対",
-    "reading": "たんたい",
+    "reading": "はんたい",
     "meaning": "Objection, opposition",
     "context": "work-communication",
     "frequencyRank": 178,
@@ -1571,8 +1571,8 @@
     ]
   },
   {
-    "word": "ご覧にあります",
-    "reading": "ごらんにあります",
+    "word": "ご覧になります",
+    "reading": "ごらんになります",
     "meaning": "See, Look at (respectful)",
     "context": "work-communication",
     "frequencyRank": 182,
@@ -1953,6 +1953,176 @@
     "frequencyRank": 219,
     "tags": [
       "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご苦労さま",
+    "reading": "ごくろうさま",
+    "meaning": "Thank you for your hard work",
+    "context": "work-communication",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何かご希望がありますか",
+    "reading": "なにかごきぼうがありますか",
+    "meaning": "Do you have any requests?",
+    "context": "work-communication",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ミュージカル",
+    "reading": "ミュージカル",
+    "meaning": "musical",
+    "context": "work-communication",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これはいいですね",
+    "reading": "これはいいですね",
+    "meaning": "That's a good idea, that sounds nice",
+    "context": "work-communication",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ブロードウエイ",
+    "reading": "ブロードウエイ",
+    "meaning": "Broadway",
+    "context": "work-communication",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "席を外します",
+    "reading": "せきをはずします",
+    "meaning": "be away from one's desk",
+    "context": "work-communication",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ファイト",
+    "reading": "ファイト",
+    "meaning": "fight",
+    "context": "work-communication",
+    "frequencyRank": 226,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "マーク",
+    "reading": "マーク",
+    "meaning": "mark",
+    "context": "work-communication",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ボール",
+    "reading": "ボール",
+    "meaning": "ball",
+    "context": "work-communication",
+    "frequencyRank": 228,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あと～",
+    "reading": "あと～",
+    "meaning": "~ left",
+    "context": "work-communication",
+    "frequencyRank": 229,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "危篤",
+    "reading": "きとく",
+    "meaning": "in a critical condition",
+    "context": "work-communication",
+    "frequencyRank": 230,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いすに掛けます",
+    "reading": "いすにかけます",
+    "meaning": "sit on a chair",
+    "context": "work-communication",
+    "frequencyRank": 231,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あいさつをします",
+    "reading": "あいさつをします",
+    "meaning": "to greet, give an address",
+    "context": "work-communication",
+    "frequencyRank": 232,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～でいらっしゃいます",
+    "reading": "～でいらっしゃいます",
+    "meaning": "be (respectful)",
+    "context": "work-communication",
+    "frequencyRank": 233,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大江健三郎",
+    "reading": "おおえけんざぶろう",
+    "meaning": "Japanese novelist (1935-)",
+    "context": "work-communication",
+    "frequencyRank": 234,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "東京大学",
+    "reading": "とうきょうだいがく",
+    "meaning": "Tokyo University",
+    "context": "work-communication",
+    "frequencyRank": 235,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ノーベル文学賞",
+    "reading": "ノーベルぶんがくしょう",
+    "meaning": "Nobel Prize for literature",
+    "context": "work-communication",
+    "frequencyRank": 236,
+    "tags": [
+      "minna-no-nihongo"
     ]
   }
 ]

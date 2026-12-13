@@ -880,5 +880,545 @@
       "dekiru-nihongo",
       "5000"
     ]
+  },
+  {
+    "word": "ハンサム",
+    "reading": "ハンサム",
+    "meaning": "handsome",
+    "context": "descriptive-qualities",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "とても",
+    "reading": "とても",
+    "meaning": "very",
+    "context": "descriptive-qualities",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あまり",
+    "reading": "あまり",
+    "meaning": "not so (used with negatives)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "速く",
+    "reading": "はやく",
+    "meaning": "early, quickly, fast",
+    "context": "descriptive-qualities",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "早い",
+    "reading": "はやい",
+    "meaning": "fast, early",
+    "context": "descriptive-qualities",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人が多い",
+    "reading": "ひとがおおい",
+    "meaning": "many people",
+    "context": "descriptive-qualities",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人が少ない",
+    "reading": "ひとがすくない",
+    "meaning": "few people",
+    "context": "descriptive-qualities",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "初めて",
+    "reading": "はじめて",
+    "meaning": "for the first time",
+    "context": "descriptive-qualities",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "なかなか",
+    "reading": "なかなか",
+    "meaning": "not easily (used with negatives)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "meaning": "not in the least (used with negatives)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やわらか",
+    "reading": "やわらか",
+    "meaning": "soft",
+    "context": "descriptive-qualities",
+    "frequencyRank": 94,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たっぷり",
+    "reading": "たっぷり",
+    "meaning": "full of",
+    "context": "descriptive-qualities",
+    "frequencyRank": 95,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "重大",
+    "reading": "じゅうだい",
+    "meaning": "major, important",
+    "context": "descriptive-qualities",
+    "frequencyRank": 96,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "新た",
+    "reading": "あらた",
+    "meaning": "new, fresh (formal)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 97,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "重要",
+    "reading": "じゅうよう",
+    "meaning": "important",
+    "context": "descriptive-qualities",
+    "frequencyRank": 98,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "長め",
+    "reading": "ながめ",
+    "meaning": "longish, extended",
+    "context": "descriptive-qualities",
+    "frequencyRank": 99,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "有効",
+    "reading": "ゆうこう",
+    "meaning": "efficient",
+    "context": "descriptive-qualities",
+    "frequencyRank": 100,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "貴重",
+    "reading": "きちょう",
+    "meaning": "precious",
+    "context": "descriptive-qualities",
+    "frequencyRank": 101,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "定期的",
+    "reading": "ていきてき",
+    "meaning": "regular",
+    "context": "descriptive-qualities",
+    "frequencyRank": 102,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "格安",
+    "reading": "かくやす",
+    "meaning": "cheap, reasonable",
+    "context": "descriptive-qualities",
+    "frequencyRank": 103,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手軽",
+    "reading": "てがる",
+    "meaning": "easy, casual, offhand",
+    "context": "descriptive-qualities",
+    "frequencyRank": 104,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気軽",
+    "reading": "きがる",
+    "meaning": "casual, lighthearted",
+    "context": "descriptive-qualities",
+    "frequencyRank": 105,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "斜め",
+    "reading": "ななめ",
+    "meaning": "diagonally",
+    "context": "descriptive-qualities",
+    "frequencyRank": 106,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "快適",
+    "reading": "かいてき",
+    "meaning": "comfortably",
+    "context": "descriptive-qualities",
+    "frequencyRank": 107,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaning": "thriving",
+    "context": "descriptive-qualities",
+    "frequencyRank": 108,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "若々しい",
+    "reading": "わかわかしい",
+    "meaning": "youthful",
+    "context": "descriptive-qualities",
+    "frequencyRank": 109,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "立派",
+    "reading": "りっぱ",
+    "meaning": "splendid, elegant",
+    "context": "descriptive-qualities",
+    "frequencyRank": 110,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "細長い",
+    "reading": "ほそながい",
+    "meaning": "long and thin",
+    "context": "descriptive-qualities",
+    "frequencyRank": 111,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "快い",
+    "reading": "こころよい",
+    "meaning": "pleasant",
+    "context": "descriptive-qualities",
+    "frequencyRank": 112,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一般的",
+    "reading": "いっぱんてき",
+    "meaning": "typical",
+    "context": "descriptive-qualities",
+    "frequencyRank": 113,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "適度",
+    "reading": "てきど",
+    "meaning": "moderate",
+    "context": "descriptive-qualities",
+    "frequencyRank": 114,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "完全",
+    "reading": "かんぜん",
+    "meaning": "completely",
+    "context": "descriptive-qualities",
+    "frequencyRank": 115,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不規則",
+    "reading": "ふきそく",
+    "meaning": "irregular",
+    "context": "descriptive-qualities",
+    "frequencyRank": 116,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "健康的",
+    "reading": "けんこうてき",
+    "meaning": "healthy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 117,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ユニーク",
+    "reading": "ユニーク",
+    "meaning": "unique",
+    "context": "descriptive-qualities",
+    "frequencyRank": 118,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "豊富",
+    "reading": "ほうふ",
+    "meaning": "plenty",
+    "context": "descriptive-qualities",
+    "frequencyRank": 119,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "正確",
+    "reading": "せいかく",
+    "meaning": "accurate",
+    "context": "descriptive-qualities",
+    "frequencyRank": 120,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "安易",
+    "reading": "あんい",
+    "meaning": "easy, simple, careless",
+    "context": "descriptive-qualities",
+    "frequencyRank": 121,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "慎重",
+    "reading": "しんちょう",
+    "meaning": "cautious",
+    "context": "descriptive-qualities",
+    "frequencyRank": 122,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不要",
+    "reading": "ふよう",
+    "meaning": "unwanted",
+    "context": "descriptive-qualities",
+    "frequencyRank": 123,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "同様",
+    "reading": "どうよう",
+    "meaning": "same",
+    "context": "descriptive-qualities",
+    "frequencyRank": 124,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "順調",
+    "reading": "じゅんちょう",
+    "meaning": "going well, doing OK, running smoothly",
+    "context": "descriptive-qualities",
+    "frequencyRank": 125,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "深刻",
+    "reading": "しんこく",
+    "meaning": "serious",
+    "context": "descriptive-qualities",
+    "frequencyRank": 126,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "大型",
+    "reading": "おおがた",
+    "meaning": "large-scale",
+    "context": "descriptive-qualities",
+    "frequencyRank": 127,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "愛らしい",
+    "reading": "あいらしい",
+    "meaning": "endearing",
+    "context": "descriptive-qualities",
+    "frequencyRank": 128,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "安定的",
+    "reading": "あんていてき",
+    "meaning": "stable",
+    "context": "descriptive-qualities",
+    "frequencyRank": 129,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "主要",
+    "reading": "しゅよう",
+    "meaning": "primary, main, chief",
+    "context": "descriptive-qualities",
+    "frequencyRank": 130,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "可能",
+    "reading": "かのう",
+    "meaning": "possibility",
+    "context": "descriptive-qualities",
+    "frequencyRank": 131,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "画期的",
+    "reading": "かっきてき",
+    "meaning": "ground-breaking",
+    "context": "descriptive-qualities",
+    "frequencyRank": 132,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "主観的",
+    "reading": "しゅかんてき",
+    "meaning": "subjective",
+    "context": "descriptive-qualities",
+    "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "客観的",
+    "reading": "きゃっかんてき",
+    "meaning": "objective",
+    "context": "descriptive-qualities",
+    "frequencyRank": 134,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "質的",
+    "reading": "しつてき",
+    "meaning": "qualitative",
+    "context": "descriptive-qualities",
+    "frequencyRank": 135,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "曖昧",
+    "reading": "あいまい",
+    "meaning": "vague",
+    "context": "descriptive-qualities",
+    "frequencyRank": 136,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "確実",
+    "reading": "かくじつ",
+    "meaning": "steadily",
+    "context": "descriptive-qualities",
+    "frequencyRank": 137,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

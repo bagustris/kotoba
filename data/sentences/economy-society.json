@@ -1,0 +1,114 @@
+[
+  {
+    "sentence": "髪型はこんな感じでお願いします。",
+    "target": "髪型",
+    "reading": "かみがた",
+    "fullReading": "かみがたはこんなかんじでおねがいします。",
+    "meaning": "hairstyle",
+    "translation": "Please make my hairstyle like this.",
+    "context": "economy-society",
+    "source": "irodori2-l14",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "お客様、何名様ですか？",
+    "target": "何名様",
+    "reading": "なんめいさま",
+    "fullReading": "おきゃくさま、なんめいさまですか？",
+    "meaning": "how many people (polite)",
+    "translation": "Sir/Ma'am, how many in your party?",
+    "context": "economy-society",
+    "source": "irodori2-l3",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "家族の健康が私の幸福です。",
+    "target": "幸福",
+    "reading": "こうふく",
+    "fullReading": "かぞくのけんこうがわたしのこうふくです。",
+    "meaning": "happiness",
+    "translation": "My family's health is my happiness.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "日本人の平均寿命は長いです。",
+    "target": "寿命",
+    "reading": "じゅみょう",
+    "fullReading": "にほんじんのへいきんじゅみょうはながいです。",
+    "meaning": "life expectancy",
+    "translation": "Japanese people have a long average life expectancy.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "所得が増えると税金も増えます。",
+    "target": "所得",
+    "reading": "しょとく",
+    "fullReading": "しょとくがふえるとぜいきんもふえます。",
+    "meaning": "income",
+    "translation": "When income rises, taxes rise too.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "誰にでも学ぶ権利があります。",
+    "target": "権利",
+    "reading": "けんり",
+    "fullReading": "だれにでもまなぶけんりがあります。",
+    "meaning": "rights, privileges",
+    "translation": "Everyone has the right to learn.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "授業で資本主義の歴史を勉強しました。",
+    "target": "資本主義",
+    "reading": "しほんしゅぎ",
+    "fullReading": "じゅぎょうでしほんしゅぎのれきしをべんきょうしました。",
+    "meaning": "capitalist",
+    "translation": "We studied the history of capitalism in class.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "テストの順位が少し上がりました。",
+    "target": "順位",
+    "reading": "じゅんい",
+    "fullReading": "テストのじゅんいがすこしあがりました。",
+    "meaning": "order",
+    "translation": "My rank on the test went up a little.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "このかばんは私のお気に入りです。",
+    "target": "お気に入り",
+    "reading": "おきにいり",
+    "fullReading": "このかばんはわたしのおきにいりです。",
+    "meaning": "favorite",
+    "translation": "This bag is my favorite.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "時間がないので、説明を省くことにしました。",
+    "target": "省く",
+    "reading": "はぶく",
+    "fullReading": "じかんがないので、せつめいをはぶくことにしました。",
+    "meaning": "to omit, to leave out, to reduce, to economize",
+    "translation": "We had no time, so we decided to skip the explanation.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "会社と給料について交渉することにしました。",
+    "target": "交渉する",
+    "reading": "こうしょうする",
+    "fullReading": "かいしゃときゅうりょうについてこうしょうすることにしました。",
+    "meaning": "to negotiate",
+    "translation": "I decided to negotiate my salary with the company.",
+    "context": "economy-society"
+  },
+  {
+    "sentence": "二つの店は値段を下げて競争することになりました。",
+    "target": "競争する",
+    "reading": "きょうそうする",
+    "fullReading": "ふたつのみせはねだんをさげてきょうそうすることになりました。",
+    "meaning": "to compete",
+    "translation": "The two shops ended up competing by lowering prices.",
+    "context": "economy-society"
+  }
+]

@@ -672,7 +672,7 @@
   {
     "sentence": "近くにコンビニがあって助かります。",
     "target": "助かります",
-    "reading": "たずかります",
+    "reading": "たすかります",
     "fullReading": "ちかくにコンビニがあってたすかります。",
     "meaning": "Be of help",
     "translation": "It's helpful that there's a convenience store nearby.",
@@ -701,7 +701,7 @@
   {
     "sentence": "書道の道具は全部こちらで用意しますから、だいじょうぶですよ。",
     "target": "用意します",
-    "reading": "よいします",
+    "reading": "よういします",
     "fullReading": "しょどうのどうぐはぜんぶこちらでよういしますから、だいじょうぶですよ。",
     "meaning": "Prepare",
     "translation": "It's okay, because all the calligraphy tooIs will be provided here.",
@@ -1098,5 +1098,74 @@
     "reading": "へる",
     "meaning": "decrease, reduce in number",
     "context": "daily-actions"
+  },
+  {
+    "sentence": "英語のニュースを聞き取るのは難しい。",
+    "target": "ニュース",
+    "reading": "ニュース",
+    "fullReading": "えいごのニュースをききとるのはむずかしい。",
+    "meaning": "news",
+    "translation": "It's difficult to catch English news by ear.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "燃えるごみは火曜日と金曜日に出します。",
+    "target": "燃えるごみ",
+    "reading": "もえるごみ",
+    "fullReading": "もえるごみはかようびときんようびにだします。",
+    "meaning": "burnable trash",
+    "translation": "I put out burnable waste on Tuesdays and Fridays.",
+    "context": "daily-actions",
+    "source": "irodori2-l15",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "海外ドラマは字幕付きで見ています。",
+    "target": "ドラマ",
+    "reading": "ドラマ",
+    "fullReading": "かいがいドラマはじまくつきでみています。",
+    "meaning": "drama",
+    "translation": "I watch foreign dramas with subtitles.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "時給よりも、働ける時間に希望があるんです。",
+    "target": "時給",
+    "reading": "じきゅう",
+    "fullReading": "じきゅうよりも、はたらけるじかんにきぼうがあるんです。",
+    "meaning": "hourly wage",
+    "translation": "More than hourly pay, I have preferences about when I can work.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "旅行の持ち物を、リストにしました。",
+    "target": "リスト",
+    "reading": "リスト",
+    "fullReading": "りょこうのもちものを、りすとにしました。",
+    "meaning": "list",
+    "translation": "I made a list of things to bring on the trip.",
+    "context": "daily-actions",
+    "source": "irodori2-l7",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "避難時刻をアラームに設定するのを忘れないでください。",
+    "target": "アラーム",
+    "reading": "アラーム",
+    "fullReading": "ひなんじこくをアラームにせっていするのをわすれないでください。",
+    "meaning": "alarm",
+    "translation": "Don't forget to set an alarm for the evacuation time.",
+    "context": "daily-actions"
+  },
+  {
+    "sentence": "ごみ箱は、キッチンの下にあります。",
+    "target": "キッチン",
+    "reading": "キッチン",
+    "fullReading": "ごみばこは、キッチンのしたにあります。",
+    "meaning": "kitchen",
+    "translation": "The trash can is under the kitchen counter.",
+    "context": "daily-actions",
+    "source": "irodori2-l10",
+    "note": "reconstructed"
   }
 ]

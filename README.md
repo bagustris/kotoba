@@ -128,6 +128,10 @@ Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
 
 - [Wiktionary: Appendix:1000 Japanese basic words](https://en.wiktionary.org/wiki/Appendix:1000_Japanese_basic_words)
 - [Wiktionary: Frequency lists/Japanese/5000 Most Frequent Words](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words)
+- [できる日本語 初級 本冊 / 中級 本冊【第2版】](https://www.alc.co.jp/) — ALC.
+  Word, reading and English gloss from the official English translation lists
+  (`7024083_list_English.pdf` and `7024085_list_English.pdf`), tagged
+  `dekiru-nihongo`. No example sentences are copied from these lists.
 - [IRODORI online course / いろどり 生活の日本語](https://www.irodori.jpf.go.jp/) —
   The Japan Foundation Japanese-Language Institute, Urawa. Word-level
   vocabulary of the `workplace` and `hobby` contexts comes from Lessons 1 and
@@ -169,7 +173,7 @@ Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
   the extracted words, not copied from any textbook.
 - [Minna no Nihongo vocabulary lists](https://github.com/bagustris/minna-no-nihongo)
   — imports missing vocabulary from its general-vocabulary, verb, and
-  adjective CSVs, now distributed across the situational and concept
+  adjective CSVs, and later from its per-lesson vocabulary tables, now distributed across the situational and concept
   contexts by meaning (originally its own `minna-no-nihongo` context, later
   folded into a single oversized `core-vocabulary` context; entries are
   still tagged `minna-no-nihongo` via the word `tags` field). Its examples reuse existing
@@ -179,7 +183,7 @@ Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
   for its complete attribution.
 - [Wiktionary: Frequency lists/Japanese/5000 Most Frequent Words](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words)
   — a `5000` word `tag` marks entries whose surface form appears on this
-  list (1,662 words across all contexts). Membership is a simple exact-form
+  list (1,662 words across all contexts, checked before the 2026.12.13 import). Membership is a simple exact-form
   match; no ranking data or the list itself is stored in this repo.
   Wiktionary content is CC BY-SA; see the warning below.
 - [Kanjium](https://github.com/mifunetoshiro/kanjium) — `data/pitch-accent.json`

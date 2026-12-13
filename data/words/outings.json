@@ -1649,7 +1649,7 @@
   },
   {
     "word": "外出します",
-    "reading": "がいしゅします",
+    "reading": "がいしゅつします",
     "meaning": "To go out",
     "context": "outings",
     "frequencyRank": 193,
@@ -1696,6 +1696,196 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "パーティー",
+    "reading": "パーティー",
+    "meaning": "party",
+    "context": "outings",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "また今度",
+    "reading": "またこんど",
+    "meaning": "Another time, then.",
+    "context": "outings",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焼き肉",
+    "reading": "やきにく",
+    "meaning": "grilled meat",
+    "context": "outings",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ラーメン",
+    "reading": "ラーメン",
+    "meaning": "ramen",
+    "context": "outings",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コメディー",
+    "reading": "コメディー",
+    "meaning": "comedy",
+    "context": "outings",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "客",
+    "reading": "きゃく",
+    "meaning": "guest/ customer",
+    "context": "outings",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "他",
+    "reading": "ほか",
+    "meaning": "other",
+    "context": "outings",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "持って帰る",
+    "reading": "もってかえる",
+    "meaning": "take home",
+    "context": "outings",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "集合する",
+    "reading": "しゅうごうする",
+    "meaning": "gather/ meet up",
+    "context": "outings",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "クマ",
+    "reading": "クマ",
+    "meaning": "bear",
+    "context": "outings",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コアラ",
+    "reading": "コアラ",
+    "meaning": "koala",
+    "context": "outings",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ペンギン",
+    "reading": "ペンギン",
+    "meaning": "penguin",
+    "context": "outings",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入り口",
+    "reading": "いりぐち",
+    "meaning": "entrance",
+    "context": "outings",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "観覧車",
+    "reading": "かんらんしゃ",
+    "meaning": "Ferris wheel",
+    "context": "outings",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meaning": "before long",
+    "context": "outings",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "本当だ",
+    "reading": "ほんとうだ",
+    "meaning": "correct/ right",
+    "context": "outings",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ジェットコースター",
+    "reading": "ジェットコースター",
+    "meaning": "roller coaster",
+    "context": "outings",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バスケットボール",
+    "reading": "バスケットボール",
+    "meaning": "basketball",
+    "context": "outings",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "毛糸",
+    "reading": "けいと",
+    "meaning": "wool",
+    "context": "outings",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

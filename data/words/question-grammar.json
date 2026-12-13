@@ -136,7 +136,7 @@
   },
   {
     "word": "いくら「～ても」",
-    "reading": "いくら「～でも」",
+    "reading": "いくら「～ても」",
     "meaning": "However~, even if~",
     "context": "question-grammar",
     "frequencyRank": 14,
@@ -450,6 +450,326 @@
     "frequencyRank": 44,
     "tags": [
       "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "これ",
+    "reading": "これ",
+    "meaning": "this (thing here)",
+    "context": "question-grammar",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それ",
+    "reading": "それ",
+    "meaning": "that (thing near you)",
+    "context": "question-grammar",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "この～",
+    "reading": "この～",
+    "meaning": "this ~, this ~ here",
+    "context": "question-grammar",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "その～",
+    "reading": "その～",
+    "meaning": "that ~, that ~ there",
+    "context": "question-grammar",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あの～",
+    "reading": "あの～",
+    "meaning": "that ~, that ~ over there",
+    "context": "question-grammar",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ここ",
+    "reading": "ここ",
+    "meaning": "here, this place",
+    "context": "question-grammar",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あそこ",
+    "reading": "あそこ",
+    "meaning": "that place over there",
+    "context": "question-grammar",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どこ",
+    "reading": "どこ",
+    "meaning": "where, what place?",
+    "context": "question-grammar",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あちら",
+    "reading": "あちら",
+    "meaning": "that way, that place over there (polite)",
+    "context": "question-grammar",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何曜日",
+    "reading": "なんようび",
+    "meaning": "what day of the week",
+    "context": "question-grammar",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～や～など",
+    "reading": "～や～など",
+    "meaning": "~, ~, and so on",
+    "context": "question-grammar",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうやって",
+    "reading": "どうやって",
+    "meaning": "in what way, how",
+    "context": "question-grammar",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どの～",
+    "reading": "どの～",
+    "meaning": "which ~ (used for three or more)",
+    "context": "question-grammar",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～までに",
+    "reading": "～までに",
+    "meaning": "before ~, by ~ (indicating time limit)",
+    "context": "question-grammar",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いくら～でも",
+    "reading": "いくら～でも",
+    "meaning": "however ~, even if ~",
+    "context": "question-grammar",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そこ",
+    "reading": "そこ",
+    "meaning": "there/ over there (relatively close)",
+    "context": "question-grammar",
+    "frequencyRank": 60,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どこへも",
+    "reading": "どこへも",
+    "meaning": "nowhere",
+    "context": "question-grammar",
+    "frequencyRank": 61,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なんと",
+    "reading": "なんと",
+    "meaning": "what?, how? (expresses surprise)",
+    "context": "question-grammar",
+    "frequencyRank": 62,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "もし",
+    "reading": "もし",
+    "meaning": "if",
+    "context": "question-grammar",
+    "frequencyRank": 63,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どれだけ",
+    "reading": "どれだけ",
+    "meaning": "how much, to what extent",
+    "context": "question-grammar",
+    "frequencyRank": 64,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なんで",
+    "reading": "なんで",
+    "meaning": "why (casual)",
+    "context": "question-grammar",
+    "frequencyRank": 65,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いったい",
+    "reading": "いったい",
+    "meaning": "(what) on earth",
+    "context": "question-grammar",
+    "frequencyRank": 66,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たとえ",
+    "reading": "たとえ",
+    "meaning": "even if",
+    "context": "question-grammar",
+    "frequencyRank": 67,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どんなに",
+    "reading": "どんなに",
+    "meaning": "however (much)",
+    "context": "question-grammar",
+    "frequencyRank": 68,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "というのは",
+    "reading": "というのは",
+    "meaning": "this means",
+    "context": "question-grammar",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "というのも",
+    "reading": "というのも",
+    "meaning": "because (slightly formal)",
+    "context": "question-grammar",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なぜなら",
+    "reading": "なぜなら",
+    "meaning": "because",
+    "context": "question-grammar",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "何の～もない",
+    "reading": "なんの～もない",
+    "meaning": "no ~ at all [here: have nothing to do with]",
+    "context": "question-grammar",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どれほど",
+    "reading": "どれほど",
+    "meaning": "(no matter) how ~, (not) many/much",
+    "context": "question-grammar",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "何も",
+    "reading": "なにも",
+    "meaning": "nothing",
+    "context": "question-grammar",
+    "frequencyRank": 74,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "こんな～",
+    "reading": "こんな～",
+    "meaning": "~ like this",
+    "context": "question-grammar",
+    "frequencyRank": 75,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あんな～",
+    "reading": "あんな～",
+    "meaning": "~ like that (far from both the speaker and the listener)",
+    "context": "question-grammar",
+    "frequencyRank": 76,
+    "tags": [
+      "minna-no-nihongo"
     ]
   }
 ]

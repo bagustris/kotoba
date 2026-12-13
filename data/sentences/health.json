@@ -2697,7 +2697,7 @@
   {
     "sentence": "彼は太っているくせに声は細い。",
     "target": "太っている",
-    "reading": "ふっている",
+    "reading": "ふとっている",
     "fullReading": "彼は太っているくせに声は細い。",
     "meaning": "Fat",
     "translation": "His voice is thin even though he is fat.",
@@ -2888,7 +2888,7 @@
     "note": "verbatim",
     "target": "ビタミン",
     "reading": "ビタミン",
-    "meaning": "vitamin C",
+    "meaning": "vitamin",
     "context": "health"
   },
   {
@@ -2964,6 +2964,73 @@
     "target": "不安",
     "reading": "ふあん",
     "meaning": "unease",
+    "context": "health"
+  },
+  {
+    "sentence": "朝、洗面所で歯を磨きます。",
+    "target": "歯を磨きます",
+    "reading": "はをみがきます",
+    "fullReading": "あさ、せんめんじょではをみがきます。",
+    "meaning": "brush one's teeth",
+    "translation": "I brush my teeth in the washroom in the morning.",
+    "context": "health"
+  },
+  {
+    "sentence": "救急で運ばれてきた患者を診察しました。",
+    "target": "患者",
+    "reading": "かんじゃ",
+    "fullReading": "きゅうきゅうではこばれてきたかんじゃをしんさつしました。",
+    "meaning": "patient",
+    "translation": "I examined a patient who was rushed in as an emergency case.",
+    "context": "health"
+  },
+  {
+    "sentence": "階段で転んで、足首をくじくところでした。",
+    "target": "足首",
+    "reading": "あしくび",
+    "fullReading": "かいだんでころんで、あしくびをくじくところでした。",
+    "meaning": "ankle",
+    "translation": "I almost twisted my ankle when I fell on the stairs.",
+    "context": "health"
+  },
+  {
+    "sentence": "スーパーに売っているものは少ないと思うから、早めに行ったほうがいいです。",
+    "target": "早めに",
+    "reading": "はやめに",
+    "fullReading": "スーパーにうっているものはすくないとおもうから、はやめにいったほうがいいです。",
+    "meaning": "a little early",
+    "translation": "I think few items are being sold at the supermarket, so you should go early.",
+    "context": "health",
+    "source": "irodori2-l16",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この項目は、女性の方だけお答えください。",
+    "target": "項目",
+    "reading": "こうもく",
+    "fullReading": "このこうもくは、じょせいのほうだけおこたえください。",
+    "meaning": "heading, item (on an agenda)",
+    "translation": "Please answer this item only if you're female.",
+    "context": "health",
+    "source": "irodori-l15",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この薬は熱を下げる効果があります。",
+    "target": "効果",
+    "reading": "こうか",
+    "fullReading": "このくすりはねつをさげるこうかがあります。",
+    "meaning": "effect",
+    "translation": "This medicine has the effect of reducing fever.",
+    "context": "health"
+  },
+  {
+    "sentence": "医師が到着して、すぐ救急処置を始めました。",
+    "target": "医師",
+    "reading": "いし",
+    "fullReading": "いしがとうちゃくして、すぐきゅうきゅうしょちをはじめました。",
+    "meaning": "physician",
+    "translation": "Once the doctor arrived, emergency treatment began right away.",
     "context": "health"
   }
 ]

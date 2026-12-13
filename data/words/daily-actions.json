@@ -385,7 +385,7 @@
   },
   {
     "word": "曲げる",
-    "reading": "もげる",
+    "reading": "まげる",
     "meaning": "Bend",
     "context": "daily-actions",
     "frequencyRank": 39,
@@ -828,7 +828,7 @@
   },
   {
     "word": "注意します",
-    "reading": "ちゅいします",
+    "reading": "ちゅういします",
     "meaning": "Be careful",
     "context": "daily-actions",
     "frequencyRank": 83,
@@ -1017,8 +1017,8 @@
     ]
   },
   {
-    "word": "はねります",
-    "reading": "はねります",
+    "word": "はねます",
+    "reading": "はねます",
     "meaning": "Hit (by car, colloquial)",
     "context": "daily-actions",
     "frequencyRank": 102,
@@ -1159,7 +1159,7 @@
   },
   {
     "word": "助かります",
-    "reading": "たずかります",
+    "reading": "たすかります",
     "meaning": "Be of help",
     "context": "daily-actions",
     "frequencyRank": 116,
@@ -1229,7 +1229,7 @@
   },
   {
     "word": "用意します",
-    "reading": "よいします",
+    "reading": "よういします",
     "meaning": "Prepare",
     "context": "daily-actions",
     "frequencyRank": 123,
@@ -1538,8 +1538,8 @@
     ]
   },
   {
-    "word": "治めります",
-    "reading": "おさめります",
+    "word": "治めます",
+    "reading": "おさめます",
     "meaning": "To govern",
     "context": "daily-actions",
     "frequencyRank": 154,
@@ -2024,6 +2024,1416 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "友達に会います",
+    "reading": "ともだちにあいます",
+    "meaning": "meet a friend",
+    "context": "daily-actions",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ビデオ",
+    "reading": "ビデオ",
+    "meaning": "video",
+    "context": "daily-actions",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "花見をします",
+    "reading": "はなみをします",
+    "meaning": "go cherry-blossom viewing",
+    "context": "daily-actions",
+    "frequencyRank": 203,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "でんわをかけます",
+    "reading": "でんわをかけます",
+    "meaning": "make a telephone call",
+    "context": "daily-actions",
+    "frequencyRank": 204,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "旅行をします",
+    "reading": "りょこうをします",
+    "meaning": "make a trip",
+    "context": "daily-actions",
+    "frequencyRank": 205,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "喫茶店に入ります",
+    "reading": "きっさてんにはいります",
+    "meaning": "enter a coffee shop",
+    "context": "daily-actions",
+    "frequencyRank": 206,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "喫茶店を出ます",
+    "reading": "きっさてんをでます",
+    "meaning": "go out of a coffee shop",
+    "context": "daily-actions",
+    "frequencyRank": 207,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "公園を散歩します",
+    "reading": "こうえんをさんぽします",
+    "meaning": "take a walk in a park",
+    "context": "daily-actions",
+    "frequencyRank": 208,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会議をします",
+    "reading": "かいぎをします",
+    "meaning": "hold a conference",
+    "context": "daily-actions",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～ごろ",
+    "reading": "～ごろ",
+    "meaning": "about (time)",
+    "context": "daily-actions",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "右へ曲がります",
+    "reading": "みぎへまがります",
+    "meaning": "turn to the right",
+    "context": "daily-actions",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いいですよ",
+    "reading": "いいですよ",
+    "meaning": "Sure, Certainly",
+    "context": "daily-actions",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "寺",
+    "reading": "てら",
+    "meaning": "Buddhist temple",
+    "context": "daily-actions",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いいえまだまだです",
+    "reading": "いいえまだまだです",
+    "meaning": "No, I still have a long way to go",
+    "context": "daily-actions",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ニュース",
+    "reading": "ニュース",
+    "meaning": "news",
+    "context": "daily-actions",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スピーチをします",
+    "reading": "スピーチをします",
+    "meaning": "make a speech",
+    "context": "daily-actions",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "話をします",
+    "reading": "はなしをします",
+    "meaning": "talk, tell a story",
+    "context": "daily-actions",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ユーモア",
+    "reading": "ユーモア",
+    "meaning": "humor",
+    "context": "daily-actions",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "見ないと",
+    "reading": "みないと",
+    "meaning": "I've got to watch it",
+    "context": "daily-actions",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "キャプテンクック",
+    "reading": "キャプテンクック",
+    "meaning": "Captain Cook (1728-79)",
+    "context": "daily-actions",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "診ます",
+    "reading": "みます",
+    "meaning": "check",
+    "context": "daily-actions",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パーティーに参加します",
+    "reading": "パーティーにさんかします",
+    "meaning": "attend a party",
+    "context": "daily-actions",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "片づきます",
+    "reading": "かたづきます",
+    "meaning": "put in order",
+    "context": "daily-actions",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "燃えるごみ",
+    "reading": "もえるごみ",
+    "meaning": "burnable trash",
+    "context": "daily-actions",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "燃えないごみ",
+    "reading": "もえないごみ",
+    "meaning": "non-burnable trash",
+    "context": "daily-actions",
+    "frequencyRank": 225,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電子メール",
+    "reading": "でんしメール",
+    "meaning": "electronic mail",
+    "context": "daily-actions",
+    "frequencyRank": 226,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "売れます",
+    "reading": "うれます",
+    "meaning": "sell, be sold",
+    "context": "daily-actions",
+    "frequencyRank": 227,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "メモします",
+    "reading": "メモします",
+    "meaning": "take notes",
+    "context": "daily-actions",
+    "frequencyRank": 228,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ガム",
+    "reading": "ガム",
+    "meaning": "chewing gum",
+    "context": "daily-actions",
+    "frequencyRank": 229,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ボーナス",
+    "reading": "ボーナス",
+    "meaning": "bonus",
+    "context": "daily-actions",
+    "frequencyRank": 230,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドラマ",
+    "reading": "ドラマ",
+    "meaning": "drama",
+    "context": "daily-actions",
+    "frequencyRank": 231,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ちょっとお願いがあるんですが",
+    "reading": "ちょっとおねがいがあるんですが",
+    "meaning": "I have a favor to ask",
+    "context": "daily-actions",
+    "frequencyRank": 232,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ホームステイ",
+    "reading": "ホームステイ",
+    "meaning": "homestay",
+    "context": "daily-actions",
+    "frequencyRank": 233,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "椅子が壊れます",
+    "reading": "いすがこわれます",
+    "meaning": "a chair breaks",
+    "context": "daily-actions",
+    "frequencyRank": 234,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コップが割れます",
+    "reading": "コップがわれます",
+    "meaning": "a glass breaks",
+    "context": "daily-actions",
+    "frequencyRank": 235,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紙が破れます",
+    "reading": "かみがやぶれます",
+    "meaning": "the paper tears",
+    "context": "daily-actions",
+    "frequencyRank": 236,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "服が汚れます",
+    "reading": "ふくがよごれます",
+    "meaning": "the clothes get dirty",
+    "context": "daily-actions",
+    "frequencyRank": 237,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ポケットが付きます",
+    "reading": "ポケットがつきます",
+    "meaning": "a pocket is attached",
+    "context": "daily-actions",
+    "frequencyRank": 238,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ボタンが外れます",
+    "reading": "ボタンがはずれます",
+    "meaning": "a button is undone",
+    "context": "daily-actions",
+    "frequencyRank": 239,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "エレベーターが止まります",
+    "reading": "エレベーターがとまります",
+    "meaning": "an elevator stops",
+    "context": "daily-actions",
+    "frequencyRank": 240,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "覚えていません",
+    "reading": "おぼえていません",
+    "meaning": "I don't remember",
+    "context": "daily-actions",
+    "frequencyRank": 241,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "忘れ物に気がつきます",
+    "reading": "わすれものにきがつきます",
+    "meaning": "notice, become aware of things left behind",
+    "context": "daily-actions",
+    "frequencyRank": 242,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "しょうゆをつけます",
+    "reading": "しょうゆをつけます",
+    "meaning": "put in soy sauce",
+    "context": "daily-actions",
+    "frequencyRank": 243,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "かぎが見つかります",
+    "reading": "かぎがみつかります",
+    "meaning": "a key was found",
+    "context": "daily-actions",
+    "frequencyRank": 244,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スポーツクラブ",
+    "reading": "スポーツクラブ",
+    "meaning": "sports club",
+    "context": "daily-actions",
+    "frequencyRank": 245,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "キー",
+    "reading": "キー",
+    "meaning": "key",
+    "context": "daily-actions",
+    "frequencyRank": 246,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "図",
+    "reading": "ず",
+    "meaning": "figure, drawing",
+    "context": "daily-actions",
+    "frequencyRank": 247,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "色が変わります",
+    "reading": "いろがかわります",
+    "meaning": "the color changes",
+    "context": "daily-actions",
+    "frequencyRank": 248,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "丸を付けます",
+    "reading": "まるをつけます",
+    "meaning": "draw a circle, mark with a circle",
+    "context": "daily-actions",
+    "frequencyRank": 249,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電話がかかります",
+    "reading": "でんわがかかります",
+    "meaning": "get through on the telephone",
+    "context": "daily-actions",
+    "frequencyRank": 250,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "荷物が届きます",
+    "reading": "にもつがとどきます",
+    "meaning": "parcels are delivered",
+    "context": "daily-actions",
+    "frequencyRank": 251,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "試合に出ます",
+    "reading": "しあいにでます",
+    "meaning": "participate in the game",
+    "context": "daily-actions",
+    "frequencyRank": 252,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ワープロを打ちます",
+    "reading": "ワープロをうちます",
+    "meaning": "type on a word processor",
+    "context": "daily-actions",
+    "frequencyRank": 253,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "7時を過ぎます",
+    "reading": "しちじをすぎます",
+    "meaning": "pass 7 o'clock",
+    "context": "daily-actions",
+    "frequencyRank": 254,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "習慣に慣れます",
+    "reading": "しゅうかんになれます",
+    "meaning": "get accustomed to the customs",
+    "context": "daily-actions",
+    "frequencyRank": 255,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "チャレンジします",
+    "reading": "チャレンジします",
+    "meaning": "challenge",
+    "context": "daily-actions",
+    "frequencyRank": 256,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ライト兄弟",
+    "reading": "ライトきょうだい",
+    "meaning": "Wright brothers",
+    "context": "daily-actions",
+    "frequencyRank": 257,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電源を入れます",
+    "reading": "でんげんをいれます",
+    "meaning": "turn on the power switch",
+    "context": "daily-actions",
+    "frequencyRank": 258,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "原爆ドーム",
+    "reading": "げんばくドーム",
+    "meaning": "dome commemorating the atomic bombing of Hiroshima",
+    "context": "daily-actions",
+    "frequencyRank": 259,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "判子を押します",
+    "reading": "はんこをおします",
+    "meaning": "affix a seal",
+    "context": "daily-actions",
+    "frequencyRank": 260,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ビルが倒れます",
+    "reading": "ビルがたおれます",
+    "meaning": "a building falls down",
+    "context": "daily-actions",
+    "frequencyRank": 261,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "家が焼けます",
+    "reading": "うちがやけます",
+    "meaning": "the house burns",
+    "context": "daily-actions",
+    "frequencyRank": 262,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "量ります",
+    "reading": "はかります",
+    "meaning": "weigh",
+    "context": "daily-actions",
+    "frequencyRank": 263,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ゴッホ",
+    "reading": "ゴッホ",
+    "meaning": "Vincent Van Gogh",
+    "context": "daily-actions",
+    "frequencyRank": 264,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドライバー",
+    "reading": "ドライバー",
+    "meaning": "screwdriver",
+    "context": "daily-actions",
+    "frequencyRank": 265,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "男",
+    "reading": "おとこ",
+    "meaning": "man",
+    "context": "daily-actions",
+    "frequencyRank": 266,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "城",
+    "reading": "しろ",
+    "meaning": "castle",
+    "context": "daily-actions",
+    "frequencyRank": 267,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "輸出が増えます",
+    "reading": "ゆしゅつがふえます",
+    "meaning": "exports increase",
+    "context": "daily-actions",
+    "frequencyRank": 268,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "輸出が減ります",
+    "reading": "ゆしゅつがへります",
+    "meaning": "exports decrease",
+    "context": "daily-actions",
+    "frequencyRank": 269,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "値段が上がります",
+    "reading": "ねだんがあがります",
+    "meaning": "the price raises",
+    "context": "daily-actions",
+    "frequencyRank": 270,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紐が切れます",
+    "reading": "ひもがきれます",
+    "meaning": "a string breaks, snaps",
+    "context": "daily-actions",
+    "frequencyRank": 271,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ボタンがとれます",
+    "reading": "ボタンがとれます",
+    "meaning": "a button comes off",
+    "context": "daily-actions",
+    "frequencyRank": 272,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "荷物が落ちます",
+    "reading": "にもつがおちます",
+    "meaning": "baggage falls down",
+    "context": "daily-actions",
+    "frequencyRank": 273,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ガソリンがなくなります",
+    "reading": "ガソリンがなくなります",
+    "meaning": "petrol, gasoline run out, be lost",
+    "context": "daily-actions",
+    "frequencyRank": 274,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "センス",
+    "reading": "センス",
+    "meaning": "taste, sense",
+    "context": "daily-actions",
+    "frequencyRank": 275,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ふくのセンスがあります",
+    "reading": "ふくのセンスがあります",
+    "meaning": "have good taste in clothing",
+    "context": "daily-actions",
+    "frequencyRank": 276,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "事故にあいます",
+    "reading": "じこにあいます",
+    "meaning": "encounter an accident",
+    "context": "daily-actions",
+    "frequencyRank": 277,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "贈物",
+    "reading": "おくりもの",
+    "meaning": "gift, present",
+    "context": "daily-actions",
+    "frequencyRank": 278,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "贈物をします",
+    "reading": "おくりものをします",
+    "meaning": "give a present",
+    "context": "daily-actions",
+    "frequencyRank": 279,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人が集まります",
+    "reading": "ひとがあつまります",
+    "meaning": "people gather",
+    "context": "daily-actions",
+    "frequencyRank": 280,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "人が別れます",
+    "reading": "ひとがわかれます",
+    "meaning": "people part, separate",
+    "context": "daily-actions",
+    "frequencyRank": 281,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "声がします",
+    "reading": "こえがします",
+    "meaning": "a voice is heard",
+    "context": "daily-actions",
+    "frequencyRank": 282,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "味がします",
+    "reading": "あじがします",
+    "meaning": "(something) tastes",
+    "context": "daily-actions",
+    "frequencyRank": 283,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "においがします",
+    "reading": "においがします",
+    "meaning": "(something) smells",
+    "context": "daily-actions",
+    "frequencyRank": 284,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "男性と比べます",
+    "reading": "だんせいとくらべます",
+    "meaning": "compare (with man)",
+    "context": "daily-actions",
+    "frequencyRank": 285,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ホルモン",
+    "reading": "ホルモン",
+    "meaning": "hormone",
+    "context": "daily-actions",
+    "frequencyRank": 286,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "化粧をします",
+    "reading": "けしょうをします",
+    "meaning": "put on makeup",
+    "context": "daily-actions",
+    "frequencyRank": 287,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ホストファミリー",
+    "reading": "ホストファミリー",
+    "meaning": "host family",
+    "context": "daily-actions",
+    "frequencyRank": 288,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かざす",
+    "reading": "かざす",
+    "meaning": "hold over (something)/ cover (something)",
+    "context": "daily-actions",
+    "frequencyRank": 289,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シートベルト",
+    "reading": "シートベルト",
+    "meaning": "seatbelt",
+    "context": "daily-actions",
+    "frequencyRank": 290,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バスケットコート",
+    "reading": "バスケットコート",
+    "meaning": "basketball court",
+    "context": "daily-actions",
+    "frequencyRank": 291,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "時給",
+    "reading": "じきゅう",
+    "meaning": "hourly wage",
+    "context": "daily-actions",
+    "frequencyRank": 292,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ファストフード",
+    "reading": "ファストフード",
+    "meaning": "fast food",
+    "context": "daily-actions",
+    "frequencyRank": 293,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ファッション",
+    "reading": "ファッション",
+    "meaning": "fashion",
+    "context": "daily-actions",
+    "frequencyRank": 294,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フリープラン",
+    "reading": "フリープラン",
+    "meaning": "free plan",
+    "context": "daily-actions",
+    "frequencyRank": 295,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "効率",
+    "reading": "こうりつ",
+    "meaning": "efficiency",
+    "context": "daily-actions",
+    "frequencyRank": 296,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アップする",
+    "reading": "アップする",
+    "meaning": "to increase",
+    "context": "daily-actions",
+    "frequencyRank": 297,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "管理法",
+    "reading": "かんりほう",
+    "meaning": "method (management method)",
+    "context": "daily-actions",
+    "frequencyRank": 298,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "少しも",
+    "reading": "すこしも",
+    "meaning": "not at all",
+    "context": "daily-actions",
+    "frequencyRank": 299,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "注目する",
+    "reading": "ちゅうもくする",
+    "meaning": "to focus (on)",
+    "context": "daily-actions",
+    "frequencyRank": 300,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "タイマー",
+    "reading": "タイマー",
+    "meaning": "timer",
+    "context": "daily-actions",
+    "frequencyRank": 301,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "集中力",
+    "reading": "しゅうちゅうりょく",
+    "meaning": "power (power of concentration)",
+    "context": "daily-actions",
+    "frequencyRank": 302,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "役立つ",
+    "reading": "やくだつ",
+    "meaning": "to be useful",
+    "context": "daily-actions",
+    "frequencyRank": 303,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リスト",
+    "reading": "リスト",
+    "meaning": "list",
+    "context": "daily-actions",
+    "frequencyRank": 304,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "繰り返す",
+    "reading": "くりかえす",
+    "meaning": "to repeat",
+    "context": "daily-actions",
+    "frequencyRank": 305,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "利点",
+    "reading": "りてん",
+    "meaning": "benefit, advantage",
+    "context": "daily-actions",
+    "frequencyRank": 306,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アラーム",
+    "reading": "アラーム",
+    "meaning": "alarm",
+    "context": "daily-actions",
+    "frequencyRank": 307,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "つい",
+    "reading": "つい",
+    "meaning": "can't help, despite oneself",
+    "context": "daily-actions",
+    "frequencyRank": 308,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しかも",
+    "reading": "しかも",
+    "meaning": "moreover, furthermore",
+    "context": "daily-actions",
+    "frequencyRank": 309,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "やる気",
+    "reading": "やるき",
+    "meaning": "will, motivation, enthusiasm",
+    "context": "daily-actions",
+    "frequencyRank": 310,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キッチン",
+    "reading": "キッチン",
+    "meaning": "kitchen",
+    "context": "daily-actions",
+    "frequencyRank": 311,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "受信する",
+    "reading": "じゅしんする",
+    "meaning": "to receive",
+    "context": "daily-actions",
+    "frequencyRank": 312,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気が散る",
+    "reading": "きがちる",
+    "meaning": "to be distracted",
+    "context": "daily-actions",
+    "frequencyRank": 313,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "登録商標",
+    "reading": "とうろくしょうひょう",
+    "meaning": "registered trademark",
+    "context": "daily-actions",
+    "frequencyRank": 314,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "朝活",
+    "reading": "あさかつ",
+    "meaning": "using the early morning for a particular activity",
+    "context": "daily-actions",
+    "frequencyRank": 315,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "解消する",
+    "reading": "かいしょうする",
+    "meaning": "to relieve",
+    "context": "daily-actions",
+    "frequencyRank": 316,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "勧める",
+    "reading": "すすめる",
+    "meaning": "to recommend, to encourage (someone to do something)",
+    "context": "daily-actions",
+    "frequencyRank": 317,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "早起きは三文の徳",
+    "reading": "はやおきはさんもんのとく",
+    "meaning": "the early bird catches the worm",
+    "context": "daily-actions",
+    "frequencyRank": 318,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キャリアアップする",
+    "reading": "キャリアアップする",
+    "meaning": "career enhancement",
+    "context": "daily-actions",
+    "frequencyRank": 319,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "講座",
+    "reading": "こうざ",
+    "meaning": "course",
+    "context": "daily-actions",
+    "frequencyRank": 320,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "集中する",
+    "reading": "しゅうちゅうする",
+    "meaning": "to concentrate",
+    "context": "daily-actions",
+    "frequencyRank": 321,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "活用する",
+    "reading": "かつようする",
+    "meaning": "to utilize",
+    "context": "daily-actions",
+    "frequencyRank": 322,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "資格",
+    "reading": "しかく",
+    "meaning": "qualification, certification",
+    "context": "daily-actions",
+    "frequencyRank": 323,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "筆者",
+    "reading": "ひっしゃ",
+    "meaning": "writer",
+    "context": "daily-actions",
+    "frequencyRank": 324,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "初心者",
+    "reading": "しょしんしゃ",
+    "meaning": "beginner",
+    "context": "daily-actions",
+    "frequencyRank": 325,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "山頂",
+    "reading": "さんちょう",
+    "meaning": "summit",
+    "context": "daily-actions",
+    "frequencyRank": 326,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "眺め",
+    "reading": "ながめ",
+    "meaning": "view",
+    "context": "daily-actions",
+    "frequencyRank": 327,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一休みする",
+    "reading": "ひとやすみする",
+    "meaning": "to take a quick break",
+    "context": "daily-actions",
+    "frequencyRank": 328,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リズム",
+    "reading": "リズム",
+    "meaning": "rhythm",
+    "context": "daily-actions",
+    "frequencyRank": 329,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あっという間",
+    "reading": "あっというま",
+    "meaning": "in the blink of an eye",
+    "context": "daily-actions",
+    "frequencyRank": 330,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "だらだら",
+    "reading": "だらだら",
+    "meaning": "slowly, lazily, sluggishly, trickling",
+    "context": "daily-actions",
+    "frequencyRank": 331,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "振り返る",
+    "reading": "ふりかえる",
+    "meaning": "to reflect, look back on",
+    "context": "daily-actions",
+    "frequencyRank": 332,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "浮かぶ",
+    "reading": "うかぶ",
+    "meaning": "to come (to mind), to pop into (one's head)",
+    "context": "daily-actions",
+    "frequencyRank": 333,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "余裕",
+    "reading": "よゆう",
+    "meaning": "margin",
+    "context": "daily-actions",
+    "frequencyRank": 334,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見直す",
+    "reading": "みなおす",
+    "meaning": "to review",
+    "context": "daily-actions",
+    "frequencyRank": 335,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "宝物",
+    "reading": "たからもの",
+    "meaning": "prized possession",
+    "context": "daily-actions",
+    "frequencyRank": 336,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "せっかく",
+    "reading": "せっかく",
+    "meaning": "since (I) made such an effort to",
+    "context": "daily-actions",
+    "frequencyRank": 337,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実際に",
+    "reading": "じっさいに",
+    "meaning": "actually",
+    "context": "daily-actions",
+    "frequencyRank": 338,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "悪いけど",
+    "reading": "わるいけど",
+    "meaning": "sorry but,",
+    "context": "daily-actions",
+    "frequencyRank": 339,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グラス",
+    "reading": "グラス",
+    "meaning": "glass",
+    "context": "daily-actions",
+    "frequencyRank": 340,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "する",
+    "reading": "する",
+    "meaning": "to do (plain form)",
+    "context": "daily-actions",
+    "frequencyRank": 341,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

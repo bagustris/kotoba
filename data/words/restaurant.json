@@ -1030,8 +1030,8 @@
     ]
   },
   {
-    "word": "おなかがいっばいです",
-    "reading": "おなかがいっばいです",
+    "word": "おなかがいっぱいです",
+    "reading": "おなかがいっぱいです",
     "meaning": "(I'm) Full",
     "context": "restaurant",
     "frequencyRank": 127,
@@ -1370,6 +1370,276 @@
     "meaning": "all-you-can-eat",
     "context": "restaurant",
     "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～も一杯いかがですか",
+    "reading": "～もいっぱいいかがですか",
+    "meaning": "Won't you have another cup of ~?",
+    "context": "restaurant",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "チリソース",
+    "reading": "チリソース",
+    "meaning": "chilli sauce",
+    "context": "restaurant",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スパイスコーナー",
+    "reading": "スパイスコーナー",
+    "meaning": "spice corner",
+    "context": "restaurant",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カレー",
+    "reading": "カレー",
+    "meaning": "curry",
+    "context": "restaurant",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カレーライス",
+    "reading": "カレーライス",
+    "meaning": "curry and rice",
+    "context": "restaurant",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コーヒーがいい",
+    "reading": "コーヒーがいい",
+    "meaning": "prefer coffee",
+    "context": "restaurant",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すし",
+    "reading": "すし",
+    "meaning": "sushi (vinegared rice topped with raw fish)",
+    "context": "restaurant",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ご注文は",
+    "reading": "ごちゅうもんは",
+    "meaning": "May I take your order?",
+    "context": "restaurant",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "一杯飲みましょう",
+    "reading": "いっぱいのみましょう",
+    "meaning": "Let's have a drink together",
+    "context": "restaurant",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ATM",
+    "reading": "エーティーエム",
+    "meaning": "Automated Teller Machine",
+    "context": "restaurant",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "喫煙所",
+    "reading": "きつえんじょ",
+    "meaning": "smoking area",
+    "context": "restaurant",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "Tシャツ",
+    "reading": "ティーシャツ",
+    "meaning": "T-shirt",
+    "context": "restaurant",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "とんかつ",
+    "reading": "とんかつ",
+    "meaning": "deep-fried pork cutlet",
+    "context": "restaurant",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハンバーグ",
+    "reading": "ハンバーグ",
+    "meaning": "hamburger meat",
+    "context": "restaurant",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ライス",
+    "reading": "ライス",
+    "meaning": "rice",
+    "context": "restaurant",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "茶",
+    "reading": "ちゃ",
+    "meaning": "green tea",
+    "context": "restaurant",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "注文をお願いします",
+    "reading": "ちゅうもんをおねがいします",
+    "meaning": "I'd like to order now.",
+    "context": "restaurant",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "迎えに行く",
+    "reading": "むかえにいく",
+    "meaning": "I'll come to pick you up.",
+    "context": "restaurant",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "皿",
+    "reading": "さら",
+    "meaning": "plate, dish (without お)",
+    "context": "restaurant",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "すみませんが",
+    "reading": "すみませんが",
+    "meaning": "Excuse me, but ...",
+    "context": "restaurant",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お待たせいたしました",
+    "reading": "おまたせいたしました",
+    "meaning": "thank you for waiting",
+    "context": "restaurant",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シェフ",
+    "reading": "シェフ",
+    "meaning": "chef",
+    "context": "restaurant",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ラストオーダー",
+    "reading": "ラストオーダー",
+    "meaning": "last orders",
+    "context": "restaurant",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "追加する",
+    "reading": "ついかする",
+    "meaning": "to add",
+    "context": "restaurant",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "生ビール",
+    "reading": "なまビール",
+    "meaning": "draft beer",
+    "context": "restaurant",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "朝ご飯",
+    "reading": "あさごはん",
+    "meaning": "breakfast",
+    "context": "restaurant",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サラダ",
+    "reading": "サラダ",
+    "meaning": "salad",
+    "context": "restaurant",
+    "frequencyRank": 187,
     "tags": [
       "dekiru-nihongo"
     ]

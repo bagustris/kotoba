@@ -1725,7 +1725,7 @@
   {
     "sentence": "昨夜、屋上から星を観察した。",
     "target": "屋上",
-    "reading": "おくじょ",
+    "reading": "おくじょう",
     "fullReading": "昨夜、屋上から星を観察した。",
     "meaning": "Roof",
     "translation": "Last night, we watched the stars from the rooftop.",
@@ -1995,5 +1995,107 @@
     "reading": "ポスター",
     "meaning": "poster",
     "context": "shopping"
+  },
+  {
+    "sentence": "到着ロビーで家族が待っていました。",
+    "target": "ロビー",
+    "reading": "ロビー",
+    "fullReading": "とうちゃくロビーでかぞくがまっていました。",
+    "meaning": "lobby",
+    "translation": "My family was waiting in the arrival lobby.",
+    "context": "shopping"
+  },
+  {
+    "sentence": "スーパーでイカを買いました。",
+    "target": "スーパー",
+    "reading": "スーパー",
+    "fullReading": "スーパーでイカをかいました。",
+    "meaning": "supermarket",
+    "translation": "I bought squid at the supermarket.",
+    "context": "shopping"
+  },
+  {
+    "sentence": "私は青いシャツが好きです。",
+    "target": "シャツ",
+    "reading": "シャツ",
+    "fullReading": "わたしはあおいシャツがすきです。",
+    "meaning": "shirt",
+    "translation": "I like blue shirts.",
+    "context": "shopping",
+    "source": "irodori2-l2",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "いらっしゃいませ。どうぞ、ごゆっくりごらんください。",
+    "target": "いらっしゃいませ",
+    "reading": "いらっしゃいませ",
+    "fullReading": "いらっしゃいませ。どうぞ、ごゆっくりごらんください。",
+    "meaning": "Welcome, may I help you?",
+    "translation": "Welcome. By all means, please take your time looking around.",
+    "context": "shopping",
+    "source": "irodori2-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "どこかいい公園を知りませんか。",
+    "target": "知りません",
+    "reading": "しりません",
+    "fullReading": "どこかいいこうえんをしりませんか。",
+    "meaning": "don't know",
+    "translation": "Do you know of a nice park somewhere?",
+    "context": "shopping"
+  },
+  {
+    "sentence": "あの青いズボンをはく人は、原さんです。",
+    "target": "ズボン",
+    "reading": "ズボン",
+    "fullReading": "あのあおいズボンをはくひとは、はらさんです。",
+    "meaning": "trousers",
+    "translation": "The person wearing those blue pants is Hara-san.",
+    "context": "shopping",
+    "source": "irodori2-l2",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "帰りに、コンビニに寄りました。",
+    "target": "コンビニ",
+    "reading": "コンビニ",
+    "fullReading": "かえりに、こんびにによりました。",
+    "meaning": "convenience store",
+    "translation": "I stopped by the convenience store on my way home.",
+    "context": "shopping",
+    "source": "irodori2-l5",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "テストの点数が思ったより良かったです。",
+    "target": "思ったより",
+    "reading": "おもったより",
+    "fullReading": "テストのてんすうがおもったよりよかったです。",
+    "meaning": "more than I had imagined",
+    "translation": "My test score was better than I expected.",
+    "context": "shopping"
+  },
+  {
+    "sentence": "この店のランチは、安くてリーズナブルです。",
+    "target": "ランチ",
+    "reading": "ランチ",
+    "fullReading": "このみせのランチは、やすくてリーズナブルです。",
+    "meaning": "lunch",
+    "translation": "This shop's lunch is cheap and reasonable.",
+    "context": "shopping",
+    "source": "irodori2-l4",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "電池を交換するときは、まずカバーをはずします。",
+    "target": "交換する",
+    "reading": "こうかんする",
+    "fullReading": "でんちをこうかんするときは、まずカバーをはずします。",
+    "meaning": "to exchange",
+    "translation": "When replacing the battery, first remove the cover.",
+    "context": "shopping",
+    "source": "irodori2-l16",
+    "note": "reconstructed"
   }
 ]

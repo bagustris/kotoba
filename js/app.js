@@ -388,6 +388,24 @@ async function loadExamplesByWord(context) {
   }
 }
 
+// Progress is keyed by an item's text, but one sentence can carry several
+// records that quiz different targets. The first keeps the bare sentence (so
+// stored progress still applies); later ones add their target to stay distinct.
+// Run after any mode filtering: a record the mode never drills must not take
+// the bare key. Keys are namespaced by mode, so they may differ between modes.
+function withProgressText(entries) {
+  const seen = new Set();
+  return entries.map((e) => {
+    const progressText = seen.has(e.sentence) ? `${e.sentence}|${e.target}` : e.sentence;
+    seen.add(e.sentence);
+    return { ...e, progressText };
+  });
+}
+
+function progressTextOf(item) {
+  return item.progressText ?? itemText(item);
+}
+
 // Reshapes the raw data/*.json entries into a uniform shape the learning
 // engine understands: `readings` holds the correct-answer string(s) being
 // quizzed, `meaning` holds whatever secondary text is used as a togglable
@@ -396,8 +414,8 @@ async function loadExamplesByWord(context) {
 // meaning, hint = reading, rendered as furigana — see wordMarkup).
 async function loadItemList(mode, scope, context) {
   if (mode === 'fillblank') {
-    const entries = await fetchJSON(`data/sentences/${context}.json`);
-    return entries.map((e) => ({ sentence: e.sentence, target: e.target, readings: [e.target], meaning: e.translation, hintReading: e.reading, fullReading: e.fullReading }));
+    const entries = withProgressText(await fetchJSON(`data/sentences/${context}.json`));
+    return entries.map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.target], meaning: e.translation, hintReading: e.reading, fullReading: e.fullReading }));
   }
   if (scope === 'word') {
     const [entries, examplesByWord] = await Promise.all([
@@ -425,11 +443,10 @@ async function loadItemList(mode, scope, context) {
   if (mode === 'reading') {
     // Same reasoning as word scope: a kana-only target reads identically to
     // itself, so its reading isn't worth quizzing (see the filter above).
-    return entries
-      .filter((e) => hasKanji(e.target))
-      .map((e) => ({ sentence: e.sentence, target: e.target, readings: [e.reading], meaning: e.translation, fullReading: e.fullReading }));
+    return withProgressText(entries.filter((e) => hasKanji(e.target)))
+      .map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.reading], meaning: e.translation, fullReading: e.fullReading }));
   }
-  return entries.map((e) => ({ sentence: e.sentence, target: e.target, readings: [e.meaning], meaning: e.reading, fullReading: e.fullReading }));
+  return withProgressText(entries).map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.meaning], meaning: e.reading, fullReading: e.fullReading }));
 }
 
 // Adaptive replacement for a plain random sample: builds a pool of
@@ -437,7 +454,7 @@ async function loadItemList(mode, scope, context) {
 // repeatedly asks QuestionSelector for the next best question, removing each
 // pick from the remaining pool so a single round never repeats a question.
 function pickQuestions(itemList, pMode, context, count) {
-  const remaining = itemList.map((entry) => ({ id: ProgressManager.getQuestionId(pMode, context, itemText(entry)), entry }));
+  const remaining = itemList.map((entry) => ({ id: ProgressManager.getQuestionId(pMode, context, progressTextOf(entry)), entry }));
   const picked = [];
   while (picked.length < count && remaining.length > 0) {
     const choice = QuestionSelector.select(remaining);
@@ -453,7 +470,7 @@ function pickQuestions(itemList, pMode, context, count) {
 function buildQuestion(target, itemList, pMode, context) {
   const correctAnswer = target.readings[0];
   const question = {
-    id: ProgressManager.getQuestionId(pMode, context, itemText(target)),
+    id: ProgressManager.getQuestionId(pMode, context, progressTextOf(target)),
     text: itemText(target),
     reading: correctAnswer,
     meaning: target.meaning,
@@ -463,6 +480,7 @@ function buildQuestion(target, itemList, pMode, context) {
   const options = shuffle([correctAnswer, ...distractors]);
   return {
     text: question.text,
+    progressText: progressTextOf(target),
     sentence: target.sentence,
     target: target.target,
     meaning: target.meaning,
@@ -736,7 +754,7 @@ function renderQuestion() {
   // "weak spot" marker, plus its hint revealed even when the setting is off —
   // except in fill-in-blank, where the hint would give the answer away before
   // it's answered.
-  const leech = ProgressManager.isLeech(ProgressManager.getQuestionId(progressModeKey(), state.context, q.text));
+  const leech = ProgressManager.isLeech(ProgressManager.getQuestionId(progressModeKey(), state.context, q.progressText));
   el.quizLeechBadge.classList.toggle('hidden', !leech);
   if (leech && state.mode !== 'fillblank') {
     if (state.mode === 'reading') el.quizHint.classList.remove('hidden');
@@ -805,7 +823,7 @@ function handleAnswer(selected, btnEl) {
   // this word, reinforcing it in context (see hasVisibleExamples/renderExamples).
   renderExamples(q);
 
-  ProgressManager.recordAnswer(progressModeKey(), state.context, q.text, isCorrect, selected, latencyMs);
+  ProgressManager.recordAnswer(progressModeKey(), state.context, q.progressText, isCorrect, selected, latencyMs);
   if (isCorrect) { state.score++; state.correctItems.push(q); }
   else state.missed.push(q);
 

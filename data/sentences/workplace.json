@@ -950,7 +950,7 @@
   {
     "sentence": "この製品の特徴は軽さです。",
     "target": "製品",
-    "reading": "せいひｎ",
+    "reading": "せいひん",
     "fullReading": "このせいひんのとくちょうはかるさです。",
     "meaning": "Products",
     "translation": "The feature of this product is its lightness.",
@@ -1541,6 +1541,51 @@
     "target": "輸出する",
     "reading": "ゆしゅつする",
     "meaning": "export",
+    "context": "workplace"
+  },
+  {
+    "sentence": "先月から食堂でアルバイトを始めました。",
+    "target": "アルバイト",
+    "reading": "アルバイト",
+    "fullReading": "せんげつからしょくどうでアルバイトをはじめました。",
+    "meaning": "side job",
+    "translation": "I started a part-time job at an eatery last month.",
+    "context": "workplace"
+  },
+  {
+    "sentence": "今日は職場の健康診断の日です。",
+    "target": "職場",
+    "reading": "しょくば",
+    "fullReading": "きょうはしょくばのけんこうしんだんのひです。",
+    "meaning": "place of work",
+    "translation": "Today is our workplace health checkup day.",
+    "context": "workplace"
+  },
+  {
+    "sentence": "健康を保つポイントは、規則正しい生活です。",
+    "target": "保つ",
+    "reading": "たもつ",
+    "fullReading": "けんこうをたもつポイントは、きそくただしいせいかつです。",
+    "meaning": "to preserve",
+    "translation": "The key point to staying healthy is a regular lifestyle.",
+    "context": "workplace"
+  },
+  {
+    "sentence": "このセミナーはただで参加できます。",
+    "target": "セミナー",
+    "reading": "セミナー",
+    "fullReading": "このセミナーはただでさんかできます。",
+    "meaning": "seminar",
+    "translation": "You can join this seminar for free.",
+    "context": "workplace"
+  },
+  {
+    "sentence": "ラーメンを食べるとき音を立てる人が多いです。",
+    "target": "立てる",
+    "reading": "たてる",
+    "fullReading": "ラーメンをたべるときおとをたてるひとがおおいです。",
+    "meaning": "to make (noise)",
+    "translation": "Many people make noise when eating ramen.",
     "context": "workplace"
   }
 ]
