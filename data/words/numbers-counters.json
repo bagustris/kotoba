@@ -473,5 +473,285 @@
       "dekiru-nihongo",
       "5000"
     ]
+  },
+  {
+    "word": "～歳",
+    "reading": "～さい",
+    "meaning": "~years old",
+    "context": "numbers-counters",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何階",
+    "reading": "なんがい",
+    "meaning": "what floor",
+    "context": "numbers-counters",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～日",
+    "reading": "～にち",
+    "meaning": "~th day of the month, ~ days",
+    "context": "numbers-counters",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～段目",
+    "reading": "～だんめ",
+    "meaning": "the ~th shelf",
+    "context": "numbers-counters",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "だん",
+    "reading": "だん",
+    "meaning": "shelf, step (counter)",
+    "context": "numbers-counters",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～番",
+    "reading": "～ばん",
+    "meaning": "number ~",
+    "context": "numbers-counters",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "4分の1",
+    "reading": "よんぶんのいち",
+    "meaning": "one fourth (written with a numeral)",
+    "context": "numbers-counters",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "100円ショップ",
+    "reading": "ひゃくえんショップ",
+    "meaning": "100 yen shop",
+    "context": "numbers-counters",
+    "frequencyRank": 54,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～つ",
+    "reading": "～つ",
+    "meaning": "counter",
+    "context": "numbers-counters",
+    "frequencyRank": 55,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～匹",
+    "reading": "～ひき",
+    "meaning": "counter for small animals",
+    "context": "numbers-counters",
+    "frequencyRank": 56,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "8時間以上",
+    "reading": "はちじかんいじょう",
+    "meaning": "～ or more/ more than ～ (e.g. \"8 hours or more\")",
+    "context": "numbers-counters",
+    "frequencyRank": 57,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "1回も",
+    "reading": "いっかいも",
+    "meaning": "once",
+    "context": "numbers-counters",
+    "frequencyRank": 58,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "3歳以下",
+    "reading": "さんさいいか",
+    "meaning": "～ or less/ less than ～ (e.g. \"3 years old or younger\")",
+    "context": "numbers-counters",
+    "frequencyRank": 59,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～パーセント",
+    "reading": "～パーセント",
+    "meaning": "～percent",
+    "context": "numbers-counters",
+    "frequencyRank": 60,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "10パーセント引き",
+    "reading": "じゅっパーセントびき",
+    "meaning": "～discount (e.g. 10% discount)",
+    "context": "numbers-counters",
+    "frequencyRank": 61,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "平均",
+    "reading": "へいきん",
+    "meaning": "average",
+    "context": "numbers-counters",
+    "frequencyRank": 62,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "3分の2",
+    "reading": "さんぶんのに",
+    "meaning": "xx parts of xx (two thirds)",
+    "context": "numbers-counters",
+    "frequencyRank": 63,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning": "ratio",
+    "context": "numbers-counters",
+    "frequencyRank": 64,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "件数",
+    "reading": "けんすう",
+    "meaning": "number of cases (incidents, items, etc.)",
+    "context": "numbers-counters",
+    "frequencyRank": 65,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サンプル数",
+    "reading": "サンプルすう",
+    "meaning": "no. of samples",
+    "context": "numbers-counters",
+    "frequencyRank": 66,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "日数",
+    "reading": "にっすう",
+    "meaning": "number of days",
+    "context": "numbers-counters",
+    "frequencyRank": 67,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "合計する",
+    "reading": "ごうけいする",
+    "meaning": "to add up, to total",
+    "context": "numbers-counters",
+    "frequencyRank": 68,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "倍数",
+    "reading": "ばいすう",
+    "meaning": "multiple",
+    "context": "numbers-counters",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "6か所",
+    "reading": "ろっかしょ",
+    "meaning": "place (6 places)",
+    "context": "numbers-counters",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "2トン",
+    "reading": "にトン",
+    "meaning": "tonne (2 tonnes)",
+    "context": "numbers-counters",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "兆",
+    "reading": "ちょう",
+    "meaning": "1 trillion",
+    "context": "numbers-counters",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "数値",
+    "reading": "すうち",
+    "meaning": "(numerical) value, figure",
+    "context": "numbers-counters",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～分",
+    "reading": "～ぶん",
+    "meaning": "portion (counter of quantity)",
+    "context": "numbers-counters",
+    "frequencyRank": 74,
+    "tags": [
+      "minna-no-nihongo"
+    ]
   }
 ]

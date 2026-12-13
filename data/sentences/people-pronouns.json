@@ -200,5 +200,16 @@
     "reading": "だれでも",
     "meaning": "anyone",
     "context": "people-pronouns"
+  },
+  {
+    "sentence": "子どもたちが、校庭で遊んでいます。",
+    "target": "子どもたち",
+    "reading": "こどもたち",
+    "fullReading": "こどもたちが、こうていであそんでいます。",
+    "meaning": "children",
+    "translation": "The children are playing in the school field.",
+    "context": "people-pronouns",
+    "source": "irodori2-l7",
+    "note": "reconstructed"
   }
 ]

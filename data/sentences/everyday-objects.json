@@ -276,5 +276,63 @@
     "reading": "サイト",
     "meaning": "website",
     "context": "everyday-objects"
+  },
+  {
+    "sentence": "だんボールをつぶすときは、テープをはがしてください。",
+    "target": "テープ",
+    "reading": "テープ",
+    "fullReading": "だんボールをつぶすときは、テープをはがしてください。",
+    "meaning": "(cassette) tape",
+    "translation": "When breaking down cardboard boxes, remove the tape.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "カメラをこちらに向けてください。",
+    "target": "カメラ",
+    "reading": "カメラ",
+    "fullReading": "カメラをこちらにむけてください。",
+    "meaning": "camera",
+    "translation": "Please point the camera this way.",
+    "context": "everyday-objects",
+    "source": "irodori2-l16",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "パソコンで売り上げデータを入力する仕事です。",
+    "target": "データ",
+    "reading": "データ",
+    "fullReading": "パソコンでうりあげデータをにゅうりょくするしごとです。",
+    "meaning": "data",
+    "translation": "It is a job entering sales data into a computer.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "僕は朝起きるのが苦手で、目覚まし時計を三つ使っています。",
+    "target": "目覚まし",
+    "reading": "めざまし",
+    "fullReading": "ぼくはあさおきるのがにがてで、めざましどけいをみっつつかっています。",
+    "meaning": "alarm clock",
+    "translation": "I am bad at waking up in the morning - I use three alarm clocks.",
+    "context": "everyday-objects"
+  },
+  {
+    "sentence": "水筒を持ち歩けば、ペットボトルを買わなくて済みます。",
+    "target": "水筒",
+    "reading": "すいとう",
+    "fullReading": "すいとうをもちあるけば、ペットボトルをかわなくてすみます。",
+    "meaning": "thermos, water bottle",
+    "translation": "If you carry a water bottle with you, you won't need to buy plastic bottles.",
+    "context": "everyday-objects",
+    "source": "irodori2-l15",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "パスワードを入れるとログインできます。",
+    "target": "パスワード",
+    "reading": "パスワード",
+    "fullReading": "パスワードをいれるとログインできます。",
+    "meaning": "password",
+    "translation": "If you enter the password, you can log in.",
+    "context": "everyday-objects"
   }
 ]

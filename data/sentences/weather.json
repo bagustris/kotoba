@@ -1141,5 +1141,27 @@
     "reading": "とける",
     "meaning": "melt",
     "context": "weather"
+  },
+  {
+    "sentence": "台風15号は、明日の夕方関東地方に上陸する見込みです。",
+    "target": "見込み",
+    "reading": "みこみ",
+    "fullReading": "たいふう15ごうは、あしたのゆうがたかんとうちほうにじょうりくするみこみです。",
+    "meaning": "expectation",
+    "translation": "Typhoon no. 15 is expected to make landfall in the Kanto region tomorrow evening.",
+    "context": "weather",
+    "source": "irodori2-l16",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "明日の夕方、関東地方に台風が来るそうです。",
+    "target": "関東地方",
+    "reading": "かんとうちほう",
+    "fullReading": "あしたのゆうがた、かんとうちほうにたいふうがくるそうです。",
+    "meaning": "(Kanto) region, (Kanto) area",
+    "translation": "They said that a typhoon will come to the Kanto region tomorrow evening.",
+    "context": "weather",
+    "source": "irodori2-l16",
+    "note": "verbatim"
   }
 ]

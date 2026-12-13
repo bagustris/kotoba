@@ -1796,5 +1796,495 @@
       "dekiru-nihongo",
       "5000"
     ]
+  },
+  {
+    "word": "写真を撮ります",
+    "reading": "しゃしんをとります",
+    "meaning": "take a picture",
+    "context": "hobby",
+    "frequencyRank": 186,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サッカー",
+    "reading": "サッカー",
+    "meaning": "soccer, football",
+    "context": "hobby",
+    "frequencyRank": 187,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サッカーをします",
+    "reading": "サッカーをします",
+    "meaning": "play soccer",
+    "context": "hobby",
+    "frequencyRank": 188,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スポーツをします",
+    "reading": "スポーツをします",
+    "meaning": "play sports",
+    "context": "hobby",
+    "frequencyRank": 189,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "野球をします",
+    "reading": "やきゅうをします",
+    "meaning": "play baseball",
+    "context": "hobby",
+    "frequencyRank": 190,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ダンスをします",
+    "reading": "ダンスをします",
+    "meaning": "do a dance",
+    "context": "hobby",
+    "frequencyRank": 191,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "クラシック",
+    "reading": "クラシック",
+    "meaning": "classical music",
+    "context": "hobby",
+    "frequencyRank": 192,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ジャズ",
+    "reading": "ジャズ",
+    "meaning": "jazz",
+    "context": "hobby",
+    "frequencyRank": 193,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning": "concert",
+    "context": "hobby",
+    "frequencyRank": 194,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歌舞伎",
+    "reading": "かぶき",
+    "meaning": "Kabuki (traditional Japanese musical drama)",
+    "context": "hobby",
+    "frequencyRank": 195,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "チケット",
+    "reading": "チケット",
+    "meaning": "ticket",
+    "context": "hobby",
+    "frequencyRank": 196,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もしもし",
+    "reading": "もしもし",
+    "meaning": "hello (used on phone)",
+    "context": "hobby",
+    "frequencyRank": 197,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いっしょにいかがですか",
+    "reading": "いっしょにいかがですか",
+    "meaning": "Won't you join me (us)?",
+    "context": "hobby",
+    "frequencyRank": 198,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～はちょっと",
+    "reading": "～はちょっと",
+    "meaning": "~ is a bit difficult (a euphemism used when declining an invitation)",
+    "context": "hobby",
+    "frequencyRank": 199,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "また今度お願いします",
+    "reading": "またこんどおねがいします",
+    "meaning": "Please ask me again some other time (indirect refusal)",
+    "context": "hobby",
+    "frequencyRank": 200,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "生け花をします",
+    "reading": "いけばなをします",
+    "meaning": "practice flower arrangement",
+    "context": "hobby",
+    "frequencyRank": 201,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "釣りをします",
+    "reading": "つりをします",
+    "meaning": "fish, angle",
+    "context": "hobby",
+    "frequencyRank": 202,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スキー",
+    "reading": "スキー",
+    "meaning": "skiing",
+    "context": "hobby",
+    "frequencyRank": 203,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スキーをします",
+    "reading": "スキーをします",
+    "meaning": "ski",
+    "context": "hobby",
+    "frequencyRank": 204,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ジョギングをします",
+    "reading": "ジョギングをします",
+    "meaning": "jog",
+    "context": "hobby",
+    "frequencyRank": 205,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "山に登ります",
+    "reading": "やまにのぼります",
+    "meaning": "climb a mountain",
+    "context": "hobby",
+    "frequencyRank": 206,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ゴルフ",
+    "reading": "ゴルフ",
+    "meaning": "golf",
+    "context": "hobby",
+    "frequencyRank": 207,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ゴルフをします",
+    "reading": "ゴルフをします",
+    "meaning": "play golf",
+    "context": "hobby",
+    "frequencyRank": 208,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パチンコ",
+    "reading": "パチンコ",
+    "meaning": "pinball game",
+    "context": "hobby",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パチンコをします",
+    "reading": "パチンコをします",
+    "meaning": "play pachinko",
+    "context": "hobby",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "実は",
+    "reading": "じつは",
+    "meaning": "actually, to tell the truth",
+    "context": "hobby",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "葛飾北斎",
+    "reading": "かつしかほくさい",
+    "meaning": "(Katsushika Hokusai) famous Edo period wood block artist and painter (1760-1849)",
+    "context": "hobby",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "オリンピック",
+    "reading": "オリンピック",
+    "meaning": "Olympic Games",
+    "context": "hobby",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ショパン",
+    "reading": "ショパン",
+    "meaning": "Chopin",
+    "context": "hobby",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "タンゴ",
+    "reading": "タンゴ",
+    "meaning": "tango",
+    "context": "hobby",
+    "frequencyRank": 215,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "マラソン",
+    "reading": "マラソン",
+    "meaning": "marathon",
+    "context": "hobby",
+    "frequencyRank": 216,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "meaning": "motorcycle",
+    "context": "hobby",
+    "frequencyRank": 217,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "エリーゼのために",
+    "reading": "エリーゼのために",
+    "meaning": "Für Elize",
+    "context": "hobby",
+    "frequencyRank": 218,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ベートーベン",
+    "reading": "ベートーベン",
+    "meaning": "Ludwig van Beethoven",
+    "context": "hobby",
+    "frequencyRank": 219,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドライブ",
+    "reading": "ドライブ",
+    "meaning": "driving",
+    "context": "hobby",
+    "frequencyRank": 220,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スケジュール",
+    "reading": "スケジュール",
+    "meaning": "schedule",
+    "context": "hobby",
+    "frequencyRank": 221,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スピード",
+    "reading": "スピード",
+    "meaning": "speed",
+    "context": "hobby",
+    "frequencyRank": 222,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サーカス",
+    "reading": "サーカス",
+    "meaning": "circus",
+    "context": "hobby",
+    "frequencyRank": 223,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "アルバム",
+    "reading": "アルバム",
+    "meaning": "album",
+    "context": "hobby",
+    "frequencyRank": 224,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "CD",
+    "reading": "シーディー",
+    "meaning": "CD",
+    "context": "hobby",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぬいぐるみ",
+    "reading": "ぬいぐるみ",
+    "meaning": "stuffed toy",
+    "context": "hobby",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アクション",
+    "reading": "アクション",
+    "meaning": "action",
+    "context": "hobby",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ポップス",
+    "reading": "ポップス",
+    "meaning": "pops",
+    "context": "hobby",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "イタリア料理",
+    "reading": "イタリアりょうり",
+    "meaning": "～cuisine/ cooking (e.g. Italian cuisine)",
+    "context": "hobby",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "描く",
+    "reading": "えがく",
+    "meaning": "draw/ paint",
+    "context": "hobby",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ダイビング",
+    "reading": "ダイビング",
+    "meaning": "scuba diving",
+    "context": "hobby",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ダンスクラブ",
+    "reading": "ダンスクラブ",
+    "meaning": "～club (e.g. dance club)",
+    "context": "hobby",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "書道教室",
+    "reading": "しょどうきょうしつ",
+    "meaning": "～school (e.g. calligraphy school)",
+    "context": "hobby",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "クラスメイト",
+    "reading": "クラスメイト",
+    "meaning": "classmate",
+    "context": "hobby",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

@@ -3075,7 +3075,7 @@
   {
     "sentence": "明日天気なら外出します。",
     "target": "外出します",
-    "reading": "がいしゅします",
+    "reading": "がいしゅつします",
     "fullReading": "明日天気なら外出します。",
     "meaning": "To go out",
     "translation": "I will go out if it is fine tomorrow.",
@@ -3113,5 +3113,56 @@
     "reading": "まわる",
     "meaning": "go around",
     "context": "outings"
+  },
+  {
+    "sentence": "パーティーで歌を歌う。",
+    "target": "パーティー",
+    "reading": "パーティー",
+    "fullReading": "パーティーでうたをうたう。",
+    "meaning": "party",
+    "translation": "I sing a song at the party.",
+    "context": "outings"
+  },
+  {
+    "sentence": "このラーメン、ハラルですか?",
+    "target": "ラーメン",
+    "reading": "ラーメン",
+    "fullReading": "このらーめん、はらるですか?",
+    "meaning": "ramen",
+    "translation": "Is this ramen halal?",
+    "context": "outings",
+    "source": "irodori-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "関係者は、こちらの入り口をご利用ください。",
+    "target": "入り口",
+    "reading": "いりぐち",
+    "fullReading": "かんけいしゃは、こちらのいりぐちをごりようください。",
+    "meaning": "entrance",
+    "translation": "Authorized personnel, please use this entrance.",
+    "context": "outings",
+    "source": "irodori2-l13",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "そろそろ準備を始める。",
+    "target": "そろそろ",
+    "reading": "そろそろ",
+    "fullReading": "そろそろじゅんびをはじめる。",
+    "meaning": "before long",
+    "translation": "It's about time to start preparing.",
+    "context": "outings"
+  },
+  {
+    "sentence": "初めてジェットコースターに乗って、こわかったです。",
+    "target": "ジェットコースター",
+    "reading": "ジェットコースター",
+    "fullReading": "はじめてじぇっとこーすたーにのって、こわかったです。",
+    "meaning": "roller coaster",
+    "translation": "I rode a roller coaster for the first time, and it was scary.",
+    "context": "outings",
+    "source": "irodori2-l6",
+    "note": "reconstructed"
   }
 ]

@@ -869,7 +869,7 @@
   },
   {
     "word": "荷作りします",
-    "reading": "につくりします",
+    "reading": "にづくりします",
     "meaning": "To pack",
     "context": "travel-trip",
     "frequencyRank": 110,
@@ -1108,6 +1108,1226 @@
     "meaning": "ropeway",
     "context": "travel-trip",
     "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～から来ました",
+    "reading": "～からきました",
+    "meaning": "I came (come) from ~",
+    "context": "travel-trip",
+    "frequencyRank": 134,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning": "U.S.A.",
+    "context": "travel-trip",
+    "frequencyRank": 135,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "イギリス",
+    "reading": "イギリス",
+    "meaning": "U.K.",
+    "context": "travel-trip",
+    "frequencyRank": 136,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "インド",
+    "reading": "インド",
+    "meaning": "India",
+    "context": "travel-trip",
+    "frequencyRank": 137,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "インドネシア",
+    "reading": "インドネシア",
+    "meaning": "Indonesia",
+    "context": "travel-trip",
+    "frequencyRank": 138,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドイツ",
+    "reading": "ドイツ",
+    "meaning": "Germany",
+    "context": "travel-trip",
+    "frequencyRank": 139,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "日本",
+    "reading": "にほん",
+    "meaning": "Japan",
+    "context": "travel-trip",
+    "frequencyRank": 140,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "フランス",
+    "reading": "フランス",
+    "meaning": "France",
+    "context": "travel-trip",
+    "frequencyRank": 141,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ブラジル",
+    "reading": "ブラジル",
+    "meaning": "Brazil",
+    "context": "travel-trip",
+    "frequencyRank": 142,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ニューヨーク",
+    "reading": "ニューヨーク",
+    "meaning": "New York",
+    "context": "travel-trip",
+    "frequencyRank": 143,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ペキン",
+    "reading": "ペキン",
+    "meaning": "Beijing",
+    "context": "travel-trip",
+    "frequencyRank": 144,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ロンドン",
+    "reading": "ロンドン",
+    "meaning": "London",
+    "context": "travel-trip",
+    "frequencyRank": 145,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "バンコク",
+    "reading": "バンコク",
+    "meaning": "Bangkok",
+    "context": "travel-trip",
+    "frequencyRank": 146,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ロサンゼルス",
+    "reading": "ロサンゼルス",
+    "meaning": "Los Angeles",
+    "context": "travel-trip",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "スペイン",
+    "reading": "スペイン",
+    "meaning": "Spain",
+    "context": "travel-trip",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "オーストラリア",
+    "reading": "オーストラリア",
+    "meaning": "Australia",
+    "context": "travel-trip",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "香港",
+    "reading": "ホンコン",
+    "meaning": "Hong Kong",
+    "context": "travel-trip",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シンガポール",
+    "reading": "シンガポール",
+    "meaning": "Singapore",
+    "context": "travel-trip",
+    "frequencyRank": 151,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ロシア",
+    "reading": "ロシア",
+    "meaning": "Russia",
+    "context": "travel-trip",
+    "frequencyRank": 152,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "バンドン",
+    "reading": "バンドン",
+    "meaning": "Bandung (in Indonesia)",
+    "context": "travel-trip",
+    "frequencyRank": 153,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "フランケン",
+    "reading": "フランケン",
+    "meaning": "Franken (in Germany)",
+    "context": "travel-trip",
+    "frequencyRank": 154,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ベトナム",
+    "reading": "ベトナム",
+    "meaning": "Vietnam",
+    "context": "travel-trip",
+    "frequencyRank": 155,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "フエ",
+    "reading": "フエ",
+    "meaning": "Hue (in Vietnam)",
+    "context": "travel-trip",
+    "frequencyRank": 156,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ホテルに泊まります",
+    "reading": "ホテルにとまります",
+    "meaning": "stay at a hotel",
+    "context": "travel-trip",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ビザが要ります",
+    "reading": "ビザがいります",
+    "meaning": "need, require a visa",
+    "context": "travel-trip",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パリ",
+    "reading": "パリ",
+    "meaning": "Paris",
+    "context": "travel-trip",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "旅行社",
+    "reading": "りょこうしゃ",
+    "meaning": "travel company (older term)",
+    "context": "travel-trip",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ドミニカ",
+    "reading": "ドミニカ",
+    "meaning": "Dominica",
+    "context": "travel-trip",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "サウジアラビア",
+    "reading": "サウジアラビア",
+    "meaning": "Saudi Arabia",
+    "context": "travel-trip",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ポーランド",
+    "reading": "ポーランド",
+    "meaning": "Poland",
+    "context": "travel-trip",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "キャンセルします",
+    "reading": "キャンセルします",
+    "meaning": "cancel",
+    "context": "travel-trip",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "イラン",
+    "reading": "イラン",
+    "meaning": "Iran",
+    "context": "travel-trip",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カリフォルニア",
+    "reading": "カリフォルニア",
+    "meaning": "California",
+    "context": "travel-trip",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "グアム",
+    "reading": "グアム",
+    "meaning": "Guam",
+    "context": "travel-trip",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ミュンヘン",
+    "reading": "ミュンヘン",
+    "meaning": "Munich (in Germany)",
+    "context": "travel-trip",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "イタリア",
+    "reading": "イタリア",
+    "meaning": "Italy",
+    "context": "travel-trip",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ツアー",
+    "reading": "ツアー",
+    "meaning": "tour",
+    "context": "travel-trip",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "帰省する",
+    "reading": "きせいする",
+    "meaning": "to return to one's home (town/country)",
+    "context": "travel-trip",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "海岸線",
+    "reading": "かいがんせん",
+    "meaning": "~ line (coastline), ~ railway line",
+    "context": "travel-trip",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "渓谷",
+    "reading": "けいこく",
+    "meaning": "valley",
+    "context": "travel-trip",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "トロッコ列車",
+    "reading": "トロッコれっしゃ",
+    "meaning": "Torokko tram",
+    "context": "travel-trip",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "SL",
+    "reading": "エスエル",
+    "meaning": "steam locomotive",
+    "context": "travel-trip",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "製造する",
+    "reading": "せいぞうする",
+    "meaning": "to manufacture",
+    "context": "travel-trip",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "客車",
+    "reading": "きゃくしゃ",
+    "meaning": "(train) passenger car",
+    "context": "travel-trip",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鉄",
+    "reading": "てつ",
+    "meaning": "iron",
+    "context": "travel-trip",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "石炭",
+    "reading": "せきたん",
+    "meaning": "coal",
+    "context": "travel-trip",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "燃やす",
+    "reading": "もやす",
+    "meaning": "to burn",
+    "context": "travel-trip",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入り込む",
+    "reading": "はいりこむ",
+    "meaning": "to come in",
+    "context": "travel-trip",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "揺られる",
+    "reading": "ゆられる",
+    "meaning": "to be swung, to be shaken, to be rocked",
+    "context": "travel-trip",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "静岡県産",
+    "reading": "しずおかけんさん",
+    "meaning": "produced in (produced in Shizuoka)",
+    "context": "travel-trip",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "車窓",
+    "reading": "しゃそう",
+    "meaning": "train window",
+    "context": "travel-trip",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目を向ける",
+    "reading": "めをむける",
+    "meaning": "to look (towards)",
+    "context": "travel-trip",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "通り過ぎる",
+    "reading": "とおりすぎる",
+    "meaning": "to roll by",
+    "context": "travel-trip",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "車掌",
+    "reading": "しゃしょう",
+    "meaning": "conductor",
+    "context": "travel-trip",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハーモニカ",
+    "reading": "ハーモニカ",
+    "meaning": "harmonica",
+    "context": "travel-trip",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハプニング",
+    "reading": "ハプニング",
+    "meaning": "something unexpected",
+    "context": "travel-trip",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "思いがけない",
+    "reading": "おもいがけない",
+    "meaning": "unforeseen",
+    "context": "travel-trip",
+    "frequencyRank": 190,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出来事",
+    "reading": "できごと",
+    "meaning": "incident",
+    "context": "travel-trip",
+    "frequencyRank": 191,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "向かい合う",
+    "reading": "むかいあう",
+    "meaning": "to sit across from",
+    "context": "travel-trip",
+    "frequencyRank": 192,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "配布する",
+    "reading": "はいふする",
+    "meaning": "to distribute",
+    "context": "travel-trip",
+    "frequencyRank": 193,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "観光マップ",
+    "reading": "かんこうマップ",
+    "meaning": "sightseeing map",
+    "context": "travel-trip",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "書き込む",
+    "reading": "かきこむ",
+    "meaning": "to write down",
+    "context": "travel-trip",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ときには",
+    "reading": "ときには",
+    "meaning": "from time to time",
+    "context": "travel-trip",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "世界自然遺産",
+    "reading": "せかいしぜんいさん",
+    "meaning": "World Natural Heritage Site",
+    "context": "travel-trip",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "羽田発",
+    "reading": "はねだはつ",
+    "meaning": "departing (departing Haneda)",
+    "context": "travel-trip",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "豊かさ",
+    "reading": "ゆたかさ",
+    "meaning": "richness",
+    "context": "travel-trip",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見どころ",
+    "reading": "みどころ",
+    "meaning": "highlight",
+    "context": "travel-trip",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "杉",
+    "reading": "すぎ",
+    "meaning": "Japanese cedar",
+    "context": "travel-trip",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "トレッキングする",
+    "reading": "トレッキングする",
+    "meaning": "to go trekking",
+    "context": "travel-trip",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "所要時間",
+    "reading": "しょようじかん",
+    "meaning": "time required",
+    "context": "travel-trip",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "歩行する",
+    "reading": "ほこうする",
+    "meaning": "to walk",
+    "context": "travel-trip",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "距離",
+    "reading": "きょり",
+    "meaning": "distance",
+    "context": "travel-trip",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "樹齢",
+    "reading": "じゅれい",
+    "meaning": "age of a tree",
+    "context": "travel-trip",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "神秘的",
+    "reading": "しんぴてき",
+    "meaning": "mysterious",
+    "context": "travel-trip",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "言い表す",
+    "reading": "いいあらわす",
+    "meaning": "to describe",
+    "context": "travel-trip",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "山の幸",
+    "reading": "やまのさち",
+    "meaning": "the bounty of the land",
+    "context": "travel-trip",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "朝日",
+    "reading": "あさひ",
+    "meaning": "the sunrise",
+    "context": "travel-trip",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "積もる",
+    "reading": "つもる",
+    "meaning": "to accumulate, to pile up",
+    "context": "travel-trip",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おやつ",
+    "reading": "おやつ",
+    "meaning": "snack",
+    "context": "travel-trip",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国宝",
+    "reading": "こくほう",
+    "meaning": "national treasure",
+    "context": "travel-trip",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "豪華さ",
+    "reading": "ごうかさ",
+    "meaning": "splendor",
+    "context": "travel-trip",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "名所",
+    "reading": "めいしょ",
+    "meaning": "famous spot",
+    "context": "travel-trip",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "まるで",
+    "reading": "まるで",
+    "meaning": "as though, just as if",
+    "context": "travel-trip",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "絵の具",
+    "reading": "えのぐ",
+    "meaning": "paints",
+    "context": "travel-trip",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カラフル",
+    "reading": "カラフル",
+    "meaning": "colorful",
+    "context": "travel-trip",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "トンネル",
+    "reading": "トンネル",
+    "meaning": "tunnel",
+    "context": "travel-trip",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一気に",
+    "reading": "いっきに",
+    "meaning": "all at once",
+    "context": "travel-trip",
+    "frequencyRank": 220,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "流れ落ちる",
+    "reading": "ながれおちる",
+    "meaning": "to flow down",
+    "context": "travel-trip",
+    "frequencyRank": 221,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "流れる",
+    "reading": "ながれる",
+    "meaning": "to flow, to wander, to spread",
+    "context": "travel-trip",
+    "frequencyRank": 222,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "迫力満点",
+    "reading": "はくりょくまんてん",
+    "meaning": "full impact",
+    "context": "travel-trip",
+    "frequencyRank": 223,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ごうごう",
+    "reading": "ごうごう",
+    "meaning": "roaring",
+    "context": "travel-trip",
+    "frequencyRank": 224,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鯱",
+    "reading": "しゃち",
+    "meaning": "orca; shachi (roof ornament)",
+    "context": "travel-trip",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "17世紀",
+    "reading": "じゅうななせいき",
+    "meaning": "century (17 century)",
+    "context": "travel-trip",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "代表する",
+    "reading": "だいひょうする",
+    "meaning": "to represent",
+    "context": "travel-trip",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "天守閣",
+    "reading": "てんしゅかく",
+    "meaning": "castle tower",
+    "context": "travel-trip",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "再び",
+    "reading": "ふたたび",
+    "meaning": "again",
+    "context": "travel-trip",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "少子高齢化",
+    "reading": "しょうしこうれいか",
+    "meaning": "declining birth rate and ageing society",
+    "context": "travel-trip",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "現状",
+    "reading": "げんじょう",
+    "meaning": "the actual situation",
+    "context": "travel-trip",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "対策",
+    "reading": "たいさく",
+    "meaning": "measure (for avoiding or solving a problem)",
+    "context": "travel-trip",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カーディガン",
+    "reading": "カーディガン",
+    "meaning": "cardigan",
+    "context": "travel-trip",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サーブする",
+    "reading": "サーブする",
+    "meaning": "to serve (a ball, food)",
+    "context": "travel-trip",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いざ",
+    "reading": "いざ",
+    "meaning": "now, well (then)",
+    "context": "travel-trip",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "まだまだ",
+    "reading": "まだまだ",
+    "meaning": "still ... yet",
+    "context": "travel-trip",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "請求する",
+    "reading": "せいきゅうする",
+    "meaning": "to invoice",
+    "context": "travel-trip",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鉄道",
+    "reading": "てつどう",
+    "meaning": "railway",
+    "context": "travel-trip",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "販売する",
+    "reading": "はんばいする",
+    "meaning": "to sell",
+    "context": "travel-trip",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ご当地",
+    "reading": "ごとうち",
+    "meaning": "community, locale, this place",
+    "context": "travel-trip",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "デッキ",
+    "reading": "デッキ",
+    "meaning": "deck",
+    "context": "travel-trip",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あらかじめ",
+    "reading": "あらかじめ",
+    "meaning": "in advance",
+    "context": "travel-trip",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "了承する",
+    "reading": "りょうしょうする",
+    "meaning": "to note, to understand",
+    "context": "travel-trip",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "心より",
+    "reading": "こころより",
+    "meaning": "from the bottom of one's heart",
+    "context": "travel-trip",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "申し訳ございません",
+    "reading": "もうしわけございません",
+    "meaning": "I am truly sorry (polite apology)",
+    "context": "travel-trip",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaning": "to ask",
+    "context": "travel-trip",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "幸運",
+    "reading": "こううん",
+    "meaning": "lucky",
+    "context": "travel-trip",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "雲",
+    "reading": "くも",
+    "meaning": "cloud",
+    "context": "travel-trip",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "舞台",
+    "reading": "ぶたい",
+    "meaning": "(theater) stage, setting, scene",
+    "context": "travel-trip",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "早速",
+    "reading": "さっそく",
+    "meaning": "straight away",
+    "context": "travel-trip",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "10年ぶりに",
+    "reading": "じゅうねんぶりに",
+    "meaning": "the first time in (the first time in 10 years)",
+    "context": "travel-trip",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "再会する",
+    "reading": "さいかいする",
+    "meaning": "to reunite, to meet again",
+    "context": "travel-trip",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "さすが",
+    "reading": "さすが",
+    "meaning": "as one would expect",
+    "context": "travel-trip",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "香り",
+    "reading": "かおり",
+    "meaning": "aroma",
+    "context": "travel-trip",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "旅行記",
+    "reading": "りょこうき",
+    "meaning": "travel journal",
+    "context": "travel-trip",
+    "frequencyRank": 255,
     "tags": [
       "dekiru-nihongo"
     ]

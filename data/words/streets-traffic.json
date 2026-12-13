@@ -377,7 +377,7 @@
   },
   {
     "word": "右折禁止",
-    "reading": "うせつきんｋし",
+    "reading": "うせつきんし",
     "meaning": "No turning right",
     "context": "streets-traffic",
     "frequencyRank": 42,
@@ -441,6 +441,186 @@
     "meaning": "park (a vehicle)",
     "context": "streets-traffic",
     "frequencyRank": 48,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "バス",
+    "reading": "バス",
+    "meaning": "bus",
+    "context": "streets-traffic",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "信号を右へ曲がってください",
+    "reading": "しんごうをみぎへまがってください",
+    "meaning": "Turn right at the signal",
+    "context": "streets-traffic",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "道を歩きます",
+    "reading": "みちをあるきます",
+    "meaning": "walk along a road",
+    "context": "streets-traffic",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "橋を渡ります",
+    "reading": "はしをわたります",
+    "meaning": "cross a bridge",
+    "context": "streets-traffic",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "車に気をつけます",
+    "reading": "くるまにきをつけます",
+    "meaning": "pay attention to cars",
+    "context": "streets-traffic",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ワゴン車",
+    "reading": "ワゴンしゃ",
+    "meaning": "station wagon",
+    "context": "streets-traffic",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "道を走ります",
+    "reading": "みちをはしります",
+    "meaning": "run, drive along a road",
+    "context": "streets-traffic",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "道が込みます",
+    "reading": "みちがこみます",
+    "meaning": "a street gets crowded",
+    "context": "streets-traffic",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "道がすきます",
+    "reading": "みちがすきます",
+    "meaning": "a street gets empty",
+    "context": "streets-traffic",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "車に注意します",
+    "reading": "くるまにちゅういします",
+    "meaning": "be careful of cars",
+    "context": "streets-traffic",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "道を通ります",
+    "reading": "みちをとおります",
+    "meaning": "pass along a street",
+    "context": "streets-traffic",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "トラック",
+    "reading": "トラック",
+    "meaning": "truck",
+    "context": "streets-traffic",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パトカー",
+    "reading": "パトカー",
+    "meaning": "patrol car",
+    "context": "streets-traffic",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "バイク",
+    "reading": "バイク",
+    "meaning": "motorcycle/ scooter",
+    "context": "streets-traffic",
+    "frequencyRank": 62,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "渋滞する",
+    "reading": "じゅうたいする",
+    "meaning": "to clog/back up",
+    "context": "streets-traffic",
+    "frequencyRank": 63,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "路面電車",
+    "reading": "ろめんでんしゃ",
+    "meaning": "tram",
+    "context": "streets-traffic",
+    "frequencyRank": 64,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交通機関",
+    "reading": "こうつうきかん",
+    "meaning": "public transport",
+    "context": "streets-traffic",
+    "frequencyRank": 65,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "徒歩",
+    "reading": "とほ",
+    "meaning": "walking, on foot",
+    "context": "streets-traffic",
+    "frequencyRank": 66,
     "tags": [
       "dekiru-nihongo"
     ]

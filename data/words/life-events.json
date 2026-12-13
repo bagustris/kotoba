@@ -1207,7 +1207,7 @@
   },
   {
     "word": "建国記念の日",
-    "reading": "きんこくきねんひ",
+    "reading": "けんこくきねんのひ",
     "meaning": "National Foundation day",
     "context": "life-events",
     "frequencyRank": 145,
@@ -1408,8 +1408,8 @@
     ]
   },
   {
-    "word": "卒魚祝い",
-    "reading": "そつぎょいわい",
+    "word": "卒業祝い",
+    "reading": "そつぎょういわい",
     "meaning": "Graduation gift",
     "context": "life-events",
     "frequencyRank": 165,
@@ -1439,7 +1439,7 @@
   },
   {
     "word": "お中元",
-    "reading": "おちゅげん",
+    "reading": "おちゅうげん",
     "meaning": "Gift to person you have respect",
     "context": "life-events",
     "frequencyRank": 168,
@@ -1854,6 +1854,86 @@
     "meaning": "Halloween",
     "context": "life-events",
     "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "祇園祭",
+    "reading": "ぎおんまつり",
+    "meaning": "the Gion Festival, the most famous festival in Kyoto",
+    "context": "life-events",
+    "frequencyRank": 209,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お祈りをします",
+    "reading": "おいのりをします",
+    "meaning": "offer a prayer",
+    "context": "life-events",
+    "frequencyRank": 210,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お祭があります",
+    "reading": "おまつりがあります",
+    "meaning": "a festival is held, takes place",
+    "context": "life-events",
+    "frequencyRank": 211,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "式が始まります",
+    "reading": "しきがはじまります",
+    "meaning": "a ceremony begin, starts",
+    "context": "life-events",
+    "frequencyRank": 212,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "雪祭り",
+    "reading": "ゆきまつり",
+    "meaning": "Snow Festival in Sapporo",
+    "context": "life-events",
+    "frequencyRank": 213,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お祝いをします",
+    "reading": "おいわいをします",
+    "meaning": "hold a celebration",
+    "context": "life-events",
+    "frequencyRank": 214,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "バレンタインデー",
+    "reading": "バレンタインデー",
+    "meaning": "St. Valentine's Day",
+    "context": "life-events",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お参りする",
+    "reading": "おまいりする",
+    "meaning": "to visit a shrine/temple",
+    "context": "life-events",
+    "frequencyRank": 216,
     "tags": [
       "dekiru-nihongo"
     ]

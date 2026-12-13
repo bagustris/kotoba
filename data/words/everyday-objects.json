@@ -403,5 +403,365 @@
       "dekiru-nihongo",
       "5000"
     ]
+  },
+  {
+    "word": "テレホンカード",
+    "reading": "テレホンカード",
+    "meaning": "telephone card",
+    "context": "everyday-objects",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ボールペン",
+    "reading": "ボールペン",
+    "meaning": "ballpoint pen",
+    "context": "everyday-objects",
+    "frequencyRank": 40,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シャープペンシル",
+    "reading": "シャープペンシル",
+    "meaning": "mechanical pencil",
+    "context": "everyday-objects",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "テープ",
+    "reading": "テープ",
+    "meaning": "(cassette) tape",
+    "context": "everyday-objects",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "テープレコーダー",
+    "reading": "テープレコーダー",
+    "meaning": "tape recorder",
+    "context": "everyday-objects",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "カメラ",
+    "reading": "カメラ",
+    "meaning": "camera",
+    "context": "everyday-objects",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "コンピューター",
+    "reading": "コンピューター",
+    "meaning": "computer",
+    "context": "everyday-objects",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ファクス",
+    "reading": "ファクス",
+    "meaning": "fax",
+    "context": "everyday-objects",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "meaning": "word processor",
+    "context": "everyday-objects",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パンチ",
+    "reading": "パンチ",
+    "meaning": "punch",
+    "context": "everyday-objects",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ホッチキス",
+    "reading": "ホッチキス",
+    "meaning": "stapler",
+    "context": "everyday-objects",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "セロテープ",
+    "reading": "セロテープ",
+    "meaning": "Scotch tape, clear adhesive tape",
+    "context": "everyday-objects",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "フィルム",
+    "reading": "フィルム",
+    "meaning": "film",
+    "context": "everyday-objects",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ロボット",
+    "reading": "ロボット",
+    "meaning": "robot",
+    "context": "everyday-objects",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ポケット",
+    "reading": "ポケット",
+    "meaning": "pocket",
+    "context": "everyday-objects",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ピラミッド",
+    "reading": "ピラミッド",
+    "meaning": "pyramid",
+    "context": "everyday-objects",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "データ",
+    "reading": "データ",
+    "meaning": "data",
+    "context": "everyday-objects",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ファイル",
+    "reading": "ファイル",
+    "meaning": "file",
+    "context": "everyday-objects",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ローン",
+    "reading": "ローン",
+    "meaning": "loan",
+    "context": "everyday-objects",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "目覚まし",
+    "reading": "めざまし",
+    "meaning": "alarm clock",
+    "context": "everyday-objects",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "meaning": "stereo",
+    "context": "everyday-objects",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "手に入ります",
+    "reading": "てにはいります",
+    "meaning": "come in, reach",
+    "context": "everyday-objects",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "情報が手に入ります",
+    "reading": "じょうほうがてにはいります",
+    "meaning": "information comes in",
+    "context": "everyday-objects",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "システム",
+    "reading": "システム",
+    "meaning": "system",
+    "context": "everyday-objects",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "キーワード",
+    "reading": "キーワード",
+    "meaning": "key word",
+    "context": "everyday-objects",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "本が出ます",
+    "reading": "ほんがでます",
+    "meaning": "a book is published",
+    "context": "everyday-objects",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "金",
+    "reading": "かね",
+    "meaning": "money",
+    "context": "everyday-objects",
+    "frequencyRank": 65,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "水筒",
+    "reading": "すいとう",
+    "meaning": "thermos, water bottle",
+    "context": "everyday-objects",
+    "frequencyRank": 66,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ペンケース",
+    "reading": "ペンケース",
+    "meaning": "pen case/ pencil case",
+    "context": "everyday-objects",
+    "frequencyRank": 67,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "パスワード",
+    "reading": "パスワード",
+    "meaning": "password",
+    "context": "everyday-objects",
+    "frequencyRank": 68,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "Wi-Fi",
+    "reading": "ワイファイ",
+    "meaning": "Wi-Fi",
+    "context": "everyday-objects",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学生証",
+    "reading": "がくせいしょう",
+    "meaning": "student ID",
+    "context": "everyday-objects",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "包装紙",
+    "reading": "ほうそうし",
+    "meaning": "wrapping paper",
+    "context": "everyday-objects",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リボン",
+    "reading": "リボン",
+    "meaning": "ribbon",
+    "context": "everyday-objects",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一筆箋",
+    "reading": "いっぴつせん",
+    "meaning": "ippitsusen (long, slim writing pad for writing short notes)",
+    "context": "everyday-objects",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "便箋",
+    "reading": "びんせん",
+    "meaning": "writing paper",
+    "context": "everyday-objects",
+    "frequencyRank": 74,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

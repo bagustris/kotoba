@@ -561,7 +561,7 @@
   {
     "sentence": "彼女は今にも卒倒しそうだった。",
     "target": "今にも",
-    "reading": "いもにも",
+    "reading": "いまにも",
     "fullReading": "彼女は今にも卒倒しそうだった。",
     "meaning": "At any moment",
     "translation": "She was on verge of fainting.",
@@ -731,6 +731,24 @@
     "target": "頃",
     "reading": "ころ",
     "meaning": "when I was ~",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "近年の医療技術は本当に進歩しました。",
+    "target": "近年",
+    "reading": "きんねん",
+    "fullReading": "きんねんのいりょうぎじゅつはほんとうにしんぽしました。",
+    "meaning": "in recent years",
+    "translation": "Medical technology really has advanced in recent years.",
+    "context": "calendar-time"
+  },
+  {
+    "sentence": "父は長年、病院経営に携わってきました。",
+    "target": "長年",
+    "reading": "ながねん",
+    "fullReading": "ちちはながねん、びょういんけいえいにたずさわってきました。",
+    "meaning": "many years",
+    "translation": "My father has been involved in hospital management for many years.",
     "context": "calendar-time"
   }
 ]

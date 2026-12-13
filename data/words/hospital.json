@@ -770,7 +770,7 @@
   },
   {
     "word": "沐浴",
-    "reading": "もくよ",
+    "reading": "もくよく",
     "meaning": "bathing a newborn",
     "context": "hospital",
     "frequencyRank": 104
@@ -867,7 +867,7 @@
   },
   {
     "word": "おなかが痛い",
-    "reading": "おなかが痛い",
+    "reading": "おなかがいたい",
     "meaning": "have a Stomachache",
     "context": "hospital",
     "frequencyRank": 114,
@@ -927,7 +927,7 @@
   },
   {
     "word": "下痢をする",
-    "reading": "げりをすり",
+    "reading": "げりをする",
     "meaning": "have Diarrhea",
     "context": "hospital",
     "frequencyRank": 120,
@@ -987,7 +987,7 @@
   },
   {
     "word": "盲腸",
-    "reading": "むちょう",
+    "reading": "もうちょう",
     "meaning": "Appendicitis",
     "context": "hospital",
     "frequencyRank": 126,
@@ -1006,8 +1006,8 @@
     ]
   },
   {
-    "word": "ねんぎ",
-    "reading": "ねんぎ",
+    "word": "ねんざ",
+    "reading": "ねんざ",
     "meaning": "Sprain",
     "context": "hospital",
     "frequencyRank": 128,
@@ -1017,7 +1017,7 @@
   },
   {
     "word": "骨折",
-    "reading": "こつせつ",
+    "reading": "こっせつ",
     "meaning": "Bone Fracture",
     "context": "hospital",
     "frequencyRank": 129,

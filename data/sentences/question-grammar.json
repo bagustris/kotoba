@@ -212,5 +212,34 @@
     "reading": "しかし",
     "meaning": "however, but",
     "context": "question-grammar"
+  },
+  {
+    "sentence": "日本語のクラスは何曜日にありますか。",
+    "target": "何曜日",
+    "reading": "なんようび",
+    "fullReading": "にほんごのクラスはなんようびにありますか。",
+    "meaning": "what day of the week",
+    "translation": "What day of the week is the Japanese class?",
+    "context": "question-grammar"
+  },
+  {
+    "sentence": "船の時間は、どうやって調べたらいいですか？",
+    "target": "どうやって",
+    "reading": "どうやって",
+    "fullReading": "ふねのじかんは、どうやってしらべたらいいですか？",
+    "meaning": "in what way, how",
+    "translation": "How can I find out the ship's schedule?",
+    "context": "question-grammar",
+    "source": "irodori2-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "胃が痛くて、何も食べられません。",
+    "target": "何も",
+    "reading": "なにも",
+    "fullReading": "いがいたくて、なにもたべられません。",
+    "meaning": "nothing",
+    "translation": "My stomach hurts, and I can't eat anything.",
+    "context": "question-grammar"
   }
 ]

@@ -31,7 +31,7 @@
   },
   {
     "word": "困ったなあ",
-    "reading": "こまっなあ",
+    "reading": "こまったなあ",
     "meaning": "What shall I do?",
     "context": "emotions-reactions",
     "frequencyRank": 4,
@@ -293,6 +293,266 @@
     "meaning": "worry about, care about, be interested in, feel like doing",
     "context": "emotions-reactions",
     "frequencyRank": 29,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "残念です",
+    "reading": "ざんねんです",
+    "meaning": "I'm sorry (to hear that)/That's a pity",
+    "context": "emotions-reactions",
+    "frequencyRank": 30,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "だめですか",
+    "reading": "だめですか",
+    "meaning": "So you cannot (come)?",
+    "context": "emotions-reactions",
+    "frequencyRank": 31,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "すごいですね",
+    "reading": "すごいですね",
+    "meaning": "That's amazing",
+    "context": "emotions-reactions",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうしようかな",
+    "reading": "どうしようかな",
+    "meaning": "Hmm, what should I do?",
+    "context": "emotions-reactions",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "しかたがありません",
+    "reading": "しかたがありません",
+    "meaning": "There is no other choice. It can't be helped",
+    "context": "emotions-reactions",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ああよかった",
+    "reading": "ああよかった",
+    "meaning": "Thank goodness! (used to express a feeling of relief)",
+    "context": "emotions-reactions",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いけない",
+    "reading": "いけない",
+    "meaning": "Oops! Oh, no! (used when one has made a mistake)",
+    "context": "emotions-reactions",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "残念",
+    "reading": "ざんねん",
+    "meaning": "That's too bad.",
+    "context": "emotions-reactions",
+    "frequencyRank": 37,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "遅かったね",
+    "reading": "おそかったね",
+    "meaning": "You're late.",
+    "context": "emotions-reactions",
+    "frequencyRank": 38,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "うなずく",
+    "reading": "うなずく",
+    "meaning": "nod",
+    "context": "emotions-reactions",
+    "frequencyRank": 39,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ラッキー",
+    "reading": "ラッキー",
+    "meaning": "lucky",
+    "context": "emotions-reactions",
+    "frequencyRank": 40,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハッピー",
+    "reading": "ハッピー",
+    "meaning": "happy",
+    "context": "emotions-reactions",
+    "frequencyRank": 41,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "meaning": "to be pleased",
+    "context": "emotions-reactions",
+    "frequencyRank": 42,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ショック",
+    "reading": "ショック",
+    "meaning": "shock",
+    "context": "emotions-reactions",
+    "frequencyRank": 43,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "落ち込む",
+    "reading": "おちこむ",
+    "meaning": "to feel discouraged, down",
+    "context": "emotions-reactions",
+    "frequencyRank": 44,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "後悔する",
+    "reading": "こうかいする",
+    "meaning": "to regret",
+    "context": "emotions-reactions",
+    "frequencyRank": 45,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "恥ずかしがり屋",
+    "reading": "はずかしがりや",
+    "meaning": "shy person",
+    "context": "emotions-reactions",
+    "frequencyRank": 46,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不満",
+    "reading": "ふまん",
+    "meaning": "dissatisfaction",
+    "context": "emotions-reactions",
+    "frequencyRank": 47,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "感情",
+    "reading": "かんじょう",
+    "meaning": "feeling",
+    "context": "emotions-reactions",
+    "frequencyRank": 48,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "興奮する",
+    "reading": "こうふんする",
+    "meaning": "to be excited",
+    "context": "emotions-reactions",
+    "frequencyRank": 49,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "感心する",
+    "reading": "かんしんする",
+    "meaning": "to be impressed",
+    "context": "emotions-reactions",
+    "frequencyRank": 50,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "驚き",
+    "reading": "おどろき",
+    "meaning": "surprise, wonder",
+    "context": "emotions-reactions",
+    "frequencyRank": 51,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焦る",
+    "reading": "あせる",
+    "meaning": "to feel pressure",
+    "context": "emotions-reactions",
+    "frequencyRank": 52,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かわいそう",
+    "reading": "かわいそう",
+    "meaning": "cruel, unfair",
+    "context": "emotions-reactions",
+    "frequencyRank": 53,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "喜び",
+    "reading": "よろこび",
+    "meaning": "joy, happiness",
+    "context": "emotions-reactions",
+    "frequencyRank": 54,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "怖さ",
+    "reading": "こわさ",
+    "meaning": "fear(fulness), fright",
+    "context": "emotions-reactions",
+    "frequencyRank": 55,
     "tags": [
       "dekiru-nihongo"
     ]

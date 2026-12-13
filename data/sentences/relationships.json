@@ -2648,5 +2648,56 @@
     "reading": "おくる",
     "meaning": "give a gift",
     "context": "relationships"
+  },
+  {
+    "sentence": "帰りにオルゴール美術館に寄ってみましたが、意外に楽しめました。",
+    "target": "意外",
+    "reading": "いがい",
+    "fullReading": "かえりにおるごーるびじゅつかんによってみましたが、いがいにたのしめました。",
+    "meaning": "unexpected",
+    "translation": "I stopped by the music box museum on my way home. Surprisingly, I enjoyed it.",
+    "context": "relationships",
+    "source": "irodori2-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "今月の売り上げはまあまあでした。",
+    "target": "売り上げ",
+    "reading": "うりあげ",
+    "fullReading": "こんげつのうりあげはまあまあでした。",
+    "meaning": "sales",
+    "translation": "This month's sales were so-so.",
+    "context": "relationships"
+  },
+  {
+    "sentence": "日本語を勉強しています。いい練習の仕方がありますか?",
+    "target": "仕方",
+    "reading": "しかた",
+    "fullReading": "にほんごをべんきょうしています。いいれんしゅうのしかたがありますか?",
+    "meaning": "method, way",
+    "translation": "I'm studying Japanese. Is there a good way to practice?",
+    "context": "relationships",
+    "source": "irodori-l9",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "防災グッズに生理用品も入れておいてください。",
+    "target": "グッズ",
+    "reading": "グッズ",
+    "fullReading": "ぼうさいグッズにせいりようひんもいれておいてください。",
+    "meaning": "goods",
+    "translation": "Please also put menstrual hygiene products in your disaster kit.",
+    "context": "relationships",
+    "source": "irodori2-l16",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "単色で印刷すると、インクが節約できます。",
+    "target": "印刷する",
+    "reading": "いんさつする",
+    "fullReading": "たんしょくでいんさつすると、インクがせつやくできます。",
+    "meaning": "to print",
+    "translation": "Printing in monochrome saves ink.",
+    "context": "relationships"
   }
 ]

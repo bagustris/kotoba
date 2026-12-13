@@ -1090,7 +1090,7 @@
   },
   {
     "word": "留学生",
-    "reading": "りょうがくせい",
+    "reading": "りゅうがくせい",
     "meaning": "Foreign Student",
     "context": "japanese-study",
     "frequencyRank": 127,
@@ -1100,7 +1100,7 @@
   },
   {
     "word": "覚えます",
-    "reading": "おばえます",
+    "reading": "おぼえます",
     "meaning": "Memorize",
     "context": "japanese-study",
     "frequencyRank": 128,
@@ -1287,6 +1287,1506 @@
     "meaning": "pronounce",
     "context": "japanese-study",
     "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "～語",
+    "reading": "～ご",
+    "meaning": "~ language",
+    "context": "japanese-study",
+    "frequencyRank": 147,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ローマ字",
+    "reading": "ローマじ",
+    "meaning": "the Roman alphabet",
+    "context": "japanese-study",
+    "frequencyRank": 148,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "源氏物語",
+    "reading": "げんじものがたり",
+    "meaning": "The Tale of Genji",
+    "context": "japanese-study",
+    "frequencyRank": 149,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "紫式部",
+    "reading": "むらさきしきぶ",
+    "meaning": "Murasaki Shikibu, Heian-period author of \"The Tale of Genji\"",
+    "context": "japanese-study",
+    "frequencyRank": 150,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "よくわかりません",
+    "reading": "よくわかりません",
+    "meaning": "I don't quite understand.",
+    "context": "japanese-study",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なんか",
+    "reading": "なんか",
+    "meaning": "something",
+    "context": "japanese-study",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ふもと",
+    "reading": "ふもと",
+    "meaning": "foot (of a mountain)",
+    "context": "japanese-study",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "1軒",
+    "reading": "いっけん",
+    "meaning": "one building (counting houses)",
+    "context": "japanese-study",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "村人",
+    "reading": "むらびと",
+    "meaning": "villager",
+    "context": "japanese-study",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "和尚",
+    "reading": "おしょう",
+    "meaning": "buddhist priest (in charge of a temple)",
+    "context": "japanese-study",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "わいわい",
+    "reading": "わいわい",
+    "meaning": "noisily",
+    "context": "japanese-study",
+    "frequencyRank": 157,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "やって来る",
+    "reading": "やってくる",
+    "meaning": "to come along",
+    "context": "japanese-study",
+    "frequencyRank": 158,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "脱ぎ始める",
+    "reading": "ぬぎはじめる",
+    "meaning": "to start undressing",
+    "context": "japanese-study",
+    "frequencyRank": 159,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "口々に",
+    "reading": "くちぐちに",
+    "meaning": "unanimously",
+    "context": "japanese-study",
+    "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "1人残らず",
+    "reading": "ひとりのこらず",
+    "meaning": "each and every person",
+    "context": "japanese-study",
+    "frequencyRank": 161,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "裸",
+    "reading": "はだか",
+    "meaning": "naked",
+    "context": "japanese-study",
+    "frequencyRank": 162,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "誤解する",
+    "reading": "ごかいする",
+    "meaning": "to misunderstand",
+    "context": "japanese-study",
+    "frequencyRank": 163,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "meaning": "text, sentence",
+    "context": "japanese-study",
+    "frequencyRank": 164,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "笑い出す",
+    "reading": "わらいだす",
+    "meaning": "to burst out laughing",
+    "context": "japanese-study",
+    "frequencyRank": 165,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "訳",
+    "reading": "わけ",
+    "meaning": "reason",
+    "context": "japanese-study",
+    "frequencyRank": 166,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "早口",
+    "reading": "はやくち",
+    "meaning": "talking fast",
+    "context": "japanese-study",
+    "frequencyRank": 167,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食う",
+    "reading": "くう",
+    "meaning": "to eat",
+    "context": "japanese-study",
+    "frequencyRank": 168,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "パジャマ",
+    "reading": "パジャマ",
+    "meaning": "pyjamas",
+    "context": "japanese-study",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぴょこぴょこ",
+    "reading": "ぴょこぴょこ",
+    "meaning": "hop hop",
+    "context": "japanese-study",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なぞなぞ",
+    "reading": "なぞなぞ",
+    "meaning": "riddle",
+    "context": "japanese-study",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "回文",
+    "reading": "かいぶん",
+    "meaning": "palindrome",
+    "context": "japanese-study",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マウス",
+    "reading": "マウス",
+    "meaning": "mouse",
+    "context": "japanese-study",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "崖",
+    "reading": "がけ",
+    "meaning": "cliff",
+    "context": "japanese-study",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "わ",
+    "reading": "わ",
+    "meaning": "sentence ending used by women (I hurt myself!)",
+    "context": "japanese-study",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "載る",
+    "reading": "のる",
+    "meaning": "to be published",
+    "context": "japanese-study",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "小鳥",
+    "reading": "ことり",
+    "meaning": "small bird",
+    "context": "japanese-study",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鈴",
+    "reading": "すず",
+    "meaning": "bell",
+    "context": "japanese-study",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "両手",
+    "reading": "りょうて",
+    "meaning": "both hands/arms",
+    "context": "japanese-study",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "地べた",
+    "reading": "じべた",
+    "meaning": "the ground",
+    "context": "japanese-study",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "揺する",
+    "reading": "ゆする",
+    "meaning": "to shake",
+    "context": "japanese-study",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "唄",
+    "reading": "うた",
+    "meaning": "Song",
+    "context": "japanese-study",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "帰国後",
+    "reading": "きこくご",
+    "meaning": "after (after returning to one's home country)",
+    "context": "japanese-study",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "時代",
+    "reading": "じだい",
+    "meaning": "era",
+    "context": "japanese-study",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "個性",
+    "reading": "こせい",
+    "meaning": "individuality",
+    "context": "japanese-study",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自分らしさ",
+    "reading": "じぶんらしさ",
+    "meaning": "sense of (sense of being oneself)",
+    "context": "japanese-study",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "認める",
+    "reading": "みとめる",
+    "meaning": "to recognize",
+    "context": "japanese-study",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "込める",
+    "reading": "こめる",
+    "meaning": "to include",
+    "context": "japanese-study",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "童謡",
+    "reading": "どうよう",
+    "meaning": "nursery rhyme, children's song",
+    "context": "japanese-study",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "童謡集",
+    "reading": "どうようしゅう",
+    "meaning": "collection (nursery rhyme compilation)",
+    "context": "japanese-study",
+    "frequencyRank": 190,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "許す",
+    "reading": "ゆるす",
+    "meaning": "to forgive",
+    "context": "japanese-study",
+    "frequencyRank": 191,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "消費する",
+    "reading": "しょうひする",
+    "meaning": "to consume",
+    "context": "japanese-study",
+    "frequencyRank": 192,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "開発する",
+    "reading": "かいはつする",
+    "meaning": "to develop",
+    "context": "japanese-study",
+    "frequencyRank": 193,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実話",
+    "reading": "じつわ",
+    "meaning": "true story",
+    "context": "japanese-study",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コマーシャル",
+    "reading": "コマーシャル",
+    "meaning": "commercial",
+    "context": "japanese-study",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "フリーダイヤル",
+    "reading": "フリーダイヤル",
+    "meaning": "toll-free number",
+    "context": "japanese-study",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "革製",
+    "reading": "かわせい",
+    "meaning": "made of (made of leather)",
+    "context": "japanese-study",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かけ間違い",
+    "reading": "かけまちがい",
+    "meaning": "wrong number",
+    "context": "japanese-study",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "遠足",
+    "reading": "えんそく",
+    "meaning": "school trip",
+    "context": "japanese-study",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "4こま漫画",
+    "reading": "よんこままんが",
+    "meaning": "four-frame comic strip",
+    "context": "japanese-study",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "せりふ",
+    "reading": "せりふ",
+    "meaning": "dialogue",
+    "context": "japanese-study",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "登場人物",
+    "reading": "とうじょうじんぶつ",
+    "meaning": "character",
+    "context": "japanese-study",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しょんぼりする",
+    "reading": "しょんぼりする",
+    "meaning": "to be dejected, to be dispirited",
+    "context": "japanese-study",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "はしご",
+    "reading": "はしご",
+    "meaning": "ladder",
+    "context": "japanese-study",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "葉っぱ",
+    "reading": "はっぱ",
+    "meaning": "leaf",
+    "context": "japanese-study",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "擬音語",
+    "reading": "ぎおんご",
+    "meaning": "onomatopoeic word imitating natural sounds or sounds made by inanimate objects",
+    "context": "japanese-study",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "擬態語",
+    "reading": "ぎたいご",
+    "meaning": "onomatopoeic word expressing actions, conditions and states, rather than actual sounds",
+    "context": "japanese-study",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "勘違いする",
+    "reading": "かんちがいする",
+    "meaning": "to get the wrong idea",
+    "context": "japanese-study",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "顔が広い",
+    "reading": "かおがひろい",
+    "meaning": "to know a lot of people",
+    "context": "japanese-study",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "顔から火が出る",
+    "reading": "かおからひがでる",
+    "meaning": "to blush profusely",
+    "context": "japanese-study",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "黙る",
+    "reading": "だまる",
+    "meaning": "to fall silent",
+    "context": "japanese-study",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "必死",
+    "reading": "ひっし",
+    "meaning": "to struggle",
+    "context": "japanese-study",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あはは",
+    "reading": "あはは",
+    "meaning": "ha ha ha",
+    "context": "japanese-study",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飛び上がる",
+    "reading": "とびあがる",
+    "meaning": "to jump up",
+    "context": "japanese-study",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほっぺた",
+    "reading": "ほっぺた",
+    "meaning": "cheek (face)",
+    "context": "japanese-study",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほっぺたが落ちる",
+    "reading": "ほっぺたがおちる",
+    "meaning": "to think something is delicious (expression that literally means \"one's cheeks drop\")",
+    "context": "japanese-study",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いきなり",
+    "reading": "いきなり",
+    "meaning": "suddenly",
+    "context": "japanese-study",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "飛び出す",
+    "reading": "とびだす",
+    "meaning": "to run out",
+    "context": "japanese-study",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "大事",
+    "reading": "だいじ",
+    "meaning": "important, major, valuable",
+    "context": "japanese-study",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "楽しさ",
+    "reading": "たのしさ",
+    "meaning": "amusement, fun, joy",
+    "context": "japanese-study",
+    "frequencyRank": 220,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "難しさ",
+    "reading": "むずかしさ",
+    "meaning": "(degree of) difficulty",
+    "context": "japanese-study",
+    "frequencyRank": 221,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "日常",
+    "reading": "にちじょう",
+    "meaning": "everyday",
+    "context": "japanese-study",
+    "frequencyRank": 222,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "耳にする",
+    "reading": "みみにする",
+    "meaning": "to (happen to) hear",
+    "context": "japanese-study",
+    "frequencyRank": 223,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "女子高生",
+    "reading": "じょしこうせい",
+    "meaning": "high school girl",
+    "context": "japanese-study",
+    "frequencyRank": 224,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "疑問",
+    "reading": "ぎもん",
+    "meaning": "doubt",
+    "context": "japanese-study",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "男女",
+    "reading": "だんじょ",
+    "meaning": "male & female",
+    "context": "japanese-study",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "使い分ける",
+    "reading": "つかいわける",
+    "meaning": "to use different (language) depending on (the situation)",
+    "context": "japanese-study",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "若者",
+    "reading": "わかもの",
+    "meaning": "youth",
+    "context": "japanese-study",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "作り上げる",
+    "reading": "つくりあげる",
+    "meaning": "to create, to put together, to fabricate",
+    "context": "japanese-study",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見方",
+    "reading": "みかた",
+    "meaning": "way of looking at things",
+    "context": "japanese-study",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "視点",
+    "reading": "してん",
+    "meaning": "point of view",
+    "context": "japanese-study",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "背景",
+    "reading": "はいけい",
+    "meaning": "background, context",
+    "context": "japanese-study",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自文化",
+    "reading": "じぶんか",
+    "meaning": "one's own culture",
+    "context": "japanese-study",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "耳を傾ける",
+    "reading": "みみをかたむける",
+    "meaning": "to listen to, to heed",
+    "context": "japanese-study",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自分自身",
+    "reading": "じぶんじしん",
+    "meaning": "one's own",
+    "context": "japanese-study",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見つめ直す",
+    "reading": "みつめなおす",
+    "meaning": "to reconsider, to reexamine",
+    "context": "japanese-study",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見つめる",
+    "reading": "みつめる",
+    "meaning": "to stare at, to look hard at",
+    "context": "japanese-study",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "つぼ",
+    "reading": "つぼ",
+    "meaning": "pot",
+    "context": "japanese-study",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "じっと",
+    "reading": "じっと",
+    "meaning": "intently, motionlessly",
+    "context": "japanese-study",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "部分",
+    "reading": "ぶぶん",
+    "meaning": "part, portion, section",
+    "context": "japanese-study",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焦点",
+    "reading": "しょうてん",
+    "meaning": "focus",
+    "context": "japanese-study",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "向き合う",
+    "reading": "むきあう",
+    "meaning": "to face each other, to confront (an issue)",
+    "context": "japanese-study",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "浮かび上がる",
+    "reading": "うかびあがる",
+    "meaning": "to float up, to emerge, to stand out",
+    "context": "japanese-study",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "だまし絵",
+    "reading": "だましえ",
+    "meaning": "optical illusion (specifically a trompe l'oeil)",
+    "context": "japanese-study",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "複文化",
+    "reading": "ふくぶんか",
+    "meaning": "pluricultural, identifying with multiple cultures",
+    "context": "japanese-study",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "集団",
+    "reading": "しゅうだん",
+    "meaning": "group, mass, team (refers to a collective of people)",
+    "context": "japanese-study",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "軸",
+    "reading": "じく",
+    "meaning": "axis, axle, center, focal point",
+    "context": "japanese-study",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "よって",
+    "reading": "よって",
+    "meaning": "accordingly, for that reason, thus",
+    "context": "japanese-study",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "多文化共生",
+    "reading": "たぶんかきょうせい",
+    "meaning": "multiculturalism, coexistence of multiple cultures",
+    "context": "japanese-study",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "共存する",
+    "reading": "きょうぞんする",
+    "meaning": "to coexist",
+    "context": "japanese-study",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "文化的",
+    "reading": "ぶんかてき",
+    "meaning": "cultural",
+    "context": "japanese-study",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "混じり合う",
+    "reading": "まじりあう",
+    "meaning": "to be blended, to be mixed together",
+    "context": "japanese-study",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "混じる",
+    "reading": "まじる",
+    "meaning": "to be blended with, to be combined, to join",
+    "context": "japanese-study",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "存在する",
+    "reading": "そんざいする",
+    "meaning": "to exist",
+    "context": "japanese-study",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ばらばら",
+    "reading": "ばらばら",
+    "meaning": "separate, in pieces, disconnected",
+    "context": "japanese-study",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発想する",
+    "reading": "はっそうする",
+    "meaning": "to conceive of",
+    "context": "japanese-study",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "戸惑う",
+    "reading": "とまどう",
+    "meaning": "to be confused, to be perplexed",
+    "context": "japanese-study",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "深い",
+    "reading": "ふかい",
+    "meaning": "deep, intense, profound",
+    "context": "japanese-study",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "カルチャーショック",
+    "reading": "カルチャーショック",
+    "meaning": "culture shock",
+    "context": "japanese-study",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "専用",
+    "reading": "せんよう",
+    "meaning": "exclusive use, for ~ only",
+    "context": "japanese-study",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ばさっと",
+    "reading": "ばさっと",
+    "meaning": "with a thump",
+    "context": "japanese-study",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "さっと",
+    "reading": "さっと",
+    "meaning": "quickly",
+    "context": "japanese-study",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "するっと",
+    "reading": "するっと",
+    "meaning": "smoothly",
+    "context": "japanese-study",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "元通り",
+    "reading": "もとどおり",
+    "meaning": "former state",
+    "context": "japanese-study",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "さりげない",
+    "reading": "さりげない",
+    "meaning": "casually",
+    "context": "japanese-study",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気を配る",
+    "reading": "きをくばる",
+    "meaning": "to be mindful",
+    "context": "japanese-study",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぴかっと",
+    "reading": "ぴかっと",
+    "meaning": "onomatopoeia for something lighting up instantaneously",
+    "context": "japanese-study",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ぽつぽつ",
+    "reading": "ぽつぽつ",
+    "meaning": "pitter patter",
+    "context": "japanese-study",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "大粒",
+    "reading": "おおつぶ",
+    "meaning": "large drop",
+    "context": "japanese-study",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "動き出す",
+    "reading": "うごきだす",
+    "meaning": "to start to move",
+    "context": "japanese-study",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "一斉に",
+    "reading": "いっせいに",
+    "meaning": "all together",
+    "context": "japanese-study",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焼き上がる",
+    "reading": "やきあがる",
+    "meaning": "to be baked",
+    "context": "japanese-study",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "案",
+    "reading": "あん",
+    "meaning": "proposal",
+    "context": "japanese-study",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見当たらない",
+    "reading": "みあたらない",
+    "meaning": "cannot find",
+    "context": "japanese-study",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "12枚切り",
+    "reading": "じゅうにまいぎり",
+    "meaning": "cut into 12 slices",
+    "context": "japanese-study",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "焼きたて",
+    "reading": "やきたて",
+    "meaning": "freshly-baked",
+    "context": "japanese-study",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "対応する",
+    "reading": "たいおうする",
+    "meaning": "to deal with, to correspond to, to handle",
+    "context": "japanese-study",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "代案",
+    "reading": "だいあん",
+    "meaning": "alternative plan",
+    "context": "japanese-study",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "異文化",
+    "reading": "いぶんか",
+    "meaning": "other cultures",
+    "context": "japanese-study",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "適応する",
+    "reading": "てきおうする",
+    "meaning": "to adjust",
+    "context": "japanese-study",
+    "frequencyRank": 280,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハネムーン",
+    "reading": "ハネムーン",
+    "meaning": "honeymoon",
+    "context": "japanese-study",
+    "frequencyRank": 281,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハネムーン期",
+    "reading": "ハネムーンき",
+    "meaning": "period (honeymoon period)",
+    "context": "japanese-study",
+    "frequencyRank": 282,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "間近",
+    "reading": "まぢか",
+    "meaning": "close at hand",
+    "context": "japanese-study",
+    "frequencyRank": 283,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "基づく",
+    "reading": "もとづく",
+    "meaning": "to be based on, to be due to",
+    "context": "japanese-study",
+    "frequencyRank": 284,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "作成する",
+    "reading": "さくせいする",
+    "meaning": "to create",
+    "context": "japanese-study",
+    "frequencyRank": 285,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "次第に",
+    "reading": "しだいに",
+    "meaning": "little by little",
+    "context": "japanese-study",
+    "frequencyRank": 286,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そういえば",
+    "reading": "そういえば",
+    "meaning": "come to think of it",
+    "context": "japanese-study",
+    "frequencyRank": 287,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上向く",
+    "reading": "うわむく",
+    "meaning": "to look up",
+    "context": "japanese-study",
+    "frequencyRank": 288,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "差",
+    "reading": "さ",
+    "meaning": "difference",
+    "context": "japanese-study",
+    "frequencyRank": 289,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "責任",
+    "reading": "せきにん",
+    "meaning": "responsibility",
+    "context": "japanese-study",
+    "frequencyRank": 290,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ボクシング",
+    "reading": "ボクシング",
+    "meaning": "boxing",
+    "context": "japanese-study",
+    "frequencyRank": 291,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほんの",
+    "reading": "ほんの",
+    "meaning": "mere",
+    "context": "japanese-study",
+    "frequencyRank": 292,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しいんと",
+    "reading": "しいんと",
+    "meaning": "onomatopoeia for complete silence",
+    "context": "japanese-study",
+    "frequencyRank": 293,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "がらりと",
+    "reading": "がらりと",
+    "meaning": "dramatically",
+    "context": "japanese-study",
+    "frequencyRank": 294,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "散る",
+    "reading": "ちる",
+    "meaning": "to fall (leaves, blossom)",
+    "context": "japanese-study",
+    "frequencyRank": 295,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見聞きする",
+    "reading": "みききする",
+    "meaning": "experience, see and hear (firsthand)",
+    "context": "japanese-study",
+    "frequencyRank": 296,
     "tags": [
       "dekiru-nihongo"
     ]

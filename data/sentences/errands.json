@@ -1719,7 +1719,7 @@
     "sentence": "床屋では、ひげ剃りもできます。",
     "target": "床屋",
     "reading": "とこや",
-    "fullReading": "とこやでは、ひげぞりもできます。",
+    "fullReading": "とこやでは、ひげそりもできます。",
     "meaning": "barbershop",
     "translation": "You can also get a shave at the barbershop.",
     "context": "errands",
@@ -1872,8 +1872,8 @@
   {
     "sentence": "この理髪店では、ひげ剃りが人気です。",
     "target": "ひげ剃り",
-    "reading": "ひげぞり",
-    "fullReading": "このりはつてんでは、ひげぞりがにんきです。",
+    "reading": "ひげそり",
+    "fullReading": "このりはつてんでは、ひげそりがにんきです。",
     "meaning": "shave",
     "translation": "Shaving is popular at this barbershop.",
     "context": "errands",
@@ -2656,7 +2656,7 @@
   {
     "sentence": "駐車違反の罰金は高い。",
     "target": "罰金",
-    "reading": "ばつきん",
+    "reading": "ばっきん",
     "fullReading": "駐車違反の罰金は高い。",
     "meaning": "Fine",
     "translation": "Parking fines are very costly.",
@@ -2852,6 +2852,17 @@
     "translation": "It seems that there is a flea market at the city hall.",
     "context": "errands",
     "source": "irodori2-l7",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "それでは、シャンプー台のほうへどうぞ。",
+    "target": "シャンプー",
+    "reading": "シャンプー",
+    "fullReading": "それでは、シャンプーだいのほうへどうぞ。",
+    "meaning": "shampoo",
+    "translation": "Okay, please go to the shampoo station.",
+    "context": "errands",
+    "source": "irodori2-l14",
     "note": "verbatim"
   }
 ]

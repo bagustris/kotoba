@@ -3385,5 +3385,70 @@
     "context": "disaster-prep",
     "source": "irodori2-l7",
     "note": "reconstructed"
+  },
+  {
+    "sentence": "ベンチで少し休む。",
+    "target": "ベンチ",
+    "reading": "ベンチ",
+    "fullReading": "ベンチですこしやすむ。",
+    "meaning": "bench",
+    "translation": "I rest a little on the bench.",
+    "context": "disaster-prep"
+  },
+  {
+    "sentence": "念のため、血液を検査することになりました。",
+    "target": "念のため",
+    "reading": "ねんのため",
+    "fullReading": "ねんのため、けつえきをけんさすることになりました。",
+    "meaning": "just in case",
+    "translation": "Just to be safe, we decided to have your blood examined.",
+    "context": "disaster-prep"
+  },
+  {
+    "sentence": "余震が続く間は、油断しないようにしてください。",
+    "target": "余震",
+    "reading": "よしん",
+    "fullReading": "よしんがつづくあいだは、ゆだんしないようにしてください。",
+    "meaning": "aftershock",
+    "translation": "While the aftershocks continue, please stay on guard.",
+    "context": "disaster-prep"
+  },
+  {
+    "sentence": "避難所の状況は、係の人に報告することになっています。",
+    "target": "状況",
+    "reading": "じょうきょう",
+    "fullReading": "ひなんじょのじょうきょうは、かかりのひとにほうこくすることになっています。",
+    "meaning": "circumstances",
+    "translation": "We are supposed to report the situation at the shelter to the staff.",
+    "context": "disaster-prep"
+  },
+  {
+    "sentence": "地震が起こるかもしれないと考えて、日ごろから備えましょう。",
+    "target": "日ごろ",
+    "reading": "ひごろ",
+    "fullReading": "じしんがおこるかもしれないとかんがえて、ひごろからそなえましょう。",
+    "meaning": "daily",
+    "translation": "Let's prepare in daily life, thinking that an earthquake could strike at any time.",
+    "context": "disaster-prep"
+  },
+  {
+    "sentence": "災害のときは、ラジオで情報を集めます。",
+    "target": "災害",
+    "reading": "さいがい",
+    "fullReading": "さいがいのときは、ラジオでじょうほうをあつめます。",
+    "meaning": "disaster",
+    "translation": "During a disaster, I gather information by radio.",
+    "context": "disaster-prep",
+    "source": "irodori2-l16",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "無事に赤ちゃんを出産しました。",
+    "target": "無事",
+    "reading": "ぶじ",
+    "fullReading": "ぶじにあかちゃんをしゅっさんしました。",
+    "meaning": "safely",
+    "translation": "I safely gave birth to a baby.",
+    "context": "disaster-prep"
   }
 ]

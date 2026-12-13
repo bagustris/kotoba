@@ -176,5 +176,25 @@
     "context": "directions-position",
     "source": "jed",
     "note": "verbatim"
+  },
+  {
+    "sentence": "この町出身の画家の作品を中心に展示されています。",
+    "target": "中心",
+    "reading": "ちゅうしん",
+    "fullReading": "このまちしゅっしんのがかのさくひんをちゅうしんにてんじされています。",
+    "meaning": "center, core",
+    "translation": "It mainly exhibits artworks of painters native to this town.",
+    "context": "directions-position",
+    "source": "irodori2-l13",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この辺りは緑が多いです。",
+    "target": "辺り",
+    "reading": "あたり",
+    "fullReading": "このあたりはみどりがおおいです。",
+    "meaning": "area",
+    "translation": "There is a lot of greenery around here.",
+    "context": "directions-position"
   }
 ]

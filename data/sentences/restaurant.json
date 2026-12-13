@@ -1436,5 +1436,87 @@
     "context": "restaurant",
     "source": "jed",
     "note": "verbatim"
+  },
+  {
+    "sentence": "このカレーは辛いです。",
+    "target": "カレー",
+    "reading": "カレー",
+    "fullReading": "このカレーはからいです。",
+    "meaning": "curry",
+    "translation": "This curry is spicy.",
+    "context": "restaurant"
+  },
+  {
+    "sentence": "ご注文はお決まりですか？",
+    "target": "ご注文は",
+    "reading": "ごちゅうもんは",
+    "fullReading": "ごちゅうもんはおきまりですか？",
+    "meaning": "May I take your order?",
+    "translation": "Are you ready to order?",
+    "context": "restaurant",
+    "source": "irodori2-l3",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あそこにATMがありますよ。",
+    "target": "ATM",
+    "reading": "エーティーエム",
+    "fullReading": "あそこにATMがありますよ。",
+    "meaning": "Automated Teller Machine",
+    "translation": "There is an ATM over there.",
+    "context": "restaurant",
+    "source": "irodori-l8",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:最初はTシャツでもだいじょうぶですよ。",
+    "target": "Tシャツ",
+    "reading": "ティーシャツ",
+    "fullReading": "B:さいしょはTしゃつでもだいじょうぶですよ。",
+    "meaning": "T-shirt",
+    "translation": "B: A T-shirt is fine in the beginning.",
+    "context": "restaurant",
+    "source": "irodori-l10",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "すみませんが、今日の受け付けは、もう終わりました。",
+    "target": "すみませんが",
+    "reading": "すみませんが",
+    "fullReading": "すみませんが、きょうのうけつけは、もうおわりました。",
+    "meaning": "Excuse me, but ...",
+    "translation": "I'm sorry, but today's reception is over.",
+    "context": "restaurant",
+    "source": "irodori2-l8",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "田中様、お待たせいたしました。",
+    "target": "お待たせいたしました",
+    "reading": "おまたせいたしました",
+    "fullReading": "たなかさま、おまたせいたしました。",
+    "meaning": "thank you for waiting",
+    "translation": "Mr. Tanaka, thank you for waiting.",
+    "context": "restaurant",
+    "source": "irodori2-l3",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "そのシェフはこのレストランで三年働いています。",
+    "target": "シェフ",
+    "reading": "シェフ",
+    "fullReading": "そのシェフはこのレストランでさんねんはたらいています。",
+    "meaning": "chef",
+    "translation": "That chef has been working at this restaurant for three years.",
+    "context": "restaurant"
+  },
+  {
+    "sentence": "サラダにドレッシングをかける。",
+    "target": "サラダ",
+    "reading": "サラダ",
+    "fullReading": "サラダにドレッシングをかける。",
+    "meaning": "salad",
+    "translation": "Pour dressing over the salad.",
+    "context": "restaurant"
   }
 ]

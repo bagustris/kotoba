@@ -1328,7 +1328,7 @@
   },
   {
     "word": "ひげ剃り",
-    "reading": "ひげぞり",
+    "reading": "ひげそり",
     "meaning": "shave",
     "context": "errands",
     "frequencyRank": 167
@@ -1808,7 +1808,7 @@
   },
   {
     "word": "宅配便の受付",
-    "reading": "たくはいびんおうけつけ",
+    "reading": "たくはいびんのうけつけ",
     "meaning": "Delivery Service",
     "context": "errands",
     "frequencyRank": 222,
@@ -1818,7 +1818,7 @@
   },
   {
     "word": "公共料金振込み",
-    "reading": "こうきょうりょうきんふりこえ",
+    "reading": "こうきょうりょうきんふりこみ",
     "meaning": "Payment of utility charges",
     "context": "errands",
     "frequencyRank": 223,
@@ -1908,7 +1908,7 @@
     ]
   },
   {
-    "word": "本日休強",
+    "word": "本日休業",
     "reading": "ほんじつきゅうぎょう",
     "meaning": "Closed day",
     "context": "errands",
@@ -1949,7 +1949,7 @@
   },
   {
     "word": "罰金",
-    "reading": "ばつきん",
+    "reading": "ばっきん",
     "meaning": "Fine",
     "context": "errands",
     "frequencyRank": 236,
@@ -2482,6 +2482,106 @@
     "frequencyRank": 288,
     "tags": [
       "5000"
+    ]
+  },
+  {
+    "word": "手紙を出します",
+    "reading": "てがみをだします",
+    "meaning": "send a letter",
+    "context": "errands",
+    "frequencyRank": 289,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "登録をします",
+    "reading": "とうろくをします",
+    "meaning": "register",
+    "context": "errands",
+    "frequencyRank": 290,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "住所を教えます",
+    "reading": "じゅうしょをおしえます",
+    "meaning": "tell an address",
+    "context": "errands",
+    "frequencyRank": 291,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "電報を打ちます",
+    "reading": "でんぽうをうちます",
+    "meaning": "send a telegram",
+    "context": "errands",
+    "frequencyRank": 292,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "事故が起きます",
+    "reading": "じこがおきます",
+    "meaning": "an accident happens",
+    "context": "errands",
+    "frequencyRank": 293,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "シャンプー",
+    "reading": "シャンプー",
+    "meaning": "shampoo",
+    "context": "errands",
+    "frequencyRank": 294,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ショート",
+    "reading": "ショート",
+    "meaning": "short",
+    "context": "errands",
+    "frequencyRank": 295,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうもおつかれさまでした",
+    "reading": "どうもおつかれさまでした",
+    "meaning": "Thank you for being patient",
+    "context": "errands",
+    "frequencyRank": 296,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ガスサービスセンター",
+    "reading": "ガスサービスセンター",
+    "meaning": "gas service center",
+    "context": "errands",
+    "frequencyRank": 297,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "銀行に寄ります",
+    "reading": "ぎんこうによります",
+    "meaning": "drop into a bank",
+    "context": "errands",
+    "frequencyRank": 298,
+    "tags": [
+      "minna-no-nihongo"
     ]
   }
 ]

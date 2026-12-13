@@ -920,7 +920,7 @@
   },
   {
     "word": "住所",
-    "reading": "じゅうしゃ",
+    "reading": "じゅうしょ",
     "meaning": "Address",
     "context": "life-story",
     "frequencyRank": 105,
@@ -1123,6 +1123,1366 @@
     "meaning": "visit Japan",
     "context": "life-story",
     "frequencyRank": 124,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "江戸東京博物館",
+    "reading": "えどとうきょうはくぶつかん",
+    "meaning": "Edo-Tokyo museum",
+    "context": "life-story",
+    "frequencyRank": 125,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ビデオに撮ります",
+    "reading": "ビデオにとります",
+    "meaning": "record on video",
+    "context": "life-story",
+    "frequencyRank": 126,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "かないます",
+    "reading": "かないます",
+    "meaning": "be realized",
+    "context": "life-story",
+    "frequencyRank": 127,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夢がかないます",
+    "reading": "ゆめがかないます",
+    "meaning": "a dream comes true",
+    "context": "life-story",
+    "frequencyRank": 128,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お元気でいらっしゃいますか",
+    "reading": "おげんきでいらっしゃいますか",
+    "meaning": "How are you doing? (respectful)",
+    "context": "life-story",
+    "frequencyRank": 129,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "迷惑をかけます",
+    "reading": "めいわくをかけます",
+    "meaning": "trouble, annoy, inconvenience",
+    "context": "life-story",
+    "frequencyRank": 130,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "DVD",
+    "reading": "ディーブイディー",
+    "meaning": "DVD",
+    "context": "life-story",
+    "frequencyRank": 131,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "選手",
+    "reading": "せんしゅ",
+    "meaning": "athlete",
+    "context": "life-story",
+    "frequencyRank": 132,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ワールドカップ",
+    "reading": "ワールドカップ",
+    "meaning": "World Cup",
+    "context": "life-story",
+    "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "育休",
+    "reading": "いくきゅう",
+    "meaning": "childcare leave",
+    "context": "life-story",
+    "frequencyRank": 134,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "育児する",
+    "reading": "いくじする",
+    "meaning": "to raise a child",
+    "context": "life-story",
+    "frequencyRank": 135,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "休業する",
+    "reading": "きゅうぎょうする",
+    "meaning": "to stop work",
+    "context": "life-story",
+    "frequencyRank": 136,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "育児休業法",
+    "reading": "いくじきゅうぎょうほう",
+    "meaning": "~ Law/Act (Childcare Leave Law)",
+    "context": "life-story",
+    "frequencyRank": 137,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "改正する",
+    "reading": "かいせいする",
+    "meaning": "to amend, to reform, to revise",
+    "context": "life-story",
+    "frequencyRank": 138,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "両立する",
+    "reading": "りょうりつする",
+    "meaning": "to do at the same time, to go together",
+    "context": "life-story",
+    "frequencyRank": 139,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取得する",
+    "reading": "しゅとくする",
+    "meaning": "to take, to redeem",
+    "context": "life-story",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見守る",
+    "reading": "みまもる",
+    "meaning": "to keep an eye on, to look after",
+    "context": "life-story",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "理解する",
+    "reading": "りかいする",
+    "meaning": "to understand",
+    "context": "life-story",
+    "frequencyRank": 142,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "共働きする",
+    "reading": "ともばたらきする",
+    "meaning": "to have dual income (to have both spouses working)",
+    "context": "life-story",
+    "frequencyRank": 143,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "分担する",
+    "reading": "ぶんたんする",
+    "meaning": "to divide (work), to share (responsibilities)",
+    "context": "life-story",
+    "frequencyRank": 144,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "想像する",
+    "reading": "そうぞうする",
+    "meaning": "to imagine",
+    "context": "life-story",
+    "frequencyRank": 145,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "加える",
+    "reading": "くわえる",
+    "meaning": "to add, to increase, to let join",
+    "context": "life-story",
+    "frequencyRank": 146,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "抱く",
+    "reading": "いだく",
+    "meaning": "to hold (someone) [here: to cradle]",
+    "context": "life-story",
+    "frequencyRank": 147,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "泣き止む",
+    "reading": "なきやむ",
+    "meaning": "to stop crying",
+    "context": "life-story",
+    "frequencyRank": 148,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "追う",
+    "reading": "おう",
+    "meaning": "to chase, to follow [here: to be pressed for time]",
+    "context": "life-story",
+    "frequencyRank": 149,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "思うようにならない",
+    "reading": "おもうようにならない",
+    "meaning": "to not get one's way, to not go the way one wants",
+    "context": "life-story",
+    "frequencyRank": 150,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "言い争い",
+    "reading": "いいあらそい",
+    "meaning": "to argue, to dispute",
+    "context": "life-story",
+    "frequencyRank": 151,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "癒す",
+    "reading": "いやす",
+    "meaning": "to calm",
+    "context": "life-story",
+    "frequencyRank": 152,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ため",
+    "reading": "ため",
+    "meaning": "benefit, consequence, purpose, sake",
+    "context": "life-story",
+    "frequencyRank": 153,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "制度",
+    "reading": "せいど",
+    "meaning": "System",
+    "context": "life-story",
+    "frequencyRank": 154,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "自覚する",
+    "reading": "じかくする",
+    "meaning": "to be aware of, to realize",
+    "context": "life-story",
+    "frequencyRank": 155,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "復帰する",
+    "reading": "ふっきする",
+    "meaning": "to return (to work)",
+    "context": "life-story",
+    "frequencyRank": 156,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "慌ただしい",
+    "reading": "あわただしい",
+    "meaning": "busy, hurried, sudden",
+    "context": "life-story",
+    "frequencyRank": 157,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "充実する",
+    "reading": "じゅうじつする",
+    "meaning": "to be rich in",
+    "context": "life-story",
+    "frequencyRank": 158,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ライフスタイル",
+    "reading": "ライフスタイル",
+    "meaning": "lifestyle",
+    "context": "life-story",
+    "frequencyRank": 159,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ヘルシー",
+    "reading": "ヘルシー",
+    "meaning": "healthy",
+    "context": "life-story",
+    "frequencyRank": 160,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目がない",
+    "reading": "めがない",
+    "meaning": "to have an unlimited appetite for",
+    "context": "life-story",
+    "frequencyRank": 161,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取り上げる",
+    "reading": "とりあげる",
+    "meaning": "to bring up",
+    "context": "life-story",
+    "frequencyRank": 162,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "対象",
+    "reading": "たいしょう",
+    "meaning": "target",
+    "context": "life-story",
+    "frequencyRank": 163,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "首都圏",
+    "reading": "しゅとけん",
+    "meaning": "metropolitan area",
+    "context": "life-story",
+    "frequencyRank": 164,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "私立大学",
+    "reading": "しりつだいがく",
+    "meaning": "private university",
+    "context": "life-story",
+    "frequencyRank": 165,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "3905件",
+    "reading": "さんぜんきゅうひゃくごけん",
+    "meaning": "3,905 cases",
+    "context": "life-story",
+    "frequencyRank": 166,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "家計",
+    "reading": "かけい",
+    "meaning": "household finances",
+    "context": "life-story",
+    "frequencyRank": 167,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "負担する",
+    "reading": "ふたんする",
+    "meaning": "to burden",
+    "context": "life-story",
+    "frequencyRank": 168,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "このたび",
+    "reading": "このたび",
+    "meaning": "on this occasion",
+    "context": "life-story",
+    "frequencyRank": 169,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "親元",
+    "reading": "おやもと",
+    "meaning": "one's parents' house",
+    "context": "life-story",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学費",
+    "reading": "がくひ",
+    "meaning": "school fees",
+    "context": "life-story",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "払い続ける",
+    "reading": "はらいつづける",
+    "meaning": "to continue paying",
+    "context": "life-story",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "使い道",
+    "reading": "つかいみち",
+    "meaning": "way of using",
+    "context": "life-story",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "助け合う",
+    "reading": "たすけあう",
+    "meaning": "to help each other out",
+    "context": "life-story",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "苦しい",
+    "reading": "くるしい",
+    "meaning": "difficult",
+    "context": "life-story",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "たくましい",
+    "reading": "たくましい",
+    "meaning": "resolute, robust",
+    "context": "life-story",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "花粉",
+    "reading": "かふん",
+    "meaning": "pollen",
+    "context": "life-story",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国際機関",
+    "reading": "こくさいきかん",
+    "meaning": "~ organization (an international organization)",
+    "context": "life-story",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "減少する",
+    "reading": "げんしょうする",
+    "meaning": "to reduce",
+    "context": "life-story",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "規則正しい",
+    "reading": "きそくただしい",
+    "meaning": "well regulated",
+    "context": "life-story",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実行する",
+    "reading": "じっこうする",
+    "meaning": "to put into practice",
+    "context": "life-story",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "やりがい",
+    "reading": "やりがい",
+    "meaning": "worth ~ing (worth doing)",
+    "context": "life-story",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手作り",
+    "reading": "てづくり",
+    "meaning": "home-made",
+    "context": "life-story",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かなわない",
+    "reading": "かなわない",
+    "meaning": "nothing better than",
+    "context": "life-story",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "それほど",
+    "reading": "それほど",
+    "meaning": "not that",
+    "context": "life-story",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "現実",
+    "reading": "げんじつ",
+    "meaning": "reality",
+    "context": "life-story",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "小型",
+    "reading": "こがた",
+    "meaning": "small",
+    "context": "life-story",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "1週間当たり",
+    "reading": "いっしゅうかんあたり",
+    "meaning": "per (per week)",
+    "context": "life-story",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実施する",
+    "reading": "じっしする",
+    "meaning": "to carry out",
+    "context": "life-story",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学年別",
+    "reading": "がくねんべつ",
+    "meaning": "by (by school year)",
+    "context": "life-story",
+    "frequencyRank": 190,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "1年生",
+    "reading": "いちねんせい",
+    "meaning": "~th-year student (1st-year student)",
+    "context": "life-story",
+    "frequencyRank": 191,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "シェアハウス",
+    "reading": "シェアハウス",
+    "meaning": "shared house",
+    "context": "life-story",
+    "frequencyRank": 192,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "住居",
+    "reading": "じゅうきょ",
+    "meaning": "house",
+    "context": "life-story",
+    "frequencyRank": 193,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "スタイル",
+    "reading": "スタイル",
+    "meaning": "style",
+    "context": "life-story",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そろう",
+    "reading": "そろう",
+    "meaning": "to have all the necessary (things)",
+    "context": "life-story",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "年代層",
+    "reading": "ねんだいそう",
+    "meaning": "class, group, layer (age bracket)",
+    "context": "life-story",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "つながり",
+    "reading": "つながり",
+    "meaning": "connection, link, relation",
+    "context": "life-story",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "何より",
+    "reading": "なにより",
+    "meaning": "more than anything",
+    "context": "life-story",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入居する",
+    "reading": "にゅうきょする",
+    "meaning": "to move in",
+    "context": "life-story",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "独立する",
+    "reading": "どくりつする",
+    "meaning": "to be independent",
+    "context": "life-story",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "形態",
+    "reading": "けいたい",
+    "meaning": "configuration",
+    "context": "life-story",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気を遣う",
+    "reading": "きをつかう",
+    "meaning": "to make an effort, to be nice",
+    "context": "life-story",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "猛暑",
+    "reading": "もうしょ",
+    "meaning": "heat wave",
+    "context": "life-story",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "Uターンする",
+    "reading": "ユーターンする",
+    "meaning": "to make a U-turn",
+    "context": "life-story",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "子育てする",
+    "reading": "こそだてする",
+    "meaning": "to bring up children",
+    "context": "life-story",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "必要性",
+    "reading": "ひつようせい",
+    "meaning": "necessity",
+    "context": "life-story",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コミュニティー",
+    "reading": "コミュニティー",
+    "meaning": "community",
+    "context": "life-story",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "衣食住",
+    "reading": "いしょくじゅう",
+    "meaning": "food, clothing and shelter",
+    "context": "life-story",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "突然",
+    "reading": "とつぜん",
+    "meaning": "suddenly",
+    "context": "life-story",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しょうがない",
+    "reading": "しょうがない",
+    "meaning": "it can't be helped, there's no other way (informal)",
+    "context": "life-story",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "不景気",
+    "reading": "ふけいき",
+    "meaning": "economically depressed",
+    "context": "life-story",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "初婚",
+    "reading": "しょこん",
+    "meaning": "first marriage",
+    "context": "life-story",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "生涯",
+    "reading": "しょうがい",
+    "meaning": "lifetime",
+    "context": "life-story",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "選択する",
+    "reading": "せんたくする",
+    "meaning": "to choose",
+    "context": "life-story",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "周囲",
+    "reading": "しゅうい",
+    "meaning": "people around you",
+    "context": "life-story",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "同意する",
+    "reading": "どういする",
+    "meaning": "to agree",
+    "context": "life-story",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "めどが立つ",
+    "reading": "めどがたつ",
+    "meaning": "to have an outlook",
+    "context": "life-story",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "資金",
+    "reading": "しきん",
+    "meaning": "fund",
+    "context": "life-story",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "異性",
+    "reading": "いせい",
+    "meaning": "the opposite sex",
+    "context": "life-story",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "付き合う",
+    "reading": "つきあう",
+    "meaning": "to interact",
+    "context": "life-story",
+    "frequencyRank": 220,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "巡り会う",
+    "reading": "めぐりあう",
+    "meaning": "to meet by fate",
+    "context": "life-story",
+    "frequencyRank": 221,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "巡る",
+    "reading": "めぐる",
+    "meaning": "to go around, to visit (a number of sights)",
+    "context": "life-story",
+    "frequencyRank": 222,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "失う",
+    "reading": "うしなう",
+    "meaning": "to lose",
+    "context": "life-story",
+    "frequencyRank": 223,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気楽さ",
+    "reading": "きらくさ",
+    "meaning": "comfort, ease",
+    "context": "life-story",
+    "frequencyRank": 224,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "娯楽",
+    "reading": "ごらく",
+    "meaning": "amusement",
+    "context": "life-story",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学業",
+    "reading": "がくぎょう",
+    "meaning": "studies",
+    "context": "life-story",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "打ち込む",
+    "reading": "うちこむ",
+    "meaning": "to dedicate (oneself)",
+    "context": "life-story",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "未婚",
+    "reading": "みこん",
+    "meaning": "unmarried",
+    "context": "life-story",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "社会保障",
+    "reading": "しゃかいほしょう",
+    "meaning": "social security",
+    "context": "life-story",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出生",
+    "reading": "しゅっせい",
+    "meaning": "birth",
+    "context": "life-story",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "動向",
+    "reading": "どうこう",
+    "meaning": "trend, tendency",
+    "context": "life-story",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "基本",
+    "reading": "きほん",
+    "meaning": "basic(s), fundamental(s)",
+    "context": "life-story",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "個人",
+    "reading": "こじん",
+    "meaning": "Individual",
+    "context": "life-story",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "当たり前",
+    "reading": "あたりまえ",
+    "meaning": "natural",
+    "context": "life-story",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "立場",
+    "reading": "たちば",
+    "meaning": "position",
+    "context": "life-story",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "旅する",
+    "reading": "たびする",
+    "meaning": "to travel",
+    "context": "life-story",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "協力し合う",
+    "reading": "きょうりょくしあう",
+    "meaning": "to cooperate (with each other), to work together",
+    "context": "life-story",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "さて",
+    "reading": "さて",
+    "meaning": "so, well",
+    "context": "life-story",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "順に",
+    "reading": "じゅんに",
+    "meaning": "in order, in turn",
+    "context": "life-story",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手放す",
+    "reading": "てばなす",
+    "meaning": "let go",
+    "context": "life-story",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "それぞれ",
+    "reading": "それぞれ",
+    "meaning": "each",
+    "context": "life-story",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "象徴する",
+    "reading": "しょうちょうする",
+    "meaning": "to represent",
+    "context": "life-story",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "財産",
+    "reading": "ざいさん",
+    "meaning": "possessions",
+    "context": "life-story",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手段",
+    "reading": "しゅだん",
+    "meaning": "means",
+    "context": "life-story",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "表す",
+    "reading": "あらわす",
+    "meaning": "to express, to stand for",
+    "context": "life-story",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "つまり",
+    "reading": "つまり",
+    "meaning": "in other words",
+    "context": "life-story",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "困難",
+    "reading": "こんなん",
+    "meaning": "adversity",
+    "context": "life-story",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "与える",
+    "reading": "あたえる",
+    "meaning": "to give [here: to give/ provide with milk]",
+    "context": "life-story",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "順番",
+    "reading": "じゅんばん",
+    "meaning": "order",
+    "context": "life-story",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "人生",
+    "reading": "じんせい",
+    "meaning": "life",
+    "context": "life-story",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "出合う",
+    "reading": "であう",
+    "meaning": "to encounter",
+    "context": "life-story",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "連れる",
+    "reading": "つれる",
+    "meaning": "to take someone (with)",
+    "context": "life-story",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "鬼退治",
+    "reading": "おにたいじ",
+    "meaning": "ogre hunting",
+    "context": "life-story",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "種明かし",
+    "reading": "たねあかし",
+    "meaning": "answer",
+    "context": "life-story",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "年々",
+    "reading": "ねんねん",
+    "meaning": "year after year",
+    "context": "life-story",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "高まる",
+    "reading": "たかまる",
+    "meaning": "to increase",
+    "context": "life-story",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実際",
+    "reading": "じっさい",
+    "meaning": "actually, really, in fact",
+    "context": "life-story",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "おっちょこちょい",
+    "reading": "おっちょこちょい",
+    "meaning": "scatter-brained",
+    "context": "life-story",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ストーリー",
+    "reading": "ストーリー",
+    "meaning": "story",
+    "context": "life-story",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "欠点",
+    "reading": "けってん",
+    "meaning": "shortcoming",
+    "context": "life-story",
+    "frequencyRank": 260,
     "tags": [
       "dekiru-nihongo"
     ]

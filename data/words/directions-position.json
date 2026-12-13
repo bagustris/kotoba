@@ -282,5 +282,135 @@
     "tags": [
       "minna-no-nihongo"
     ]
+  },
+  {
+    "word": "～側",
+    "reading": "～がわ",
+    "meaning": "~ side",
+    "context": "directions-position",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～の所",
+    "reading": "～のところ",
+    "meaning": "at the place of ~",
+    "context": "directions-position",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "中心",
+    "reading": "ちゅうしん",
+    "meaning": "center, core",
+    "context": "directions-position",
+    "frequencyRank": 30,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "正面",
+    "reading": "しょうめん",
+    "meaning": "front",
+    "context": "directions-position",
+    "frequencyRank": 31,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "周辺",
+    "reading": "しゅうへん",
+    "meaning": "vicinity, surrounding area, outskirts",
+    "context": "directions-position",
+    "frequencyRank": 32,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "辺り",
+    "reading": "あたり",
+    "meaning": "area",
+    "context": "directions-position",
+    "frequencyRank": 33,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目の前",
+    "reading": "めのまえ",
+    "meaning": "right in front of one, before one's eyes",
+    "context": "directions-position",
+    "frequencyRank": 34,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "窓ぎわ",
+    "reading": "まどぎわ",
+    "meaning": "by the window",
+    "context": "directions-position",
+    "frequencyRank": 35,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "境内",
+    "reading": "けいだい",
+    "meaning": "the grounds of a shrine",
+    "context": "directions-position",
+    "frequencyRank": 36,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上部",
+    "reading": "じょうぶ",
+    "meaning": "top",
+    "context": "directions-position",
+    "frequencyRank": 37,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体内",
+    "reading": "たいない",
+    "meaning": "inside the body",
+    "context": "directions-position",
+    "frequencyRank": 38,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体外",
+    "reading": "たいがい",
+    "meaning": "outside the body, external",
+    "context": "directions-position",
+    "frequencyRank": 39,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "方",
+    "reading": "ほう",
+    "meaning": "side, direction (hō)",
+    "context": "directions-position",
+    "frequencyRank": 40,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

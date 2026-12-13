@@ -809,7 +809,7 @@
   },
   {
     "word": "降水確率",
-    "reading": "こうすいかりつ",
+    "reading": "こうすいかくりつ",
     "meaning": "Probability of rain",
     "context": "weather",
     "frequencyRank": 90,
@@ -1090,6 +1090,246 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "ぜひ来てください",
+    "reading": "ぜひきてください",
+    "meaning": "Please come!",
+    "context": "weather",
+    "frequencyRank": 118,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "メロン",
+    "reading": "メロン",
+    "meaning": "melon",
+    "context": "weather",
+    "frequencyRank": 119,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "天気がいい",
+    "reading": "てんきがいい",
+    "meaning": "nice weather",
+    "context": "weather",
+    "frequencyRank": 120,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "天気が悪い",
+    "reading": "てんきがわるい",
+    "meaning": "bad weather",
+    "context": "weather",
+    "frequencyRank": 121,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "キャスター",
+    "reading": "キャスター",
+    "meaning": "newscaster",
+    "context": "weather",
+    "frequencyRank": 122,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気象予報士",
+    "reading": "きしょうよほうし",
+    "meaning": "weather forecaster",
+    "context": "weather",
+    "frequencyRank": 123,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "青空",
+    "reading": "あおぞら",
+    "meaning": "clear sky",
+    "context": "weather",
+    "frequencyRank": 124,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "広がる",
+    "reading": "ひろがる",
+    "meaning": "to prevail",
+    "context": "weather",
+    "frequencyRank": 125,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "最高",
+    "reading": "さいこう",
+    "meaning": "highest",
+    "context": "weather",
+    "frequencyRank": 126,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "見込み",
+    "reading": "みこみ",
+    "meaning": "expectation",
+    "context": "weather",
+    "frequencyRank": 127,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "汗ばむ",
+    "reading": "あせばむ",
+    "meaning": "to bring out a slight sweat",
+    "context": "weather",
+    "frequencyRank": 128,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "陽気",
+    "reading": "ようき",
+    "meaning": "mild and pleasant (weather)",
+    "context": "weather",
+    "frequencyRank": 129,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "洗濯日和",
+    "reading": "せんたくびより",
+    "meaning": "perfect weather (for doing laundry)",
+    "context": "weather",
+    "frequencyRank": 130,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "星空",
+    "reading": "ほしぞら",
+    "meaning": "starry sky",
+    "context": "weather",
+    "frequencyRank": 131,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "のち",
+    "reading": "のち",
+    "meaning": "later",
+    "context": "weather",
+    "frequencyRank": 132,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "平年並み",
+    "reading": "へいねんなみ",
+    "meaning": "equal to (equal to an average year)",
+    "context": "weather",
+    "frequencyRank": 133,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "予想する",
+    "reading": "よそうする",
+    "meaning": "to expect",
+    "context": "weather",
+    "frequencyRank": 134,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "肌寒い",
+    "reading": "はだざむい",
+    "meaning": "chilly",
+    "context": "weather",
+    "frequencyRank": 135,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "どこも",
+    "reading": "どこも",
+    "meaning": "everywhere, wherever",
+    "context": "weather",
+    "frequencyRank": 136,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "関東",
+    "reading": "かんとう",
+    "meaning": "Kanto (region comprising Tokyo and the surrounding prefectures)",
+    "context": "weather",
+    "frequencyRank": 137,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "関東地方",
+    "reading": "かんとうちほう",
+    "meaning": "(Kanto) region, (Kanto) area",
+    "context": "weather",
+    "frequencyRank": 138,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "東北",
+    "reading": "とうほく",
+    "meaning": "Tohoku (region comprising the northern prefectures of Honshu)",
+    "context": "weather",
+    "frequencyRank": 139,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "崩れる",
+    "reading": "くずれる",
+    "meaning": "to get worse (the weather gets worse)",
+    "context": "weather",
+    "frequencyRank": 140,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "各地",
+    "reading": "かくち",
+    "meaning": "everywhere, all over the place",
+    "context": "weather",
+    "frequencyRank": 141,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

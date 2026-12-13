@@ -1088,5 +1088,109 @@
     "reading": "ヨーロッパ",
     "meaning": "Europe",
     "context": "travel-trip"
+  },
+  {
+    "sentence": "アメリカでは、レストランでチップを払います。",
+    "target": "アメリカ",
+    "reading": "アメリカ",
+    "fullReading": "アメリカでは、レストランでチップをはらいます。",
+    "meaning": "U.S.A.",
+    "translation": "In America, you pay a tip at restaurants.",
+    "context": "travel-trip",
+    "source": "irodori2-l10",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "お兄さんは、今、インドネシア?",
+    "target": "インドネシア",
+    "reading": "インドネシア",
+    "fullReading": "おにいさんは、いま、いんどねしあ?",
+    "meaning": "Indonesia",
+    "translation": "Is your older brother in Indonesia now?",
+    "context": "travel-trip",
+    "source": "irodori-l17",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "日本は、自然が豊かです。",
+    "target": "日本",
+    "reading": "にほん",
+    "fullReading": "にほんは、しぜんがゆたかです。",
+    "meaning": "Japan",
+    "translation": "Nature is abundant in Japan.",
+    "context": "travel-trip",
+    "source": "irodori2-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "これは、ブラジルの家庭料理です。",
+    "target": "ブラジル",
+    "reading": "ブラジル",
+    "fullReading": "これは、ブラジルのかていりょうりです。",
+    "meaning": "Brazil",
+    "translation": "This is a Brazilian home-cooked dish.",
+    "context": "travel-trip",
+    "source": "irodori2-l4",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "英語もスペイン語も話せます。",
+    "target": "スペイン",
+    "reading": "スペイン",
+    "fullReading": "えいごもスペインごもはなせます。",
+    "meaning": "Spain",
+    "translation": "I can speak both English and Spanish.",
+    "context": "travel-trip"
+  },
+  {
+    "sentence": "私の町は、ベトナムの北にあります。",
+    "target": "ベトナム",
+    "reading": "ベトナム",
+    "fullReading": "わたしのまちは、ベトナムのきたにあります。",
+    "meaning": "Vietnam",
+    "translation": "My town is in the north of Vietnam.",
+    "context": "travel-trip",
+    "source": "irodori2-l1",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "パリで、ファッションショーを見ました。",
+    "target": "パリ",
+    "reading": "パリ",
+    "fullReading": "ぱりで、ふぁっしょんしょーをみました。",
+    "meaning": "Paris",
+    "translation": "I watched a fashion show in Paris.",
+    "context": "travel-trip",
+    "source": "irodori2-l8",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "ツアーのメンバーが集まる。",
+    "target": "ツアー",
+    "reading": "ツアー",
+    "fullReading": "ツアーのメンバーがあつまる。",
+    "meaning": "tour",
+    "translation": "The tour members gather.",
+    "context": "travel-trip"
+  },
+  {
+    "sentence": "雪が積もると、避難路が歩きにくくなります。",
+    "target": "積もる",
+    "reading": "つもる",
+    "fullReading": "ゆきがつもると、ひなんろがあるきにくくなります。",
+    "meaning": "to accumulate, to pile up",
+    "translation": "When snow piles up, evacuation routes become hard to walk.",
+    "context": "travel-trip"
+  },
+  {
+    "sentence": "B:いえ、まだまだです。",
+    "target": "まだまだ",
+    "reading": "まだまだ",
+    "fullReading": "B:いえ、まだまだです。",
+    "meaning": "still ... yet",
+    "translation": "B: Not even close.",
+    "context": "travel-trip",
+    "source": "irodori-l9",
+    "note": "verbatim"
   }
 ]

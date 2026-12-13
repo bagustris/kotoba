@@ -165,10 +165,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ひとことで言えば、彼はおべっか使いだ。",
-    "target": "とことで",
+    "sentence": "ひところで言えば、彼はおべっか使いだ。",
+    "target": "ところで",
     "reading": "ところで",
-    "fullReading": "ひとことで言えば、彼はおべっか使いだ。",
+    "fullReading": "ひところで言えば、彼はおべっか使いだ。",
     "meaning": "By the way",
     "translation": "In a word, he is a flatterer.",
     "context": "everyday-expressions",
@@ -249,5 +249,91 @@
     "reading": "おねがいする",
     "meaning": "ask, beg (when politely requesting someone to do something for you)",
     "context": "everyday-expressions"
+  },
+  {
+    "sentence": "今日はいい天気ですね。",
+    "target": "いい天気ですね",
+    "reading": "いいてんきですね",
+    "fullReading": "きょうはいいてんきですね。",
+    "meaning": "Nice weather, isn't it?",
+    "translation": "It is a beautiful day today.",
+    "context": "everyday-expressions",
+    "source": "irodori-l4",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "昨年はいろいろお世話になりました。今年もよろしくお願いします。",
+    "target": "いろいろお世話になりました",
+    "reading": "いろいろおせわになりました",
+    "fullReading": "さくねんはいろいろおせわになりました。ことしもよろしくおねがいします。",
+    "meaning": "Thank you for everything you have done for me",
+    "translation": "Thank you for so many things last year. I look forward to seeing you again this year.",
+    "context": "everyday-expressions",
+    "source": "irodori2-l9",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "こちらこそ、よろしくお願いします。",
+    "target": "よろしくお願いします",
+    "reading": "よろしくおねがいします",
+    "fullReading": "こちらこそ、よろしくおねがいします。",
+    "meaning": "Nice to meet you; I count on you",
+    "translation": "Same here, nice to meet you too.",
+    "context": "everyday-expressions"
+  },
+  {
+    "sentence": "あのう、すみません、会議室の電気がつかないんですが…。",
+    "target": "あのう、すみません",
+    "reading": "あのう、すみません",
+    "fullReading": "あのう、すみません、かいぎしつのでんきがつかないんですが…。",
+    "meaning": "Ah, excuse me.",
+    "translation": "Excuse me. The light in the meeting room does not work.",
+    "context": "everyday-expressions",
+    "source": "irodori-l13",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "あの店、日曜日はすごく混むんですよ。１時間ぐらい並びますよ。",
+    "target": "混む",
+    "reading": "こむ",
+    "fullReading": "あのみせ、にちようびはすごくこむんですよ。いちじかんぐらいならびますよ。",
+    "meaning": "crowded",
+    "translation": "That restaurant is very crowded on Sundays. You'll line up for about an hour.",
+    "context": "everyday-expressions",
+    "source": "irodori2-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:ありがとうございます。",
+    "target": "ありがとう",
+    "reading": "ありがとう",
+    "fullReading": "B:ありがとうございます。",
+    "meaning": "Thank you",
+    "translation": "B : Thank you.",
+    "context": "everyday-expressions",
+    "source": "irodori-l15",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "この辺は緑が多くて、静かでいいですね。",
+    "target": "いいですね",
+    "reading": "いいですね",
+    "fullReading": "このへんはみどりがおおくて、しずかでいいですね。",
+    "meaning": "That sounds good.",
+    "translation": "It is very lush and quiet around here.",
+    "context": "everyday-expressions",
+    "source": "irodori-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "B:では、そうしましょう。",
+    "target": "そうしましょう",
+    "reading": "そうしましょう",
+    "fullReading": "B:では、そうしましょう。",
+    "meaning": "Let's do that (used when agreeing to someone's suggestion)",
+    "translation": "B : Okay, let's do that.",
+    "context": "everyday-expressions",
+    "source": "irodori-l7",
+    "note": "verbatim"
   }
 ]

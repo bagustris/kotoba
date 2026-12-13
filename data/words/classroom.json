@@ -453,7 +453,7 @@
   },
   {
     "word": "研究します",
-    "reading": "けんきょうします",
+    "reading": "けんきゅうします",
     "meaning": "do Research",
     "context": "classroom",
     "frequencyRank": 50,
@@ -668,7 +668,7 @@
   },
   {
     "word": "土木工学",
-    "reading": "どうぼくこうがく",
+    "reading": "どぼくこうがく",
     "meaning": "Civil engineering",
     "context": "classroom",
     "frequencyRank": 71,
@@ -1543,6 +1543,1196 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "レポート",
+    "reading": "レポート",
+    "meaning": "report",
+    "context": "classroom",
+    "frequencyRank": 157,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宿題をします",
+    "reading": "しゅくだいをします",
+    "meaning": "do homework",
+    "context": "classroom",
+    "frequencyRank": 158,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大学に入ります",
+    "reading": "だいがくにはいります",
+    "meaning": "enter a university",
+    "context": "classroom",
+    "frequencyRank": 159,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大学を出ます",
+    "reading": "だいがくをでます",
+    "meaning": "graduate from a university",
+    "context": "classroom",
+    "frequencyRank": 160,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "レポートを出します",
+    "reading": "レポートをだします",
+    "meaning": "hand in a report",
+    "context": "classroom",
+    "frequencyRank": 161,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "先生に聞きます",
+    "reading": "せんせいにききます",
+    "meaning": "ask the teacher",
+    "context": "classroom",
+    "frequencyRank": 162,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大学に通います",
+    "reading": "だいがくにかよいます",
+    "meaning": "to go to and from university",
+    "context": "classroom",
+    "frequencyRank": 163,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "試験を受けます",
+    "reading": "しけんをうけます",
+    "meaning": "sit for an exam",
+    "context": "classroom",
+    "frequencyRank": 164,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "試験に失敗します",
+    "reading": "しけんにしっぱいします",
+    "meaning": "fail an examination",
+    "context": "classroom",
+    "frequencyRank": 165,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "試験に合格します",
+    "reading": "しけんにごうかくします",
+    "meaning": "pass an examination",
+    "context": "classroom",
+    "frequencyRank": 166,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "質問に答えます",
+    "reading": "しつもんにこたえます",
+    "meaning": "answer a question",
+    "context": "classroom",
+    "frequencyRank": 167,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "テスト",
+    "reading": "テスト",
+    "meaning": "test, examination",
+    "context": "classroom",
+    "frequencyRank": 168,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "meaning": "university student",
+    "context": "classroom",
+    "frequencyRank": 169,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "meaning": "high school student",
+    "context": "classroom",
+    "frequencyRank": 170,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "芝生",
+    "reading": "しばふ",
+    "meaning": "grass",
+    "context": "classroom",
+    "frequencyRank": 171,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "小学生",
+    "reading": "しょうがくせい",
+    "meaning": "elementary school student",
+    "context": "classroom",
+    "frequencyRank": 172,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "新入生",
+    "reading": "しんにゅうせい",
+    "meaning": "freshman",
+    "context": "classroom",
+    "frequencyRank": 173,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ひょっとすると",
+    "reading": "ひょっとすると",
+    "meaning": "maybe, possibly",
+    "context": "classroom",
+    "frequencyRank": 174,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "なんとなく",
+    "reading": "なんとなく",
+    "meaning": "no particular reason",
+    "context": "classroom",
+    "frequencyRank": 175,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "高卒",
+    "reading": "こうそつ",
+    "meaning": "high school graduate",
+    "context": "classroom",
+    "frequencyRank": 176,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "大卒",
+    "reading": "だいそつ",
+    "meaning": "university graduate",
+    "context": "classroom",
+    "frequencyRank": 177,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "真似する",
+    "reading": "まねする",
+    "meaning": "to imitate",
+    "context": "classroom",
+    "frequencyRank": 178,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "業績",
+    "reading": "ぎょうせき",
+    "meaning": "accomplishment, achievement",
+    "context": "classroom",
+    "frequencyRank": 179,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ごまんと",
+    "reading": "ごまんと",
+    "meaning": "millions (thousands, dozens, etc.) of",
+    "context": "classroom",
+    "frequencyRank": 180,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "要するに",
+    "reading": "ようするに",
+    "meaning": "in short",
+    "context": "classroom",
+    "frequencyRank": 181,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あやふや",
+    "reading": "あやふや",
+    "meaning": "vague",
+    "context": "classroom",
+    "frequencyRank": 182,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ビジネスマン",
+    "reading": "ビジネスマン",
+    "meaning": "businessman",
+    "context": "classroom",
+    "frequencyRank": 183,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "マーケティング",
+    "reading": "マーケティング",
+    "meaning": "marketing",
+    "context": "classroom",
+    "frequencyRank": 184,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コック",
+    "reading": "コック",
+    "meaning": "cook",
+    "context": "classroom",
+    "frequencyRank": 185,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "彼ら",
+    "reading": "かれら",
+    "meaning": "indicates a plural (them)",
+    "context": "classroom",
+    "frequencyRank": 186,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "せいぜい",
+    "reading": "せいぜい",
+    "meaning": "at most",
+    "context": "classroom",
+    "frequencyRank": 187,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "程度",
+    "reading": "ていど",
+    "meaning": "extent",
+    "context": "classroom",
+    "frequencyRank": 188,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "物理",
+    "reading": "ぶつり",
+    "meaning": "physics",
+    "context": "classroom",
+    "frequencyRank": 189,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "計算式",
+    "reading": "けいさんしき",
+    "meaning": "equation, calculation formula",
+    "context": "classroom",
+    "frequencyRank": 190,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "こなす",
+    "reading": "こなす",
+    "meaning": "to deal with",
+    "context": "classroom",
+    "frequencyRank": 191,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "真剣",
+    "reading": "しんけん",
+    "meaning": "seriously",
+    "context": "classroom",
+    "frequencyRank": 192,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "正体",
+    "reading": "しょうたい",
+    "meaning": "true colors",
+    "context": "classroom",
+    "frequencyRank": 193,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "組",
+    "reading": "くみ",
+    "meaning": "class",
+    "context": "classroom",
+    "frequencyRank": 194,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国語",
+    "reading": "こくご",
+    "meaning": "Japanese (school subject)",
+    "context": "classroom",
+    "frequencyRank": 195,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学級活動",
+    "reading": "がっきゅうかつどう",
+    "meaning": "homeroom activities",
+    "context": "classroom",
+    "frequencyRank": 196,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "帰り",
+    "reading": "かえり",
+    "meaning": "going/coming home, going/coming back",
+    "context": "classroom",
+    "frequencyRank": 197,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "清掃する",
+    "reading": "せいそうする",
+    "meaning": "to clean",
+    "context": "classroom",
+    "frequencyRank": 198,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "放課後",
+    "reading": "ほうかご",
+    "meaning": "after school",
+    "context": "classroom",
+    "frequencyRank": 199,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "部活動",
+    "reading": "ぶかつどう",
+    "meaning": "club activities",
+    "context": "classroom",
+    "frequencyRank": 200,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "サボる",
+    "reading": "サボる",
+    "meaning": "to skip, to bunk off",
+    "context": "classroom",
+    "frequencyRank": 201,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ものすごい",
+    "reading": "ものすごい",
+    "meaning": "terribly",
+    "context": "classroom",
+    "frequencyRank": 202,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "だけど",
+    "reading": "だけど",
+    "meaning": "but (informal)",
+    "context": "classroom",
+    "frequencyRank": 203,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "レギュラー",
+    "reading": "レギュラー",
+    "meaning": "regular member of a team",
+    "context": "classroom",
+    "frequencyRank": 204,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "やり続ける",
+    "reading": "やりつづける",
+    "meaning": "to keep doing",
+    "context": "classroom",
+    "frequencyRank": 205,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "しゃべる",
+    "reading": "しゃべる",
+    "meaning": "to chat",
+    "context": "classroom",
+    "frequencyRank": 206,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "右に出る者がいない",
+    "reading": "みぎにでるものがいない",
+    "meaning": "no one surpasses him/ her",
+    "context": "classroom",
+    "frequencyRank": 207,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上り下りする",
+    "reading": "のぼりくだりする",
+    "meaning": "to go up and down, to rise and fall",
+    "context": "classroom",
+    "frequencyRank": 208,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "続き",
+    "reading": "つづき",
+    "meaning": "continuation, sequel, the rest of",
+    "context": "classroom",
+    "frequencyRank": 209,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ふざける",
+    "reading": "ふざける",
+    "meaning": "to joke around",
+    "context": "classroom",
+    "frequencyRank": 210,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学校内",
+    "reading": "がっこうない",
+    "meaning": "inside the school",
+    "context": "classroom",
+    "frequencyRank": 211,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "隅々",
+    "reading": "すみずみ",
+    "meaning": "corners",
+    "context": "classroom",
+    "frequencyRank": 212,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "気",
+    "reading": "き",
+    "meaning": "air, care, feeling, indication, spirit, temperament",
+    "context": "classroom",
+    "frequencyRank": 213,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "勝負する",
+    "reading": "しょうぶする",
+    "meaning": "to fight",
+    "context": "classroom",
+    "frequencyRank": 214,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "大学入学共通テスト",
+    "reading": "だいがくにゅうがくきょうつうテスト",
+    "meaning": "Common Test for University Admissions",
+    "context": "classroom",
+    "frequencyRank": 215,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "受験生",
+    "reading": "じゅけんせい",
+    "meaning": "examinee",
+    "context": "classroom",
+    "frequencyRank": 216,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "参考書",
+    "reading": "さんこうしょ",
+    "meaning": "reference book",
+    "context": "classroom",
+    "frequencyRank": 217,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "筆記用具",
+    "reading": "ひっきようぐ",
+    "meaning": "writing implements",
+    "context": "classroom",
+    "frequencyRank": 218,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "志願する",
+    "reading": "しがんする",
+    "meaning": "to apply (for job, school, etc.), to aspire",
+    "context": "classroom",
+    "frequencyRank": 219,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "下回る",
+    "reading": "したまわる",
+    "meaning": "to be less than, to fall just short of",
+    "context": "classroom",
+    "frequencyRank": 220,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "少子化",
+    "reading": "しょうしか",
+    "meaning": "declining birth rate",
+    "context": "classroom",
+    "frequencyRank": 221,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "合否",
+    "reading": "ごうひ",
+    "meaning": "success or failure, (test) result",
+    "context": "classroom",
+    "frequencyRank": 222,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入試",
+    "reading": "にゅうし",
+    "meaning": "entrance examination, admissions",
+    "context": "classroom",
+    "frequencyRank": 223,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "上昇する",
+    "reading": "じょうしょうする",
+    "meaning": "to increase, to rise",
+    "context": "classroom",
+    "frequencyRank": 224,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "傾向",
+    "reading": "けいこう",
+    "meaning": "inclination, tendency, trend",
+    "context": "classroom",
+    "frequencyRank": 225,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "減免する",
+    "reading": "げんめんする",
+    "meaning": "to reduce, to exempt",
+    "context": "classroom",
+    "frequencyRank": 226,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国公立大学",
+    "reading": "こっこうりつだいがく",
+    "meaning": "national (public) university",
+    "context": "classroom",
+    "frequencyRank": 227,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "教科",
+    "reading": "きょうか",
+    "meaning": "curriculum",
+    "context": "classroom",
+    "frequencyRank": 228,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "科目",
+    "reading": "かもく",
+    "meaning": "subject",
+    "context": "classroom",
+    "frequencyRank": 229,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "志望する",
+    "reading": "しぼうする",
+    "meaning": "to choose (school, career, etc.), to wish for",
+    "context": "classroom",
+    "frequencyRank": 230,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "学科",
+    "reading": "がっか",
+    "meaning": "department",
+    "context": "classroom",
+    "frequencyRank": 231,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "9時間近く",
+    "reading": "くじかんちかく",
+    "meaning": "almost (almost 9 hours)",
+    "context": "classroom",
+    "frequencyRank": 232,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "全域",
+    "reading": "ぜんいき",
+    "meaning": "all areas",
+    "context": "classroom",
+    "frequencyRank": 233,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "地方版",
+    "reading": "ちほうばん",
+    "meaning": "~ edition/version (local edition)",
+    "context": "classroom",
+    "frequencyRank": 234,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ピーク",
+    "reading": "ピーク",
+    "meaning": "peak",
+    "context": "classroom",
+    "frequencyRank": 235,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "遠方",
+    "reading": "えんぽう",
+    "meaning": "a long way away",
+    "context": "classroom",
+    "frequencyRank": 236,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "アイデア",
+    "reading": "アイデア",
+    "meaning": "idea",
+    "context": "classroom",
+    "frequencyRank": 237,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "競う",
+    "reading": "きそう",
+    "meaning": "to compete",
+    "context": "classroom",
+    "frequencyRank": 238,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "加湿器",
+    "reading": "かしつき",
+    "meaning": "humidifier",
+    "context": "classroom",
+    "frequencyRank": 239,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "祈願する",
+    "reading": "きがんする",
+    "meaning": "to pray",
+    "context": "classroom",
+    "frequencyRank": 240,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "お札",
+    "reading": "おさつ",
+    "meaning": "amulet, talisman",
+    "context": "classroom",
+    "frequencyRank": 241,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "現役",
+    "reading": "げんえき",
+    "meaning": "someone who passes a university entrance exam straight from high school",
+    "context": "classroom",
+    "frequencyRank": 242,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "臨む",
+    "reading": "のぞむ",
+    "meaning": "to face",
+    "context": "classroom",
+    "frequencyRank": 243,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "前向き",
+    "reading": "まえむき",
+    "meaning": "positive",
+    "context": "classroom",
+    "frequencyRank": 244,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交える",
+    "reading": "まじえる",
+    "meaning": "to exchange",
+    "context": "classroom",
+    "frequencyRank": 245,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "迷い始める",
+    "reading": "まよいはじめる",
+    "meaning": "to begin to lose one's way, to begin to worry",
+    "context": "classroom",
+    "frequencyRank": 246,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "後押しする",
+    "reading": "あとおしする",
+    "meaning": "to support",
+    "context": "classroom",
+    "frequencyRank": 247,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "身に付ける",
+    "reading": "みにつける",
+    "meaning": "to acquire (a skill)",
+    "context": "classroom",
+    "frequencyRank": 248,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "農作物",
+    "reading": "のうさくぶつ",
+    "meaning": "crop",
+    "context": "classroom",
+    "frequencyRank": 249,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "演劇",
+    "reading": "えんげき",
+    "meaning": "play",
+    "context": "classroom",
+    "frequencyRank": 250,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "世の中",
+    "reading": "よのなか",
+    "meaning": "the world, life",
+    "context": "classroom",
+    "frequencyRank": 251,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "受け身",
+    "reading": "うけみ",
+    "meaning": "passive",
+    "context": "classroom",
+    "frequencyRank": 252,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体感する",
+    "reading": "たいかんする",
+    "meaning": "to experience",
+    "context": "classroom",
+    "frequencyRank": 253,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "関わる",
+    "reading": "かかわる",
+    "meaning": "to be involved with",
+    "context": "classroom",
+    "frequencyRank": 254,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "保護する",
+    "reading": "ほごする",
+    "meaning": "to protect",
+    "context": "classroom",
+    "frequencyRank": 255,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "著書",
+    "reading": "ちょしょ",
+    "meaning": "book",
+    "context": "classroom",
+    "frequencyRank": 256,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ハンバーガー店",
+    "reading": "ハンバーガーてん",
+    "meaning": "~ shop (hamburger restaurant)",
+    "context": "classroom",
+    "frequencyRank": 257,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "グループごと",
+    "reading": "グループごと",
+    "meaning": "by (by group)",
+    "context": "classroom",
+    "frequencyRank": 258,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ディスカッションする",
+    "reading": "ディスカッションする",
+    "meaning": "to have a discussion",
+    "context": "classroom",
+    "frequencyRank": 259,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "決定する",
+    "reading": "けっていする",
+    "meaning": "to decide",
+    "context": "classroom",
+    "frequencyRank": 260,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "分析する",
+    "reading": "ぶんせきする",
+    "meaning": "to analyze",
+    "context": "classroom",
+    "frequencyRank": 261,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "通行人",
+    "reading": "つうこうにん",
+    "meaning": "passer-by",
+    "context": "classroom",
+    "frequencyRank": 262,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "予測する",
+    "reading": "よそくする",
+    "meaning": "to predict",
+    "context": "classroom",
+    "frequencyRank": 263,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "原価",
+    "reading": "げんか",
+    "meaning": "cost price",
+    "context": "classroom",
+    "frequencyRank": 264,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "説得する",
+    "reading": "せっとくする",
+    "meaning": "to persuade",
+    "context": "classroom",
+    "frequencyRank": 265,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ロールプレイ",
+    "reading": "ロールプレイ",
+    "meaning": "role play",
+    "context": "classroom",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あれこれ",
+    "reading": "あれこれ",
+    "meaning": "this and that",
+    "context": "classroom",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "詰める",
+    "reading": "つめる",
+    "meaning": "to pack",
+    "context": "classroom",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "総合",
+    "reading": "そうごう",
+    "meaning": "integrated study (school subject)",
+    "context": "classroom",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体育",
+    "reading": "たいいく",
+    "meaning": "physical education",
+    "context": "classroom",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "理科",
+    "reading": "りか",
+    "meaning": "science (school subject)",
+    "context": "classroom",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "道徳",
+    "reading": "どうとく",
+    "meaning": "ethics (school subject)",
+    "context": "classroom",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "公民",
+    "reading": "こうみん",
+    "meaning": "civics",
+    "context": "classroom",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "地理",
+    "reading": "ちり",
+    "meaning": "geography (school subject)",
+    "context": "classroom",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "表",
+    "reading": "ひょう",
+    "meaning": "table, chart",
+    "context": "classroom",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

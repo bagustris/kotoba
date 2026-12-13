@@ -219,5 +219,125 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "～さん",
+    "reading": "～さん",
+    "meaning": "Mr. Ms. (title of respect added to a name)",
+    "context": "people-pronouns",
+    "frequencyRank": 22,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～ちゃん",
+    "reading": "～ちゃん",
+    "meaning": "affectionate name suffix (children)",
+    "context": "people-pronouns",
+    "frequencyRank": 23,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夫",
+    "reading": "おっと",
+    "meaning": "(my) husband",
+    "context": "people-pronouns",
+    "frequencyRank": 24,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "妻",
+    "reading": "つま",
+    "meaning": "(my) wife",
+    "context": "people-pronouns",
+    "frequencyRank": 25,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "家内",
+    "reading": "かない",
+    "meaning": "my wife (humble, \"the one at home\")",
+    "context": "people-pronouns",
+    "frequencyRank": 26,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おじいちゃん",
+    "reading": "おじいちゃん",
+    "meaning": "grandfather, old man",
+    "context": "people-pronouns",
+    "frequencyRank": 27,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "おばあちゃん",
+    "reading": "おばあちゃん",
+    "meaning": "grandmother, old woman",
+    "context": "people-pronouns",
+    "frequencyRank": 28,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子どもたち",
+    "reading": "こどもたち",
+    "meaning": "children",
+    "context": "people-pronouns",
+    "frequencyRank": 29,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "友人",
+    "reading": "ゆうじん",
+    "meaning": "friend",
+    "context": "people-pronouns",
+    "frequencyRank": 30,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かみさん",
+    "reading": "かみさん",
+    "meaning": "(speaker's) wife",
+    "context": "people-pronouns",
+    "frequencyRank": 31,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "皆",
+    "reading": "みな",
+    "meaning": "everyone",
+    "context": "people-pronouns",
+    "frequencyRank": 32,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目上",
+    "reading": "めうえ",
+    "meaning": "elder/senior",
+    "context": "people-pronouns",
+    "frequencyRank": 33,
+    "tags": [
+      "dekiru-nihongo"
+    ]
   }
 ]

@@ -64,7 +64,7 @@
   {
     "sentence": "彼は大統領を辞任した。",
     "target": "大統領",
-    "reading": "だいとりょう",
+    "reading": "だいとうりょう",
     "fullReading": "彼は大統領を辞任した。",
     "meaning": "President",
     "translation": "He resigned as president.",
@@ -408,6 +408,115 @@
     "target": "北極",
     "reading": "ほっきょく",
     "meaning": "north pole",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "春は桜の花が咲きます。暖かくなります。",
+    "target": "花が咲きます",
+    "reading": "はながさきます",
+    "fullReading": "はるはさくらのはながさきます。あたたかくなります。",
+    "meaning": "flowers bloom",
+    "translation": "In spring, cherry blossoms bloom and it starts to get warmer.",
+    "context": "nature-world",
+    "source": "irodori-l3",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "本日、午後1時から「ふるさとまつり」が開く。",
+    "target": "ふるさと",
+    "reading": "ふるさと",
+    "fullReading": "ほんじつ、ごごいちじから「ふるさとまつり」がひらく。",
+    "meaning": "hometown",
+    "translation": "The Furusato Matsuri will open today from 1:00 pm.",
+    "context": "nature-world",
+    "source": "irodori2-l7",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "体調が悪くて早退しました。",
+    "target": "体調",
+    "reading": "たいちょう",
+    "fullReading": "たいちょうがわるくてそうたいしました。",
+    "meaning": "physical condition, health",
+    "translation": "I left early because I felt unwell.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "地方では医療従事者不足が深刻な問題です。",
+    "target": "地方",
+    "reading": "ちほう",
+    "fullReading": "ちほうではいりょうじゅうじしゃぶそくがしんこくなもんだいです。",
+    "meaning": "region",
+    "translation": "In rural areas, the shortage of healthcare workers is a serious problem.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "彼はIT企業でプログラミングの仕事をしています。",
+    "target": "企業",
+    "reading": "きぎょう",
+    "fullReading": "かれはアイティーきぎょうでプログラミングのしごとをしています。",
+    "meaning": "company",
+    "translation": "He does programming work at an IT company.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "自治体から乳がん検診の案内が届きました。",
+    "target": "自治体",
+    "reading": "じちたい",
+    "fullReading": "じちたいからにゅうがんけんしんのあんないがとどきました。",
+    "meaning": "local government",
+    "translation": "A notice about breast-cancer screening came from my municipality.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "段ボールをつぶしてから資源ごみに出します。",
+    "target": "資源",
+    "reading": "しげん",
+    "fullReading": "だんボールをつぶしてからしげんごみにだします。",
+    "meaning": "resource",
+    "translation": "I crush the cardboard boxes flat before putting them out as recyclable waste.",
+    "context": "nature-world",
+    "source": "irodori2-l15",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "このレトルトカレー、アレルギー物質が入ってますか?",
+    "target": "物質",
+    "reading": "ぶっしつ",
+    "fullReading": "このれとるとかれー、あれるぎーぶっしつがはいってますか?",
+    "meaning": "substance",
+    "translation": "Does this instant curry pouch contain allergens?",
+    "context": "nature-world",
+    "source": "irodori-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "携帯ショップの隣には、スマホ修理店もあります。",
+    "target": "ショップ",
+    "reading": "ショップ",
+    "fullReading": "けいたいショップのとなりには、スマホしゅうりてんもあります。",
+    "meaning": "shop, store",
+    "translation": "There's a smartphone repair shop as well, next to the mobile phone shop.",
+    "context": "nature-world",
+    "source": "irodori2-l14",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "新しいレシピに挑戦するときは、まず材料をそろえます。",
+    "target": "挑戦する",
+    "reading": "ちょうせんする",
+    "fullReading": "あたらしいレシピにちょうせんするときは、まずざいりょうをそろえます。",
+    "meaning": "to try",
+    "translation": "When taking on a new recipe, first you gather the ingredients.",
+    "context": "nature-world"
+  },
+  {
+    "sentence": "病院内感染を防ぐため、手洗いを徹底しています。",
+    "target": "防ぐ",
+    "reading": "ふせぐ",
+    "fullReading": "びょういんないかんせんをふせぐため、てあらいをてっていしています。",
+    "meaning": "to prevent",
+    "translation": "We thoroughly wash our hands to prevent hospital-acquired infections.",
     "context": "nature-world"
   }
 ]

@@ -1630,7 +1630,7 @@
   },
   {
     "word": "太っている",
-    "reading": "ふっている",
+    "reading": "ふとっている",
     "meaning": "Fat",
     "context": "health",
     "frequencyRank": 199,
@@ -1860,8 +1860,8 @@
     ]
   },
   {
-    "word": "たんばく質",
-    "reading": "たんばくしつ",
+    "word": "たんぱく質",
+    "reading": "たんぱくしつ",
     "meaning": "Protein",
     "context": "health",
     "frequencyRank": 222,
@@ -2029,7 +2029,7 @@
   {
     "word": "ビタミン",
     "reading": "ビタミン",
-    "meaning": "vitamin C",
+    "meaning": "vitamin",
     "context": "health",
     "frequencyRank": 238,
     "tags": [
@@ -2172,6 +2172,946 @@
     "tags": [
       "dekiru-nihongo",
       "5000"
+    ]
+  },
+  {
+    "word": "薬を飲みます",
+    "reading": "くすりをのみます",
+    "meaning": "take medicine",
+    "context": "health",
+    "frequencyRank": 252,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～が痛いです",
+    "reading": "～がいたいです",
+    "meaning": "have a pain in my ~",
+    "context": "health",
+    "frequencyRank": 253,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ダイエットをします",
+    "reading": "ダイエットをします",
+    "meaning": "go on a diet",
+    "context": "health",
+    "frequencyRank": 254,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "体にいい",
+    "reading": "からだにいい",
+    "meaning": "good for one's health",
+    "context": "health",
+    "frequencyRank": 255,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "病気が治ります",
+    "reading": "びょうきがなおります",
+    "meaning": "recover from (sickness), get well",
+    "context": "health",
+    "frequencyRank": 256,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "故障が直ります",
+    "reading": "こしょうがなおります",
+    "meaning": "be fixed, be repaired",
+    "context": "health",
+    "frequencyRank": 257,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "熱が続きます",
+    "reading": "ねつがつづきます",
+    "meaning": "high temperature continues",
+    "context": "health",
+    "frequencyRank": 258,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "かぜをひきます",
+    "reading": "かぜをひきます",
+    "meaning": "catch a cold",
+    "context": "health",
+    "frequencyRank": 259,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "やけど",
+    "reading": "やけど",
+    "meaning": "burning",
+    "context": "health",
+    "frequencyRank": 260,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "エンジン",
+    "reading": "エンジン",
+    "meaning": "engine",
+    "context": "health",
+    "frequencyRank": 261,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "宝くじが当たります",
+    "reading": "たからくじがあたります",
+    "meaning": "win a lottery",
+    "context": "health",
+    "frequencyRank": 262,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "歯を磨きます",
+    "reading": "はをみがきます",
+    "meaning": "brush one's teeth",
+    "context": "health",
+    "frequencyRank": 263,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "汗をかきます",
+    "reading": "あせをかきます",
+    "meaning": "perspire",
+    "context": "health",
+    "frequencyRank": 264,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "熱を出します",
+    "reading": "ねつをだします",
+    "meaning": "run a fever",
+    "context": "health",
+    "frequencyRank": 265,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "飲み会",
+    "reading": "のみかい",
+    "meaning": "drinking party",
+    "context": "health",
+    "frequencyRank": 266,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "虫歯",
+    "reading": "むしば",
+    "meaning": "(tooth) cavity",
+    "context": "health",
+    "frequencyRank": 267,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "塗る",
+    "reading": "ぬる",
+    "meaning": "paint",
+    "context": "health",
+    "frequencyRank": 268,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "薬剤師",
+    "reading": "やくざいし",
+    "meaning": "pharmacist",
+    "context": "health",
+    "frequencyRank": 269,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "コンタクトレンズ",
+    "reading": "コンタクトレンズ",
+    "meaning": "contact lenses",
+    "context": "health",
+    "frequencyRank": 270,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "横になる",
+    "reading": "よこになる",
+    "meaning": "lay down",
+    "context": "health",
+    "frequencyRank": 271,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "捻挫する",
+    "reading": "ねんざする",
+    "meaning": "to sprain, to twist",
+    "context": "health",
+    "frequencyRank": 272,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "患者",
+    "reading": "かんじゃ",
+    "meaning": "patient",
+    "context": "health",
+    "frequencyRank": 273,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "手首",
+    "reading": "てくび",
+    "meaning": "wrist",
+    "context": "health",
+    "frequencyRank": 274,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ひねる",
+    "reading": "ひねる",
+    "meaning": "to twist, wrench",
+    "context": "health",
+    "frequencyRank": 275,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "足首",
+    "reading": "あしくび",
+    "meaning": "ankle",
+    "context": "health",
+    "frequencyRank": 276,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ひじ",
+    "reading": "ひじ",
+    "meaning": "elbow",
+    "context": "health",
+    "frequencyRank": 277,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "急病",
+    "reading": "きゅうびょう",
+    "meaning": "sudden illness",
+    "context": "health",
+    "frequencyRank": 278,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "擦りむく",
+    "reading": "すりむく",
+    "meaning": "to graze",
+    "context": "health",
+    "frequencyRank": 279,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "血",
+    "reading": "ち",
+    "meaning": "blood",
+    "context": "health",
+    "frequencyRank": 280,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体内時計",
+    "reading": "たいないどけい",
+    "meaning": "internal clock",
+    "context": "health",
+    "frequencyRank": 281,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "回転する",
+    "reading": "かいてんする",
+    "meaning": "rotation",
+    "context": "health",
+    "frequencyRank": 282,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ずれる",
+    "reading": "ずれる",
+    "meaning": "to be out of alignment",
+    "context": "health",
+    "frequencyRank": 283,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "実践する",
+    "reading": "じっせんする",
+    "meaning": "to implement",
+    "context": "health",
+    "frequencyRank": 284,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リセットする",
+    "reading": "リセットする",
+    "meaning": "to reset",
+    "context": "health",
+    "frequencyRank": 285,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "徐々に",
+    "reading": "じょじょに",
+    "meaning": "gradually",
+    "context": "health",
+    "frequencyRank": 286,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "時差ぼけ",
+    "reading": "じさぼけ",
+    "meaning": "jet lag",
+    "context": "health",
+    "frequencyRank": 287,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そうはいっても",
+    "reading": "そうはいっても",
+    "meaning": "but then again, having said that",
+    "context": "health",
+    "frequencyRank": 288,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目覚める",
+    "reading": "めざめる",
+    "meaning": "to wake up, to realize",
+    "context": "health",
+    "frequencyRank": 289,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取り分ける",
+    "reading": "とりわける",
+    "meaning": "to divide",
+    "context": "health",
+    "frequencyRank": 290,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "余分",
+    "reading": "よぶん",
+    "meaning": "excess",
+    "context": "health",
+    "frequencyRank": 291,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "エネルギー",
+    "reading": "エネルギー",
+    "meaning": "energy",
+    "context": "health",
+    "frequencyRank": 292,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "心身",
+    "reading": "しんしん",
+    "meaning": "body and mind",
+    "context": "health",
+    "frequencyRank": 293,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "早めに",
+    "reading": "はやめに",
+    "meaning": "a little early",
+    "context": "health",
+    "frequencyRank": 294,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "心がける",
+    "reading": "こころがける",
+    "meaning": "to endeavor",
+    "context": "health",
+    "frequencyRank": 295,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "農林水産省",
+    "reading": "のうりんすいさんしょう",
+    "meaning": "~ Ministry (Ministry of Agriculture, Forestry and Fisheries)",
+    "context": "health",
+    "frequencyRank": 296,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "食育",
+    "reading": "しょくいく",
+    "meaning": "nutrition education",
+    "context": "health",
+    "frequencyRank": 297,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "当てはまる",
+    "reading": "あてはまる",
+    "meaning": "to apply",
+    "context": "health",
+    "frequencyRank": 298,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "好き嫌い",
+    "reading": "すききらい",
+    "meaning": "likes and dislikes",
+    "context": "health",
+    "frequencyRank": 299,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "息",
+    "reading": "いき",
+    "meaning": "breath",
+    "context": "health",
+    "frequencyRank": 300,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "肌",
+    "reading": "はだ",
+    "meaning": "skin",
+    "context": "health",
+    "frequencyRank": 301,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "項目",
+    "reading": "こうもく",
+    "meaning": "heading, item (on an agenda)",
+    "context": "health",
+    "frequencyRank": 302,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "要～",
+    "reading": "よう～",
+    "meaning": "needs ~ (needs special attention)",
+    "context": "health",
+    "frequencyRank": 303,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "発散する",
+    "reading": "はっさんする",
+    "meaning": "to relieve",
+    "context": "health",
+    "frequencyRank": 304,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "わく",
+    "reading": "わく",
+    "meaning": "to work up (to work up and appetite)",
+    "context": "health",
+    "frequencyRank": 305,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "効果",
+    "reading": "こうか",
+    "meaning": "effect",
+    "context": "health",
+    "frequencyRank": 306,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "現れる",
+    "reading": "あらわれる",
+    "meaning": "to show",
+    "context": "health",
+    "frequencyRank": 307,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体重",
+    "reading": "たいじゅう",
+    "meaning": "body weight",
+    "context": "health",
+    "frequencyRank": 308,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "人間関係",
+    "reading": "にんげんかんけい",
+    "meaning": "(inter)personal relationships",
+    "context": "health",
+    "frequencyRank": 309,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体力",
+    "reading": "たいりょく",
+    "meaning": "stamina, physical strength",
+    "context": "health",
+    "frequencyRank": 310,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほぼ",
+    "reading": "ほぼ",
+    "meaning": "almost",
+    "context": "health",
+    "frequencyRank": 311,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "能力",
+    "reading": "のうりょく",
+    "meaning": "ability",
+    "context": "health",
+    "frequencyRank": 312,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "取り入れる",
+    "reading": "とりいれる",
+    "meaning": "to incorporate",
+    "context": "health",
+    "frequencyRank": 313,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "維持する",
+    "reading": "いじする",
+    "meaning": "to maintain",
+    "context": "health",
+    "frequencyRank": 314,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "後半",
+    "reading": "こうはん",
+    "meaning": "late (latter half)",
+    "context": "health",
+    "frequencyRank": 315,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "前半",
+    "reading": "ぜんはん",
+    "meaning": "early (first half)",
+    "context": "health",
+    "frequencyRank": 316,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ストレッチする",
+    "reading": "ストレッチする",
+    "meaning": "to stretch",
+    "context": "health",
+    "frequencyRank": 317,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "真冬",
+    "reading": "まふゆ",
+    "meaning": "middle of winter",
+    "context": "health",
+    "frequencyRank": 318,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "提案する",
+    "reading": "ていあんする",
+    "meaning": "to propose",
+    "context": "health",
+    "frequencyRank": 319,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "頻度",
+    "reading": "ひんど",
+    "meaning": "frequency (of an occurrence)",
+    "context": "health",
+    "frequencyRank": 320,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "目覚め",
+    "reading": "めざめ",
+    "meaning": "wake-up, awakening",
+    "context": "health",
+    "frequencyRank": 321,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "抱える",
+    "reading": "かかえる",
+    "meaning": "to have (a problem/ worry)",
+    "context": "health",
+    "frequencyRank": 322,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "プレッシャー",
+    "reading": "プレッシャー",
+    "meaning": "pressure",
+    "context": "health",
+    "frequencyRank": 323,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "寝付き",
+    "reading": "ねつき",
+    "meaning": "falling asleep",
+    "context": "health",
+    "frequencyRank": 324,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "入眠する",
+    "reading": "にゅうみんする",
+    "meaning": "to fall asleep",
+    "context": "health",
+    "frequencyRank": 325,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "覚醒する",
+    "reading": "かくせいする",
+    "meaning": "to awaken fully",
+    "context": "health",
+    "frequencyRank": 326,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "レム睡眠",
+    "reading": "レムすいみん",
+    "meaning": "REM sleep",
+    "context": "health",
+    "frequencyRank": 327,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ノンレム睡眠",
+    "reading": "ノンレムすいみん",
+    "meaning": "non-REM sleep",
+    "context": "health",
+    "frequencyRank": 328,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "体温",
+    "reading": "たいおん",
+    "meaning": "body temperature",
+    "context": "health",
+    "frequencyRank": 329,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交互に",
+    "reading": "こうごに",
+    "meaning": "alternately",
+    "context": "health",
+    "frequencyRank": 330,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "交代する",
+    "reading": "こうたいする",
+    "meaning": "to alternate",
+    "context": "health",
+    "frequencyRank": 331,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "愛情",
+    "reading": "あいじょう",
+    "meaning": "feelings of love",
+    "context": "health",
+    "frequencyRank": 332,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "投書する",
+    "reading": "とうしょする",
+    "meaning": "to write a letter (to a newspaper, etc.)",
+    "context": "health",
+    "frequencyRank": 333,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "投書欄",
+    "reading": "とうしょらん",
+    "meaning": "~ column (readers' column)",
+    "context": "health",
+    "frequencyRank": 334,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "嗜好品",
+    "reading": "しこうひん",
+    "meaning": "indulgence, luxury item",
+    "context": "health",
+    "frequencyRank": 335,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ブーム",
+    "reading": "ブーム",
+    "meaning": "craze",
+    "context": "health",
+    "frequencyRank": 336,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かえって",
+    "reading": "かえって",
+    "meaning": "end up",
+    "context": "health",
+    "frequencyRank": 337,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "精神的",
+    "reading": "せいしんてき",
+    "meaning": "mentally",
+    "context": "health",
+    "frequencyRank": 338,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "リラックスする",
+    "reading": "リラックスする",
+    "meaning": "to relax",
+    "context": "health",
+    "frequencyRank": 339,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "他人",
+    "reading": "たにん",
+    "meaning": "other people",
+    "context": "health",
+    "frequencyRank": 340,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "愛する",
+    "reading": "あいする",
+    "meaning": "to love",
+    "context": "health",
+    "frequencyRank": 341,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "医師",
+    "reading": "いし",
+    "meaning": "physician",
+    "context": "health",
+    "frequencyRank": 342,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "国家試験",
+    "reading": "こっかしけん",
+    "meaning": "national exam",
+    "context": "health",
+    "frequencyRank": 343,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "かいがある",
+    "reading": "かいがある",
+    "meaning": "to be worth doing",
+    "context": "health",
+    "frequencyRank": 344,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "必ずしも",
+    "reading": "かならずしも",
+    "meaning": "not necessarily",
+    "context": "health",
+    "frequencyRank": 345,
+    "tags": [
+      "dekiru-nihongo"
     ]
   }
 ]

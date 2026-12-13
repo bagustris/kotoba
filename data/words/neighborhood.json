@@ -998,5 +998,115 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "山が見えます",
+    "reading": "やまがみえます",
+    "meaning": "a mountain can be seen",
+    "context": "neighborhood",
+    "frequencyRank": 110,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "音が聞こえます",
+    "reading": "おとがきこえます",
+    "meaning": "a sound can be heard",
+    "context": "neighborhood",
+    "frequencyRank": 111,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "空港ができます",
+    "reading": "くうこうができます",
+    "meaning": "an airport can be made",
+    "context": "neighborhood",
+    "frequencyRank": 112,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "教室を開きます",
+    "reading": "きょうしつをひらきます",
+    "meaning": "set up a class",
+    "context": "neighborhood",
+    "frequencyRank": 113,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "マンション",
+    "reading": "マンション",
+    "meaning": "condominium, apartment house",
+    "context": "neighborhood",
+    "frequencyRank": 114,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "パーティールーム",
+    "reading": "パーティールーム",
+    "meaning": "party room",
+    "context": "neighborhood",
+    "frequencyRank": 115,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "関西空港",
+    "reading": "かんさいくうこう",
+    "meaning": "Kansai Airport",
+    "context": "neighborhood",
+    "frequencyRank": 116,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "秋葉原",
+    "reading": "あきはばら",
+    "meaning": "name of a shopping district with many electrical and electronic stores",
+    "context": "neighborhood",
+    "frequencyRank": 117,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "伊豆",
+    "reading": "いず",
+    "meaning": "peninsula in Shizuoka Prefecture",
+    "context": "neighborhood",
+    "frequencyRank": 118,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "日曜大工",
+    "reading": "にちようだいく",
+    "meaning": "Sunday carpenter , do it yourself-er",
+    "context": "neighborhood",
+    "frequencyRank": 119,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "夢をみます",
+    "reading": "ゆめをみます",
+    "meaning": "have a dream",
+    "context": "neighborhood",
+    "frequencyRank": 120,
+    "tags": [
+      "minna-no-nihongo"
+    ]
   }
 ]

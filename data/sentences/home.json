@@ -451,7 +451,7 @@
   {
     "sentence": "深々と嘆息して、廊下へ向かう。",
     "target": "廊下",
-    "reading": "そうか",
+    "reading": "ろうか",
     "fullReading": "深々と嘆息して、廊下へ向かう。",
     "meaning": "Hallway",
     "translation": "He sighed deeply and headed to the corridor.",
@@ -462,7 +462,7 @@
   {
     "sentence": "「ただいまー」「お帰りなさい」",
     "target": "お帰りなさい",
-    "reading": "おかえになさい",
+    "reading": "おかえりなさい",
     "fullReading": "「ただいまー」「お帰りなさい」",
     "meaning": "Welcome home",
     "translation": "\"I'm back.\" \"Welcome home.\"",
@@ -615,8 +615,8 @@
   {
     "sentence": "管理人体調不良、モチの低下等により継続は不可能と判断しました。",
     "target": "管理人",
-    "reading": "管理人",
-    "fullReading": "管理人体調不良、モチの低下等により継続は不可能と判断しました。",
+    "reading": "かんりにん",
+    "fullReading": "かんりにん体調不良、モチの低下等により継続は不可能と判断しました。",
     "meaning": "Janitor",
     "translation": "Due to ill-health of the web-manager, loss of motivation and other circumstances I have decided that it is not possible to continue.",
     "context": "home",
@@ -1021,5 +1021,25 @@
     "reading": "うえる",
     "meaning": "to plant",
     "context": "home"
+  },
+  {
+    "sentence": "子どもが、ドアをたたいています。",
+    "target": "ドア",
+    "reading": "ドア",
+    "fullReading": "こどもが、どあをたたいています。",
+    "meaning": "door",
+    "translation": "A child is knocking on the door.",
+    "context": "home"
+  },
+  {
+    "sentence": "寒い日は使い捨てカイロが役に立ちます。",
+    "target": "カイロ",
+    "reading": "カイロ",
+    "fullReading": "さむいひはつかいすてカイロがやくにたちます。",
+    "meaning": "pocket/ hand warmer",
+    "translation": "Disposable heating pads are useful on cold days.",
+    "context": "home",
+    "source": "irodori2-l16",
+    "note": "reconstructed"
   }
 ]

@@ -219,7 +219,7 @@
     ]
   },
   {
-    "word": "とことで",
+    "word": "ところで",
     "reading": "ところで",
     "meaning": "By the way",
     "context": "everyday-expressions",
@@ -316,6 +316,636 @@
     "meaning": "ask, beg (when politely requesting someone to do something for you)",
     "context": "everyday-expressions",
     "frequencyRank": 31,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "いいえ",
+    "reading": "いいえ",
+    "meaning": "no",
+    "context": "everyday-expressions",
+    "frequencyRank": 32,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そう",
+    "reading": "そう",
+    "meaning": "so",
+    "context": "everyday-expressions",
+    "frequencyRank": 33,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "じゃ",
+    "reading": "じゃ",
+    "meaning": "well, then, in that case",
+    "context": "everyday-expressions",
+    "frequencyRank": 34,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ええ",
+    "reading": "ええ",
+    "meaning": "yes",
+    "context": "everyday-expressions",
+    "frequencyRank": 35,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "仕事をします",
+    "reading": "しごとをします",
+    "meaning": "do one's job, work",
+    "context": "everyday-expressions",
+    "frequencyRank": 36,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そして",
+    "reading": "そして",
+    "meaning": "and (used to connect sentences)",
+    "context": "everyday-expressions",
+    "frequencyRank": 37,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～が、～",
+    "reading": "～が、～",
+    "meaning": "~, but ~",
+    "context": "everyday-expressions",
+    "frequencyRank": 38,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お元気ですか",
+    "reading": "おげんきですか",
+    "meaning": "How are you?",
+    "context": "everyday-expressions",
+    "frequencyRank": 39,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そうですね",
+    "reading": "そうですね",
+    "meaning": "Well, let me see (pausing)",
+    "context": "everyday-expressions",
+    "frequencyRank": 40,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "日本の生活に慣れましたか",
+    "reading": "にほんのせいかつになれましたか",
+    "meaning": "Have you got used to the life in Japan?",
+    "context": "everyday-expressions",
+    "frequencyRank": 41,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いいえ、けっこうです",
+    "reading": "いいえ、けっこうです",
+    "meaning": "No, thank you",
+    "context": "everyday-expressions",
+    "frequencyRank": 42,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "もう～ですね",
+    "reading": "もう～ですね",
+    "meaning": "It's already ~ (isn't it)",
+    "context": "everyday-expressions",
+    "frequencyRank": 43,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そろそろ失礼します",
+    "reading": "そろそろしつれいします",
+    "meaning": "It's almost time to leave now",
+    "context": "everyday-expressions",
+    "frequencyRank": 44,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "またいらっしゃってください",
+    "reading": "またいらっしゃってください",
+    "meaning": "Please come again",
+    "context": "everyday-expressions",
+    "frequencyRank": 45,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning": "oh",
+    "context": "everyday-expressions",
+    "frequencyRank": 46,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "子供がいます",
+    "reading": "こどもがいます",
+    "meaning": "have a child",
+    "context": "everyday-expressions",
+    "frequencyRank": 47,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "日本にいます",
+    "reading": "にほんにいます",
+    "meaning": "stay, be in Japan",
+    "context": "everyday-expressions",
+    "frequencyRank": 48,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "会社を休みます",
+    "reading": "かいしゃをやすみます",
+    "meaning": "take a day off work",
+    "context": "everyday-expressions",
+    "frequencyRank": 49,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "エアメール",
+    "reading": "エアメール",
+    "meaning": "airmail",
+    "context": "everyday-expressions",
+    "frequencyRank": 50,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いい天気ですね",
+    "reading": "いいてんきですね",
+    "meaning": "Nice weather, isn't it?",
+    "context": "everyday-expressions",
+    "frequencyRank": 51,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "お出かけですか",
+    "reading": "おでかけですか",
+    "meaning": "Are you going out?",
+    "context": "everyday-expressions",
+    "frequencyRank": 52,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "ちょっと～まで",
+    "reading": "ちょっと～まで",
+    "meaning": "I'm just going to ~",
+    "context": "everyday-expressions",
+    "frequencyRank": 53,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "行っていらっしゃい",
+    "reading": "いっていらっしゃい",
+    "meaning": "See you later (said to someone leaving)",
+    "context": "everyday-expressions",
+    "frequencyRank": 54,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "行ってまいります",
+    "reading": "いってまいります",
+    "meaning": "I'm off, I'll be back (said when leaving)",
+    "context": "everyday-expressions",
+    "frequencyRank": 55,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "へえ",
+    "reading": "へえ",
+    "meaning": "Really! (used when expressing surprise)",
+    "context": "everyday-expressions",
+    "frequencyRank": 56,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "それはおもしろいですね",
+    "reading": "それはおもしろいですね",
+    "meaning": "That must be interesting",
+    "context": "everyday-expressions",
+    "frequencyRank": 57,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "国へ帰るの",
+    "reading": "くにへかえるの",
+    "meaning": "Are you going back to your country?",
+    "context": "everyday-expressions",
+    "frequencyRank": 58,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうするの",
+    "reading": "どうするの",
+    "meaning": "What will you do?",
+    "context": "everyday-expressions",
+    "frequencyRank": 59,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "うーん",
+    "reading": "うーん",
+    "meaning": "Let me see",
+    "context": "everyday-expressions",
+    "frequencyRank": 60,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "年を取ります",
+    "reading": "としをとります",
+    "meaning": "grow old",
+    "context": "everyday-expressions",
+    "frequencyRank": 61,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "チャンス",
+    "reading": "チャンス",
+    "meaning": "chance",
+    "context": "everyday-expressions",
+    "frequencyRank": 62,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いろいろお世話になりました",
+    "reading": "いろいろおせわになりました",
+    "meaning": "Thank you for everything you have done for me",
+    "context": "everyday-expressions",
+    "frequencyRank": 63,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうぞお元気で",
+    "reading": "どうぞおげんきで",
+    "meaning": "Best of luck (said when expecting a long separation)",
+    "context": "everyday-expressions",
+    "frequencyRank": 64,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "あんなに",
+    "reading": "あんなに",
+    "meaning": "like that (concerning a matter related to the listener and the speaker), that much",
+    "context": "everyday-expressions",
+    "frequencyRank": 65,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうぞよろしくお願いします",
+    "reading": "どうぞよろしくおねがいします",
+    "meaning": "Very pleased to meet you (more formal)",
+    "context": "everyday-expressions",
+    "frequencyRank": 66,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "よろしくお願いします",
+    "reading": "よろしくおねがいします",
+    "meaning": "Nice to meet you; I count on you",
+    "context": "everyday-expressions",
+    "frequencyRank": 67,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あのう、すみません",
+    "reading": "あのう、すみません",
+    "meaning": "Ah, excuse me.",
+    "context": "everyday-expressions",
+    "frequencyRank": 68,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "読書",
+    "reading": "どくしょ",
+    "meaning": "reading",
+    "context": "everyday-expressions",
+    "frequencyRank": 69,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "あっ",
+    "reading": "あっ",
+    "meaning": "Ah",
+    "context": "everyday-expressions",
+    "frequencyRank": 70,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "同じですね",
+    "reading": "おなじですね",
+    "meaning": "It's the same, isn't it?",
+    "context": "everyday-expressions",
+    "frequencyRank": 71,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そうですねえ",
+    "reading": "そうですねえ",
+    "meaning": "Well.",
+    "context": "everyday-expressions",
+    "frequencyRank": 72,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "そっか",
+    "reading": "そっか",
+    "meaning": "Oh, right! (casual)",
+    "context": "everyday-expressions",
+    "frequencyRank": 73,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ほら",
+    "reading": "ほら",
+    "meaning": "Look!",
+    "context": "everyday-expressions",
+    "frequencyRank": 74,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "混む",
+    "reading": "こむ",
+    "meaning": "crowded",
+    "context": "everyday-expressions",
+    "frequencyRank": 75,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "礼",
+    "reading": "れい",
+    "meaning": "thanks, appreciation",
+    "context": "everyday-expressions",
+    "frequencyRank": 76,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "だって",
+    "reading": "だって",
+    "meaning": "that's because",
+    "context": "everyday-expressions",
+    "frequencyRank": 77,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "えっ",
+    "reading": "えっ",
+    "meaning": "What?",
+    "context": "everyday-expressions",
+    "frequencyRank": 78,
+    "tags": [
+      "dekiru-nihongo"
+    ]
+  },
+  {
+    "word": "ありがとう",
+    "reading": "ありがとう",
+    "meaning": "Thank you",
+    "context": "everyday-expressions",
+    "frequencyRank": 79,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうもありがとうございます",
+    "reading": "どうもありがとうございます",
+    "meaning": "Thank you very much (for something ongoing)",
+    "context": "everyday-expressions",
+    "frequencyRank": 80,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうもありがとうございました",
+    "reading": "どうもありがとうございました",
+    "meaning": "Thank you very much (for what was done)",
+    "context": "everyday-expressions",
+    "frequencyRank": 81,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "いいですね",
+    "reading": "いいですね",
+    "meaning": "That sounds good.",
+    "context": "everyday-expressions",
+    "frequencyRank": 82,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "わかりました",
+    "reading": "わかりました",
+    "meaning": "I see",
+    "context": "everyday-expressions",
+    "frequencyRank": 83,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "何ですか",
+    "reading": "なんですか",
+    "meaning": "Yes?",
+    "context": "everyday-expressions",
+    "frequencyRank": 84,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "じゃ、またあした",
+    "reading": "じゃ、またあした",
+    "meaning": "See you tomorrow",
+    "context": "everyday-expressions",
+    "frequencyRank": 85,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～すてきですね",
+    "reading": "～すてきですね",
+    "meaning": "What a nice ~!",
+    "context": "everyday-expressions",
+    "frequencyRank": 86,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "どうぞお上がりください",
+    "reading": "どうぞおあがりください",
+    "meaning": "Do come in",
+    "context": "everyday-expressions",
+    "frequencyRank": 87,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～はいかがですか",
+    "reading": "～はいかがですか",
+    "meaning": "Won't you have ~?, Would you like to have ~? (used when offering something)",
+    "context": "everyday-expressions",
+    "frequencyRank": 88,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "そうしましょう",
+    "reading": "そうしましょう",
+    "meaning": "Let's do that (used when agreeing to someone's suggestion)",
+    "context": "everyday-expressions",
+    "frequencyRank": 89,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "しばらくですね",
+    "reading": "しばらくですね",
+    "meaning": "It's been a long time (since I last saw you). Long time no see",
+    "context": "everyday-expressions",
+    "frequencyRank": 90,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "～でも飲みませんか",
+    "reading": "～でものみませんか",
+    "meaning": "How about drinking ~ or something?",
+    "context": "everyday-expressions",
+    "frequencyRank": 91,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これでいいですか",
+    "reading": "これでいいですか",
+    "meaning": "Is this all right?",
+    "context": "everyday-expressions",
+    "frequencyRank": 92,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "これで終わります",
+    "reading": "これでおわります",
+    "meaning": "We'll finish now",
+    "context": "everyday-expressions",
+    "frequencyRank": 93,
+    "tags": [
+      "minna-no-nihongo"
+    ]
+  },
+  {
+    "word": "私もそう思います",
+    "reading": "わたしもそうおもいます",
+    "meaning": "I think so, too.",
+    "context": "everyday-expressions",
+    "frequencyRank": 94,
     "tags": [
       "dekiru-nihongo"
     ]

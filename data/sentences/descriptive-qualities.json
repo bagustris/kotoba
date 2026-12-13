@@ -744,5 +744,130 @@
     "reading": "きらく",
     "meaning": "carefree",
     "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "特急に乗れば速く着きます。",
+    "target": "速く",
+    "reading": "はやく",
+    "fullReading": "とっきゅうにのればはやくつきます。",
+    "meaning": "early, quickly, fast",
+    "translation": "If you take the limited express, you arrive faster.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "最も早いお届けは明日の午前中です。",
+    "target": "早い",
+    "reading": "はやい",
+    "fullReading": "もっともはやいおとどけはあしたのごぜんちゅうです。",
+    "meaning": "fast, early",
+    "translation": "The earliest delivery is tomorrow morning.",
+    "context": "descriptive-qualities",
+    "source": "irodori2-l14",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "東京は、やっぱり人が多いよね。",
+    "target": "人が多い",
+    "reading": "ひとがおおい",
+    "fullReading": "とうきょうは、やっぱりひとがおおいよね。",
+    "meaning": "many people",
+    "translation": "As expected, there are a lot of people in Tokyo.",
+    "context": "descriptive-qualities",
+    "source": "irodori2-l5",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "電車の中では通話する人が少ない。",
+    "target": "人が少ない",
+    "reading": "ひとがすくない",
+    "fullReading": "でんしゃのなかではつうわするひとがすくない。",
+    "meaning": "few people",
+    "translation": "Few people talk on the phone inside the train.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "そんな話は初めて聞きました。",
+    "target": "初めて",
+    "reading": "はじめて",
+    "fullReading": "そんなはなしははじめてききました。",
+    "meaning": "for the first time",
+    "translation": "I've never heard such a story before.",
+    "context": "descriptive-qualities",
+    "source": "irodori2-l2",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "肩の痛みがなかなか治りません。",
+    "target": "なかなか",
+    "reading": "なかなか",
+    "fullReading": "かたのいたみがなかなかなおりません。",
+    "meaning": "not easily (used with negatives)",
+    "translation": "The pain in my shoulder just won't go away.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "野菜を弱火で煮ると、やわらかくなります。",
+    "target": "やわらか",
+    "reading": "やわらか",
+    "fullReading": "やさいをよわびでにると、やわらかくなります。",
+    "meaning": "soft",
+    "translation": "If you simmer the vegetables on low heat, they become soft.",
+    "context": "descriptive-qualities",
+    "source": "irodori2-l4",
+    "note": "reconstructed"
+  },
+  {
+    "sentence": "火事に気づいたら、大きな声で周りに知らせることが重要です。",
+    "target": "重要",
+    "reading": "じゅうよう",
+    "fullReading": "かじにきづいたら、おおきなこえでまわりにしらせることがじゅうようです。",
+    "meaning": "important",
+    "translation": "If you notice a fire, it's important to loudly inform those around you.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "備蓄品は、賞味期限が切れる前に、定期的に入れ替えます。",
+    "target": "定期的",
+    "reading": "ていきてき",
+    "fullReading": "びちくひんは、しょうみきげんがきれるまえに、ていきてきにいれかえます。",
+    "meaning": "regular",
+    "translation": "I periodically replace stockpiled goods before their expiration date passes.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "ひとりで悩まず、気軽にご相談ください。",
+    "target": "気軽",
+    "reading": "きがる",
+    "fullReading": "ひとりでなやまず、きがるにごそうだんください。",
+    "meaning": "casual, lighthearted",
+    "translation": "Don't struggle alone — feel free to talk to us.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "グリーン車は静かで快適です。",
+    "target": "快適",
+    "reading": "かいてき",
+    "fullReading": "グリーンしゃはしずかでかいてきです。",
+    "meaning": "comfortably",
+    "translation": "The green car is quiet and comfortable.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "最近、健康的な食生活が話題になっています。",
+    "target": "健康的",
+    "reading": "けんこうてき",
+    "fullReading": "さいきん、けんこうてきなしょくせいかつがわだいになっています。",
+    "meaning": "healthy",
+    "translation": "Recently, healthy eating habits have become a hot topic.",
+    "context": "descriptive-qualities"
+  },
+  {
+    "sentence": "地方では医療従事者不足が深刻な問題です。",
+    "target": "深刻",
+    "reading": "しんこく",
+    "fullReading": "ちほうではいりょうじゅうじしゃぶそくがしんこくなもんだいです。",
+    "meaning": "serious",
+    "translation": "In rural areas, the shortage of healthcare workers is a serious problem.",
+    "context": "descriptive-qualities"
   }
 ]

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kotoba-v46';
+const CACHE_VERSION = 'kotoba-v47';
 
 const CORE_ASSETS = [
   '.',
@@ -100,7 +100,13 @@ const CORE_ASSETS = [
   'data/sentences/everyday-objects.json',
   'data/words/everyday-expressions.json',
   'data/sentences/everyday-expressions.json',
+  'data/words/news-media.json',
+  'data/words/science-medicine.json',
+  'data/words/economy-society.json',
   'data/words/particle.json',
+  'data/sentences/news-media.json',
+  'data/sentences/science-medicine.json',
+  'data/sentences/economy-society.json',
   'data/sentences/particle.json',
 ];
 
