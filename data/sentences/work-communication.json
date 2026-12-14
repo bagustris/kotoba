@@ -693,10 +693,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "あしたご。&.そうたい明日の午後、早退してもいいでしょうか?",
+    "sentence": "明日の午後、早退してもいいでしょうか?",
     "target": "早退して",
     "reading": "そうたいして",
-    "fullReading": "あしたご。&.そうたいあしたのごご、そうたいしてもいいでしょうか?",
+    "fullReading": "あしたのごご、そうたいしてもいいでしょうか?",
     "meaning": "to leave early",
     "translation": "May I leave early tomorrow afternoon?",
     "context": "work-communication",

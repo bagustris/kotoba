@@ -588,12 +588,18 @@ function readingToSpeak(q) {
   return q.hintReading || q.correctAnswer; // fillblank without fullReading
 }
 
+// Drops the okurigana dot, a display marker that isn't pronounced, but keeps a
+// decimal point (5.5ごう must not be read as 55ごう).
+function speechText(reading) {
+  return (reading || '').replace(/(?<!\d)\.|\.(?!\d)/g, '');
+}
+
 // Speaks a reading when audio is enabled and supported; a silent no-op
-// otherwise. Any okurigana dot is a display marker, not pronounced. `onEnd`,
+// otherwise. `onEnd`,
 // if given, is called once when speech finishes — and also when audio is off
 // so an audio-gated caller never waits forever.
 function speakReading(reading, onEnd) {
-  const text = reading ? reading.replace(/\./g, '') : '';
+  const text = speechText(reading);
   if (text && audioEnabled() && AudioPlayer.isSupported()) {
     AudioPlayer.speak(text, onEnd);
   } else if (onEnd) {
@@ -609,7 +615,7 @@ function replayReading() {
   const q = state.questions[state.index];
   if (!q || !AudioPlayer.isSupported()) return;
   const text = readingToSpeak(q);
-  if (text) AudioPlayer.speak(text.replace(/\./g, ''));
+  if (text) AudioPlayer.speak(speechText(text));
 }
 
 // How long the reveal stays on screen before auto-advancing, scaled to how much
@@ -675,7 +681,7 @@ function renderExamples(q) {
     const example = shown[i];
     if (!example) return;
     span.addEventListener('click', () => {
-      const text = (example.fullReading || example.sentence || '').replace(/\./g, '');
+      const text = speechText(example.fullReading || example.sentence);
       if (text) AudioPlayer.speak(text);
     });
   });
@@ -872,16 +878,27 @@ function itemDisplay(q) {
 
 // A results row doubles as a play button. Like replayReading, a tap is an
 // explicit request, so it ignores the playAudio setting and needs Web Speech
-// support alone; without it the row stays plain text.
+// support alone; without it the row stays plain text. It is a div with a button
+// role, not a <button>, so its text can still be selected and copied.
 function summaryRow(q) {
-  const playable = AudioPlayer.isSupported();
-  const row = document.createElement(playable ? 'button' : 'div');
+  const row = document.createElement('div');
   row.className = 'missed-item';
-  if (playable) {
-    row.type = 'button';
+  if (AudioPlayer.isSupported()) {
+    row.setAttribute('role', 'button');
+    row.tabIndex = 0;
     row.title = '読み上げる Play';
-    const text = (readingToSpeak(q) || '').replace(/\./g, '');
-    row.addEventListener('click', () => AudioPlayer.speak(text));
+    const play = () => AudioPlayer.speak(speechText(readingToSpeak(q)));
+    row.addEventListener('click', () => {
+      // A drag to copy ends in a click: don't speak over it.
+      const selection = window.getSelection();
+      if (!selection.isCollapsed && selection.containsNode(row, true)) return;
+      play();
+    });
+    row.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      play();
+    });
   }
   // Fill-in-the-blank already shows the target word (in accent green) inside
   // the sentence column, so the separate answer column would just repeat it.
@@ -1078,7 +1095,7 @@ function getNavGroups() {
   }
   if (state.screen === 'summary') {
     // Only rows on screen: the correct-answer list is collapsed by default.
-    const rows = [...el.screens.summary.querySelectorAll('button.missed-item, summary')]
+    const rows = [...el.screens.summary.querySelectorAll('.missed-item[role="button"], summary')]
       .filter((node) => !node.closest('details:not([open]) > :not(summary)'));
     return [{ items: rows, cols: 1 }, { items: [el.btnRetry, el.btnHome], cols: 1 }];
   }

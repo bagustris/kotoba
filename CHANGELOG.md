@@ -17,6 +17,9 @@ source of truth for the app version.
 ### Fixed
 - A one-character answer in fill-in-the-blank showed two underlines; the blank
   now has one per character.
+- Decimals are read correctly: 5.5ごう was spoken as 55ごう.
+- Removed stray text (あしたご。&.そうたい) from the start of one sentence.
+- Words on the おわり screen can be selected and copied without starting audio.
 
 ## [2026.12.13]
 
