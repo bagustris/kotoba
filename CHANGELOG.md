@@ -15,6 +15,8 @@ source of truth for the app version.
 - Tap any row on the おわり screen, correct or wrong, to hear it read aloud.
 
 ### Fixed
+- Updating this app no longer deletes the offline caches of other apps on the same
+  site; only this app's old caches are removed.
 - A one-character answer in fill-in-the-blank showed two underlines; the blank
   now has one per character.
 - Decimals are read correctly: 5.5ごう was spoken as 55ごう.
