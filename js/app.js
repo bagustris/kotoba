@@ -155,7 +155,7 @@ function blankSentence(sentence, target, revealHTML) {
   const end = start + target.length;
   const inner = revealHTML
     ? `<span class="quiz-sentence-target">${revealHTML}</span>`
-    : `<span class="quiz-blank">${'＿'.repeat(Math.max(2, target.length))}</span>`;
+    : `<span class="quiz-blank">${'＿'.repeat(target.length)}</span>`;
   return `${sentence.slice(0, start)}${inner}${sentence.slice(end)}`;
 }
 
@@ -870,9 +870,19 @@ function itemDisplay(q) {
   return (state.mode === 'fillblank' || state.scope === 'sentence') ? highlightTarget(q.sentence, q.target) : q.text;
 }
 
+// A results row doubles as a play button. Like replayReading, a tap is an
+// explicit request, so it ignores the playAudio setting and needs Web Speech
+// support alone; without it the row stays plain text.
 function summaryRow(q) {
-  const row = document.createElement('div');
+  const playable = AudioPlayer.isSupported();
+  const row = document.createElement(playable ? 'button' : 'div');
   row.className = 'missed-item';
+  if (playable) {
+    row.type = 'button';
+    row.title = '読み上げる Play';
+    const text = (readingToSpeak(q) || '').replace(/\./g, '');
+    row.addEventListener('click', () => AudioPlayer.speak(text));
+  }
   // Fill-in-the-blank already shows the target word (in accent green) inside
   // the sentence column, so the separate answer column would just repeat it.
   const answerCol = state.mode === 'fillblank' ? '' : `<span>${q.correctAnswer}</span>`;
@@ -1067,7 +1077,10 @@ function getNavGroups() {
     ];
   }
   if (state.screen === 'summary') {
-    return [{ items: [el.btnRetry, el.btnHome], cols: 1 }];
+    // Only rows on screen: the correct-answer list is collapsed by default.
+    const rows = [...el.screens.summary.querySelectorAll('button.missed-item, summary')]
+      .filter((node) => !node.closest('details:not([open]) > :not(summary)'));
+    return [{ items: rows, cols: 1 }, { items: [el.btnRetry, el.btnHome], cols: 1 }];
   }
   return [];
 }
@@ -1086,7 +1099,8 @@ function navigate(dRow, dCol) {
 
   const pos = findFocusPosition(groups);
   if (!pos) {
-    groups[0].items[0].focus();
+    // On the results screen start at Retry, not the first playable row.
+    (state.screen === 'summary' ? el.btnRetry : groups[0].items[0]).focus();
     return;
   }
 
