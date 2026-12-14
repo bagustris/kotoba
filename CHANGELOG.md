@@ -9,6 +9,15 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [2026.12.14]
+
+### Added
+- Tap any row on the おわり screen, correct or wrong, to hear it read aloud.
+
+### Fixed
+- A one-character answer in fill-in-the-blank showed two underlines; the blank
+  now has one per character.
+
 ## [2026.12.13]
 
 ### Added

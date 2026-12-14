@@ -121,7 +121,7 @@ findable by origin even when merged into a differently-themed context.
 
 Reading mode:  How is 食べました read?          → たべました
 Meaning mode:  What does 食べました mean here?   → ate
-Fill-in-blank: 昨日、ラーメンを＿＿＿＿ました。   → 食べ
+Fill-in-blank: 昨日、ラーメンを＿＿ました。   → 食べ
 ```
 
 ## Data sources
