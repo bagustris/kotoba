@@ -110,10 +110,10 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "あしたご。&.そうたい明日の午後、早退してもいいでしょうか?",
-    "target": "あした",
+    "sentence": "明日の午後、早退してもいいでしょうか?",
+    "target": "明日",
     "reading": "あした",
-    "fullReading": "あしたご。&.そうたいあしたのごご、そうたいしてもいいでしょうか?",
+    "fullReading": "あしたのごご、そうたいしてもいいでしょうか?",
     "meaning": "Tomorrow",
     "translation": "May I leave early tomorrow afternoon?",
     "context": "calendar-time"

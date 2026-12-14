@@ -1128,28 +1128,19 @@ html, body {
   font-size: 1.05rem;
 }
 
-/* Rows are buttons when speech is available (see summaryRow). */
-button.missed-item {
-  width: 100%;
-  background: none;
-  border-width: 0 0 1px;
-  color: var(--fg);
-  font-family: inherit;
-  text-align: left;
-  cursor: pointer;
-  user-select: text; /* rows stay copyable */
-}
+/* Rows play audio when speech is available (see summaryRow). */
+.missed-item[role="button"] { cursor: pointer; }
 
-button.missed-item::after {
+.missed-item[role="button"]::after {
   content: '🔊';
   content: '🔊' / ''; /* empty alt text: screen readers skip the icon */
   font-size: 0.8em;
   color: var(--accent);
 }
 
-button.missed-item:hover,
-button.missed-item:active { background: rgba(128, 128, 128, 0.08); }
-button.missed-item:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.missed-item[role="button"]:hover,
+.missed-item[role="button"]:active { background: rgba(128, 128, 128, 0.08); }
+.missed-item[role="button"]:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .missed-item-meaning {
   flex: 1;
