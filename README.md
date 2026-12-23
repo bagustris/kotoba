@@ -48,6 +48,13 @@ Vocabulary acquisition, distilled to three steps:
 
 ## Features
 
+### Daily goal
+
+The home and おわり screens ask for at least 10 new words a day, with a
+**勉強する (Study now)** button. A word counts the first time you ever answer it
+in a Word-only Reading or Meaning round. Each round asks due reviews first,
+then words you haven't studied.
+
 ### Modes
 
 Main menu — three quiz modes, all operating over the same word/sentence

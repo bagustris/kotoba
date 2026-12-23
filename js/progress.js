@@ -55,9 +55,15 @@ const ProgressManager = (() => {
     return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
   }
 
-  // Whether this word was already answered in either word-scope mode.
-  function wordStudied(progress, context, text) {
-    return ['reading-word', 'meaning-word'].some((m) => progress.questions[questionId(m, context, text)]?.seen > 0);
+  // Every word already answered in a word-scope mode, in any context: many
+  // words are listed in more than one.
+  function studiedWords(progress) {
+    const words = new Set();
+    Object.entries(progress.questions).forEach(([id, stat]) => {
+      if (!(stat.seen > 0) || !/^(rw|mw):/.test(id)) return;
+      words.add(id.slice(contextKeyFromQuestionId(id).length + 1));
+    });
+    return words;
   }
 
   // Defensive shaping: older stored blobs may predate any of these keys, so
@@ -206,7 +212,7 @@ const ProgressManager = (() => {
     const previousInterval = typeof qStat.interval === 'number' ? qStat.interval : 0;
 
     // A word counts toward today's goal only the first time it is ever studied.
-    if ((mode === 'reading-word' || mode === 'meaning-word') && !wordStudied(progress, context, text)) {
+    if ((mode === 'reading-word' || mode === 'meaning-word') && !studiedWords(progress).has(text)) {
       if (progress.daily?.date !== today()) progress.daily = { date: today(), newWords: 0 };
       progress.daily.newWords += 1;
     }
@@ -456,8 +462,16 @@ const ProgressManager = (() => {
     return progress.history.slice(-limit);
   }
 
-  function isWordStudied(context, text) {
-    return wordStudied(readSnapshot(), context, text);
+  // Cached per snapshot: callers ask once for every word in a list.
+  let studiedFor = null;
+  let studiedCache = null;
+  function isWordStudied(text) {
+    const snapshot = readSnapshot();
+    if (snapshot !== studiedFor) {
+      studiedCache = studiedWords(snapshot);
+      studiedFor = snapshot;
+    }
+    return studiedCache.has(text);
   }
 
   function getNewWordsToday() {

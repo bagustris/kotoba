@@ -54,6 +54,7 @@ const el = {
   summaryGoal: document.getElementById('summary-goal'),
   dailyGoalText: document.getElementById('daily-goal-text'),
   btnStudyNow: document.getElementById('btn-study-now'),
+  btnSummaryStudy: document.getElementById('btn-summary-study'),
   summaryMissed: document.getElementById('summary-missed'),
   summaryCorrect: document.getElementById('summary-correct'),
   fileWarning: document.getElementById('file-protocol-warning'),
@@ -466,7 +467,7 @@ function pickQuestions(itemList, pMode, context, count) {
     .map(({ c }) => c);
 
   const isFresh = (c) => !ProgressManager.isSeen(c.id)
-    && !(pMode.endsWith('-word') && ProgressManager.isWordStudied(context, progressTextOf(c.entry)));
+    && !(pMode.endsWith('-word') && ProgressManager.isWordStudied(progressTextOf(c.entry)));
   const rest = candidates.filter((c) => !due.includes(c));
 
   const picked = [...due];
@@ -494,25 +495,35 @@ function renderDailyGoal() {
   el.dailyGoalText.textContent = text;
   el.summaryGoal.textContent = text;
   el.btnStudyNow.textContent = met ? 'もっと勉強する Study more' : '勉強する Study now';
+  // Retry stays in one context, which can run out of new words.
+  el.btnSummaryStudy.classList.toggle('hidden', met);
 }
 
 // Starts a Reading/word round: in the context holding the most overdue review,
 // otherwise in the first context that still has a new word.
+let studyNowPending = false;
+
 async function studyNow() {
+  if (studyNowPending) return;
+  studyNowPending = true;
+  const from = state.screen;
   try {
     let overdue = null;
     let fresh = null;
-    for (const ctx of CONTEXTS.filter((c) => !c.modes || c.modes.includes('reading'))) {
-      const words = (await fetchJSON(`data/words/${ctx.id}.json`)).filter((w) => hasKanji(w.word));
-      for (const { word } of words) {
+    const contexts = CONTEXTS.filter((c) => contextAllowsMode(c, 'reading'));
+    const lists = await Promise.all(contexts.map((c) => fetchJSON(`data/words/${c.id}.json`)));
+    // The learner moved elsewhere while the lists were loading.
+    if (state.screen !== from) return;
+    contexts.forEach((ctx, i) => {
+      for (const { word } of lists[i].filter((w) => hasKanji(w.word))) {
         const stats = ProgressManager.getQuestionStats(ProgressManager.getQuestionId('reading-word', ctx.id, word));
         if (stats.seen > 0 && stats.dueAt <= Date.now()) {
           if (!overdue || stats.dueAt < overdue.dueAt) overdue = { id: ctx.id, dueAt: stats.dueAt };
-        } else if (!fresh && !ProgressManager.isWordStudied(ctx.id, word)) {
+        } else if (!fresh && !ProgressManager.isWordStudied(word)) {
           fresh = ctx.id;
         }
       }
-    }
+    });
     selectMode('reading');
     selectScope('word');
     state.context = overdue?.id || fresh || CONTEXTS[0].id;
@@ -521,6 +532,8 @@ async function studyNow() {
     console.error(err);
     el.loadError.textContent = '読み込みに失敗しました。ページを再読み込みしてください。';
     el.loadError.classList.remove('hidden');
+  } finally {
+    studyNowPending = false;
   }
 }
 
@@ -1157,7 +1170,8 @@ function getNavGroups() {
     // Only rows on screen: the correct-answer list is collapsed by default.
     const rows = [...el.screens.summary.querySelectorAll('.missed-item[role="button"], summary')]
       .filter((node) => !node.closest('details:not([open]) > :not(summary)'));
-    return [{ items: rows, cols: 1 }, { items: [el.btnRetry, el.btnHome], cols: 1 }];
+    const actions = [el.btnSummaryStudy, el.btnRetry, el.btnHome].filter((b) => !b.classList.contains('hidden'));
+    return [{ items: rows, cols: 1 }, { items: actions, cols: 1 }];
   }
   return [];
 }
@@ -1316,6 +1330,7 @@ async function init() {
   ProgressView.renderAll();
   renderDailyGoal();
   el.btnStudyNow.addEventListener('click', studyNow);
+  el.btnSummaryStudy.addEventListener('click', studyNow);
   // An installed app can stay open across midnight.
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) renderDailyGoal();
