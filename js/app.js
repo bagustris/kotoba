@@ -1330,6 +1330,7 @@ async function init() {
     await registerTotalQuestionCounts();
     renderContextGrid();
     renderContextProgressList();
+    el.btnStudyNow.disabled = false;
     SearchUI.init(CONTEXTS, fetchJSON);
     PitchAccent.load(fetchJSON);
   } catch (err) {

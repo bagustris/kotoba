@@ -1287,4 +1287,6 @@ html, body {
 
 .daily-goal-btn:hover, .daily-goal-btn:focus-visible { background: var(--accent-dark); }
 
+.daily-goal-btn:disabled { opacity: 0.5; cursor: default; }
+
 .summary-goal { text-align: center; font-weight: bold; }
