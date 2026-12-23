@@ -51,6 +51,9 @@ const el = {
   quizContinue: document.getElementById('quiz-continue'),
   quizLeechBadge: document.getElementById('quiz-leech-badge'),
   summaryScore: document.getElementById('summary-score'),
+  summaryGoal: document.getElementById('summary-goal'),
+  dailyGoalText: document.getElementById('daily-goal-text'),
+  btnStudyNow: document.getElementById('btn-study-now'),
   summaryMissed: document.getElementById('summary-missed'),
   summaryCorrect: document.getElementById('summary-correct'),
   fileWarning: document.getElementById('file-protocol-warning'),
@@ -88,6 +91,7 @@ function showScreen(name) {
   if (name === 'home') {
     ProgressView.renderAll();
     renderContextProgressList();
+    renderDailyGoal();
   }
 }
 
@@ -449,20 +453,75 @@ async function loadItemList(mode, scope, context) {
   return withProgressText(entries).map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.meaning], meaning: e.reading, fullReading: e.fullReading }));
 }
 
-// Adaptive replacement for a plain random sample: builds a pool of
-// {id, entry} candidates (id = ProgressManager's stable question ID) and
-// repeatedly asks QuestionSelector for the next best question, removing each
-// pick from the remaining pool so a single round never repeats a question.
+// Due reviews come first (most overdue first). Remaining slots go to words not
+// studied yet, then to anything else. QuestionSelector ranks within each group.
 function pickQuestions(itemList, pMode, context, count) {
-  const remaining = itemList.map((entry) => ({ id: ProgressManager.getQuestionId(pMode, context, progressTextOf(entry)), entry }));
-  const picked = [];
-  while (picked.length < count && remaining.length > 0) {
-    const choice = QuestionSelector.select(remaining);
-    if (!choice) break;
-    picked.push(choice.entry);
-    remaining.splice(remaining.findIndex((p) => p.id === choice.id), 1);
+  const candidates = itemList.map((entry) => ({ id: ProgressManager.getQuestionId(pMode, context, progressTextOf(entry)), entry }));
+  const now = Date.now();
+  const due = candidates
+    .map((c) => ({ c, stats: ProgressManager.getQuestionStats(c.id) }))
+    .filter(({ stats }) => stats.seen > 0 && (stats.dueAt || 0) <= now)
+    .sort((a, b) => (a.stats.dueAt || 0) - (b.stats.dueAt || 0))
+    .slice(0, count)
+    .map(({ c }) => c);
+
+  const isFresh = (c) => !ProgressManager.isSeen(c.id)
+    && !(pMode.endsWith('-word') && ProgressManager.isWordStudied(context, progressTextOf(c.entry)));
+  const rest = candidates.filter((c) => !due.includes(c));
+
+  const picked = [...due];
+  [rest.filter(isFresh), rest.filter((c) => !isFresh(c))].forEach((pool) => {
+    while (picked.length < count && pool.length > 0) {
+      const choice = QuestionSelector.select(pool);
+      if (!choice) break;
+      picked.push(choice);
+      pool.splice(pool.findIndex((c) => c.id === choice.id), 1);
+    }
+  });
+  return picked.map((c) => c.entry);
+}
+
+// --- Daily goal ---
+
+const DAILY_NEW_WORDS = 10;
+
+function renderDailyGoal() {
+  const done = ProgressManager.getNewWordsToday();
+  const met = done >= DAILY_NEW_WORDS;
+  const text = met
+    ? `今日の目標達成！ 新しい単語 ${done}語`
+    : `今日はあと${DAILY_NEW_WORDS - done}語！ 新しい単語 ${done} / ${DAILY_NEW_WORDS}`;
+  el.dailyGoalText.textContent = text;
+  el.summaryGoal.textContent = text;
+  el.btnStudyNow.textContent = met ? 'もっと勉強する Study more' : '勉強する Study now';
+}
+
+// Starts a Reading/word round: in the context holding the most overdue review,
+// otherwise in the first context that still has a new word.
+async function studyNow() {
+  try {
+    let overdue = null;
+    let fresh = null;
+    for (const ctx of CONTEXTS.filter((c) => !c.modes || c.modes.includes('reading'))) {
+      const words = (await fetchJSON(`data/words/${ctx.id}.json`)).filter((w) => hasKanji(w.word));
+      for (const { word } of words) {
+        const stats = ProgressManager.getQuestionStats(ProgressManager.getQuestionId('reading-word', ctx.id, word));
+        if (stats.seen > 0 && stats.dueAt <= Date.now()) {
+          if (!overdue || stats.dueAt < overdue.dueAt) overdue = { id: ctx.id, dueAt: stats.dueAt };
+        } else if (!fresh && !ProgressManager.isWordStudied(ctx.id, word)) {
+          fresh = ctx.id;
+        }
+      }
+    }
+    selectMode('reading');
+    selectScope('word');
+    state.context = overdue?.id || fresh || CONTEXTS[0].id;
+    await startSession();
+  } catch (err) {
+    console.error(err);
+    el.loadError.textContent = '読み込みに失敗しました。ページを再読み込みしてください。';
+    el.loadError.classList.remove('hidden');
   }
-  return picked;
 }
 
 // Distractor selection is delegated to the Adaptive Learning Engine's
@@ -916,6 +975,7 @@ function summaryRow(q) {
 
 function showSummary() {
   showScreen('summary');
+  renderDailyGoal();
   el.summaryScore.innerHTML = `${state.score} / ${state.questions.length} 正解<span>Correct</span>`;
 
   el.summaryMissed.innerHTML = '';
@@ -1082,7 +1142,7 @@ function initSettingsPanel() {
 // browser behavior — no extra handling needed here.
 function getNavGroups() {
   if (state.screen === 'home') {
-    const groups = [{ items: [...el.modeButtons], cols: el.modeButtons.length }];
+    const groups = [{ items: [el.btnStudyNow], cols: 1 }, { items: [...el.modeButtons], cols: el.modeButtons.length }];
     if (state.mode !== 'fillblank') groups.push({ items: [...el.scopeButtons], cols: el.scopeButtons.length });
     groups.push({ items: [...el.contextGrid.children], cols: 2 });
     return groups;
@@ -1254,6 +1314,12 @@ async function init() {
   loadAppVersion();
   ProgressView.init();
   ProgressView.renderAll();
+  renderDailyGoal();
+  el.btnStudyNow.addEventListener('click', studyNow);
+  // An installed app can stay open across midnight.
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) renderDailyGoal();
+  });
 
   if (location.protocol === 'file:') {
     el.fileWarning.classList.remove('hidden');
