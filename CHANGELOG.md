@@ -9,6 +9,15 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [2026.12.23]
+
+### Added
+- Daily goal of 10 new words, shown on the home and おわり screens, with a
+  勉強する (Study now) button.
+
+### Fixed
+- Due reviews are now asked before new words.
+
 ## [2026.12.14]
 
 ### Added

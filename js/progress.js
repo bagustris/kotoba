@@ -49,6 +49,23 @@ const ProgressManager = (() => {
     return { version: VERSION, lastUpdated: null, contexts: {}, questions: {}, history: [], contextRenameVersion: 0 };
   }
 
+  // Local calendar date, so the daily goal resets at the learner's midnight.
+  function today() {
+    const d = new Date();
+    return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  }
+
+  // Every word already answered in a word-scope mode, in any context: many
+  // words are listed in more than one.
+  function studiedWords(progress) {
+    const words = new Set();
+    Object.entries(progress.questions).forEach(([id, stat]) => {
+      if (!(stat.seen > 0) || !/^(rw|mw):/.test(id)) return;
+      words.add(id.slice(contextKeyFromQuestionId(id).length + 1));
+    });
+    return words;
+  }
+
   // Defensive shaping: older stored blobs may predate any of these keys, so
   // every one is defaulted rather than assumed. Keep this pattern when
   // extending the shape — there's no migration step, old data must just load.
@@ -59,6 +76,7 @@ const ProgressManager = (() => {
       contexts: parsed.contexts || {},
       questions: parsed.questions || {},
       history: parsed.history || [],
+      daily: parsed.daily || null,
       contextRenameVersion: parsed.contextRenameVersion || 0,
     };
   }
@@ -192,6 +210,12 @@ const ProgressManager = (() => {
     // Read before the counters below are mutated: the scheduler needs the
     // interval as it stood *going into* this answer.
     const previousInterval = typeof qStat.interval === 'number' ? qStat.interval : 0;
+
+    // A word counts toward today's goal only the first time it is ever studied.
+    if ((mode === 'reading-word' || mode === 'meaning-word') && !studiedWords(progress).has(text)) {
+      if (progress.daily?.date !== today()) progress.daily = { date: today(), newWords: 0 };
+      progress.daily.newWords += 1;
+    }
 
     qStat.seen += 1;
     if (isCorrect) {
@@ -438,6 +462,23 @@ const ProgressManager = (() => {
     return progress.history.slice(-limit);
   }
 
+  // Cached per snapshot: callers ask once for every word in a list.
+  let studiedFor = null;
+  let studiedCache = null;
+  function isWordStudied(text) {
+    const snapshot = readSnapshot();
+    if (snapshot !== studiedFor) {
+      studiedCache = studiedWords(snapshot);
+      studiedFor = snapshot;
+    }
+    return studiedCache.has(text);
+  }
+
+  function getNewWordsToday() {
+    const { daily } = readSnapshot();
+    return daily?.date === today() ? daily.newWords : 0;
+  }
+
   // Runs once per stored blob (guarded by contextRenameVersion above), before
   // any other module reads progress — readSnapshot()'s cache is still empty
   // at this point, so it's guaranteed to see the migrated data below.
@@ -452,6 +493,8 @@ const ProgressManager = (() => {
     mastery,
     getQuestionId,
     getQuestionStats,
+    isWordStudied,
+    getNewWordsToday,
     isSeen,
     getSeenCount,
     getCorrectCount,

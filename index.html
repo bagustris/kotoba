@@ -108,6 +108,10 @@
   <div id="load-error-banner" class="banner-error hidden"></div>
 
   <section id="screen-home" class="screen">
+    <div class="daily-goal">
+      <p id="daily-goal-text" aria-live="polite"></p>
+      <button id="btn-study-now" type="button" class="daily-goal-btn" disabled>勉強する Study now</button>
+    </div>
     <div class="search-row">
       <input type="search" id="search-input" class="search-input"
              placeholder="単語を検索（例: tag:minna）Search words (e.g. tag:minna)"
@@ -167,6 +171,8 @@
   <section id="screen-summary" class="screen hidden">
     <h2>おわり！</h2>
     <p id="summary-score" class="summary-score"></p>
+    <p id="summary-goal" class="summary-goal"></p>
+    <button id="btn-summary-study" type="button" class="daily-goal-btn hidden">勉強する Study now</button>
     <div id="summary-missed" class="summary-missed"></div>
     <div id="summary-correct" class="summary-correct"></div>
     <div class="summary-actions">
