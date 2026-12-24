@@ -3,11 +3,21 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+and releases are versioned by date, `YYYY-MM-DD.N` (Asia/Tokyo date; `N` counts
+that day's releases from 1). Older entries keep the numbers they were released with.
 
 The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
+
+## [Unreleased]
+
+### Added
+- **Check for updates** button in Settings, below Install: looks for a new release, installs it and reloads, instead of waiting for the next visit (#5).
+
+### Changed
+- Versions are now `YYYY-MM-DD.N`, the same as Kanji Drill, stamped automatically on every merge to `main`.
+- App files are only replaced as a complete set when a new release installs, so the version in About matches what is running.
 
 ## [2026.12.23]
 

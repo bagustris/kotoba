@@ -23,8 +23,13 @@ quiz mode(s) directly.
 
 **Service worker caching**: `sw.js` caches every JS/data file by exact path
 in `CORE_ASSETS`. If you add or rename a file under `js/` or `data/`, update
-that list too — and bump `CACHE_VERSION` whenever *any* cached file changes,
-or offline installs keep the stale copy.
+that list too.
+
+**Releases**: note every shipped change under `## [Unreleased]` at the top of `CHANGELOG.md`; do not bump
+`CACHE_VERSION` or pick a version by hand. On merge to `main`, `.github/workflows/release.yml` runs
+`tools/bump_version.py`, which stamps `YYYY-MM-DD.N` into `CHANGELOG.md`, `sw.js` and the About fallback in
+`index.html`, commits it and requests a Pages build. Installed copies get new files only when `CACHE_VERSION`
+changes, so a failed release run means they stay on the old version.
 
 **Data validation**: `python3 tools/check_data.py` checks every invariant the
 quiz pipeline relies on (see its header docstring). Run it after editing or

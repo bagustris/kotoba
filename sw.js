@@ -112,9 +112,12 @@ const CORE_ASSETS = [
   'data/sentences/particle.json',
 ];
 
+const CORE_URLS = new Set(CORE_ASSETS.map((url) => new URL(url, self.location).href));
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_VERSION).then((cache) => cache.addAll(CORE_ASSETS))
+    // cache: 'reload' skips the HTTP cache, so a new release never precaches stale copies of its own files.
+    caches.open(CACHE_VERSION).then((cache) => cache.addAll(CORE_ASSETS.map((url) => new Request(url, { cache: 'reload' }))))
   );
   self.skipWaiting();
 });
@@ -128,9 +131,9 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Stale-while-revalidate: serve from cache instantly, then refresh the
-// cache in the background so the app works fully offline while still
-// picking up updates whenever the network is available.
+// Core files are cache-first and replaced only as a complete set, by the install of a new release, so the version
+// shown in About matches the code that is running. Everything else is stale-while-revalidate: served from cache
+// instantly, refreshed in the background.
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
@@ -140,6 +143,7 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.open(CACHE_VERSION).then(async (cache) => {
       const cached = await cache.match(event.request);
+      if (cached && CORE_URLS.has(url.origin + url.pathname)) return cached;
       const network = fetch(event.request)
         .then((response) => {
           if (response.ok) cache.put(event.request, response.clone());

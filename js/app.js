@@ -71,6 +71,9 @@ const el = {
   settingRoundSizeButtons: document.querySelectorAll('#setting-round-size .segmented-btn'),
   installButton: document.getElementById('btn-install'),
   installHint: document.getElementById('settings-install-hint'),
+  updateRow: document.getElementById('settings-update-row'),
+  updateButton: document.getElementById('btn-update'),
+  updateHint: document.getElementById('settings-update-hint'),
   aboutVersion: document.getElementById('about-version'),
 };
 
@@ -1070,6 +1073,75 @@ window.addEventListener('appinstalled', () => {
   renderInstallRow();
 });
 
+// --- "check for updates" (same behaviour as kanji-drill and dekiru-nihongo) ---
+// The service worker serves the cache first, so a new release normally shows up only on the visit after the one
+// that fetched it. This forces the check: re-fetch sw.js (its CACHE_VERSION changes every release), wait for the
+// new worker to take over, then reload so the page runs the new files. Only caches change: progress and settings
+// live in localStorage and are kept.
+function initUpdateButton() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) {
+    el.updateRow.classList.add('hidden');
+    return;
+  }
+  const say = (text) => { el.updateHint.textContent = text; el.updateHint.classList.remove('hidden'); };
+  const idle = () => { el.updateButton.disabled = false; };
+  let reloading = false;
+  const finish = () => {
+    if (reloading) return;
+    reloading = true;
+    say('更新しました。Updated, reloading…');
+    setTimeout(() => location.reload(), 400);
+  };
+  const fail = () => { say('更新できませんでした。もう一度お試しください。Update failed, try again.'); idle(); };
+
+  // sw.js skips waiting and claims clients, so an update found on page load can take over while this page still
+  // runs the old files: then reloading is the update. (The first install also fires this, but the page is current.)
+  let staleBehindWorker = false;
+  const pageWorker = navigator.serviceWorker.controller;   // the worker whose files this page runs
+  let hadController = !!pageWorker;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) staleBehindWorker = true;
+    hadController = true;
+  });
+
+  el.updateButton.addEventListener('click', async () => {
+    el.updateButton.disabled = true;
+    say('確認中… Checking…');
+    // One limit for the whole check, download included. After it the user may be doing something else, so a late
+    // worker must not reload the page; the next click does (staleBehindWorker).
+    let expired = false;
+    const giveUp = setTimeout(() => { expired = true; fail(); }, 30000);
+    try {
+      if (staleBehindWorker) { clearTimeout(giveUp); finish(); return; }
+      // No registration: the one at page load failed or is not done yet. Try again; if it fails, say so (catch).
+      const reg = await navigator.serviceWorker.getRegistration() || await navigator.serviceWorker.register('sw.js');
+      if (expired) return;
+      await reg.update();
+      if (expired) return;
+      const worker = reg.installing || reg.waiting;
+      if (!worker) {   // nothing new, unless it activated already (its controllerchange event may still be on the way)
+        clearTimeout(giveUp);
+        if (staleBehindWorker || (pageWorker && reg.active !== pageWorker)) finish();
+        else { say('最新バージョンです。Already up to date.'); idle(); }
+        return;
+      }
+      say('更新中… Updating…');
+      const check = () => {
+        if (expired) return;
+        if (worker.state === 'activated') { clearTimeout(giveUp); finish(); }
+        else if (worker.state === 'redundant') { clearTimeout(giveUp); fail(); }
+      };
+      worker.addEventListener('statechange', check);
+      check();
+    } catch {
+      if (expired) return;
+      clearTimeout(giveUp);
+      say('更新を確認できませんでした。Could not check (offline?).');
+      idle();
+    }
+  });
+}
+
 function initSettingsPanel() {
   el.settingShowHint.checked = SettingsManager.get('showHint');
 
@@ -1304,20 +1376,15 @@ document.addEventListener('keydown', (e) => {
 
 // The About panel's version is read from CHANGELOG.md (the single source of
 // truth — see its header) rather than duplicated here: parse the newest
-// CalVer (`YYYY.MM.DD`) or legacy SemVer (`[x.y.z]`) heading and show it.
-// The static value in index.html is the offline/pre-fetch fallback.
+// release (`YYYY-MM-DD.N`, or the older `YYYY.MM.DD` / `x.y.z`) heading and
+// show it. The static value in index.html is the offline/pre-fetch fallback.
 async function loadAppVersion() {
   try {
     const res = await fetch('CHANGELOG.md');
     if (!res.ok) return;
     const text = await res.text();
-    const match = text.match(/^##\s*\[?((?:v)?(?:\d{4}\.\d{2}\.\d{2}|\d+\.\d+\.\d+))\]?(?:\s|$)/m);
-    if (match) {
-      const version = match[1];
-      el.aboutVersion.textContent = /^\d{4}\./.test(version)
-        ? version
-        : version.startsWith('v') ? version : `v${version}`;
-    }
+    const match = text.match(/^##\s*\[(\d{4}-\d{2}-\d{2}\.\d+|\d{4}\.\d{2}\.\d{2}|\d+\.\d+\.\d+)\]/m);
+    if (match) el.aboutVersion.textContent = `v${match[1]}`;
   } catch {
     // offline / fetch blocked — keep the static fallback from index.html
   }
@@ -1326,6 +1393,7 @@ async function loadAppVersion() {
 async function init() {
   initSettingsPanel();
   loadAppVersion();
+  initUpdateButton();
   ProgressView.init();
   ProgressView.renderAll();
   renderDailyGoal();
