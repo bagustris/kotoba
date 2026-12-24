@@ -172,6 +172,7 @@ html, body {
 }
 
 .settings-row:last-child { border-bottom: none; }
+.settings-row.hidden { display: none; }
 
 .settings-row-column {
   flex-direction: column;
