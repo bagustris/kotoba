@@ -10,7 +10,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-24.1]
 
 ### Added
 - **Check for updates** button in Settings, below Install: looks for a new release, installs it and reloads, instead of waiting for the next visit (#5).

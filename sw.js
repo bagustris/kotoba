@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kotoba-v51';
+const CACHE_VERSION = 'kotoba-v2026-12-24.1';
 // Every app on this origin shares CacheStorage: only ever delete our own caches.
 const CACHE_PREFIX = 'kotoba-';
 
