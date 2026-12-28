@@ -193,6 +193,10 @@ Fill-in-blank: 昨日、ラーメンを＿＿ました。   → 食べ
   list (1,662 words across all contexts, checked before the 2026.12.13 import). Membership is a simple exact-form
   match; no ranking data or the list itself is stored in this repo.
   Wiktionary content is CC BY-SA; see the warning below.
+- [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) — readings and meanings
+  of the 1,698 words added in December 2026. © Electronic Dictionary Research and
+  Development Group, used under its
+  [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0).
 - [Kanjium](https://github.com/mifunetoshiro/kanjium) — `data/pitch-accent.json`
   (1,217 words) is a derived subset: for each (word, reading) pair also
   present in kotoba's own word lists, just the pitch pattern (a per-mora

@@ -556,5 +556,271 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "拍手",
+    "reading": "はくしゅ",
+    "meaning": "clapping hands; applause",
+    "context": "emotions-reactions",
+    "frequencyRank": 56
+  },
+  {
+    "word": "本名",
+    "reading": "ほんみょう",
+    "meaning": "real name",
+    "context": "emotions-reactions",
+    "frequencyRank": 57
+  },
+  {
+    "word": "悲鳴",
+    "reading": "ひめい",
+    "meaning": "shriek; scream",
+    "context": "emotions-reactions",
+    "frequencyRank": 58
+  },
+  {
+    "word": "何事",
+    "reading": "なにごと",
+    "meaning": "what; what sort of thing",
+    "context": "emotions-reactions",
+    "frequencyRank": 59
+  },
+  {
+    "word": "悪事",
+    "reading": "あくじ",
+    "meaning": "evil deed; wrongdoing; crime",
+    "context": "emotions-reactions",
+    "frequencyRank": 60
+  },
+  {
+    "word": "お化け",
+    "reading": "おばけ",
+    "meaning": "ghost; apparition",
+    "context": "emotions-reactions",
+    "frequencyRank": 61
+  },
+  {
+    "word": "童心",
+    "reading": "どうしん",
+    "meaning": "child's mind; childlike innocence; naivete",
+    "context": "emotions-reactions",
+    "frequencyRank": 62
+  },
+  {
+    "word": "皮肉",
+    "reading": "ひにく",
+    "meaning": "irony; sarcasm; cynicism",
+    "context": "emotions-reactions",
+    "frequencyRank": 63
+  },
+  {
+    "word": "予感",
+    "reading": "よかん",
+    "meaning": "presentiment; premonition; hunch",
+    "context": "emotions-reactions",
+    "frequencyRank": 64
+  },
+  {
+    "word": "願望",
+    "reading": "がんぼう",
+    "meaning": "desire; wish; aspiration",
+    "context": "emotions-reactions",
+    "frequencyRank": 65
+  },
+  {
+    "word": "念願",
+    "reading": "ねんがん",
+    "meaning": "one's heart's desire; one's dearest wish",
+    "context": "emotions-reactions",
+    "frequencyRank": 66
+  },
+  {
+    "word": "笑い声",
+    "reading": "わらいごえ",
+    "meaning": "(sound of) laughter; laughing voice",
+    "context": "emotions-reactions",
+    "frequencyRank": 67
+  },
+  {
+    "word": "信念",
+    "reading": "しんねん",
+    "meaning": "belief; faith; conviction",
+    "context": "emotions-reactions",
+    "frequencyRank": 68
+  },
+  {
+    "word": "良心",
+    "reading": "りょうしん",
+    "meaning": "conscience",
+    "context": "emotions-reactions",
+    "frequencyRank": 69
+  },
+  {
+    "word": "勇み足",
+    "reading": "いさみあし",
+    "meaning": "overeagerness; rashness",
+    "context": "emotions-reactions",
+    "frequencyRank": 70
+  },
+  {
+    "word": "文句",
+    "reading": "もんく",
+    "meaning": "complaint; grumbling; objection",
+    "context": "emotions-reactions",
+    "frequencyRank": 71
+  },
+  {
+    "word": "潔白",
+    "reading": "けっぱく",
+    "meaning": "innocence; guiltlessness; purity",
+    "context": "emotions-reactions",
+    "frequencyRank": 72
+  },
+  {
+    "word": "士気",
+    "reading": "しき",
+    "meaning": "morale (of troops, team, etc.); esprit de corps",
+    "context": "emotions-reactions",
+    "frequencyRank": 73
+  },
+  {
+    "word": "罪悪",
+    "reading": "ざいあく",
+    "meaning": "crime; sin; vice",
+    "context": "emotions-reactions",
+    "frequencyRank": 74
+  },
+  {
+    "word": "意志",
+    "reading": "いし",
+    "meaning": "will; volition; intention",
+    "context": "emotions-reactions",
+    "frequencyRank": 75
+  },
+  {
+    "word": "平常心",
+    "reading": "へいじょうしん",
+    "meaning": "one's self-possession; one's presence of mind",
+    "context": "emotions-reactions",
+    "frequencyRank": 76
+  },
+  {
+    "word": "精神",
+    "reading": "せいしん",
+    "meaning": "mind; spirit; soul",
+    "context": "emotions-reactions",
+    "frequencyRank": 77
+  },
+  {
+    "word": "情熱",
+    "reading": "じょうねつ",
+    "meaning": "passion; enthusiasm; zeal",
+    "context": "emotions-reactions",
+    "frequencyRank": 78
+  },
+  {
+    "word": "責任感",
+    "reading": "せきにんかん",
+    "meaning": "sense of responsibility",
+    "context": "emotions-reactions",
+    "frequencyRank": 79
+  },
+  {
+    "word": "重責",
+    "reading": "じゅうせき",
+    "meaning": "heavy responsibility",
+    "context": "emotions-reactions",
+    "frequencyRank": 80
+  },
+  {
+    "word": "態度",
+    "reading": "たいど",
+    "meaning": "attitude; manner; behaviour",
+    "context": "emotions-reactions",
+    "frequencyRank": 81
+  },
+  {
+    "word": "貧乏",
+    "reading": "びんぼう",
+    "meaning": "poverty-stricken; destitute; poor",
+    "context": "emotions-reactions",
+    "frequencyRank": 82
+  },
+  {
+    "word": "武者震い",
+    "reading": "むしゃぶるい",
+    "meaning": "trembling with excitement",
+    "context": "emotions-reactions",
+    "frequencyRank": 83
+  },
+  {
+    "word": "悪夢",
+    "reading": "あくむ",
+    "meaning": "nightmare; bad dream",
+    "context": "emotions-reactions",
+    "frequencyRank": 84
+  },
+  {
+    "word": "感激",
+    "reading": "かんげき",
+    "meaning": "deep emotion; impression; inspiration",
+    "context": "emotions-reactions",
+    "frequencyRank": 85
+  },
+  {
+    "word": "自己",
+    "reading": "じこ",
+    "meaning": "self; oneself",
+    "context": "emotions-reactions",
+    "frequencyRank": 86
+  },
+  {
+    "word": "私情",
+    "reading": "しじょう",
+    "meaning": "personal feelings",
+    "context": "emotions-reactions",
+    "frequencyRank": 87
+  },
+  {
+    "word": "暖気",
+    "reading": "だんき",
+    "meaning": "warm air; warmth",
+    "context": "emotions-reactions",
+    "frequencyRank": 88
+  },
+  {
+    "word": "尊敬",
+    "reading": "そんけい",
+    "meaning": "respect; esteem; reverence",
+    "context": "emotions-reactions",
+    "frequencyRank": 89
+  },
+  {
+    "word": "災難",
+    "reading": "さいなん",
+    "meaning": "calamity; misfortune; disaster",
+    "context": "emotions-reactions",
+    "frequencyRank": 90
+  },
+  {
+    "word": "痛切",
+    "reading": "つうせつ",
+    "meaning": "keen; acute; heartfelt",
+    "context": "emotions-reactions",
+    "frequencyRank": 91
+  },
+  {
+    "word": "奮起",
+    "reading": "ふんき",
+    "meaning": "stirring; rousing oneself",
+    "context": "emotions-reactions",
+    "frequencyRank": 92
+  },
+  {
+    "word": "欲求",
+    "reading": "よっきゅう",
+    "meaning": "desire; want; will",
+    "context": "emotions-reactions",
+    "frequencyRank": 93
   }
 ]

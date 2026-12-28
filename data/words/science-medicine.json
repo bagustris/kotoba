@@ -1418,5 +1418,243 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "引力",
+    "reading": "いんりょく",
+    "meaning": "attraction; affinity; gravitational pull",
+    "context": "science-medicine",
+    "frequencyRank": 143
+  },
+  {
+    "word": "電線",
+    "reading": "でんせん",
+    "meaning": "electric line; electric cable; power cable",
+    "context": "science-medicine",
+    "frequencyRank": 144
+  },
+  {
+    "word": "防寒",
+    "reading": "ぼうかん",
+    "meaning": "protection against the cold",
+    "context": "science-medicine",
+    "frequencyRank": 145
+  },
+  {
+    "word": "究明",
+    "reading": "きゅうめい",
+    "meaning": "investigation; finding out the facts",
+    "context": "science-medicine",
+    "frequencyRank": 146
+  },
+  {
+    "word": "水銀",
+    "reading": "すいぎん",
+    "meaning": "mercury (Hg)",
+    "context": "science-medicine",
+    "frequencyRank": 147
+  },
+  {
+    "word": "水深",
+    "reading": "すいしん",
+    "meaning": "depth of water",
+    "context": "science-medicine",
+    "frequencyRank": 148
+  },
+  {
+    "word": "波長",
+    "reading": "はちょう",
+    "meaning": "wavelength",
+    "context": "science-medicine",
+    "frequencyRank": 149
+  },
+  {
+    "word": "物音",
+    "reading": "ものおと",
+    "meaning": "noise; sound",
+    "context": "science-medicine",
+    "frequencyRank": 150
+  },
+  {
+    "word": "水道管",
+    "reading": "すいどうかん",
+    "meaning": "water pipe",
+    "context": "science-medicine",
+    "frequencyRank": 151
+  },
+  {
+    "word": "観察",
+    "reading": "かんさつ",
+    "meaning": "observation; survey; watching",
+    "context": "science-medicine",
+    "frequencyRank": 152
+  },
+  {
+    "word": "省電力",
+    "reading": "しょうでんりょく",
+    "meaning": "conservation of electric power",
+    "context": "science-medicine",
+    "frequencyRank": 153
+  },
+  {
+    "word": "圧力",
+    "reading": "あつりょく",
+    "meaning": "pressure",
+    "context": "science-medicine",
+    "frequencyRank": 154
+  },
+  {
+    "word": "人工衛星",
+    "reading": "じんこうえいせい",
+    "meaning": "artificial satellite; man-made satellite",
+    "context": "science-medicine",
+    "frequencyRank": 155
+  },
+  {
+    "word": "効用",
+    "reading": "こうよう",
+    "meaning": "use; utility; effect",
+    "context": "science-medicine",
+    "frequencyRank": 156
+  },
+  {
+    "word": "再生紙",
+    "reading": "さいせいし",
+    "meaning": "recycled paper",
+    "context": "science-medicine",
+    "frequencyRank": 157
+  },
+  {
+    "word": "雑音",
+    "reading": "ざつおん",
+    "meaning": "noise (usu. unpleasant)",
+    "context": "science-medicine",
+    "frequencyRank": 158
+  },
+  {
+    "word": "酸素",
+    "reading": "さんそ",
+    "meaning": "oxygen (O)",
+    "context": "science-medicine",
+    "frequencyRank": 159
+  },
+  {
+    "word": "水素",
+    "reading": "すいそ",
+    "meaning": "hydrogen (H)",
+    "context": "science-medicine",
+    "frequencyRank": 160
+  },
+  {
+    "word": "酸性",
+    "reading": "さんせい",
+    "meaning": "acidity",
+    "context": "science-medicine",
+    "frequencyRank": 161
+  },
+  {
+    "word": "接続",
+    "reading": "せつぞく",
+    "meaning": "connection; attachment; union",
+    "context": "science-medicine",
+    "frequencyRank": 162
+  },
+  {
+    "word": "可燃ごみ",
+    "reading": "かねんごみ",
+    "meaning": "combustible waste; burnable rubbish",
+    "context": "science-medicine",
+    "frequencyRank": 163
+  },
+  {
+    "word": "測定",
+    "reading": "そくてい",
+    "meaning": "measurement",
+    "context": "science-medicine",
+    "frequencyRank": 164
+  },
+  {
+    "word": "金属",
+    "reading": "きんぞく",
+    "meaning": "metal",
+    "context": "science-medicine",
+    "frequencyRank": 165
+  },
+  {
+    "word": "貯水",
+    "reading": "ちょすい",
+    "meaning": "storage of water",
+    "context": "science-medicine",
+    "frequencyRank": 166
+  },
+  {
+    "word": "音程",
+    "reading": "おんてい",
+    "meaning": "interval; step",
+    "context": "science-medicine",
+    "frequencyRank": 167
+  },
+  {
+    "word": "省略",
+    "reading": "しょうりゃく",
+    "meaning": "omission; leaving out",
+    "context": "science-medicine",
+    "frequencyRank": 168
+  },
+  {
+    "word": "吸収",
+    "reading": "きゅうしゅう",
+    "meaning": "absorption; suction; attraction",
+    "context": "science-medicine",
+    "frequencyRank": 169
+  },
+  {
+    "word": "鋼鉄",
+    "reading": "こうてつ",
+    "meaning": "steel",
+    "context": "science-medicine",
+    "frequencyRank": 170
+  },
+  {
+    "word": "純金",
+    "reading": "じゅんきん",
+    "meaning": "pure gold; solid gold; fine gold",
+    "context": "science-medicine",
+    "frequencyRank": 171
+  },
+  {
+    "word": "蒸気",
+    "reading": "じょうき",
+    "meaning": "steam; vapour; vapor",
+    "context": "science-medicine",
+    "frequencyRank": 172
+  },
+  {
+    "word": "磁気",
+    "reading": "じき",
+    "meaning": "magnetism",
+    "context": "science-medicine",
+    "frequencyRank": 173
+  },
+  {
+    "word": "磁力",
+    "reading": "じりょく",
+    "meaning": "magnetism; magnetic force",
+    "context": "science-medicine",
+    "frequencyRank": 174
+  },
+  {
+    "word": "探査船",
+    "reading": "たんさせん",
+    "meaning": "research vessel; research ship",
+    "context": "science-medicine",
+    "frequencyRank": 175
+  },
+  {
+    "word": "退化",
+    "reading": "たいか",
+    "meaning": "degeneration; retrogression; atrophy",
+    "context": "science-medicine",
+    "frequencyRank": 176
   }
 ]

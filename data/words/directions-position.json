@@ -412,5 +412,173 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "木の下",
+    "reading": "このした",
+    "meaning": "under a tree",
+    "context": "directions-position",
+    "frequencyRank": 41
+  },
+  {
+    "word": "先頭",
+    "reading": "せんとう",
+    "meaning": "head (of a line, group, etc.); front; lead",
+    "context": "directions-position",
+    "frequencyRank": 42
+  },
+  {
+    "word": "戸外",
+    "reading": "こがい",
+    "meaning": "open air; outdoors; outside",
+    "context": "directions-position",
+    "frequencyRank": 43
+  },
+  {
+    "word": "北西",
+    "reading": "ほくせい",
+    "meaning": "northwest",
+    "context": "directions-position",
+    "frequencyRank": 44
+  },
+  {
+    "word": "南国",
+    "reading": "なんごく",
+    "meaning": "southern country",
+    "context": "directions-position",
+    "frequencyRank": 45
+  },
+  {
+    "word": "北上",
+    "reading": "ほくじょう",
+    "meaning": "going north",
+    "context": "directions-position",
+    "frequencyRank": 46
+  },
+  {
+    "word": "東西",
+    "reading": "とうざい",
+    "meaning": "east and west",
+    "context": "directions-position",
+    "frequencyRank": 47
+  },
+  {
+    "word": "東側",
+    "reading": "ひがしがわ",
+    "meaning": "east side; east bank",
+    "context": "directions-position",
+    "frequencyRank": 48
+  },
+  {
+    "word": "西向き",
+    "reading": "にしむき",
+    "meaning": "facing west",
+    "context": "directions-position",
+    "frequencyRank": 49
+  },
+  {
+    "word": "南下",
+    "reading": "なんか",
+    "meaning": "going south",
+    "context": "directions-position",
+    "frequencyRank": 50
+  },
+  {
+    "word": "北国",
+    "reading": "きたぐに",
+    "meaning": "northern country",
+    "context": "directions-position",
+    "frequencyRank": 51
+  },
+  {
+    "word": "足元",
+    "reading": "あしもと",
+    "meaning": "at one's feet; one's footing",
+    "context": "directions-position",
+    "frequencyRank": 52
+  },
+  {
+    "word": "方角",
+    "reading": "ほうがく",
+    "meaning": "direction; way",
+    "context": "directions-position",
+    "frequencyRank": 53
+  },
+  {
+    "word": "中央",
+    "reading": "ちゅうおう",
+    "meaning": "centre; center; middle",
+    "context": "directions-position",
+    "frequencyRank": 54
+  },
+  {
+    "word": "方向",
+    "reading": "ほうこう",
+    "meaning": "direction; orientation; bearing",
+    "context": "directions-position",
+    "frequencyRank": 55
+  },
+  {
+    "word": "表側",
+    "reading": "おもてがわ",
+    "meaning": "the front",
+    "context": "directions-position",
+    "frequencyRank": 56
+  },
+  {
+    "word": "付近",
+    "reading": "ふきん",
+    "meaning": "neighborhood; neighbourhood; vicinity",
+    "context": "directions-position",
+    "frequencyRank": 57
+  },
+  {
+    "word": "境目",
+    "reading": "さかいめ",
+    "meaning": "borderline; boundary",
+    "context": "directions-position",
+    "frequencyRank": 58
+  },
+  {
+    "word": "現在地",
+    "reading": "げんざいち",
+    "meaning": "present location; current location",
+    "context": "directions-position",
+    "frequencyRank": 59
+  },
+  {
+    "word": "域内",
+    "reading": "いきない",
+    "meaning": "inside the area",
+    "context": "directions-position",
+    "frequencyRank": 60
+  },
+  {
+    "word": "区域",
+    "reading": "くいき",
+    "meaning": "area; zone; district",
+    "context": "directions-position",
+    "frequencyRank": 61
+  },
+  {
+    "word": "垂直",
+    "reading": "すいちょく",
+    "meaning": "vertical",
+    "context": "directions-position",
+    "frequencyRank": 62
+  },
+  {
+    "word": "展開図",
+    "reading": "てんかいず",
+    "meaning": "net (of a solid); unfolded diagram",
+    "context": "directions-position",
+    "frequencyRank": 63
+  },
+  {
+    "word": "頂",
+    "reading": "いただき",
+    "meaning": "summit; top",
+    "context": "directions-position",
+    "frequencyRank": 64
   }
 ]

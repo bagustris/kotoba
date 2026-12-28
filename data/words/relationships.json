@@ -3565,5 +3565,369 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "父母",
+    "reading": "ふぼ",
+    "meaning": "father and mother; parents",
+    "context": "relationships",
+    "frequencyRank": 374
+  },
+  {
+    "word": "親友",
+    "reading": "しんゆう",
+    "meaning": "close friend; bosom friend; buddy",
+    "context": "relationships",
+    "frequencyRank": 375
+  },
+  {
+    "word": "弟子",
+    "reading": "でし",
+    "meaning": "pupil; disciple; adherent",
+    "context": "relationships",
+    "frequencyRank": 376
+  },
+  {
+    "word": "同点",
+    "reading": "どうてん",
+    "meaning": "same score; deadlock; tie",
+    "context": "relationships",
+    "frequencyRank": 377
+  },
+  {
+    "word": "独り言",
+    "reading": "ひとりごと",
+    "meaning": "soliloquy; monologue; speaking to oneself",
+    "context": "relationships",
+    "frequencyRank": 378
+  },
+  {
+    "word": "大声",
+    "reading": "おおごえ",
+    "meaning": "loud voice",
+    "context": "relationships",
+    "frequencyRank": 379
+  },
+  {
+    "word": "立ち話",
+    "reading": "たちばなし",
+    "meaning": "talking while standing; standing around talking",
+    "context": "relationships",
+    "frequencyRank": 380
+  },
+  {
+    "word": "悪口",
+    "reading": "わるぐち",
+    "meaning": "(verbal) abuse; speaking ill of people; slander",
+    "context": "relationships",
+    "frequencyRank": 381
+  },
+  {
+    "word": "好意",
+    "reading": "こうい",
+    "meaning": "kindness; favor; favour",
+    "context": "relationships",
+    "frequencyRank": 382
+  },
+  {
+    "word": "来客",
+    "reading": "らいきゃく",
+    "meaning": "visitor; caller",
+    "context": "relationships",
+    "frequencyRank": 383
+  },
+  {
+    "word": "助言",
+    "reading": "じょげん",
+    "meaning": "advice; counsel; suggestion",
+    "context": "relationships",
+    "frequencyRank": 384
+  },
+  {
+    "word": "真心",
+    "reading": "まごころ",
+    "meaning": "sincerity; true heart; devotion",
+    "context": "relationships",
+    "frequencyRank": 385
+  },
+  {
+    "word": "相性",
+    "reading": "あいしょう",
+    "meaning": "affinity; compatibility",
+    "context": "relationships",
+    "frequencyRank": 386
+  },
+  {
+    "word": "対話",
+    "reading": "たいわ",
+    "meaning": "dialogue; conversation; talk",
+    "context": "relationships",
+    "frequencyRank": 387
+  },
+  {
+    "word": "対立",
+    "reading": "たいりつ",
+    "meaning": "confrontation; opposition; antagonism",
+    "context": "relationships",
+    "frequencyRank": 388
+  },
+  {
+    "word": "談話",
+    "reading": "だんわ",
+    "meaning": "talk; conversation; dialogue",
+    "context": "relationships",
+    "frequencyRank": 389
+  },
+  {
+    "word": "礼儀",
+    "reading": "れいぎ",
+    "meaning": "manners; courtesy; etiquette",
+    "context": "relationships",
+    "frequencyRank": 390
+  },
+  {
+    "word": "愛",
+    "reading": "あい",
+    "meaning": "love; affection; care",
+    "context": "relationships",
+    "frequencyRank": 391
+  },
+  {
+    "word": "求愛",
+    "reading": "きゅうあい",
+    "meaning": "courting; wooing; making advances",
+    "context": "relationships",
+    "frequencyRank": 392
+  },
+  {
+    "word": "共通点",
+    "reading": "きょうつうてん",
+    "meaning": "point in common; common feature",
+    "context": "relationships",
+    "frequencyRank": 393
+  },
+  {
+    "word": "泣き言",
+    "reading": "なきごと",
+    "meaning": "whining; complaint",
+    "context": "relationships",
+    "frequencyRank": 394
+  },
+  {
+    "word": "協調",
+    "reading": "きょうちょう",
+    "meaning": "cooperation; conciliation; harmony",
+    "context": "relationships",
+    "frequencyRank": 395
+  },
+  {
+    "word": "差別",
+    "reading": "さべつ",
+    "meaning": "discrimination",
+    "context": "relationships",
+    "frequencyRank": 396
+  },
+  {
+    "word": "結束",
+    "reading": "けっそく",
+    "meaning": "union; unity; solidarity",
+    "context": "relationships",
+    "frequencyRank": 397
+  },
+  {
+    "word": "仲直り",
+    "reading": "なかなおり",
+    "meaning": "reconciliation; making up (with)",
+    "context": "relationships",
+    "frequencyRank": 398
+  },
+  {
+    "word": "人徳",
+    "reading": "じんとく",
+    "meaning": "natural virtue; personal virtue",
+    "context": "relationships",
+    "frequencyRank": 399
+  },
+  {
+    "word": "博愛",
+    "reading": "はくあい",
+    "meaning": "philanthropy; love for all people",
+    "context": "relationships",
+    "frequencyRank": 400
+  },
+  {
+    "word": "仲良し",
+    "reading": "なかよし",
+    "meaning": "close friendship; close friend; good friend",
+    "context": "relationships",
+    "frequencyRank": 401
+  },
+  {
+    "word": "連帯",
+    "reading": "れんたい",
+    "meaning": "solidarity",
+    "context": "relationships",
+    "frequencyRank": 402
+  },
+  {
+    "word": "義理",
+    "reading": "ぎり",
+    "meaning": "duty; sense of duty; honor",
+    "context": "relationships",
+    "frequencyRank": 403
+  },
+  {
+    "word": "旧友",
+    "reading": "きゅうゆう",
+    "meaning": "old friend; old pal",
+    "context": "relationships",
+    "frequencyRank": 404
+  },
+  {
+    "word": "交際",
+    "reading": "こうさい",
+    "meaning": "socializing; association; dating",
+    "context": "relationships",
+    "frequencyRank": 405
+  },
+  {
+    "word": "師弟",
+    "reading": "してい",
+    "meaning": "teacher and student",
+    "context": "relationships",
+    "frequencyRank": 406
+  },
+  {
+    "word": "謝礼",
+    "reading": "しゃれい",
+    "meaning": "reward; honorarium; remuneration",
+    "context": "relationships",
+    "frequencyRank": 407
+  },
+  {
+    "word": "祖父母",
+    "reading": "そふぼ",
+    "meaning": "grandparents",
+    "context": "relationships",
+    "frequencyRank": 408
+  },
+  {
+    "word": "情け",
+    "reading": "なさけ",
+    "meaning": "compassion; pity",
+    "context": "relationships",
+    "frequencyRank": 409
+  },
+  {
+    "word": "団結",
+    "reading": "だんけつ",
+    "meaning": "unity; union; solidarity",
+    "context": "relationships",
+    "frequencyRank": 410
+  },
+  {
+    "word": "恩",
+    "reading": "おん",
+    "meaning": "favour; favor; obligation",
+    "context": "relationships",
+    "frequencyRank": 411
+  },
+  {
+    "word": "恩返し",
+    "reading": "おんがえし",
+    "meaning": "paying back a favour",
+    "context": "relationships",
+    "frequencyRank": 412
+  },
+  {
+    "word": "承知",
+    "reading": "しょうち",
+    "meaning": "knowledge; awareness",
+    "context": "relationships",
+    "frequencyRank": 413
+  },
+  {
+    "word": "仁愛",
+    "reading": "じんあい",
+    "meaning": "benevolence; charity; love",
+    "context": "relationships",
+    "frequencyRank": 414
+  },
+  {
+    "word": "仁義",
+    "reading": "じんぎ",
+    "meaning": "humanity and justice; virtue",
+    "context": "relationships",
+    "frequencyRank": 415
+  },
+  {
+    "word": "仁徳",
+    "reading": "じんとく",
+    "meaning": "benevolence; goodness",
+    "context": "relationships",
+    "frequencyRank": 416
+  },
+  {
+    "word": "誠意",
+    "reading": "せいい",
+    "meaning": "sincerity; good faith",
+    "context": "relationships",
+    "frequencyRank": 417
+  },
+  {
+    "word": "忠誠",
+    "reading": "ちゅうせい",
+    "meaning": "loyalty; sincerity; allegiance",
+    "context": "relationships",
+    "frequencyRank": 418
+  },
+  {
+    "word": "善意",
+    "reading": "ぜんい",
+    "meaning": "virtuous mind",
+    "context": "relationships",
+    "frequencyRank": 419
+  },
+  {
+    "word": "忠告",
+    "reading": "ちゅうこく",
+    "meaning": "advice; warning",
+    "context": "relationships",
+    "frequencyRank": 420
+  },
+  {
+    "word": "敵",
+    "reading": "てき",
+    "meaning": "enemy; opponent",
+    "context": "relationships",
+    "frequencyRank": 421
+  },
+  {
+    "word": "敵意",
+    "reading": "てきい",
+    "meaning": "hostility; animosity; enmity",
+    "context": "relationships",
+    "frequencyRank": 422
+  },
+  {
+    "word": "強敵",
+    "reading": "きょうてき",
+    "meaning": "formidable enemy; strong enemy; tough enemy",
+    "context": "relationships",
+    "frequencyRank": 423
+  },
+  {
+    "word": "言い訳",
+    "reading": "いいわけ",
+    "meaning": "excuse",
+    "context": "relationships",
+    "frequencyRank": 424
+  },
+  {
+    "word": "忘れ形見",
+    "reading": "わすれがたみ",
+    "meaning": "memento (from a dead person); souvenir; keepsake",
+    "context": "relationships",
+    "frequencyRank": 425
   }
 ]

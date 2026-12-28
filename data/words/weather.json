@@ -1331,5 +1331,222 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "雨ふり",
+    "reading": "あめふり",
+    "meaning": "rainfall; rainy weather; rain",
+    "context": "weather",
+    "frequencyRank": 142
+  },
+  {
+    "word": "雨雲",
+    "reading": "あまぐも",
+    "meaning": "rain cloud",
+    "context": "weather",
+    "frequencyRank": 143
+  },
+  {
+    "word": "秋晴れ",
+    "reading": "あきばれ",
+    "meaning": "clear autumnal weather",
+    "context": "weather",
+    "frequencyRank": 144
+  },
+  {
+    "word": "西風",
+    "reading": "にしかぜ",
+    "meaning": "west wind",
+    "context": "weather",
+    "frequencyRank": 145
+  },
+  {
+    "word": "春めく",
+    "reading": "はるめく",
+    "meaning": "to become spring-like; to show signs of spring",
+    "context": "weather",
+    "frequencyRank": 146
+  },
+  {
+    "word": "秋風",
+    "reading": "あきかぜ",
+    "meaning": "autumn breeze; fall breeze",
+    "context": "weather",
+    "frequencyRank": 147
+  },
+  {
+    "word": "強風",
+    "reading": "きょうふう",
+    "meaning": "strong wind; high wind; moderate gale",
+    "context": "weather",
+    "frequencyRank": 148
+  },
+  {
+    "word": "日光",
+    "reading": "にっこう",
+    "meaning": "sunlight; sunshine; sunbeams",
+    "context": "weather",
+    "frequencyRank": 149
+  },
+  {
+    "word": "晴天",
+    "reading": "せいてん",
+    "meaning": "fine weather; fair weather; clear weather",
+    "context": "weather",
+    "frequencyRank": 150
+  },
+  {
+    "word": "積雪",
+    "reading": "せきせつ",
+    "meaning": "fallen snow; snow cover",
+    "context": "weather",
+    "frequencyRank": 151
+  },
+  {
+    "word": "そよ風",
+    "reading": "そよかぜ",
+    "meaning": "gentle breeze; soft wind; breath of air",
+    "context": "weather",
+    "frequencyRank": 152
+  },
+  {
+    "word": "雪国",
+    "reading": "ゆきぐに",
+    "meaning": "snow country; snowy region",
+    "context": "weather",
+    "frequencyRank": 153
+  },
+  {
+    "word": "風向き",
+    "reading": "かざむき",
+    "meaning": "wind direction",
+    "context": "weather",
+    "frequencyRank": 154
+  },
+  {
+    "word": "綿雲",
+    "reading": "わたぐも",
+    "meaning": "fleecy clouds",
+    "context": "weather",
+    "frequencyRank": 155
+  },
+  {
+    "word": "雪だるま",
+    "reading": "ゆきだるま",
+    "meaning": "snowman",
+    "context": "weather",
+    "frequencyRank": 156
+  },
+  {
+    "word": "寒空",
+    "reading": "さむぞら",
+    "meaning": "wintry sky; cold weather (in winter)",
+    "context": "weather",
+    "frequencyRank": 157
+  },
+  {
+    "word": "雨宿り",
+    "reading": "あまやどり",
+    "meaning": "taking shelter from rain",
+    "context": "weather",
+    "frequencyRank": 158
+  },
+  {
+    "word": "残暑",
+    "reading": "ざんしょ",
+    "meaning": "late summer heat; lingering summer heat",
+    "context": "weather",
+    "frequencyRank": 159
+  },
+  {
+    "word": "電波",
+    "reading": "でんぱ",
+    "meaning": "radio wave; reception; signal",
+    "context": "weather",
+    "frequencyRank": 160
+  },
+  {
+    "word": "水害",
+    "reading": "すいがい",
+    "meaning": "water damage; flood disaster",
+    "context": "weather",
+    "frequencyRank": 161
+  },
+  {
+    "word": "悪天候",
+    "reading": "あくてんこう",
+    "meaning": "bad weather; stormy conditions",
+    "context": "weather",
+    "frequencyRank": 162
+  },
+  {
+    "word": "初雪",
+    "reading": "はつゆき",
+    "meaning": "first snow (of the season); first snowfall",
+    "context": "weather",
+    "frequencyRank": 163
+  },
+  {
+    "word": "夕焼け",
+    "reading": "ゆうやけ",
+    "meaning": "evening glow; red sunset; afterglow (of sunset)",
+    "context": "weather",
+    "frequencyRank": 164
+  },
+  {
+    "word": "気圧",
+    "reading": "きあつ",
+    "meaning": "atmospheric pressure; air pressure",
+    "context": "weather",
+    "frequencyRank": 165
+  },
+  {
+    "word": "快晴",
+    "reading": "かいせい",
+    "meaning": "clear weather; cloudless weather; good weather",
+    "context": "weather",
+    "frequencyRank": 166
+  },
+  {
+    "word": "桜前線",
+    "reading": "さくらぜんせん",
+    "meaning": "cherry blossom front",
+    "context": "weather",
+    "frequencyRank": 167
+  },
+  {
+    "word": "粉雪",
+    "reading": "こなゆき",
+    "meaning": "powder snow; powdery snow",
+    "context": "weather",
+    "frequencyRank": 168
+  },
+  {
+    "word": "貿易風",
+    "reading": "ぼうえきふう",
+    "meaning": "trade wind",
+    "context": "weather",
+    "frequencyRank": 169
+  },
+  {
+    "word": "暴風",
+    "reading": "ぼうふう",
+    "meaning": "storm; windstorm; gale",
+    "context": "weather",
+    "frequencyRank": 170
+  },
+  {
+    "word": "雨垂れ",
+    "reading": "あまだれ",
+    "meaning": "raindrops",
+    "context": "weather",
+    "frequencyRank": 171
+  },
+  {
+    "word": "積乱雲",
+    "reading": "せきらんうん",
+    "meaning": "cumulonimbus cloud",
+    "context": "weather",
+    "frequencyRank": 172
   }
 ]

@@ -2465,5 +2465,75 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "売買",
+    "reading": "ばいばい",
+    "meaning": "trade; buying and selling; trafficking",
+    "context": "shopping",
+    "frequencyRank": 280
+  },
+  {
+    "word": "買い手",
+    "reading": "かいて",
+    "meaning": "buyer",
+    "context": "shopping",
+    "frequencyRank": 281
+  },
+  {
+    "word": "品目",
+    "reading": "ひんもく",
+    "meaning": "item; commodity; list of articles",
+    "context": "shopping",
+    "frequencyRank": 282
+  },
+  {
+    "word": "夏服",
+    "reading": "なつふく",
+    "meaning": "summer clothes; summer wear; summer uniform",
+    "context": "shopping",
+    "frequencyRank": 283
+  },
+  {
+    "word": "衣服",
+    "reading": "いふく",
+    "meaning": "clothes",
+    "context": "shopping",
+    "frequencyRank": 284
+  },
+  {
+    "word": "香水",
+    "reading": "こうすい",
+    "meaning": "perfume; scent",
+    "context": "shopping",
+    "frequencyRank": 285
+  },
+  {
+    "word": "特売",
+    "reading": "とくばい",
+    "meaning": "special sale; bargain sale",
+    "context": "shopping",
+    "frequencyRank": 286
+  },
+  {
+    "word": "特価",
+    "reading": "とっか",
+    "meaning": "special price; bargain price",
+    "context": "shopping",
+    "frequencyRank": 287
+  },
+  {
+    "word": "厚着",
+    "reading": "あつぎ",
+    "meaning": "wearing thick clothes; dressing warmly",
+    "context": "shopping",
+    "frequencyRank": 288
+  },
+  {
+    "word": "型紙",
+    "reading": "かたがみ",
+    "meaning": "pattern paper",
+    "context": "shopping",
+    "frequencyRank": 289
   }
 ]

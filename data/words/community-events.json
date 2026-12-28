@@ -1252,5 +1252,96 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "夏祭り",
+    "reading": "なつまつり",
+    "meaning": "summer festival; summer matsuri",
+    "context": "community-events",
+    "frequencyRank": 148
+  },
+  {
+    "word": "祭",
+    "reading": "まつり",
+    "meaning": "festival; feast; matsuri",
+    "context": "community-events",
+    "frequencyRank": 149
+  },
+  {
+    "word": "集会",
+    "reading": "しゅうかい",
+    "meaning": "meeting; assembly; gathering",
+    "context": "community-events",
+    "frequencyRank": 150
+  },
+  {
+    "word": "暑中見舞い",
+    "reading": "しょちゅうみまい",
+    "meaning": "summer greeting card",
+    "context": "community-events",
+    "frequencyRank": 151
+  },
+  {
+    "word": "神様",
+    "reading": "かみさま",
+    "meaning": "God; god; deity",
+    "context": "community-events",
+    "frequencyRank": 152
+  },
+  {
+    "word": "賀正",
+    "reading": "がしょう",
+    "meaning": "A Happy New Year!",
+    "context": "community-events",
+    "frequencyRank": 153
+  },
+  {
+    "word": "年賀",
+    "reading": "ねんが",
+    "meaning": "New Year's greetings; New Year's call",
+    "context": "community-events",
+    "frequencyRank": 154
+  },
+  {
+    "word": "祝賀会",
+    "reading": "しゅくがかい",
+    "meaning": "celebration",
+    "context": "community-events",
+    "frequencyRank": 155
+  },
+  {
+    "word": "祝福",
+    "reading": "しゅくふく",
+    "meaning": "celebration (of a joyous occasion); blessing",
+    "context": "community-events",
+    "frequencyRank": 156
+  },
+  {
+    "word": "祝辞",
+    "reading": "しゅくじ",
+    "meaning": "congratulatory address",
+    "context": "community-events",
+    "frequencyRank": 157
+  },
+  {
+    "word": "松竹梅",
+    "reading": "しょうちくばい",
+    "meaning": "pine, bamboo and plum (an auspicious grouping)",
+    "context": "community-events",
+    "frequencyRank": 158
+  },
+  {
+    "word": "式典",
+    "reading": "しきてん",
+    "meaning": "ceremony; rites",
+    "context": "community-events",
+    "frequencyRank": 159
+  },
+  {
+    "word": "座談会",
+    "reading": "ざだんかい",
+    "meaning": "symposium; round-table discussion",
+    "context": "community-events",
+    "frequencyRank": 160
   }
 ]

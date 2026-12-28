@@ -2583,5 +2583,54 @@
     "tags": [
       "minna-no-nihongo"
     ]
+  },
+  {
+    "word": "証明",
+    "reading": "しょうめい",
+    "meaning": "proof; testimony; demonstration",
+    "context": "errands",
+    "frequencyRank": 299
+  },
+  {
+    "word": "複合",
+    "reading": "ふくごう",
+    "meaning": "composite; combined; complex",
+    "context": "errands",
+    "frequencyRank": 300
+  },
+  {
+    "word": "貯蔵",
+    "reading": "ちょぞう",
+    "meaning": "storage; preservation; stocking",
+    "context": "errands",
+    "frequencyRank": 301
+  },
+  {
+    "word": "納税",
+    "reading": "のうぜい",
+    "meaning": "payment of taxes",
+    "context": "errands",
+    "frequencyRank": 302
+  },
+  {
+    "word": "賃金",
+    "reading": "ちんぎん",
+    "meaning": "wages; pay",
+    "context": "errands",
+    "frequencyRank": 303
+  },
+  {
+    "word": "郵便",
+    "reading": "ゆうびん",
+    "meaning": "mail; postal service",
+    "context": "errands",
+    "frequencyRank": 304
+  },
+  {
+    "word": "預金",
+    "reading": "よきん",
+    "meaning": "deposit; bank account",
+    "context": "errands",
+    "frequencyRank": 305
   }
 ]

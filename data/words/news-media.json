@@ -1928,5 +1928,516 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "放送局",
+    "reading": "ほうそうきょく",
+    "meaning": "broadcasting station; broadcaster",
+    "context": "news-media",
+    "frequencyRank": 194
+  },
+  {
+    "word": "暗号",
+    "reading": "あんごう",
+    "meaning": "code; password; cipher",
+    "context": "news-media",
+    "frequencyRank": 195
+  },
+  {
+    "word": "大使",
+    "reading": "たいし",
+    "meaning": "ambassador",
+    "context": "news-media",
+    "frequencyRank": 196
+  },
+  {
+    "word": "事実",
+    "reading": "じじつ",
+    "meaning": "fact; truth; reality",
+    "context": "news-media",
+    "frequencyRank": 197
+  },
+  {
+    "word": "取材",
+    "reading": "しゅざい",
+    "meaning": "gathering material; collecting information",
+    "context": "news-media",
+    "frequencyRank": 198
+  },
+  {
+    "word": "拾得物",
+    "reading": "しゅうとくぶつ",
+    "meaning": "found article",
+    "context": "news-media",
+    "frequencyRank": 199
+  },
+  {
+    "word": "真実",
+    "reading": "しんじつ",
+    "meaning": "truth; reality",
+    "context": "news-media",
+    "frequencyRank": 200
+  },
+  {
+    "word": "消息",
+    "reading": "しょうそく",
+    "meaning": "news (from someone); letter; contact",
+    "context": "news-media",
+    "frequencyRank": 201
+  },
+  {
+    "word": "追放",
+    "reading": "ついほう",
+    "meaning": "exile; banishment; eviction",
+    "context": "news-media",
+    "frequencyRank": 202
+  },
+  {
+    "word": "命中",
+    "reading": "めいちゅう",
+    "meaning": "(direct) hit; hitting the mark",
+    "context": "news-media",
+    "frequencyRank": 203
+  },
+  {
+    "word": "由来",
+    "reading": "ゆらい",
+    "meaning": "origin; source; history",
+    "context": "news-media",
+    "frequencyRank": 204
+  },
+  {
+    "word": "予言",
+    "reading": "よげん",
+    "meaning": "prediction; prophecy; prognostication",
+    "context": "news-media",
+    "frequencyRank": 205
+  },
+  {
+    "word": "軍隊",
+    "reading": "ぐんたい",
+    "meaning": "armed forces; military; troops",
+    "context": "news-media",
+    "frequencyRank": 206
+  },
+  {
+    "word": "群衆",
+    "reading": "ぐんしゅう",
+    "meaning": "crowd (of people)",
+    "context": "news-media",
+    "frequencyRank": 207
+  },
+  {
+    "word": "結末",
+    "reading": "けつまつ",
+    "meaning": "end; conclusion",
+    "context": "news-media",
+    "frequencyRank": 208
+  },
+  {
+    "word": "戦力",
+    "reading": "せんりょく",
+    "meaning": "war potential; military strength; fighting power",
+    "context": "news-media",
+    "frequencyRank": 209
+  },
+  {
+    "word": "隊列",
+    "reading": "たいれつ",
+    "meaning": "rank (of troops); file; column",
+    "context": "news-media",
+    "frequencyRank": 210
+  },
+  {
+    "word": "前兆",
+    "reading": "ぜんちょう",
+    "meaning": "omen; portent; sign",
+    "context": "news-media",
+    "frequencyRank": 211
+  },
+  {
+    "word": "敗北",
+    "reading": "はいぼく",
+    "meaning": "defeat; loss; reverse",
+    "context": "news-media",
+    "frequencyRank": 212
+  },
+  {
+    "word": "必勝",
+    "reading": "ひっしょう",
+    "meaning": "certain victory",
+    "context": "news-media",
+    "frequencyRank": 213
+  },
+  {
+    "word": "完敗",
+    "reading": "かんぱい",
+    "meaning": "complete defeat; utter defeat; annihilation",
+    "context": "news-media",
+    "frequencyRank": 214
+  },
+  {
+    "word": "兵器",
+    "reading": "へいき",
+    "meaning": "arms; weapon; ordnance",
+    "context": "news-media",
+    "frequencyRank": 215
+  },
+  {
+    "word": "変動",
+    "reading": "へんどう",
+    "meaning": "change; fluctuation",
+    "context": "news-media",
+    "frequencyRank": 216
+  },
+  {
+    "word": "副産物",
+    "reading": "ふくさんぶつ",
+    "meaning": "by-product",
+    "context": "news-media",
+    "frequencyRank": 217
+  },
+  {
+    "word": "先約",
+    "reading": "せんやく",
+    "meaning": "prior engagement; previous appointment",
+    "context": "news-media",
+    "frequencyRank": 218
+  },
+  {
+    "word": "号令",
+    "reading": "ごうれい",
+    "meaning": "order; command",
+    "context": "news-media",
+    "frequencyRank": 219
+  },
+  {
+    "word": "伝令",
+    "reading": "でんれい",
+    "meaning": "delivering an order; dispatch of an order",
+    "context": "news-media",
+    "frequencyRank": 220
+  },
+  {
+    "word": "命令",
+    "reading": "めいれい",
+    "meaning": "order; command; decree",
+    "context": "news-media",
+    "frequencyRank": 221
+  },
+  {
+    "word": "新刊",
+    "reading": "しんかん",
+    "meaning": "new book; new publication",
+    "context": "news-media",
+    "frequencyRank": 222
+  },
+  {
+    "word": "月刊",
+    "reading": "げっかん",
+    "meaning": "monthly publication; monthly issue",
+    "context": "news-media",
+    "frequencyRank": 223
+  },
+  {
+    "word": "夕刊",
+    "reading": "ゆうかん",
+    "meaning": "evening edition (of a daily newspaper)",
+    "context": "news-media",
+    "frequencyRank": 224
+  },
+  {
+    "word": "因果",
+    "reading": "いんが",
+    "meaning": "cause and effect; causality",
+    "context": "news-media",
+    "frequencyRank": 225
+  },
+  {
+    "word": "敗因",
+    "reading": "はいいん",
+    "meaning": "cause of defeat",
+    "context": "news-media",
+    "frequencyRank": 226
+  },
+  {
+    "word": "防衛",
+    "reading": "ぼうえい",
+    "meaning": "defense; defence; protection",
+    "context": "news-media",
+    "frequencyRank": 227
+  },
+  {
+    "word": "仮説",
+    "reading": "かせつ",
+    "meaning": "hypothesis; supposition; assumption",
+    "context": "news-media",
+    "frequencyRank": 228
+  },
+  {
+    "word": "救助",
+    "reading": "きゅうじょ",
+    "meaning": "relief; aid; rescue",
+    "context": "news-media",
+    "frequencyRank": 229
+  },
+  {
+    "word": "混雑",
+    "reading": "こんざつ",
+    "meaning": "congestion; crush; crowding",
+    "context": "news-media",
+    "frequencyRank": 230
+  },
+  {
+    "word": "文化財",
+    "reading": "ぶんかざい",
+    "meaning": "cultural assets; cultural property",
+    "context": "news-media",
+    "frequencyRank": 231
+  },
+  {
+    "word": "史実",
+    "reading": "しじつ",
+    "meaning": "historical fact",
+    "context": "news-media",
+    "frequencyRank": 232
+  },
+  {
+    "word": "罪",
+    "reading": "つみ",
+    "meaning": "crime; sin; wrongdoing",
+    "context": "news-media",
+    "frequencyRank": 233
+  },
+  {
+    "word": "謝罪",
+    "reading": "しゃざい",
+    "meaning": "apology",
+    "context": "news-media",
+    "frequencyRank": 234
+  },
+  {
+    "word": "殺人罪",
+    "reading": "さつじんざい",
+    "meaning": "(crime of) murder",
+    "context": "news-media",
+    "frequencyRank": 235
+  },
+  {
+    "word": "改造",
+    "reading": "かいぞう",
+    "meaning": "remodeling; remodelling; reconstruction",
+    "context": "news-media",
+    "frequencyRank": 236
+  },
+  {
+    "word": "賞状",
+    "reading": "しょうじょう",
+    "meaning": "certificate of merit; testimonial",
+    "context": "news-media",
+    "frequencyRank": 237
+  },
+  {
+    "word": "金賞",
+    "reading": "きんしょう",
+    "meaning": "gold prize; gold award; gold medal",
+    "context": "news-media",
+    "frequencyRank": 238
+  },
+  {
+    "word": "入賞",
+    "reading": "にゅうしょう",
+    "meaning": "winning a prize; placing (high; in a contest)",
+    "context": "news-media",
+    "frequencyRank": 239
+  },
+  {
+    "word": "大破",
+    "reading": "たいは",
+    "meaning": "serious damage; heavy damage; being wrecked",
+    "context": "news-media",
+    "frequencyRank": 240
+  },
+  {
+    "word": "防犯",
+    "reading": "ぼうはん",
+    "meaning": "prevention of crime",
+    "context": "news-media",
+    "frequencyRank": 241
+  },
+  {
+    "word": "損害",
+    "reading": "そんがい",
+    "meaning": "damage; injury; loss",
+    "context": "news-media",
+    "frequencyRank": 242
+  },
+  {
+    "word": "破損",
+    "reading": "はそん",
+    "meaning": "damage; breakage",
+    "context": "news-media",
+    "frequencyRank": 243
+  },
+  {
+    "word": "得点",
+    "reading": "とくてん",
+    "meaning": "scoring; score; points made",
+    "context": "news-media",
+    "frequencyRank": 244
+  },
+  {
+    "word": "出版社",
+    "reading": "しゅっぱんしゃ",
+    "meaning": "publisher; publishing house; publishing company",
+    "context": "news-media",
+    "frequencyRank": 245
+  },
+  {
+    "word": "絶版",
+    "reading": "ぜっぱん",
+    "meaning": "out of print",
+    "context": "news-media",
+    "frequencyRank": 246
+  },
+  {
+    "word": "非公開",
+    "reading": "ひこうかい",
+    "meaning": "private; non-public; secret",
+    "context": "news-media",
+    "frequencyRank": 247
+  },
+  {
+    "word": "非力",
+    "reading": "ひりき",
+    "meaning": "powerless; weak; lacking physical strength",
+    "context": "news-media",
+    "frequencyRank": 248
+  },
+  {
+    "word": "武器",
+    "reading": "ぶき",
+    "meaning": "weapon; arms; ordnance",
+    "context": "news-media",
+    "frequencyRank": 249
+  },
+  {
+    "word": "拡張",
+    "reading": "かくちょう",
+    "meaning": "expansion; extension; enlargement",
+    "context": "news-media",
+    "frequencyRank": 250
+  },
+  {
+    "word": "危機",
+    "reading": "きき",
+    "meaning": "crisis; critical situation; emergency",
+    "context": "news-media",
+    "frequencyRank": 251
+  },
+  {
+    "word": "激動",
+    "reading": "げきどう",
+    "meaning": "violent shock; agitation; turbulence",
+    "context": "news-media",
+    "frequencyRank": 252
+  },
+  {
+    "word": "樹立",
+    "reading": "じゅりつ",
+    "meaning": "establishment; founding; setting (a record)",
+    "context": "news-media",
+    "frequencyRank": 253
+  },
+  {
+    "word": "週刊誌",
+    "reading": "しゅうかんし",
+    "meaning": "weekly (publication); weekly magazine",
+    "context": "news-media",
+    "frequencyRank": 254
+  },
+  {
+    "word": "生存",
+    "reading": "せいぞん",
+    "meaning": "existence; being; life",
+    "context": "news-media",
+    "frequencyRank": 255
+  },
+  {
+    "word": "派生",
+    "reading": "はせい",
+    "meaning": "derivation",
+    "context": "news-media",
+    "frequencyRank": 256
+  },
+  {
+    "word": "批判",
+    "reading": "ひはん",
+    "meaning": "criticism; judgement; judgment",
+    "context": "news-media",
+    "frequencyRank": 257
+  },
+  {
+    "word": "秘宝",
+    "reading": "ひほう",
+    "meaning": "hidden treasure; treasured article",
+    "context": "news-media",
+    "frequencyRank": 258
+  },
+  {
+    "word": "亡命",
+    "reading": "ぼうめい",
+    "meaning": "fleeing from one's country; seeking asylum",
+    "context": "news-media",
+    "frequencyRank": 259
+  },
+  {
+    "word": "存亡",
+    "reading": "そんぼう",
+    "meaning": "life or death; existence; destiny",
+    "context": "news-media",
+    "frequencyRank": 260
+  },
+  {
+    "word": "補給",
+    "reading": "ほきゅう",
+    "meaning": "supply; supplying; replenishment",
+    "context": "news-media",
+    "frequencyRank": 261
+  },
+  {
+    "word": "補強",
+    "reading": "ほきょう",
+    "meaning": "reinforcement; strengthening",
+    "context": "news-media",
+    "frequencyRank": 262
+  },
+  {
+    "word": "臨時休業",
+    "reading": "りんじきゅうぎょう",
+    "meaning": "temporary closure (of a shop, etc.)",
+    "context": "news-media",
+    "frequencyRank": 263
+  },
+  {
+    "word": "臨場感",
+    "reading": "りんじょうかん",
+    "meaning": "(sense of) presence; feeling as if one was there",
+    "context": "news-media",
+    "frequencyRank": 264
+  },
+  {
+    "word": "密集",
+    "reading": "みっしゅう",
+    "meaning": "crowding together; clustering together; swarm",
+    "context": "news-media",
+    "frequencyRank": 265
+  },
+  {
+    "word": "乱発",
+    "reading": "らんぱつ",
+    "meaning": "excessive issue; random firing",
+    "context": "news-media",
+    "frequencyRank": 266
   }
 ]

@@ -2331,5 +2331,418 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "青森",
+    "reading": "あおもり",
+    "meaning": "Aomori (city, prefecture)",
+    "context": "travel-trip",
+    "frequencyRank": 256
+  },
+  {
+    "word": "船乗り",
+    "reading": "ふなのり",
+    "meaning": "sailor; seaman; mariner",
+    "context": "travel-trip",
+    "frequencyRank": 257
+  },
+  {
+    "word": "中央アジア",
+    "reading": "ちゅうおうアジア",
+    "meaning": "Central Asia",
+    "context": "travel-trip",
+    "frequencyRank": 258
+  },
+  {
+    "word": "客室",
+    "reading": "きゃくしつ",
+    "meaning": "guest room (at a hotel); guest cabin (on a boat)",
+    "context": "travel-trip",
+    "frequencyRank": 259
+  },
+  {
+    "word": "青森県",
+    "reading": "あおもりけん",
+    "meaning": "Aomori Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 260
+  },
+  {
+    "word": "漁港",
+    "reading": "ぎょこう",
+    "meaning": "fishing harbour; fishing harbor",
+    "context": "travel-trip",
+    "frequencyRank": 261
+  },
+  {
+    "word": "長野県",
+    "reading": "ながのけん",
+    "meaning": "Nagano Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 262
+  },
+  {
+    "word": "広島県",
+    "reading": "ひろしまけん",
+    "meaning": "Hiroshima prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 263
+  },
+  {
+    "word": "本州",
+    "reading": "ほんしゅう",
+    "meaning": "Honshū; Honshu",
+    "context": "travel-trip",
+    "frequencyRank": 264
+  },
+  {
+    "word": "九州",
+    "reading": "きゅうしゅう",
+    "meaning": "Kyūshū",
+    "context": "travel-trip",
+    "frequencyRank": 265
+  },
+  {
+    "word": "宿屋",
+    "reading": "やどや",
+    "meaning": "inn; lodging house (old-style)",
+    "context": "travel-trip",
+    "frequencyRank": 266
+  },
+  {
+    "word": "他国",
+    "reading": "たこく",
+    "meaning": "foreign country; another country",
+    "context": "travel-trip",
+    "frequencyRank": 267
+  },
+  {
+    "word": "東京都",
+    "reading": "とうきょうと",
+    "meaning": "Tokyo Metropolis; Tokyo metropolitan area",
+    "context": "travel-trip",
+    "frequencyRank": 268
+  },
+  {
+    "word": "茨城県",
+    "reading": "いばらきけん",
+    "meaning": "Ibaraki prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 269
+  },
+  {
+    "word": "英国",
+    "reading": "えいこく",
+    "meaning": "United Kingdom; Britain; Great Britain",
+    "context": "travel-trip",
+    "frequencyRank": 270
+  },
+  {
+    "word": "愛知県",
+    "reading": "あいちけん",
+    "meaning": "Aichi prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 271
+  },
+  {
+    "word": "愛媛県",
+    "reading": "えひめけん",
+    "meaning": "Ehime Prefecture (Shikoku)",
+    "context": "travel-trip",
+    "frequencyRank": 272
+  },
+  {
+    "word": "岡山県",
+    "reading": "おかやまけん",
+    "meaning": "Okayama Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 273
+  },
+  {
+    "word": "静岡県",
+    "reading": "しずおかけん",
+    "meaning": "Shizuoka Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 274
+  },
+  {
+    "word": "福岡県",
+    "reading": "ふくおかけん",
+    "meaning": "Fukuoka Prefecture (Kyūshū)",
+    "context": "travel-trip",
+    "frequencyRank": 275
+  },
+  {
+    "word": "新潟県",
+    "reading": "にいがたけん",
+    "meaning": "Niigata prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 276
+  },
+  {
+    "word": "観客",
+    "reading": "かんきゃく",
+    "meaning": "spectator; audience",
+    "context": "travel-trip",
+    "frequencyRank": 277
+  },
+  {
+    "word": "岐阜県",
+    "reading": "ぎふけん",
+    "meaning": "Gifu Prefecture (Chūbu area)",
+    "context": "travel-trip",
+    "frequencyRank": 278
+  },
+  {
+    "word": "機関車",
+    "reading": "きかんしゃ",
+    "meaning": "locomotive; engine",
+    "context": "travel-trip",
+    "frequencyRank": 279
+  },
+  {
+    "word": "熊本県",
+    "reading": "くまもとけん",
+    "meaning": "Kumamoto Prefecture (Kyūshū)",
+    "context": "travel-trip",
+    "frequencyRank": 280
+  },
+  {
+    "word": "群馬県",
+    "reading": "ぐんまけん",
+    "meaning": "Gunma Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 281
+  },
+  {
+    "word": "香川県",
+    "reading": "かがわけん",
+    "meaning": "Kagawa Prefecture (Shikoku)",
+    "context": "travel-trip",
+    "frequencyRank": 282
+  },
+  {
+    "word": "佐賀県",
+    "reading": "さがけん",
+    "meaning": "Saga Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 283
+  },
+  {
+    "word": "埼玉県",
+    "reading": "さいたまけん",
+    "meaning": "Saitama Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 284
+  },
+  {
+    "word": "宮崎県",
+    "reading": "みやざきけん",
+    "meaning": "Miyazaki Prefecture (Kyūshū)",
+    "context": "travel-trip",
+    "frequencyRank": 285
+  },
+  {
+    "word": "滋賀県",
+    "reading": "しがけん",
+    "meaning": "Shiga Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 286
+  },
+  {
+    "word": "鹿児島県",
+    "reading": "かごしまけん",
+    "meaning": "Kagoshima Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 287
+  },
+  {
+    "word": "宮城県",
+    "reading": "みやぎけん",
+    "meaning": "Miyagi Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 288
+  },
+  {
+    "word": "福井県",
+    "reading": "ふくいけん",
+    "meaning": "Fukui Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 289
+  },
+  {
+    "word": "遠浅",
+    "reading": "とおあさ",
+    "meaning": "shoal; wide shallow beach",
+    "context": "travel-trip",
+    "frequencyRank": 290
+  },
+  {
+    "word": "船倉",
+    "reading": "せんそう",
+    "meaning": "ship's hold; hatch",
+    "context": "travel-trip",
+    "frequencyRank": 291
+  },
+  {
+    "word": "沖縄県",
+    "reading": "おきなわけん",
+    "meaning": "Okinawa Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 292
+  },
+  {
+    "word": "徳島県",
+    "reading": "とくしまけん",
+    "meaning": "Tokushima Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 293
+  },
+  {
+    "word": "栃木県",
+    "reading": "とちぎけん",
+    "meaning": "Tochigi Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 294
+  },
+  {
+    "word": "奈良県",
+    "reading": "ならけん",
+    "meaning": "Nara Prefecture (Kinki area)",
+    "context": "travel-trip",
+    "frequencyRank": 295
+  },
+  {
+    "word": "山梨県",
+    "reading": "やまなしけん",
+    "meaning": "Yamanashi Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 296
+  },
+  {
+    "word": "神奈川県",
+    "reading": "かながわけん",
+    "meaning": "Kanagawa Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 297
+  },
+  {
+    "word": "大阪府",
+    "reading": "おおさかふ",
+    "meaning": "Osaka Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 298
+  },
+  {
+    "word": "記念写真",
+    "reading": "きねんしゃしん",
+    "meaning": "commemorative photograph; souvenir photograph",
+    "context": "travel-trip",
+    "frequencyRank": 299
+  },
+  {
+    "word": "富山県",
+    "reading": "とやまけん",
+    "meaning": "Toyama Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 300
+  },
+  {
+    "word": "京都府",
+    "reading": "きょうとふ",
+    "meaning": "Kyoto Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 301
+  },
+  {
+    "word": "兵庫県",
+    "reading": "ひょうごけん",
+    "meaning": "Hyōgo Prefecture",
+    "context": "travel-trip",
+    "frequencyRank": 302
+  },
+  {
+    "word": "移住",
+    "reading": "いじゅう",
+    "meaning": "migration; move; emigration",
+    "context": "travel-trip",
+    "frequencyRank": 303
+  },
+  {
+    "word": "往来",
+    "reading": "おうらい",
+    "meaning": "coming and going; traffic",
+    "context": "travel-trip",
+    "frequencyRank": 304
+  },
+  {
+    "word": "航海",
+    "reading": "こうかい",
+    "meaning": "(sea) voyage; navigation; sailing",
+    "context": "travel-trip",
+    "frequencyRank": 305
+  },
+  {
+    "word": "出航",
+    "reading": "しゅっこう",
+    "meaning": "departure (of a boat, plane); setting sail",
+    "context": "travel-trip",
+    "frequencyRank": 306
+  },
+  {
+    "word": "航空機",
+    "reading": "こうくうき",
+    "meaning": "aircraft",
+    "context": "travel-trip",
+    "frequencyRank": 307
+  },
+  {
+    "word": "世界遺産",
+    "reading": "せかいいさん",
+    "meaning": "World Heritage (site)",
+    "context": "travel-trip",
+    "frequencyRank": 308
+  },
+  {
+    "word": "宇宙飛行",
+    "reading": "うちゅうひこう",
+    "meaning": "space flight; spaceflight",
+    "context": "travel-trip",
+    "frequencyRank": 309
+  },
+  {
+    "word": "乗車券",
+    "reading": "じょうしゃけん",
+    "meaning": "ticket; passenger ticket",
+    "context": "travel-trip",
+    "frequencyRank": 310
+  },
+  {
+    "word": "蒸気機関",
+    "reading": "じょうききかん",
+    "meaning": "steam engine",
+    "context": "travel-trip",
+    "frequencyRank": 311
+  },
+  {
+    "word": "電車賃",
+    "reading": "でんしゃちん",
+    "meaning": "train fare",
+    "context": "travel-trip",
+    "frequencyRank": 312
+  },
+  {
+    "word": "訪日",
+    "reading": "ほうにち",
+    "meaning": "visit to Japan",
+    "context": "travel-trip",
+    "frequencyRank": 313
+  },
+  {
+    "word": "来訪",
+    "reading": "らいほう",
+    "meaning": "visit (from someone); call",
+    "context": "travel-trip",
+    "frequencyRank": 314
   }
 ]

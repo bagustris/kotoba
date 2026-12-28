@@ -10,6 +10,13 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Added
+- 1,698 words met in elementary-school kanji study (grades 1-6), spread over the
+  existing contexts. Readings and meanings are from JMdict. They have no example
+  sentences yet, so they appear in word-only Reading and Meaning.
+
 ## [2026-12-24.1]
 
 ### Added

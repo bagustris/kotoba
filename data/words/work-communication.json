@@ -2124,5 +2124,215 @@
     "tags": [
       "minna-no-nihongo"
     ]
+  },
+  {
+    "word": "通知",
+    "reading": "つうち",
+    "meaning": "notice; notification; report",
+    "context": "work-communication",
+    "frequencyRank": 237
+  },
+  {
+    "word": "委任",
+    "reading": "いにん",
+    "meaning": "entrusting; charge; delegation",
+    "context": "work-communication",
+    "frequencyRank": 238
+  },
+  {
+    "word": "指名",
+    "reading": "しめい",
+    "meaning": "naming; nominating; designating",
+    "context": "work-communication",
+    "frequencyRank": 239
+  },
+  {
+    "word": "発送",
+    "reading": "はっそう",
+    "meaning": "sending; forwarding; shipping",
+    "context": "work-communication",
+    "frequencyRank": 240
+  },
+  {
+    "word": "面談",
+    "reading": "めんだん",
+    "meaning": "face-to-face interview; meeting",
+    "context": "work-communication",
+    "frequencyRank": 241
+  },
+  {
+    "word": "面会",
+    "reading": "めんかい",
+    "meaning": "meeting (face-to-face); seeing; visit",
+    "context": "work-communication",
+    "frequencyRank": 242
+  },
+  {
+    "word": "伝言",
+    "reading": "でんごん",
+    "meaning": "(verbal) message; word (from someone)",
+    "context": "work-communication",
+    "frequencyRank": 243
+  },
+  {
+    "word": "要求",
+    "reading": "ようきゅう",
+    "meaning": "demand; firm request; requisition",
+    "context": "work-communication",
+    "frequencyRank": 244
+  },
+  {
+    "word": "録音",
+    "reading": "ろくおん",
+    "meaning": "(audio) recording",
+    "context": "work-communication",
+    "frequencyRank": 245
+  },
+  {
+    "word": "録画",
+    "reading": "ろくが",
+    "meaning": "(video) recording",
+    "context": "work-communication",
+    "frequencyRank": 246
+  },
+  {
+    "word": "予告",
+    "reading": "よこく",
+    "meaning": "(advance) notice; preliminary announcement",
+    "context": "work-communication",
+    "frequencyRank": 247
+  },
+  {
+    "word": "賛同",
+    "reading": "さんどう",
+    "meaning": "approval; endorsement",
+    "context": "work-communication",
+    "frequencyRank": 248
+  },
+  {
+    "word": "招集",
+    "reading": "しょうしゅう",
+    "meaning": "call; summons; convening",
+    "context": "work-communication",
+    "frequencyRank": 249
+  },
+  {
+    "word": "主張",
+    "reading": "しゅちょう",
+    "meaning": "claim; insistence; assertion",
+    "context": "work-communication",
+    "frequencyRank": 250
+  },
+  {
+    "word": "提示",
+    "reading": "ていじ",
+    "meaning": "presentation (of a passport, ID, etc.); showing",
+    "context": "work-communication",
+    "frequencyRank": 251
+  },
+  {
+    "word": "要領",
+    "reading": "ようりょう",
+    "meaning": "knack; main points",
+    "context": "work-communication",
+    "frequencyRank": 252
+  },
+  {
+    "word": "筋道",
+    "reading": "すじみち",
+    "meaning": "reason; logic",
+    "context": "work-communication",
+    "frequencyRank": 253
+  },
+  {
+    "word": "警告",
+    "reading": "けいこく",
+    "meaning": "warning; caution; admonition",
+    "context": "work-communication",
+    "frequencyRank": 254
+  },
+  {
+    "word": "呼び出し",
+    "reading": "よびだし",
+    "meaning": "call; summons; paging",
+    "context": "work-communication",
+    "frequencyRank": 255
+  },
+  {
+    "word": "策略",
+    "reading": "さくりゃく",
+    "meaning": "stratagem; artifice; trick",
+    "context": "work-communication",
+    "frequencyRank": 256
+  },
+  {
+    "word": "誤報",
+    "reading": "ごほう",
+    "meaning": "false report; incorrect report; misinformation",
+    "context": "work-communication",
+    "frequencyRank": 257
+  },
+  {
+    "word": "創意工夫",
+    "reading": "そういくふう",
+    "meaning": "ingenuity; inventiveness; creative originality",
+    "context": "work-communication",
+    "frequencyRank": 258
+  },
+  {
+    "word": "討議",
+    "reading": "とうぎ",
+    "meaning": "discussion; deliberation",
+    "context": "work-communication",
+    "frequencyRank": 259
+  },
+  {
+    "word": "討論",
+    "reading": "とうろん",
+    "meaning": "debate; discussion",
+    "context": "work-communication",
+    "frequencyRank": 260
+  },
+  {
+    "word": "検討",
+    "reading": "けんとう",
+    "meaning": "consideration; examination; investigation",
+    "context": "work-communication",
+    "frequencyRank": 261
+  },
+  {
+    "word": "批評",
+    "reading": "ひひょう",
+    "meaning": "criticism; critique; review",
+    "context": "work-communication",
+    "frequencyRank": 262
+  },
+  {
+    "word": "郵送",
+    "reading": "ゆうそう",
+    "meaning": "mailing; posting",
+    "context": "work-communication",
+    "frequencyRank": 263
+  },
+  {
+    "word": "朗報",
+    "reading": "ろうほう",
+    "meaning": "good news; happy news; glad tidings",
+    "context": "work-communication",
+    "frequencyRank": 264
+  },
+  {
+    "word": "論争",
+    "reading": "ろんそう",
+    "meaning": "dispute; controversy; debate",
+    "context": "work-communication",
+    "frequencyRank": 265
+  },
+  {
+    "word": "結論",
+    "reading": "けつろん",
+    "meaning": "conclusion (of an argument, discussion, study, etc.)",
+    "context": "work-communication",
+    "frequencyRank": 266
   }
 ]

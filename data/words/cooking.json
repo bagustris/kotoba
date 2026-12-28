@@ -3212,5 +3212,292 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "山芋",
+    "reading": "やまいも",
+    "meaning": "Japanese yam",
+    "context": "cooking",
+    "frequencyRank": 359
+  },
+  {
+    "word": "竹輪",
+    "reading": "ちくわ",
+    "meaning": "chikuwa; tube-shaped fish paste cake",
+    "context": "cooking",
+    "frequencyRank": 360
+  },
+  {
+    "word": "草餅",
+    "reading": "くさもち",
+    "meaning": "rice-flour dumplings mixed with mugwort",
+    "context": "cooking",
+    "frequencyRank": 361
+  },
+  {
+    "word": "大食い",
+    "reading": "おおぐい",
+    "meaning": "eating heavily; hearty eating; binge eating",
+    "context": "cooking",
+    "frequencyRank": 362
+  },
+  {
+    "word": "番茶",
+    "reading": "ばんちゃ",
+    "meaning": "coarse tea",
+    "context": "cooking",
+    "frequencyRank": 363
+  },
+  {
+    "word": "黄身",
+    "reading": "きみ",
+    "meaning": "yolk (everyday word)",
+    "context": "cooking",
+    "frequencyRank": 364
+  },
+  {
+    "word": "白米",
+    "reading": "はくまい",
+    "meaning": "polished rice; (uncooked) white rice",
+    "context": "cooking",
+    "frequencyRank": 365
+  },
+  {
+    "word": "麦茶",
+    "reading": "むぎちゃ",
+    "meaning": "barley tea",
+    "context": "cooking",
+    "frequencyRank": 366
+  },
+  {
+    "word": "小刀",
+    "reading": "こがたな",
+    "meaning": "(small) knife",
+    "context": "cooking",
+    "frequencyRank": 367
+  },
+  {
+    "word": "米粒",
+    "reading": "こめつぶ",
+    "meaning": "grain of rice",
+    "context": "cooking",
+    "frequencyRank": 368
+  },
+  {
+    "word": "麦畑",
+    "reading": "むぎばたけ",
+    "meaning": "wheat field; barley field; cornfield",
+    "context": "cooking",
+    "frequencyRank": 369
+  },
+  {
+    "word": "飲み水",
+    "reading": "のみみず",
+    "meaning": "drinking water; potable water",
+    "context": "cooking",
+    "frequencyRank": 370
+  },
+  {
+    "word": "小皿",
+    "reading": "こざら",
+    "meaning": "small plate; small dish",
+    "context": "cooking",
+    "frequencyRank": 371
+  },
+  {
+    "word": "取り皿",
+    "reading": "とりざら",
+    "meaning": "individual plate",
+    "context": "cooking",
+    "frequencyRank": 372
+  },
+  {
+    "word": "洋酒",
+    "reading": "ようしゅ",
+    "meaning": "Western wine and spirits; Western liquor",
+    "context": "cooking",
+    "frequencyRank": 373
+  },
+  {
+    "word": "食べ終える",
+    "reading": "たべおえる",
+    "meaning": "to finish eating",
+    "context": "cooking",
+    "frequencyRank": 374
+  },
+  {
+    "word": "炭火",
+    "reading": "すみび",
+    "meaning": "charcoal fire",
+    "context": "cooking",
+    "frequencyRank": 375
+  },
+  {
+    "word": "枝豆",
+    "reading": "えだまめ",
+    "meaning": "edamame (green soybeans)",
+    "context": "cooking",
+    "frequencyRank": 376
+  },
+  {
+    "word": "かき氷",
+    "reading": "かきごおり",
+    "meaning": "shaved ice; Italian ice; snow cone",
+    "context": "cooking",
+    "frequencyRank": 377
+  },
+  {
+    "word": "風味",
+    "reading": "ふうみ",
+    "meaning": "taste; flavor; flavour",
+    "context": "cooking",
+    "frequencyRank": 378
+  },
+  {
+    "word": "味見",
+    "reading": "あじみ",
+    "meaning": "tasting; sampling",
+    "context": "cooking",
+    "frequencyRank": 379
+  },
+  {
+    "word": "緑茶",
+    "reading": "りょくちゃ",
+    "meaning": "green tea; Japanese tea",
+    "context": "cooking",
+    "frequencyRank": 380
+  },
+  {
+    "word": "果実",
+    "reading": "かじつ",
+    "meaning": "fruit; nut; berry",
+    "context": "cooking",
+    "frequencyRank": 381
+  },
+  {
+    "word": "食塩",
+    "reading": "しょくえん",
+    "meaning": "table salt",
+    "context": "cooking",
+    "frequencyRank": 382
+  },
+  {
+    "word": "青菜",
+    "reading": "あおな",
+    "meaning": "greens",
+    "context": "cooking",
+    "frequencyRank": 383
+  },
+  {
+    "word": "焼き物",
+    "reading": "やきもの",
+    "meaning": "pottery; earthenware; ceramics",
+    "context": "cooking",
+    "frequencyRank": 384
+  },
+  {
+    "word": "井戸水",
+    "reading": "いどみず",
+    "meaning": "well water",
+    "context": "cooking",
+    "frequencyRank": 385
+  },
+  {
+    "word": "洋梨",
+    "reading": "ようなし",
+    "meaning": "European pear; common pear",
+    "context": "cooking",
+    "frequencyRank": 386
+  },
+  {
+    "word": "昼飯",
+    "reading": "ひるめし",
+    "meaning": "lunch; midday meal",
+    "context": "cooking",
+    "frequencyRank": 387
+  },
+  {
+    "word": "梅酒",
+    "reading": "うめしゅ",
+    "meaning": "ume liqueur; Japanese plum brandy",
+    "context": "cooking",
+    "frequencyRank": 388
+  },
+  {
+    "word": "酸味",
+    "reading": "さんみ",
+    "meaning": "sourness; acidity",
+    "context": "cooking",
+    "frequencyRank": 389
+  },
+  {
+    "word": "炭酸",
+    "reading": "たんさん",
+    "meaning": "carbonation; carbonic acid",
+    "context": "cooking",
+    "frequencyRank": 390
+  },
+  {
+    "word": "綿あめ",
+    "reading": "わたあめ",
+    "meaning": "cotton candy; fairy floss; candy floss",
+    "context": "cooking",
+    "frequencyRank": 391
+  },
+  {
+    "word": "穀物",
+    "reading": "こくもつ",
+    "meaning": "grain; cereal; corn",
+    "context": "cooking",
+    "frequencyRank": 392
+  },
+  {
+    "word": "雑穀",
+    "reading": "ざっこく",
+    "meaning": "assorted grains; cereals",
+    "context": "cooking",
+    "frequencyRank": 393
+  },
+  {
+    "word": "完熟",
+    "reading": "かんじゅく",
+    "meaning": "full ripeness; full maturity",
+    "context": "cooking",
+    "frequencyRank": 394
+  },
+  {
+    "word": "盛りそば",
+    "reading": "もりそば",
+    "meaning": "chilled soba served on a dish with dipping sauce",
+    "context": "cooking",
+    "frequencyRank": 395
+  },
+  {
+    "word": "山盛り",
+    "reading": "やまもり",
+    "meaning": "heap; pile; stack",
+    "context": "cooking",
+    "frequencyRank": 396
+  },
+  {
+    "word": "保存食",
+    "reading": "ほぞんしょく",
+    "meaning": "preserved foods",
+    "context": "cooking",
+    "frequencyRank": 397
+  },
+  {
+    "word": "ぶどう糖",
+    "reading": "ぶどうとう",
+    "meaning": "dextrose; glucose (usu. D-glucose); grape sugar",
+    "context": "cooking",
+    "frequencyRank": 398
+  },
+  {
+    "word": "生卵",
+    "reading": "なまたまご",
+    "meaning": "raw egg",
+    "context": "cooking",
+    "frequencyRank": 399
   }
 ]
