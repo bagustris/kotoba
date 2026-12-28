@@ -1420,5 +1420,950 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "七色",
+    "reading": "なないろ",
+    "meaning": "seven colours (of the rainbow); prismatic colors",
+    "context": "descriptive-qualities",
+    "frequencyRank": 138
+  },
+  {
+    "word": "年上",
+    "reading": "としうえ",
+    "meaning": "older; senior",
+    "context": "descriptive-qualities",
+    "frequencyRank": 139
+  },
+  {
+    "word": "空色",
+    "reading": "そらいろ",
+    "meaning": "sky blue",
+    "context": "descriptive-qualities",
+    "frequencyRank": 140
+  },
+  {
+    "word": "空白",
+    "reading": "くうはく",
+    "meaning": "blank space (in a document)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 141
+  },
+  {
+    "word": "左側",
+    "reading": "ひだりがわ",
+    "meaning": "left side; left-hand side",
+    "context": "descriptive-qualities",
+    "frequencyRank": 142
+  },
+  {
+    "word": "右側",
+    "reading": "みぎがわ",
+    "meaning": "right side; right-hand side",
+    "context": "descriptive-qualities",
+    "frequencyRank": 143
+  },
+  {
+    "word": "音色",
+    "reading": "ねいろ",
+    "meaning": "tone color; tone colour; tone quality",
+    "context": "descriptive-qualities",
+    "frequencyRank": 144
+  },
+  {
+    "word": "正直",
+    "reading": "しょうじき",
+    "meaning": "honest; frank; candid",
+    "context": "descriptive-qualities",
+    "frequencyRank": 145
+  },
+  {
+    "word": "首位",
+    "reading": "しゅい",
+    "meaning": "first place; head position; leading position",
+    "context": "descriptive-qualities",
+    "frequencyRank": 146
+  },
+  {
+    "word": "才能",
+    "reading": "さいのう",
+    "meaning": "talent; ability",
+    "context": "descriptive-qualities",
+    "frequencyRank": 147
+  },
+  {
+    "word": "天才",
+    "reading": "てんさい",
+    "meaning": "genius; prodigy; natural gift",
+    "context": "descriptive-qualities",
+    "frequencyRank": 148
+  },
+  {
+    "word": "今すぐ",
+    "reading": "いますぐ",
+    "meaning": "at once; immediately; right now",
+    "context": "descriptive-qualities",
+    "frequencyRank": 149
+  },
+  {
+    "word": "毎回",
+    "reading": "まいかい",
+    "meaning": "every time; each round",
+    "context": "descriptive-qualities",
+    "frequencyRank": 150
+  },
+  {
+    "word": "多少",
+    "reading": "たしょう",
+    "meaning": "a little; some; somewhat",
+    "context": "descriptive-qualities",
+    "frequencyRank": 151
+  },
+  {
+    "word": "強弱",
+    "reading": "きょうじゃく",
+    "meaning": "strength and weakness; (degree of) strength",
+    "context": "descriptive-qualities",
+    "frequencyRank": 152
+  },
+  {
+    "word": "弱点",
+    "reading": "じゃくてん",
+    "meaning": "weak point; weakness; shortcoming",
+    "context": "descriptive-qualities",
+    "frequencyRank": 153
+  },
+  {
+    "word": "強力",
+    "reading": "きょうりょく",
+    "meaning": "powerful; strong",
+    "context": "descriptive-qualities",
+    "frequencyRank": 154
+  },
+  {
+    "word": "古風",
+    "reading": "こふう",
+    "meaning": "old-fashioned; archaic; antique",
+    "context": "descriptive-qualities",
+    "frequencyRank": 155
+  },
+  {
+    "word": "内気",
+    "reading": "うちき",
+    "meaning": "shy; bashful; timid",
+    "context": "descriptive-qualities",
+    "frequencyRank": 156
+  },
+  {
+    "word": "外側",
+    "reading": "そとがわ",
+    "meaning": "exterior; outside; outer",
+    "context": "descriptive-qualities",
+    "frequencyRank": 157
+  },
+  {
+    "word": "万一",
+    "reading": "まんいち",
+    "meaning": "by any chance; just in case",
+    "context": "descriptive-qualities",
+    "frequencyRank": 158
+  },
+  {
+    "word": "半ば",
+    "reading": "なかば",
+    "meaning": "middle; halfway; midway",
+    "context": "descriptive-qualities",
+    "frequencyRank": 159
+  },
+  {
+    "word": "一丸",
+    "reading": "いちがん",
+    "meaning": "one lump; one body; one group",
+    "context": "descriptive-qualities",
+    "frequencyRank": 160
+  },
+  {
+    "word": "真ん丸",
+    "reading": "まんまる",
+    "meaning": "perfect circle",
+    "context": "descriptive-qualities",
+    "frequencyRank": 161
+  },
+  {
+    "word": "心細い",
+    "reading": "こころぼそい",
+    "meaning": "helpless; forlorn; hopeless",
+    "context": "descriptive-qualities",
+    "frequencyRank": 162
+  },
+  {
+    "word": "広大",
+    "reading": "こうだい",
+    "meaning": "vast; extensive; immense",
+    "context": "descriptive-qualities",
+    "frequencyRank": 163
+  },
+  {
+    "word": "公正",
+    "reading": "こうせい",
+    "meaning": "justice; fairness; impartiality",
+    "context": "descriptive-qualities",
+    "frequencyRank": 164
+  },
+  {
+    "word": "黄金",
+    "reading": "おうごん",
+    "meaning": "gold (Au)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 165
+  },
+  {
+    "word": "原色",
+    "reading": "げんしょく",
+    "meaning": "primary colour; primary color",
+    "context": "descriptive-qualities",
+    "frequencyRank": 166
+  },
+  {
+    "word": "弓なり",
+    "reading": "ゆみなり",
+    "meaning": "bow shape; arc; arch",
+    "context": "descriptive-qualities",
+    "frequencyRank": 167
+  },
+  {
+    "word": "目安",
+    "reading": "めやす",
+    "meaning": "rough guide; yardstick",
+    "context": "descriptive-qualities",
+    "frequencyRank": 168
+  },
+  {
+    "word": "暗黒",
+    "reading": "あんこく",
+    "meaning": "darkness",
+    "context": "descriptive-qualities",
+    "frequencyRank": 169
+  },
+  {
+    "word": "安らか",
+    "reading": "やすらか",
+    "meaning": "peaceful; tranquil; calm",
+    "context": "descriptive-qualities",
+    "frequencyRank": 170
+  },
+  {
+    "word": "暗がり",
+    "reading": "くらがり",
+    "meaning": "dark place; the dark",
+    "context": "descriptive-qualities",
+    "frequencyRank": 171
+  },
+  {
+    "word": "重荷",
+    "reading": "おもに",
+    "meaning": "heavy load; heavy luggage; heavy freight",
+    "context": "descriptive-qualities",
+    "frequencyRank": 172
+  },
+  {
+    "word": "急速",
+    "reading": "きゅうそく",
+    "meaning": "rapid (e.g. progress)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 173
+  },
+  {
+    "word": "高級",
+    "reading": "こうきゅう",
+    "meaning": "high-class; high-grade; high-quality",
+    "context": "descriptive-qualities",
+    "frequencyRank": 174
+  },
+  {
+    "word": "早業",
+    "reading": "はやわざ",
+    "meaning": "quick work; (clever) feat",
+    "context": "descriptive-qualities",
+    "frequencyRank": 175
+  },
+  {
+    "word": "軽量",
+    "reading": "けいりょう",
+    "meaning": "light weight",
+    "context": "descriptive-qualities",
+    "frequencyRank": 176
+  },
+  {
+    "word": "銀色",
+    "reading": "ぎんいろ",
+    "meaning": "silver (color, colour)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 177
+  },
+  {
+    "word": "公式",
+    "reading": "こうしき",
+    "meaning": "official; formal",
+    "context": "descriptive-qualities",
+    "frequencyRank": 178
+  },
+  {
+    "word": "主に",
+    "reading": "おもに",
+    "meaning": "mainly; primarily; mostly",
+    "context": "descriptive-qualities",
+    "frequencyRank": 179
+  },
+  {
+    "word": "全力",
+    "reading": "ぜんりょく",
+    "meaning": "all one's power; one's utmost",
+    "context": "descriptive-qualities",
+    "frequencyRank": 180
+  },
+  {
+    "word": "高速",
+    "reading": "こうそく",
+    "meaning": "high-speed; rapid; express",
+    "context": "descriptive-qualities",
+    "frequencyRank": 181
+  },
+  {
+    "word": "速度",
+    "reading": "そくど",
+    "meaning": "speed; velocity; pace",
+    "context": "descriptive-qualities",
+    "frequencyRank": 182
+  },
+  {
+    "word": "案の定",
+    "reading": "あんのじょう",
+    "meaning": "as expected; just as one thought; as feared",
+    "context": "descriptive-qualities",
+    "frequencyRank": 183
+  },
+  {
+    "word": "花の都",
+    "reading": "はなのみやこ",
+    "meaning": "glamorous capital; City of Flowers",
+    "context": "descriptive-qualities",
+    "frequencyRank": 184
+  },
+  {
+    "word": "軽度",
+    "reading": "けいど",
+    "meaning": "slight; light; mild",
+    "context": "descriptive-qualities",
+    "frequencyRank": 185
+  },
+  {
+    "word": "平等",
+    "reading": "びょうどう",
+    "meaning": "equality; impartiality; evenness",
+    "context": "descriptive-qualities",
+    "frequencyRank": 186
+  },
+  {
+    "word": "等しい",
+    "reading": "ひとしい",
+    "meaning": "equal; identical; the same",
+    "context": "descriptive-qualities",
+    "frequencyRank": 187
+  },
+  {
+    "word": "人一倍",
+    "reading": "ひといちばい",
+    "meaning": "(much) more than others; exceedingly; extremely",
+    "context": "descriptive-qualities",
+    "frequencyRank": 188
+  },
+  {
+    "word": "表面",
+    "reading": "ひょうめん",
+    "meaning": "surface; face",
+    "context": "descriptive-qualities",
+    "frequencyRank": 189
+  },
+  {
+    "word": "有様",
+    "reading": "ありさま",
+    "meaning": "state; condition; circumstances",
+    "context": "descriptive-qualities",
+    "frequencyRank": 190
+  },
+  {
+    "word": "洋式",
+    "reading": "ようしき",
+    "meaning": "Western-style; foreign",
+    "context": "descriptive-qualities",
+    "frequencyRank": 191
+  },
+  {
+    "word": "洋風",
+    "reading": "ようふう",
+    "meaning": "Western style",
+    "context": "descriptive-qualities",
+    "frequencyRank": 192
+  },
+  {
+    "word": "緑色",
+    "reading": "みどりいろ",
+    "meaning": "green; green color",
+    "context": "descriptive-qualities",
+    "frequencyRank": 193
+  },
+  {
+    "word": "案外",
+    "reading": "あんがい",
+    "meaning": "unexpectedly; surprisingly",
+    "context": "descriptive-qualities",
+    "frequencyRank": 194
+  },
+  {
+    "word": "各種",
+    "reading": "かくしゅ",
+    "meaning": "every kind; all sorts",
+    "context": "descriptive-qualities",
+    "frequencyRank": 195
+  },
+  {
+    "word": "未完",
+    "reading": "みかん",
+    "meaning": "incomplete; unfinished",
+    "context": "descriptive-qualities",
+    "frequencyRank": 196
+  },
+  {
+    "word": "希少",
+    "reading": "きしょう",
+    "meaning": "scarce; rare",
+    "context": "descriptive-qualities",
+    "frequencyRank": 197
+  },
+  {
+    "word": "多岐",
+    "reading": "たき",
+    "meaning": "diverse; various; wide-ranging",
+    "context": "descriptive-qualities",
+    "frequencyRank": 198
+  },
+  {
+    "word": "極力",
+    "reading": "きょくりょく",
+    "meaning": "to the utmost; to the best of one's ability",
+    "context": "descriptive-qualities",
+    "frequencyRank": 199
+  },
+  {
+    "word": "固体",
+    "reading": "こたい",
+    "meaning": "solid (body); solid matter; solid-state",
+    "context": "descriptive-qualities",
+    "frequencyRank": 200
+  },
+  {
+    "word": "好調",
+    "reading": "こうちょう",
+    "meaning": "favourable; favorable; promising",
+    "context": "descriptive-qualities",
+    "frequencyRank": 201
+  },
+  {
+    "word": "清い",
+    "reading": "きよい",
+    "meaning": "clean; clear",
+    "context": "descriptive-qualities",
+    "frequencyRank": 202
+  },
+  {
+    "word": "浅い",
+    "reading": "あさい",
+    "meaning": "shallow; superficial",
+    "context": "descriptive-qualities",
+    "frequencyRank": 203
+  },
+  {
+    "word": "浅黒い",
+    "reading": "あさぐろい",
+    "meaning": "dark; swarthy; tanned",
+    "context": "descriptive-qualities",
+    "frequencyRank": 204
+  },
+  {
+    "word": "側面",
+    "reading": "そくめん",
+    "meaning": "side; flank; profile",
+    "context": "descriptive-qualities",
+    "frequencyRank": 205
+  },
+  {
+    "word": "的中",
+    "reading": "てきちゅう",
+    "meaning": "hitting the target; striking home",
+    "context": "descriptive-qualities",
+    "frequencyRank": 206
+  },
+  {
+    "word": "底力",
+    "reading": "そこぢから",
+    "meaning": "hidden reserves of strength; latent energy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 207
+  },
+  {
+    "word": "計画的",
+    "reading": "けいかくてき",
+    "meaning": "planned; scheduled; systematic",
+    "context": "descriptive-qualities",
+    "frequencyRank": 208
+  },
+  {
+    "word": "特色",
+    "reading": "とくしょく",
+    "meaning": "characteristic; (distinctive) feature",
+    "context": "descriptive-qualities",
+    "frequencyRank": 209
+  },
+  {
+    "word": "必然",
+    "reading": "ひつぜん",
+    "meaning": "inevitable; necessary; certain",
+    "context": "descriptive-qualities",
+    "frequencyRank": 210
+  },
+  {
+    "word": "底辺",
+    "reading": "ていへん",
+    "meaning": "base (of a polygon)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 211
+  },
+  {
+    "word": "未知",
+    "reading": "みち",
+    "meaning": "not yet known; unknown; strange",
+    "context": "descriptive-qualities",
+    "frequencyRank": 212
+  },
+  {
+    "word": "無意味",
+    "reading": "むいみ",
+    "meaning": "nonsense; no meaning; meaningless",
+    "context": "descriptive-qualities",
+    "frequencyRank": 213
+  },
+  {
+    "word": "無い",
+    "reading": "ない",
+    "meaning": "not existing; not having",
+    "context": "descriptive-qualities",
+    "frequencyRank": 214
+  },
+  {
+    "word": "冷静",
+    "reading": "れいせい",
+    "meaning": "calmness; composure; coolness",
+    "context": "descriptive-qualities",
+    "frequencyRank": 215
+  },
+  {
+    "word": "例外",
+    "reading": "れいがい",
+    "meaning": "exception",
+    "context": "descriptive-qualities",
+    "frequencyRank": 216
+  },
+  {
+    "word": "有益",
+    "reading": "ゆうえき",
+    "meaning": "beneficial; profitable; useful",
+    "context": "descriptive-qualities",
+    "frequencyRank": 217
+  },
+  {
+    "word": "安価",
+    "reading": "あんか",
+    "meaning": "low-priced; cheap; inexpensive",
+    "context": "descriptive-qualities",
+    "frequencyRank": 218
+  },
+  {
+    "word": "液状",
+    "reading": "えきじょう",
+    "meaning": "liquid state",
+    "context": "descriptive-qualities",
+    "frequencyRank": 219
+  },
+  {
+    "word": "格別",
+    "reading": "かくべつ",
+    "meaning": "particular; special; exceptional",
+    "context": "descriptive-qualities",
+    "frequencyRank": 220
+  },
+  {
+    "word": "不可能",
+    "reading": "ふかのう",
+    "meaning": "impossible",
+    "context": "descriptive-qualities",
+    "frequencyRank": 221
+  },
+  {
+    "word": "容易",
+    "reading": "ようい",
+    "meaning": "easy; simple; plain",
+    "context": "descriptive-qualities",
+    "frequencyRank": 222
+  },
+  {
+    "word": "規格",
+    "reading": "きかく",
+    "meaning": "standard; norm",
+    "context": "descriptive-qualities",
+    "frequencyRank": 223
+  },
+  {
+    "word": "険しい",
+    "reading": "けわしい",
+    "meaning": "precipitous; rugged; inaccessible",
+    "context": "descriptive-qualities",
+    "frequencyRank": 224
+  },
+  {
+    "word": "険悪",
+    "reading": "けんあく",
+    "meaning": "dangerous; perilous; threatening",
+    "context": "descriptive-qualities",
+    "frequencyRank": 225
+  },
+  {
+    "word": "均質",
+    "reading": "きんしつ",
+    "meaning": "homogeneous; homogeneity",
+    "context": "descriptive-qualities",
+    "frequencyRank": 226
+  },
+  {
+    "word": "厚手",
+    "reading": "あつで",
+    "meaning": "thick (paper, cloth, etc.); heavy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 227
+  },
+  {
+    "word": "逆向き",
+    "reading": "ぎゃくむき",
+    "meaning": "opposite direction; reverse",
+    "context": "descriptive-qualities",
+    "frequencyRank": 228
+  },
+  {
+    "word": "限度",
+    "reading": "げんど",
+    "meaning": "limit; bounds",
+    "context": "descriptive-qualities",
+    "frequencyRank": 229
+  },
+  {
+    "word": "久しい",
+    "reading": "ひさしい",
+    "meaning": "long (time that has passed); old (story)",
+    "context": "descriptive-qualities",
+    "frequencyRank": 230
+  },
+  {
+    "word": "新旧",
+    "reading": "しんきゅう",
+    "meaning": "new and old; incoming and outgoing",
+    "context": "descriptive-qualities",
+    "frequencyRank": 231
+  },
+  {
+    "word": "流線型",
+    "reading": "りゅうせんけい",
+    "meaning": "streamlined shape; aerodynamic shape",
+    "context": "descriptive-qualities",
+    "frequencyRank": 232
+  },
+  {
+    "word": "個別",
+    "reading": "こべつ",
+    "meaning": "individual; separate; personal",
+    "context": "descriptive-qualities",
+    "frequencyRank": 233
+  },
+  {
+    "word": "殺風景",
+    "reading": "さっぷうけい",
+    "meaning": "dreary; bleak; monotonous",
+    "context": "descriptive-qualities",
+    "frequencyRank": 234
+  },
+  {
+    "word": "形状",
+    "reading": "けいじょう",
+    "meaning": "shape; form",
+    "context": "descriptive-qualities",
+    "frequencyRank": 235
+  },
+  {
+    "word": "鉄製",
+    "reading": "てっせい",
+    "meaning": "made of iron",
+    "context": "descriptive-qualities",
+    "frequencyRank": 236
+  },
+  {
+    "word": "質素",
+    "reading": "しっそ",
+    "meaning": "simple; plain",
+    "context": "descriptive-qualities",
+    "frequencyRank": 237
+  },
+  {
+    "word": "総力",
+    "reading": "そうりょく",
+    "meaning": "total energy; all efforts",
+    "context": "descriptive-qualities",
+    "frequencyRank": 238
+  },
+  {
+    "word": "堂々",
+    "reading": "どうどう",
+    "meaning": "magnificent; grand; impressive",
+    "context": "descriptive-qualities",
+    "frequencyRank": 239
+  },
+  {
+    "word": "実態",
+    "reading": "じったい",
+    "meaning": "true state; actual condition; reality",
+    "context": "descriptive-qualities",
+    "frequencyRank": 240
+  },
+  {
+    "word": "独自",
+    "reading": "どくじ",
+    "meaning": "original; unique; distinctive",
+    "context": "descriptive-qualities",
+    "frequencyRank": 241
+  },
+  {
+    "word": "適温",
+    "reading": "てきおん",
+    "meaning": "suitable temperature; right temperature",
+    "context": "descriptive-qualities",
+    "frequencyRank": 242
+  },
+  {
+    "word": "適切",
+    "reading": "てきせつ",
+    "meaning": "appropriate; suitable; fitting",
+    "context": "descriptive-qualities",
+    "frequencyRank": 243
+  },
+  {
+    "word": "最適",
+    "reading": "さいてき",
+    "meaning": "most suitable; optimum; optimal",
+    "context": "descriptive-qualities",
+    "frequencyRank": 244
+  },
+  {
+    "word": "豊作",
+    "reading": "ほうさく",
+    "meaning": "abundant harvest; bumper crop",
+    "context": "descriptive-qualities",
+    "frequencyRank": 245
+  },
+  {
+    "word": "余力",
+    "reading": "よりょく",
+    "meaning": "remaining strength; surplus energy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 246
+  },
+  {
+    "word": "貧しい",
+    "reading": "まずしい",
+    "meaning": "poor; needy",
+    "context": "descriptive-qualities",
+    "frequencyRank": 247
+  },
+  {
+    "word": "差異",
+    "reading": "さい",
+    "meaning": "difference; disparity; gap",
+    "context": "descriptive-qualities",
+    "frequencyRank": 248
+  },
+  {
+    "word": "簡潔",
+    "reading": "かんけつ",
+    "meaning": "concise; brief; succinct",
+    "context": "descriptive-qualities",
+    "frequencyRank": 249
+  },
+  {
+    "word": "高貴",
+    "reading": "こうき",
+    "meaning": "noble; high and noble; exalted",
+    "context": "descriptive-qualities",
+    "frequencyRank": 250
+  },
+  {
+    "word": "紅白",
+    "reading": "こうはく",
+    "meaning": "red and white",
+    "context": "descriptive-qualities",
+    "frequencyRank": 251
+  },
+  {
+    "word": "劇的",
+    "reading": "げきてき",
+    "meaning": "dramatic; exciting; touching",
+    "context": "descriptive-qualities",
+    "frequencyRank": 252
+  },
+  {
+    "word": "厳重",
+    "reading": "げんじゅう",
+    "meaning": "strict; severe; stringent",
+    "context": "descriptive-qualities",
+    "frequencyRank": 253
+  },
+  {
+    "word": "縦長",
+    "reading": "たてなが",
+    "meaning": "oblong; vertical writing style",
+    "context": "descriptive-qualities",
+    "frequencyRank": 254
+  },
+  {
+    "word": "縦横",
+    "reading": "たてよこ",
+    "meaning": "length and width",
+    "context": "descriptive-qualities",
+    "frequencyRank": 255
+  },
+  {
+    "word": "純白",
+    "reading": "じゅんぱく",
+    "meaning": "pure white; snow white",
+    "context": "descriptive-qualities",
+    "frequencyRank": 256
+  },
+  {
+    "word": "単純",
+    "reading": "たんじゅん",
+    "meaning": "simple; plain; uncomplicated",
+    "context": "descriptive-qualities",
+    "frequencyRank": 257
+  },
+  {
+    "word": "層",
+    "reading": "そう",
+    "meaning": "layer; stratum; seam",
+    "context": "descriptive-qualities",
+    "frequencyRank": 258
+  },
+  {
+    "word": "神聖",
+    "reading": "しんせい",
+    "meaning": "holiness; sacredness; sanctity",
+    "context": "descriptive-qualities",
+    "frequencyRank": 259
+  },
+  {
+    "word": "善い",
+    "reading": "よい",
+    "meaning": "good; excellent; fine",
+    "context": "descriptive-qualities",
+    "frequencyRank": 260
+  },
+  {
+    "word": "尊い",
+    "reading": "とうとい",
+    "meaning": "precious; valuable; priceless",
+    "context": "descriptive-qualities",
+    "frequencyRank": 261
+  },
+  {
+    "word": "高値",
+    "reading": "たかね",
+    "meaning": "high price",
+    "context": "descriptive-qualities",
+    "frequencyRank": 262
+  },
+  {
+    "word": "忠実",
+    "reading": "ちゅうじつ",
+    "meaning": "faithful; devoted; loyal",
+    "context": "descriptive-qualities",
+    "frequencyRank": 263
+  },
+  {
+    "word": "批判的",
+    "reading": "ひはんてき",
+    "meaning": "critical; judgmental; censorious",
+    "context": "descriptive-qualities",
+    "frequencyRank": 264
+  },
+  {
+    "word": "難解",
+    "reading": "なんかい",
+    "meaning": "difficult to understand; unintelligible",
+    "context": "descriptive-qualities",
+    "frequencyRank": 265
+  },
+  {
+    "word": "片方",
+    "reading": "かたほう",
+    "meaning": "one side; one party; the other side",
+    "context": "descriptive-qualities",
+    "frequencyRank": 266
+  },
+  {
+    "word": "幼い",
+    "reading": "おさない",
+    "meaning": "very young; little",
+    "context": "descriptive-qualities",
+    "frequencyRank": 267
+  },
+  {
+    "word": "密度",
+    "reading": "みつど",
+    "meaning": "density",
+    "context": "descriptive-qualities",
+    "frequencyRank": 268
+  },
+  {
+    "word": "精密",
+    "reading": "せいみつ",
+    "meaning": "precise; exact; detailed",
+    "context": "descriptive-qualities",
+    "frequencyRank": 269
+  },
+  {
+    "word": "明朗",
+    "reading": "めいろう",
+    "meaning": "cheerful; bright",
+    "context": "descriptive-qualities",
+    "frequencyRank": 270
+  },
+  {
+    "word": "論理的",
+    "reading": "ろんりてき",
+    "meaning": "logical",
+    "context": "descriptive-qualities",
+    "frequencyRank": 271
+  },
+  {
+    "word": "規模",
+    "reading": "きぼ",
+    "meaning": "scale; scope; plan",
+    "context": "descriptive-qualities",
+    "frequencyRank": 272
   }
 ]

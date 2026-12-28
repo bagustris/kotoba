@@ -763,5 +763,628 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "土器",
+    "reading": "どき",
+    "meaning": "earthenware",
+    "context": "everyday-objects",
+    "frequencyRank": 75
+  },
+  {
+    "word": "竹馬",
+    "reading": "たけうま",
+    "meaning": "stilts (for walking)",
+    "context": "everyday-objects",
+    "frequencyRank": 76
+  },
+  {
+    "word": "磁石",
+    "reading": "じしゃく",
+    "meaning": "magnet",
+    "context": "everyday-objects",
+    "frequencyRank": 77
+  },
+  {
+    "word": "宝石",
+    "reading": "ほうせき",
+    "meaning": "gem; jewel; precious stone",
+    "context": "everyday-objects",
+    "frequencyRank": 78
+  },
+  {
+    "word": "虫かご",
+    "reading": "むしかご",
+    "meaning": "insect cage",
+    "context": "everyday-objects",
+    "frequencyRank": 79
+  },
+  {
+    "word": "空箱",
+    "reading": "からばこ",
+    "meaning": "empty box",
+    "context": "everyday-objects",
+    "frequencyRank": 80
+  },
+  {
+    "word": "円盤",
+    "reading": "えんばん",
+    "meaning": "disk; discus; platter",
+    "context": "everyday-objects",
+    "frequencyRank": 81
+  },
+  {
+    "word": "玉手箱",
+    "reading": "たまてばこ",
+    "meaning": "treasure box (in the tale of Urashima Tarō)",
+    "context": "everyday-objects",
+    "frequencyRank": 82
+  },
+  {
+    "word": "似顔絵",
+    "reading": "にがおえ",
+    "meaning": "portrait; likeness; sketch (of a face)",
+    "context": "everyday-objects",
+    "frequencyRank": 83
+  },
+  {
+    "word": "首輪",
+    "reading": "くびわ",
+    "meaning": "(animal) collar",
+    "context": "everyday-objects",
+    "frequencyRank": 84
+  },
+  {
+    "word": "丸太",
+    "reading": "まるた",
+    "meaning": "log",
+    "context": "everyday-objects",
+    "frequencyRank": 85
+  },
+  {
+    "word": "折り紙",
+    "reading": "おりがみ",
+    "meaning": "origami; art of paper folding",
+    "context": "everyday-objects",
+    "frequencyRank": 86
+  },
+  {
+    "word": "京人形",
+    "reading": "きょうにんぎょう",
+    "meaning": "Kyoto doll",
+    "context": "everyday-objects",
+    "frequencyRank": 87
+  },
+  {
+    "word": "色紙",
+    "reading": "いろがみ",
+    "meaning": "coloured paper; colored paper",
+    "context": "everyday-objects",
+    "frequencyRank": 88
+  },
+  {
+    "word": "日本刀",
+    "reading": "にほんとう",
+    "meaning": "Japanese sword; Japanese bladed weapon",
+    "context": "everyday-objects",
+    "frequencyRank": 89
+  },
+  {
+    "word": "木刀",
+    "reading": "ぼくとう",
+    "meaning": "wooden sword",
+    "context": "everyday-objects",
+    "frequencyRank": 90
+  },
+  {
+    "word": "弓矢",
+    "reading": "ゆみや",
+    "meaning": "bow and arrow",
+    "context": "everyday-objects",
+    "frequencyRank": 91
+  },
+  {
+    "word": "矢先",
+    "reading": "やさき",
+    "meaning": "arrowhead",
+    "context": "everyday-objects",
+    "frequencyRank": 92
+  },
+  {
+    "word": "橋げた",
+    "reading": "はしげた",
+    "meaning": "bridge girder",
+    "context": "everyday-objects",
+    "frequencyRank": 93
+  },
+  {
+    "word": "金庫",
+    "reading": "きんこ",
+    "meaning": "safe; strongbox; cashbox",
+    "context": "everyday-objects",
+    "frequencyRank": 94
+  },
+  {
+    "word": "所持品",
+    "reading": "しょじひん",
+    "meaning": "things at hand; personal belongings",
+    "context": "everyday-objects",
+    "frequencyRank": 95
+  },
+  {
+    "word": "商い",
+    "reading": "あきない",
+    "meaning": "trade; business; trading",
+    "context": "everyday-objects",
+    "frequencyRank": 96
+  },
+  {
+    "word": "木炭",
+    "reading": "もくたん",
+    "meaning": "charcoal",
+    "context": "everyday-objects",
+    "frequencyRank": 97
+  },
+  {
+    "word": "通帳",
+    "reading": "つうちょう",
+    "meaning": "passbook; bankbook",
+    "context": "everyday-objects",
+    "frequencyRank": 98
+  },
+  {
+    "word": "日記帳",
+    "reading": "にっきちょう",
+    "meaning": "diary",
+    "context": "everyday-objects",
+    "frequencyRank": 99
+  },
+  {
+    "word": "鉄板",
+    "reading": "てっぱん",
+    "meaning": "iron plate; steel plate",
+    "context": "everyday-objects",
+    "frequencyRank": 100
+  },
+  {
+    "word": "筆",
+    "reading": "ふで",
+    "meaning": "writing brush; paintbrush; pen",
+    "context": "everyday-objects",
+    "frequencyRank": 101
+  },
+  {
+    "word": "部品",
+    "reading": "ぶひん",
+    "meaning": "parts; accessories; components",
+    "context": "everyday-objects",
+    "frequencyRank": 102
+  },
+  {
+    "word": "遊具",
+    "reading": "ゆうぐ",
+    "meaning": "play equipment; playground equipment",
+    "context": "everyday-objects",
+    "frequencyRank": 103
+  },
+  {
+    "word": "貨物",
+    "reading": "かもつ",
+    "meaning": "cargo; freight",
+    "context": "everyday-objects",
+    "frequencyRank": 104
+  },
+  {
+    "word": "金貨",
+    "reading": "きんか",
+    "meaning": "gold coin",
+    "context": "everyday-objects",
+    "frequencyRank": 105
+  },
+  {
+    "word": "銀貨",
+    "reading": "ぎんか",
+    "meaning": "silver coin",
+    "context": "everyday-objects",
+    "frequencyRank": 106
+  },
+  {
+    "word": "機械油",
+    "reading": "きかいあぶら",
+    "meaning": "machine oil",
+    "context": "everyday-objects",
+    "frequencyRank": 107
+  },
+  {
+    "word": "万国旗",
+    "reading": "ばんこくき",
+    "meaning": "flags of all nations",
+    "context": "everyday-objects",
+    "frequencyRank": 108
+  },
+  {
+    "word": "旗",
+    "reading": "はた",
+    "meaning": "flag",
+    "context": "everyday-objects",
+    "frequencyRank": 109
+  },
+  {
+    "word": "旗印",
+    "reading": "はたじるし",
+    "meaning": "design (on a banner); emblem (on a flag)",
+    "context": "everyday-objects",
+    "frequencyRank": 110
+  },
+  {
+    "word": "鏡台",
+    "reading": "きょうだい",
+    "meaning": "dresser; dressing table; vanity table",
+    "context": "everyday-objects",
+    "frequencyRank": 111
+  },
+  {
+    "word": "三面鏡",
+    "reading": "さんめんきょう",
+    "meaning": "three-sided mirror",
+    "context": "everyday-objects",
+    "frequencyRank": 112
+  },
+  {
+    "word": "建材",
+    "reading": "けんざい",
+    "meaning": "building material",
+    "context": "everyday-objects",
+    "frequencyRank": 113
+  },
+  {
+    "word": "材木",
+    "reading": "ざいもく",
+    "meaning": "wood (for building); lumber; timber",
+    "context": "everyday-objects",
+    "frequencyRank": 114
+  },
+  {
+    "word": "札束",
+    "reading": "さつたば",
+    "meaning": "bundle of banknotes; stack of bills",
+    "context": "everyday-objects",
+    "frequencyRank": 115
+  },
+  {
+    "word": "立て札",
+    "reading": "たてふだ",
+    "meaning": "sign on a post; public notice; bulletin board",
+    "context": "everyday-objects",
+    "frequencyRank": 116
+  },
+  {
+    "word": "縄張り",
+    "reading": "なわばり",
+    "meaning": "territory; one's turf",
+    "context": "everyday-objects",
+    "frequencyRank": 117
+  },
+  {
+    "word": "孫の手",
+    "reading": "まごのて",
+    "meaning": "backscratcher",
+    "context": "everyday-objects",
+    "frequencyRank": 118
+  },
+  {
+    "word": "標本",
+    "reading": "ひょうほん",
+    "meaning": "specimen; sample",
+    "context": "everyday-objects",
+    "frequencyRank": 119
+  },
+  {
+    "word": "小包",
+    "reading": "こづつみ",
+    "meaning": "parcel; package",
+    "context": "everyday-objects",
+    "frequencyRank": 120
+  },
+  {
+    "word": "望遠鏡",
+    "reading": "ぼうえんきょう",
+    "meaning": "telescope",
+    "context": "everyday-objects",
+    "frequencyRank": 121
+  },
+  {
+    "word": "仮面",
+    "reading": "かめん",
+    "meaning": "mask",
+    "context": "everyday-objects",
+    "frequencyRank": 122
+  },
+  {
+    "word": "額",
+    "reading": "がく",
+    "meaning": "(picture) frame; framed picture",
+    "context": "everyday-objects",
+    "frequencyRank": 123
+  },
+  {
+    "word": "素材",
+    "reading": "そざい",
+    "meaning": "material; ingredient",
+    "context": "everyday-objects",
+    "frequencyRank": 124
+  },
+  {
+    "word": "造花",
+    "reading": "ぞうか",
+    "meaning": "artificial flower; imitation flower",
+    "context": "everyday-objects",
+    "frequencyRank": 125
+  },
+  {
+    "word": "銅像",
+    "reading": "どうぞう",
+    "meaning": "bronze statue",
+    "context": "everyday-objects",
+    "frequencyRank": 126
+  },
+  {
+    "word": "貯金箱",
+    "reading": "ちょきんばこ",
+    "meaning": "savings box; moneybox; piggy bank",
+    "context": "everyday-objects",
+    "frequencyRank": 127
+  },
+  {
+    "word": "銅メダル",
+    "reading": "どうメダル",
+    "meaning": "bronze medal",
+    "context": "everyday-objects",
+    "frequencyRank": 128
+  },
+  {
+    "word": "銅貨",
+    "reading": "どうか",
+    "meaning": "copper coin",
+    "context": "everyday-objects",
+    "frequencyRank": 129
+  },
+  {
+    "word": "青銅",
+    "reading": "せいどう",
+    "meaning": "bronze",
+    "context": "everyday-objects",
+    "frequencyRank": 130
+  },
+  {
+    "word": "導火線",
+    "reading": "どうかせん",
+    "meaning": "fuse",
+    "context": "everyday-objects",
+    "frequencyRank": 131
+  },
+  {
+    "word": "大判",
+    "reading": "おおばん",
+    "meaning": "large oval gold coin; large size",
+    "context": "everyday-objects",
+    "frequencyRank": 132
+  },
+  {
+    "word": "小判",
+    "reading": "こばん",
+    "meaning": "small oval gold coin (Edo period)",
+    "context": "everyday-objects",
+    "frequencyRank": 133
+  },
+  {
+    "word": "版画",
+    "reading": "はんが",
+    "meaning": "woodcut; woodblock print; art print",
+    "context": "everyday-objects",
+    "frequencyRank": 134
+  },
+  {
+    "word": "肥やし",
+    "reading": "こやし",
+    "meaning": "manure; night soil; dung",
+    "context": "everyday-objects",
+    "frequencyRank": 135
+  },
+  {
+    "word": "肥料",
+    "reading": "ひりょう",
+    "meaning": "manure; fertilizer; fertiliser",
+    "context": "everyday-objects",
+    "frequencyRank": 136
+  },
+  {
+    "word": "綿織物",
+    "reading": "めんおりもの",
+    "meaning": "cotton fabrics; cotton textiles",
+    "context": "everyday-objects",
+    "frequencyRank": 137
+  },
+  {
+    "word": "予備",
+    "reading": "よび",
+    "meaning": "reserve; spare",
+    "context": "everyday-objects",
+    "frequencyRank": 138
+  },
+  {
+    "word": "仏",
+    "reading": "ほとけ",
+    "meaning": "Buddha; Shakyamuni",
+    "context": "everyday-objects",
+    "frequencyRank": 139
+  },
+  {
+    "word": "仏像",
+    "reading": "ぶつぞう",
+    "meaning": "statue of Buddha; image of Buddha",
+    "context": "everyday-objects",
+    "frequencyRank": 140
+  },
+  {
+    "word": "編み物",
+    "reading": "あみもの",
+    "meaning": "knitting; knitted material; crochet",
+    "context": "everyday-objects",
+    "frequencyRank": 141
+  },
+  {
+    "word": "事務用品",
+    "reading": "じむようひん",
+    "meaning": "office supplies; stationery",
+    "context": "everyday-objects",
+    "frequencyRank": 142
+  },
+  {
+    "word": "巻尺",
+    "reading": "まきじゃく",
+    "meaning": "tape measure",
+    "context": "everyday-objects",
+    "frequencyRank": 143
+  },
+  {
+    "word": "拡声器",
+    "reading": "かくせいき",
+    "meaning": "megaphone; bullhorn; loudhailer",
+    "context": "everyday-objects",
+    "frequencyRank": 144
+  },
+  {
+    "word": "揮発油",
+    "reading": "きはつゆ",
+    "meaning": "gasoline; petrol; petroleum",
+    "context": "everyday-objects",
+    "frequencyRank": 145
+  },
+  {
+    "word": "貴金属",
+    "reading": "ききんぞく",
+    "meaning": "precious metal",
+    "context": "everyday-objects",
+    "frequencyRank": 146
+  },
+  {
+    "word": "砂時計",
+    "reading": "すなどけい",
+    "meaning": "hourglass; sandglass",
+    "context": "everyday-objects",
+    "frequencyRank": 147
+  },
+  {
+    "word": "落とし穴",
+    "reading": "おとしあな",
+    "meaning": "pitfall; trap; pit",
+    "context": "everyday-objects",
+    "frequencyRank": 148
+  },
+  {
+    "word": "株券",
+    "reading": "かぶけん",
+    "meaning": "stock certificate",
+    "context": "everyday-objects",
+    "frequencyRank": 149
+  },
+  {
+    "word": "絹織物",
+    "reading": "きぬおりもの",
+    "meaning": "silk goods",
+    "context": "everyday-objects",
+    "frequencyRank": 150
+  },
+  {
+    "word": "王将",
+    "reading": "おうしょう",
+    "meaning": "(senior player's) king",
+    "context": "everyday-objects",
+    "frequencyRank": 151
+  },
+  {
+    "word": "障害物",
+    "reading": "しょうがいぶつ",
+    "meaning": "obstacle; hurdle",
+    "context": "everyday-objects",
+    "frequencyRank": 152
+  },
+  {
+    "word": "針金",
+    "reading": "はりがね",
+    "meaning": "wire",
+    "context": "everyday-objects",
+    "frequencyRank": 153
+  },
+  {
+    "word": "秒針",
+    "reading": "びょうしん",
+    "meaning": "second hand (of clock)",
+    "context": "everyday-objects",
+    "frequencyRank": 154
+  },
+  {
+    "word": "染め物",
+    "reading": "そめもの",
+    "meaning": "dyeing",
+    "context": "everyday-objects",
+    "frequencyRank": 155
+  },
+  {
+    "word": "認め印",
+    "reading": "みとめいん",
+    "meaning": "private seal; personal seal; unregistered seal",
+    "context": "everyday-objects",
+    "frequencyRank": 156
+  },
+  {
+    "word": "俵",
+    "reading": "たわら",
+    "meaning": "straw bag; sack; bale",
+    "context": "everyday-objects",
+    "frequencyRank": 157
+  },
+  {
+    "word": "米俵",
+    "reading": "こめだわら",
+    "meaning": "bag of rice",
+    "context": "everyday-objects",
+    "frequencyRank": 158
+  },
+  {
+    "word": "土俵",
+    "reading": "どひょう",
+    "meaning": "(wrestling) ring",
+    "context": "everyday-objects",
+    "frequencyRank": 159
+  },
+  {
+    "word": "棒",
+    "reading": "ぼう",
+    "meaning": "pole; rod; stick",
+    "context": "everyday-objects",
+    "frequencyRank": 160
+  },
+  {
+    "word": "鉄棒",
+    "reading": "てつぼう",
+    "meaning": "horizontal bar (gymnastics); iron rod",
+    "context": "everyday-objects",
+    "frequencyRank": 161
+  },
+  {
+    "word": "幕",
+    "reading": "まく",
+    "meaning": "curtain",
+    "context": "everyday-objects",
+    "frequencyRank": 162
+  },
+  {
+    "word": "模型",
+    "reading": "もけい",
+    "meaning": "model; dummy; maquette",
+    "context": "everyday-objects",
+    "frequencyRank": 163
   }
 ]

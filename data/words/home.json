@@ -1704,5 +1704,229 @@
     "tags": [
       "minna-no-nihongo"
     ]
+  },
+  {
+    "word": "花壇",
+    "reading": "かだん",
+    "meaning": "flower bed",
+    "context": "home",
+    "frequencyRank": 174
+  },
+  {
+    "word": "戸棚",
+    "reading": "とだな",
+    "meaning": "cupboard; locker; closet",
+    "context": "home",
+    "frequencyRank": 175
+  },
+  {
+    "word": "雨戸",
+    "reading": "あまど",
+    "meaning": "sliding storm shutter",
+    "context": "home",
+    "frequencyRank": 176
+  },
+  {
+    "word": "我が家",
+    "reading": "わがや",
+    "meaning": "one's house; one's home; one's family",
+    "context": "home",
+    "frequencyRank": 177
+  },
+  {
+    "word": "二階",
+    "reading": "にかい",
+    "meaning": "second floor; upstairs",
+    "context": "home",
+    "frequencyRank": 178
+  },
+  {
+    "word": "電柱",
+    "reading": "でんちゅう",
+    "meaning": "utility pole; power pole; telephone pole",
+    "context": "home",
+    "frequencyRank": 179
+  },
+  {
+    "word": "庭園",
+    "reading": "ていえん",
+    "meaning": "garden; park",
+    "context": "home",
+    "frequencyRank": 180
+  },
+  {
+    "word": "箱庭",
+    "reading": "はこにわ",
+    "meaning": "miniature garden",
+    "context": "home",
+    "frequencyRank": 181
+  },
+  {
+    "word": "板切れ",
+    "reading": "いたきれ",
+    "meaning": "scrap lumber; piece of wood",
+    "context": "home",
+    "frequencyRank": 182
+  },
+  {
+    "word": "家路",
+    "reading": "いえじ",
+    "meaning": "the road home",
+    "context": "home",
+    "frequencyRank": 183
+  },
+  {
+    "word": "愛犬",
+    "reading": "あいけん",
+    "meaning": "pet dog; beloved dog",
+    "context": "home",
+    "frequencyRank": 184
+  },
+  {
+    "word": "表札",
+    "reading": "ひょうさつ",
+    "meaning": "nameplate; doorplate",
+    "context": "home",
+    "frequencyRank": 185
+  },
+  {
+    "word": "借家",
+    "reading": "しゃくや",
+    "meaning": "rented house; house for rent",
+    "context": "home",
+    "frequencyRank": 186
+  },
+  {
+    "word": "井戸",
+    "reading": "いど",
+    "meaning": "water well",
+    "context": "home",
+    "frequencyRank": 187
+  },
+  {
+    "word": "積み木",
+    "reading": "つみき",
+    "meaning": "wooden building blocks; wooden bricks",
+    "context": "home",
+    "frequencyRank": 188
+  },
+  {
+    "word": "向こう側",
+    "reading": "むこうがわ",
+    "meaning": "other side; opposite side; other party",
+    "context": "home",
+    "frequencyRank": 189
+  },
+  {
+    "word": "灯油",
+    "reading": "とうゆ",
+    "meaning": "kerosene; paraffin; lamp oil",
+    "context": "home",
+    "frequencyRank": 190
+  },
+  {
+    "word": "民家",
+    "reading": "みんか",
+    "meaning": "private house",
+    "context": "home",
+    "frequencyRank": 191
+  },
+  {
+    "word": "養育",
+    "reading": "よういく",
+    "meaning": "bringing up; rearing; upbringing",
+    "context": "home",
+    "frequencyRank": 192
+  },
+  {
+    "word": "浴室",
+    "reading": "よくしつ",
+    "meaning": "bathroom (room with a bath)",
+    "context": "home",
+    "frequencyRank": 193
+  },
+  {
+    "word": "飼い主",
+    "reading": "かいぬし",
+    "meaning": "(pet) owner; keeper",
+    "context": "home",
+    "frequencyRank": 194
+  },
+  {
+    "word": "飼育",
+    "reading": "しいく",
+    "meaning": "breeding; raising; rearing",
+    "context": "home",
+    "frequencyRank": 195
+  },
+  {
+    "word": "貸家",
+    "reading": "かしや",
+    "meaning": "house for rent",
+    "context": "home",
+    "frequencyRank": 196
+  },
+  {
+    "word": "墓",
+    "reading": "はか",
+    "meaning": "grave; gravesite; tomb",
+    "context": "home",
+    "frequencyRank": 197
+  },
+  {
+    "word": "墓石",
+    "reading": "ぼせき",
+    "meaning": "tombstone; gravestone",
+    "context": "home",
+    "frequencyRank": 198
+  },
+  {
+    "word": "墓地",
+    "reading": "ぼち",
+    "meaning": "cemetery; graveyard",
+    "context": "home",
+    "frequencyRank": 199
+  },
+  {
+    "word": "砂場",
+    "reading": "すなば",
+    "meaning": "sandpit; sandbox",
+    "context": "home",
+    "frequencyRank": 200
+  },
+  {
+    "word": "穴場",
+    "reading": "あなば",
+    "meaning": "good place not many people know about",
+    "context": "home",
+    "frequencyRank": 201
+  },
+  {
+    "word": "障子",
+    "reading": "しょうじ",
+    "meaning": "shoji (paper sliding door)",
+    "context": "home",
+    "frequencyRank": 202
+  },
+  {
+    "word": "宅地",
+    "reading": "たくち",
+    "meaning": "building lot; residential land",
+    "context": "home",
+    "frequencyRank": 203
+  },
+  {
+    "word": "住宅",
+    "reading": "じゅうたく",
+    "meaning": "residence; housing; residential building",
+    "context": "home",
+    "frequencyRank": 204
+  },
+  {
+    "word": "屋根裏",
+    "reading": "やねうら",
+    "meaning": "attic; loft",
+    "context": "home",
+    "frequencyRank": 205
   }
 ]

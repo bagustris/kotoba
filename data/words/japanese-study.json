@@ -2790,5 +2790,488 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "文なし",
+    "reading": "もんなし",
+    "meaning": "penniless; broke",
+    "context": "japanese-study",
+    "frequencyRank": 297
+  },
+  {
+    "word": "文才",
+    "reading": "ぶんさい",
+    "meaning": "literary talent",
+    "context": "japanese-study",
+    "frequencyRank": 298
+  },
+  {
+    "word": "話し方",
+    "reading": "はなしかた",
+    "meaning": "way of talking; speaking style",
+    "context": "japanese-study",
+    "frequencyRank": 299
+  },
+  {
+    "word": "方言",
+    "reading": "ほうげん",
+    "meaning": "dialect; provincialism",
+    "context": "japanese-study",
+    "frequencyRank": 300
+  },
+  {
+    "word": "記号",
+    "reading": "きごう",
+    "meaning": "sign; symbol; mark",
+    "context": "japanese-study",
+    "frequencyRank": 301
+  },
+  {
+    "word": "聞き手",
+    "reading": "ききて",
+    "meaning": "hearer; listener; audience",
+    "context": "japanese-study",
+    "frequencyRank": 302
+  },
+  {
+    "word": "書き記す",
+    "reading": "かきしるす",
+    "meaning": "to write down; to record; to register",
+    "context": "japanese-study",
+    "frequencyRank": 303
+  },
+  {
+    "word": "横書き",
+    "reading": "よこがき",
+    "meaning": "writing horizontally; horizontal writing",
+    "context": "japanese-study",
+    "frequencyRank": 304
+  },
+  {
+    "word": "漢語",
+    "reading": "かんご",
+    "meaning": "Japanese word of Chinese origin",
+    "context": "japanese-study",
+    "frequencyRank": 305
+  },
+  {
+    "word": "四苦八苦",
+    "reading": "しくはっく",
+    "meaning": "being in dire distress; being hard put to it",
+    "context": "japanese-study",
+    "frequencyRank": 306
+  },
+  {
+    "word": "詩集",
+    "reading": "ししゅう",
+    "meaning": "poetry anthology; collection of poems",
+    "context": "japanese-study",
+    "frequencyRank": 307
+  },
+  {
+    "word": "作詩",
+    "reading": "さくし",
+    "meaning": "versification; verse making",
+    "context": "japanese-study",
+    "frequencyRank": 308
+  },
+  {
+    "word": "書き写す",
+    "reading": "かきうつす",
+    "meaning": "to copy (down); to transcribe",
+    "context": "japanese-study",
+    "frequencyRank": 309
+  },
+  {
+    "word": "神話",
+    "reading": "しんわ",
+    "meaning": "myth; mythology",
+    "context": "japanese-study",
+    "frequencyRank": 310
+  },
+  {
+    "word": "今昔物語",
+    "reading": "こんじゃくものがたり",
+    "meaning": "Konjaku Monogatarishū; The Tale of Konjaku",
+    "context": "japanese-study",
+    "frequencyRank": 311
+  },
+  {
+    "word": "題名",
+    "reading": "だいめい",
+    "meaning": "title; caption; heading",
+    "context": "japanese-study",
+    "frequencyRank": 312
+  },
+  {
+    "word": "千代紙",
+    "reading": "ちよがみ",
+    "meaning": "decorative paper with colourful patterns or figures",
+    "context": "japanese-study",
+    "frequencyRank": 313
+  },
+  {
+    "word": "丁目",
+    "reading": "ちょうめ",
+    "meaning": "city block (in addresses)",
+    "context": "japanese-study",
+    "frequencyRank": 314
+  },
+  {
+    "word": "短歌",
+    "reading": "たんか",
+    "meaning": "tanka; 31-mora Japanese poem",
+    "context": "japanese-study",
+    "frequencyRank": 315
+  },
+  {
+    "word": "落丁",
+    "reading": "らくちょう",
+    "meaning": "missing page",
+    "context": "japanese-study",
+    "frequencyRank": 316
+  },
+  {
+    "word": "童話",
+    "reading": "どうわ",
+    "meaning": "children's story; fairy tale",
+    "context": "japanese-study",
+    "frequencyRank": 317
+  },
+  {
+    "word": "直筆",
+    "reading": "じきひつ",
+    "meaning": "one's own handwriting; autograph",
+    "context": "japanese-study",
+    "frequencyRank": 318
+  },
+  {
+    "word": "書物",
+    "reading": "しょもつ",
+    "meaning": "book; volume",
+    "context": "japanese-study",
+    "frequencyRank": 319
+  },
+  {
+    "word": "英文学",
+    "reading": "えいぶんがく",
+    "meaning": "English literature",
+    "context": "japanese-study",
+    "frequencyRank": 320
+  },
+  {
+    "word": "改行",
+    "reading": "かいぎょう",
+    "meaning": "new line; new paragraph",
+    "context": "japanese-study",
+    "frequencyRank": 321
+  },
+  {
+    "word": "季語",
+    "reading": "きご",
+    "meaning": "seasonal word (in haiku)",
+    "context": "japanese-study",
+    "frequencyRank": 322
+  },
+  {
+    "word": "訓読み",
+    "reading": "くんよみ",
+    "meaning": "kun reading; kun'yomi",
+    "context": "japanese-study",
+    "frequencyRank": 323
+  },
+  {
+    "word": "辞典",
+    "reading": "じてん",
+    "meaning": "dictionary; lexicon",
+    "context": "japanese-study",
+    "frequencyRank": 324
+  },
+  {
+    "word": "暗唱",
+    "reading": "あんしょう",
+    "meaning": "recitation; reciting from memory",
+    "context": "japanese-study",
+    "frequencyRank": 325
+  },
+  {
+    "word": "清書",
+    "reading": "せいしょ",
+    "meaning": "fair copy; clean copy",
+    "context": "japanese-study",
+    "frequencyRank": 326
+  },
+  {
+    "word": "単語",
+    "reading": "たんご",
+    "meaning": "word; vocabulary",
+    "context": "japanese-study",
+    "frequencyRank": 327
+  },
+  {
+    "word": "単刀直入",
+    "reading": "たんとうちょくにゅう",
+    "meaning": "straight to the point; point-blank; frank",
+    "context": "japanese-study",
+    "frequencyRank": 328
+  },
+  {
+    "word": "古典",
+    "reading": "こてん",
+    "meaning": "classic (work, esp. book); the classics",
+    "context": "japanese-study",
+    "frequencyRank": 329
+  },
+  {
+    "word": "出典",
+    "reading": "しゅってん",
+    "meaning": "source (e.g. quotation); authority",
+    "context": "japanese-study",
+    "frequencyRank": 330
+  },
+  {
+    "word": "要点",
+    "reading": "ようてん",
+    "meaning": "gist; main point",
+    "context": "japanese-study",
+    "frequencyRank": 331
+  },
+  {
+    "word": "類語",
+    "reading": "るいご",
+    "meaning": "quasi-synonym",
+    "context": "japanese-study",
+    "frequencyRank": 332
+  },
+  {
+    "word": "例文",
+    "reading": "れいぶん",
+    "meaning": "example sentence; illustrative sentence",
+    "context": "japanese-study",
+    "frequencyRank": 333
+  },
+  {
+    "word": "末永い",
+    "reading": "すえながい",
+    "meaning": "permanent; everlasting; lasting",
+    "context": "japanese-study",
+    "frequencyRank": 334
+  },
+  {
+    "word": "右往左往",
+    "reading": "うおうさおう",
+    "meaning": "moving about in confusion; going every which way",
+    "context": "japanese-study",
+    "frequencyRank": 335
+  },
+  {
+    "word": "紀行文",
+    "reading": "きこうぶん",
+    "meaning": "travel writing; travel piece; traveler's journal",
+    "context": "japanese-study",
+    "frequencyRank": 336
+  },
+  {
+    "word": "禁句",
+    "reading": "きんく",
+    "meaning": "taboo word; forbidden topic",
+    "context": "japanese-study",
+    "frequencyRank": 337
+  },
+  {
+    "word": "句点",
+    "reading": "くてん",
+    "meaning": "period; full stop",
+    "context": "japanese-study",
+    "frequencyRank": 338
+  },
+  {
+    "word": "慣用句",
+    "reading": "かんようく",
+    "meaning": "idiom; set phrase; idiomatic phrase",
+    "context": "japanese-study",
+    "frequencyRank": 339
+  },
+  {
+    "word": "謝意",
+    "reading": "しゃい",
+    "meaning": "gratitude; thanks",
+    "context": "japanese-study",
+    "frequencyRank": 340
+  },
+  {
+    "word": "自画自賛",
+    "reading": "じがじさん",
+    "meaning": "singing one's own praises",
+    "context": "japanese-study",
+    "frequencyRank": 341
+  },
+  {
+    "word": "述語",
+    "reading": "じゅつご",
+    "meaning": "predicate",
+    "context": "japanese-study",
+    "frequencyRank": 342
+  },
+  {
+    "word": "記述",
+    "reading": "きじゅつ",
+    "meaning": "description; account",
+    "context": "japanese-study",
+    "frequencyRank": 343
+  },
+  {
+    "word": "条文",
+    "reading": "じょうぶん",
+    "meaning": "text (of a law, treaty, contract, etc.)",
+    "context": "japanese-study",
+    "frequencyRank": 344
+  },
+  {
+    "word": "序文",
+    "reading": "じょぶん",
+    "meaning": "preface; foreword; introduction",
+    "context": "japanese-study",
+    "frequencyRank": 345
+  },
+  {
+    "word": "象形文字",
+    "reading": "しょうけいもじ",
+    "meaning": "hieroglyph; hieroglyphic character",
+    "context": "japanese-study",
+    "frequencyRank": 346
+  },
+  {
+    "word": "略式",
+    "reading": "りゃくしき",
+    "meaning": "informal; simplified",
+    "context": "japanese-study",
+    "frequencyRank": 347
+  },
+  {
+    "word": "中略",
+    "reading": "ちゅうりゃく",
+    "meaning": "omission (of middle part of a text); ellipsis",
+    "context": "japanese-study",
+    "frequencyRank": 348
+  },
+  {
+    "word": "異口同音",
+    "reading": "いくどうおん",
+    "meaning": "(saying) with one voice; unanimously; in chorus",
+    "context": "japanese-study",
+    "frequencyRank": 349
+  },
+  {
+    "word": "冊子",
+    "reading": "さっし",
+    "meaning": "book; booklet; story book",
+    "context": "japanese-study",
+    "frequencyRank": 350
+  },
+  {
+    "word": "縦書き",
+    "reading": "たてがき",
+    "meaning": "writing vertically; vertical writing",
+    "context": "japanese-study",
+    "frequencyRank": 351
+  },
+  {
+    "word": "起承転結",
+    "reading": "きしょうてんけつ",
+    "meaning": "introduction, development, turn and conclusion",
+    "context": "japanese-study",
+    "frequencyRank": 352
+  },
+  {
+    "word": "熟語",
+    "reading": "じゅくご",
+    "meaning": "kanji compound",
+    "context": "japanese-study",
+    "frequencyRank": 353
+  },
+  {
+    "word": "名詞",
+    "reading": "めいし",
+    "meaning": "noun",
+    "context": "japanese-study",
+    "frequencyRank": 354
+  },
+  {
+    "word": "動詞",
+    "reading": "どうし",
+    "meaning": "verb",
+    "context": "japanese-study",
+    "frequencyRank": 355
+  },
+  {
+    "word": "誌面",
+    "reading": "しめん",
+    "meaning": "page of a magazine",
+    "context": "japanese-study",
+    "frequencyRank": 356
+  },
+  {
+    "word": "諸行無常",
+    "reading": "しょぎょうむじょう",
+    "meaning": "all things must pass",
+    "context": "japanese-study",
+    "frequencyRank": 357
+  },
+  {
+    "word": "四捨五入",
+    "reading": "ししゃごにゅう",
+    "meaning": "rounding (off; a number)",
+    "context": "japanese-study",
+    "frequencyRank": 358
+  },
+  {
+    "word": "段落",
+    "reading": "だんらく",
+    "meaning": "paragraph",
+    "context": "japanese-study",
+    "frequencyRank": 359
+  },
+  {
+    "word": "舌先三寸",
+    "reading": "したさきさんずん",
+    "meaning": "eloquence or flattery designed to deceive",
+    "context": "japanese-study",
+    "frequencyRank": 360
+  },
+  {
+    "word": "著作",
+    "reading": "ちょさく",
+    "meaning": "writing (a book); book; (literary) work",
+    "context": "japanese-study",
+    "frequencyRank": 361
+  },
+  {
+    "word": "名著",
+    "reading": "めいちょ",
+    "meaning": "famous book; masterpiece (literary work)",
+    "context": "japanese-study",
+    "frequencyRank": 362
+  },
+  {
+    "word": "俳句",
+    "reading": "はいく",
+    "meaning": "haiku",
+    "context": "japanese-study",
+    "frequencyRank": 363
+  },
+  {
+    "word": "臨機応変",
+    "reading": "りんきおうへん",
+    "meaning": "adapting oneself to the requirements of the moment",
+    "context": "japanese-study",
+    "frequencyRank": 364
+  },
+  {
+    "word": "朗読",
+    "reading": "ろうどく",
+    "meaning": "reading aloud; recitation",
+    "context": "japanese-study",
+    "frequencyRank": 365
   }
 ]

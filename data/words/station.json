@@ -844,5 +844,19 @@
     "tags": [
       "minna-no-nihongo"
     ]
+  },
+  {
+    "word": "駅長",
+    "reading": "えきちょう",
+    "meaning": "station master",
+    "context": "station",
+    "frequencyRank": 95
+  },
+  {
+    "word": "通過",
+    "reading": "つうか",
+    "meaning": "passing through",
+    "context": "station",
+    "frequencyRank": 96
   }
 ]

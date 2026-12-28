@@ -624,5 +624,222 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "土足",
+    "reading": "どそく",
+    "meaning": "shod feet; wearing shoes",
+    "context": "streets-traffic",
+    "frequencyRank": 67
+  },
+  {
+    "word": "人混み",
+    "reading": "ひとごみ",
+    "meaning": "crowd of people",
+    "context": "streets-traffic",
+    "frequencyRank": 68
+  },
+  {
+    "word": "早足",
+    "reading": "はやあし",
+    "meaning": "quick pace; quick steps; quick march",
+    "context": "streets-traffic",
+    "frequencyRank": 69
+  },
+  {
+    "word": "番地",
+    "reading": "ばんち",
+    "meaning": "house number; lot number",
+    "context": "streets-traffic",
+    "frequencyRank": 70
+  },
+  {
+    "word": "馬車",
+    "reading": "ばしゃ",
+    "meaning": "coach (horse-drawn); carriage; wagon",
+    "context": "streets-traffic",
+    "frequencyRank": 71
+  },
+  {
+    "word": "回り道",
+    "reading": "まわりみち",
+    "meaning": "detour; circuitous route; diversion",
+    "context": "streets-traffic",
+    "frequencyRank": 72
+  },
+  {
+    "word": "中古車",
+    "reading": "ちゅうこしゃ",
+    "meaning": "used car; secondhand car",
+    "context": "streets-traffic",
+    "frequencyRank": 73
+  },
+  {
+    "word": "町外れ",
+    "reading": "まちはずれ",
+    "meaning": "outskirts (of a town); edge (of a town)",
+    "context": "streets-traffic",
+    "frequencyRank": 74
+  },
+  {
+    "word": "遠出",
+    "reading": "とおで",
+    "meaning": "trip; excursion; outing",
+    "context": "streets-traffic",
+    "frequencyRank": 75
+  },
+  {
+    "word": "近道",
+    "reading": "ちかみち",
+    "meaning": "shorter way; shortcut",
+    "context": "streets-traffic",
+    "frequencyRank": 76
+  },
+  {
+    "word": "帰り道",
+    "reading": "かえりみち",
+    "meaning": "the way back; the way home; return trip",
+    "context": "streets-traffic",
+    "frequencyRank": 77
+  },
+  {
+    "word": "曲がり角",
+    "reading": "まがりかど",
+    "meaning": "(street) corner; turn (in the road); bend",
+    "context": "streets-traffic",
+    "frequencyRank": 78
+  },
+  {
+    "word": "通り道",
+    "reading": "とおりみち",
+    "meaning": "passage; path; route",
+    "context": "streets-traffic",
+    "frequencyRank": 79
+  },
+  {
+    "word": "急ぎ足",
+    "reading": "いそぎあし",
+    "meaning": "fast pace; quick pace",
+    "context": "streets-traffic",
+    "frequencyRank": 80
+  },
+  {
+    "word": "つり橋",
+    "reading": "つりばし",
+    "meaning": "suspension bridge; rope bridge",
+    "context": "streets-traffic",
+    "frequencyRank": 81
+  },
+  {
+    "word": "走り去る",
+    "reading": "はしりさる",
+    "meaning": "to run away; to run off",
+    "context": "streets-traffic",
+    "frequencyRank": 82
+  },
+  {
+    "word": "車庫",
+    "reading": "しゃこ",
+    "meaning": "garage; carport; depot",
+    "context": "streets-traffic",
+    "frequencyRank": 83
+  },
+  {
+    "word": "坂道",
+    "reading": "さかみち",
+    "meaning": "hill road",
+    "context": "streets-traffic",
+    "frequencyRank": 84
+  },
+  {
+    "word": "下り坂",
+    "reading": "くだりざか",
+    "meaning": "downhill; downward slope; descent",
+    "context": "streets-traffic",
+    "frequencyRank": 85
+  },
+  {
+    "word": "路地",
+    "reading": "ろじ",
+    "meaning": "alley; alleyway; lane",
+    "context": "streets-traffic",
+    "frequencyRank": 86
+  },
+  {
+    "word": "街道",
+    "reading": "かいどう",
+    "meaning": "highway; main road",
+    "context": "streets-traffic",
+    "frequencyRank": 87
+  },
+  {
+    "word": "街灯",
+    "reading": "がいとう",
+    "meaning": "street light; streetlamp",
+    "context": "streets-traffic",
+    "frequencyRank": 88
+  },
+  {
+    "word": "街角",
+    "reading": "まちかど",
+    "meaning": "street corner",
+    "context": "streets-traffic",
+    "frequencyRank": 89
+  },
+  {
+    "word": "関所",
+    "reading": "せきしょ",
+    "meaning": "checkpoint; barrier",
+    "context": "streets-traffic",
+    "frequencyRank": 90
+  },
+  {
+    "word": "岐路",
+    "reading": "きろ",
+    "meaning": "forked road; crossroads",
+    "context": "streets-traffic",
+    "frequencyRank": 91
+  },
+  {
+    "word": "県境",
+    "reading": "けんきょう",
+    "meaning": "prefectural border; prefectural boundary",
+    "context": "streets-traffic",
+    "frequencyRank": 92
+  },
+  {
+    "word": "停留所",
+    "reading": "ていりゅうじょ",
+    "meaning": "stop (bus, tram, etc.); station; stopping place",
+    "context": "streets-traffic",
+    "frequencyRank": 93
+  },
+  {
+    "word": "迷路",
+    "reading": "めいろ",
+    "meaning": "maze; labyrinth",
+    "context": "streets-traffic",
+    "frequencyRank": 94
+  },
+  {
+    "word": "除雪車",
+    "reading": "じょせつしゃ",
+    "meaning": "snowplow; snowplough; snow plow",
+    "context": "streets-traffic",
+    "frequencyRank": 95
+  },
+  {
+    "word": "解除",
+    "reading": "かいじょ",
+    "meaning": "termination (of a contract); cancellation",
+    "context": "streets-traffic",
+    "frequencyRank": 96
+  },
+  {
+    "word": "段差",
+    "reading": "だんさ",
+    "meaning": "step; difference in floor level",
+    "context": "streets-traffic",
+    "frequencyRank": 97
   }
 ]

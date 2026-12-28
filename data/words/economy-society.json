@@ -1028,5 +1028,698 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "天国",
+    "reading": "てんごく",
+    "meaning": "paradise; heaven; Kingdom of Heaven",
+    "context": "economy-society",
+    "frequencyRank": 104
+  },
+  {
+    "word": "米作",
+    "reading": "べいさく",
+    "meaning": "rice crop",
+    "context": "economy-society",
+    "frequencyRank": 105
+  },
+  {
+    "word": "売上高",
+    "reading": "うりあげだか",
+    "meaning": "sales; amount sold; proceeds",
+    "context": "economy-society",
+    "frequencyRank": 106
+  },
+  {
+    "word": "階級",
+    "reading": "かいきゅう",
+    "meaning": "(social) class",
+    "context": "economy-society",
+    "frequencyRank": 107
+  },
+  {
+    "word": "身分",
+    "reading": "みぶん",
+    "meaning": "(social) standing; status; position",
+    "context": "economy-society",
+    "frequencyRank": 108
+  },
+  {
+    "word": "民族",
+    "reading": "みんぞく",
+    "meaning": "people; race; nation",
+    "context": "economy-society",
+    "frequencyRank": 109
+  },
+  {
+    "word": "議員",
+    "reading": "ぎいん",
+    "meaning": "member of an assembly; member of the Diet",
+    "context": "economy-society",
+    "frequencyRank": 110
+  },
+  {
+    "word": "議題",
+    "reading": "ぎだい",
+    "meaning": "topic of discussion; agenda",
+    "context": "economy-society",
+    "frequencyRank": 111
+  },
+  {
+    "word": "漁業",
+    "reading": "ぎょぎょう",
+    "meaning": "fishing industry; fishery",
+    "context": "economy-society",
+    "frequencyRank": 112
+  },
+  {
+    "word": "選挙",
+    "reading": "せんきょ",
+    "meaning": "election",
+    "context": "economy-society",
+    "frequencyRank": 113
+  },
+  {
+    "word": "漁船",
+    "reading": "ぎょせん",
+    "meaning": "fishing boat",
+    "context": "economy-society",
+    "frequencyRank": 114
+  },
+  {
+    "word": "競売",
+    "reading": "きょうばい",
+    "meaning": "auction",
+    "context": "economy-society",
+    "frequencyRank": 115
+  },
+  {
+    "word": "大漁",
+    "reading": "たいりょう",
+    "meaning": "big catch (fishing); good haul",
+    "context": "economy-society",
+    "frequencyRank": 116
+  },
+  {
+    "word": "功名",
+    "reading": "こうみょう",
+    "meaning": "great achievement; glorious deed; (gaining) fame",
+    "context": "economy-society",
+    "frequencyRank": 117
+  },
+  {
+    "word": "立候補",
+    "reading": "りっこうほ",
+    "meaning": "candidacy; standing as a candidate",
+    "context": "economy-society",
+    "frequencyRank": 118
+  },
+  {
+    "word": "氏族",
+    "reading": "しぞく",
+    "meaning": "clan; family",
+    "context": "economy-society",
+    "frequencyRank": 119
+  },
+  {
+    "word": "治安",
+    "reading": "ちあん",
+    "meaning": "public order; public peace; public security",
+    "context": "economy-society",
+    "frequencyRank": 120
+  },
+  {
+    "word": "争議",
+    "reading": "そうぎ",
+    "meaning": "dispute; quarrel; strike",
+    "context": "economy-society",
+    "frequencyRank": 121
+  },
+  {
+    "word": "伝説",
+    "reading": "でんせつ",
+    "meaning": "legend; folklore; tradition",
+    "context": "economy-society",
+    "frequencyRank": 122
+  },
+  {
+    "word": "標語",
+    "reading": "ひょうご",
+    "meaning": "motto; slogan; catchword",
+    "context": "economy-society",
+    "frequencyRank": 123
+  },
+  {
+    "word": "開票",
+    "reading": "かいひょう",
+    "meaning": "counting ballots; tally (of votes)",
+    "context": "economy-society",
+    "frequencyRank": 124
+  },
+  {
+    "word": "投票",
+    "reading": "とうひょう",
+    "meaning": "voting; ballot; poll",
+    "context": "economy-society",
+    "frequencyRank": 125
+  },
+  {
+    "word": "民間",
+    "reading": "みんかん",
+    "meaning": "private; non-governmental; non-official",
+    "context": "economy-society",
+    "frequencyRank": 126
+  },
+  {
+    "word": "利害",
+    "reading": "りがい",
+    "meaning": "advantages and disadvantages",
+    "context": "economy-society",
+    "frequencyRank": 127
+  },
+  {
+    "word": "慣例",
+    "reading": "かんれい",
+    "meaning": "custom; practice; convention",
+    "context": "economy-society",
+    "frequencyRank": 128
+  },
+  {
+    "word": "基準",
+    "reading": "きじゅん",
+    "meaning": "standard; criterion; norm",
+    "context": "economy-society",
+    "frequencyRank": 129
+  },
+  {
+    "word": "可決",
+    "reading": "かけつ",
+    "meaning": "approval; adoption (of a motion, bill, etc.)",
+    "context": "economy-society",
+    "frequencyRank": 130
+  },
+  {
+    "word": "交易",
+    "reading": "こうえき",
+    "meaning": "trade; commerce",
+    "context": "economy-society",
+    "frequencyRank": 131
+  },
+  {
+    "word": "保険",
+    "reading": "ほけん",
+    "meaning": "insurance",
+    "context": "economy-society",
+    "frequencyRank": 132
+  },
+  {
+    "word": "正義",
+    "reading": "せいぎ",
+    "meaning": "justice; right; righteousness",
+    "context": "economy-society",
+    "frequencyRank": 133
+  },
+  {
+    "word": "故国",
+    "reading": "ここく",
+    "meaning": "one's native land",
+    "context": "economy-society",
+    "frequencyRank": 134
+  },
+  {
+    "word": "支配",
+    "reading": "しはい",
+    "meaning": "rule; domination; control",
+    "context": "economy-society",
+    "frequencyRank": 135
+  },
+  {
+    "word": "財宝",
+    "reading": "ざいほう",
+    "meaning": "treasure",
+    "context": "economy-society",
+    "frequencyRank": 136
+  },
+  {
+    "word": "国勢調査",
+    "reading": "こくせいちょうさ",
+    "meaning": "(national) census",
+    "context": "economy-society",
+    "frequencyRank": 137
+  },
+  {
+    "word": "資産",
+    "reading": "しさん",
+    "meaning": "property; fortune; means",
+    "context": "economy-society",
+    "frequencyRank": 138
+  },
+  {
+    "word": "条約",
+    "reading": "じょうやく",
+    "meaning": "treaty; pact; convention",
+    "context": "economy-society",
+    "frequencyRank": 139
+  },
+  {
+    "word": "国政",
+    "reading": "こくせい",
+    "meaning": "national politics; political situation",
+    "context": "economy-society",
+    "frequencyRank": 140
+  },
+  {
+    "word": "勢力",
+    "reading": "せいりょく",
+    "meaning": "influence; power; might",
+    "context": "economy-society",
+    "frequencyRank": 141
+  },
+  {
+    "word": "標準",
+    "reading": "ひょうじゅん",
+    "meaning": "standard; norm; average level",
+    "context": "economy-society",
+    "frequencyRank": 142
+  },
+  {
+    "word": "祖国",
+    "reading": "そこく",
+    "meaning": "homeland; motherland; fatherland",
+    "context": "economy-society",
+    "frequencyRank": 143
+  },
+  {
+    "word": "税金",
+    "reading": "ぜいきん",
+    "meaning": "tax; duty",
+    "context": "economy-society",
+    "frequencyRank": 144
+  },
+  {
+    "word": "減税",
+    "reading": "げんぜい",
+    "meaning": "tax reduction",
+    "context": "economy-society",
+    "frequencyRank": 145
+  },
+  {
+    "word": "制約",
+    "reading": "せいやく",
+    "meaning": "limitation; restriction; condition",
+    "context": "economy-society",
+    "frequencyRank": 146
+  },
+  {
+    "word": "規制",
+    "reading": "きせい",
+    "meaning": "regulation; (traffic) policing; control",
+    "context": "economy-society",
+    "frequencyRank": 147
+  },
+  {
+    "word": "接点",
+    "reading": "せってん",
+    "meaning": "point of contact",
+    "context": "economy-society",
+    "frequencyRank": 148
+  },
+  {
+    "word": "法則",
+    "reading": "ほうそく",
+    "meaning": "law; rule",
+    "context": "economy-society",
+    "frequencyRank": 149
+  },
+  {
+    "word": "統計",
+    "reading": "とうけい",
+    "meaning": "statistics",
+    "context": "economy-society",
+    "frequencyRank": 150
+  },
+  {
+    "word": "伝統",
+    "reading": "でんとう",
+    "meaning": "tradition; convention",
+    "context": "economy-society",
+    "frequencyRank": 151
+  },
+  {
+    "word": "税率",
+    "reading": "ぜいりつ",
+    "meaning": "tariff",
+    "context": "economy-society",
+    "frequencyRank": 152
+  },
+  {
+    "word": "判決",
+    "reading": "はんけつ",
+    "meaning": "judicial decision; judgement; judgment",
+    "context": "economy-society",
+    "frequencyRank": 153
+  },
+  {
+    "word": "念仏",
+    "reading": "ねんぶつ",
+    "meaning": "nembutsu; nianfo",
+    "context": "economy-society",
+    "frequencyRank": 154
+  },
+  {
+    "word": "輸送",
+    "reading": "ゆそう",
+    "meaning": "transport; transportation; transit",
+    "context": "economy-society",
+    "frequencyRank": 155
+  },
+  {
+    "word": "評決",
+    "reading": "ひょうけつ",
+    "meaning": "decision; verdict",
+    "context": "economy-society",
+    "frequencyRank": 156
+  },
+  {
+    "word": "貿易会社",
+    "reading": "ぼうえきがいしゃ",
+    "meaning": "trading company",
+    "context": "economy-society",
+    "frequencyRank": 157
+  },
+  {
+    "word": "領海",
+    "reading": "りょうかい",
+    "meaning": "territorial waters",
+    "context": "economy-society",
+    "frequencyRank": 158
+  },
+  {
+    "word": "領地",
+    "reading": "りょうち",
+    "meaning": "territory; dominion; grounds (e.g. school)",
+    "context": "economy-society",
+    "frequencyRank": 159
+  },
+  {
+    "word": "革新",
+    "reading": "かくしん",
+    "meaning": "reform; innovation",
+    "context": "economy-society",
+    "frequencyRank": 160
+  },
+  {
+    "word": "産業革命",
+    "reading": "さんぎょうかくめい",
+    "meaning": "Industrial Revolution",
+    "context": "economy-society",
+    "frequencyRank": 161
+  },
+  {
+    "word": "改革",
+    "reading": "かいかく",
+    "meaning": "reform; reformation; reorganization",
+    "context": "economy-society",
+    "frequencyRank": 162
+  },
+  {
+    "word": "理想郷",
+    "reading": "りそうきょう",
+    "meaning": "ideal land; earthly paradise; Utopia",
+    "context": "economy-society",
+    "frequencyRank": 163
+  },
+  {
+    "word": "閣議",
+    "reading": "かくぎ",
+    "meaning": "cabinet meeting",
+    "context": "economy-society",
+    "frequencyRank": 164
+  },
+  {
+    "word": "内閣",
+    "reading": "ないかく",
+    "meaning": "cabinet (of a government); ministry",
+    "context": "economy-society",
+    "frequencyRank": 165
+  },
+  {
+    "word": "系列",
+    "reading": "けいれつ",
+    "meaning": "series; sequence; system",
+    "context": "economy-society",
+    "frequencyRank": 166
+  },
+  {
+    "word": "家系",
+    "reading": "かけい",
+    "meaning": "family lineage",
+    "context": "economy-society",
+    "frequencyRank": 167
+  },
+  {
+    "word": "憲章",
+    "reading": "けんしょう",
+    "meaning": "charter",
+    "context": "economy-society",
+    "frequencyRank": 168
+  },
+  {
+    "word": "憲法",
+    "reading": "けんぽう",
+    "meaning": "constitution",
+    "context": "economy-society",
+    "frequencyRank": 169
+  },
+  {
+    "word": "違憲",
+    "reading": "いけん",
+    "meaning": "unconstitutionality",
+    "context": "economy-society",
+    "frequencyRank": 170
+  },
+  {
+    "word": "皇室",
+    "reading": "こうしつ",
+    "meaning": "Imperial household",
+    "context": "economy-society",
+    "frequencyRank": 171
+  },
+  {
+    "word": "救済",
+    "reading": "きゅうさい",
+    "meaning": "relief; aid; help",
+    "context": "economy-society",
+    "frequencyRank": 172
+  },
+  {
+    "word": "利己主義",
+    "reading": "りこしゅぎ",
+    "meaning": "egoism; egotism; selfishness",
+    "context": "economy-society",
+    "frequencyRank": 173
+  },
+  {
+    "word": "鉄鋼業",
+    "reading": "てっこうぎょう",
+    "meaning": "the steel industry",
+    "context": "economy-society",
+    "frequencyRank": 174
+  },
+  {
+    "word": "裁決",
+    "reading": "さいけつ",
+    "meaning": "decision; ruling; judgement",
+    "context": "economy-society",
+    "frequencyRank": 175
+  },
+  {
+    "word": "穀倉地帯",
+    "reading": "こくそうちたい",
+    "meaning": "grain-producing region",
+    "context": "economy-society",
+    "frequencyRank": 176
+  },
+  {
+    "word": "養蚕",
+    "reading": "ようさん",
+    "meaning": "sericulture; silkworm culture; silkworm raising",
+    "context": "economy-society",
+    "frequencyRank": 177
+  },
+  {
+    "word": "権力",
+    "reading": "けんりょく",
+    "meaning": "(political) power; authority; influence",
+    "context": "economy-society",
+    "frequencyRank": 178
+  },
+  {
+    "word": "人権",
+    "reading": "じんけん",
+    "meaning": "human rights; civil liberties",
+    "context": "economy-society",
+    "frequencyRank": 179
+  },
+  {
+    "word": "貧困",
+    "reading": "ひんこん",
+    "meaning": "poverty; penury; need",
+    "context": "economy-society",
+    "frequencyRank": 180
+  },
+  {
+    "word": "伝承",
+    "reading": "でんしょう",
+    "meaning": "handing down (information); legend; tradition",
+    "context": "economy-society",
+    "frequencyRank": 181
+  },
+  {
+    "word": "宗教",
+    "reading": "しゅうきょう",
+    "meaning": "religion; religious affiliation; belief",
+    "context": "economy-society",
+    "frequencyRank": 182
+  },
+  {
+    "word": "宗派",
+    "reading": "しゅうは",
+    "meaning": "sect; denomination",
+    "context": "economy-society",
+    "frequencyRank": 183
+  },
+  {
+    "word": "改宗",
+    "reading": "かいしゅう",
+    "meaning": "religious conversion",
+    "context": "economy-society",
+    "frequencyRank": 184
+  },
+  {
+    "word": "衆議院",
+    "reading": "しゅうぎいん",
+    "meaning": "House of Representatives",
+    "context": "economy-society",
+    "frequencyRank": 185
+  },
+  {
+    "word": "衆知",
+    "reading": "しゅうち",
+    "meaning": "the wisdom of the many",
+    "context": "economy-society",
+    "frequencyRank": 186
+  },
+  {
+    "word": "諸国",
+    "reading": "しょこく",
+    "meaning": "various countries; various regions",
+    "context": "economy-society",
+    "frequencyRank": 187
+  },
+  {
+    "word": "諸説",
+    "reading": "しょせつ",
+    "meaning": "various opinions; various theories",
+    "context": "economy-society",
+    "frequencyRank": 188
+  },
+  {
+    "word": "聖域",
+    "reading": "せいいき",
+    "meaning": "sacred precincts; sanctuary; consecrated ground",
+    "context": "economy-society",
+    "frequencyRank": 189
+  },
+  {
+    "word": "金銭",
+    "reading": "きんせん",
+    "meaning": "money; cash",
+    "context": "economy-society",
+    "frequencyRank": 190
+  },
+  {
+    "word": "蔵書",
+    "reading": "ぞうしょ",
+    "meaning": "collection of books; (personal) library",
+    "context": "economy-society",
+    "frequencyRank": 191
+  },
+  {
+    "word": "人権宣言",
+    "reading": "じんけんせんげん",
+    "meaning": "Declaration of the Rights of Man",
+    "context": "economy-society",
+    "frequencyRank": 192
+  },
+  {
+    "word": "否決",
+    "reading": "ひけつ",
+    "meaning": "rejection; negation; voting down",
+    "context": "economy-society",
+    "frequencyRank": 193
+  },
+  {
+    "word": "党",
+    "reading": "とう",
+    "meaning": "party (political)",
+    "context": "economy-society",
+    "frequencyRank": 194
+  },
+  {
+    "word": "党派",
+    "reading": "とうは",
+    "meaning": "faction; party; clique",
+    "context": "economy-society",
+    "frequencyRank": 195
+  },
+  {
+    "word": "政党",
+    "reading": "せいとう",
+    "meaning": "political party",
+    "context": "economy-society",
+    "frequencyRank": 196
+  },
+  {
+    "word": "礼拝",
+    "reading": "れいはい",
+    "meaning": "worship (esp. Christian); (church) service",
+    "context": "economy-society",
+    "frequencyRank": 197
+  },
+  {
+    "word": "規律",
+    "reading": "きりつ",
+    "meaning": "discipline; order",
+    "context": "economy-society",
+    "frequencyRank": 198
+  },
+  {
+    "word": "幕府",
+    "reading": "ばくふ",
+    "meaning": "shogunate; bakufu",
+    "context": "economy-society",
+    "frequencyRank": 199
+  },
+  {
+    "word": "盟約",
+    "reading": "めいやく",
+    "meaning": "oath; pledge; pact",
+    "context": "economy-society",
+    "frequencyRank": 200
+  },
+  {
+    "word": "加盟国",
+    "reading": "かめいこく",
+    "meaning": "member nation; member state; signatory",
+    "context": "economy-society",
+    "frequencyRank": 201
+  },
+  {
+    "word": "連盟",
+    "reading": "れんめい",
+    "meaning": "league; federation; union",
+    "context": "economy-society",
+    "frequencyRank": 202
   }
 ]

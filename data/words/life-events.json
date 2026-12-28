@@ -1937,5 +1937,89 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "死後",
+    "reading": "しご",
+    "meaning": "after death",
+    "context": "life-events",
+    "frequencyRank": 217
+  },
+  {
+    "word": "命拾い",
+    "reading": "いのちびろい",
+    "meaning": "narrow escape from death",
+    "context": "life-events",
+    "frequencyRank": 218
+  },
+  {
+    "word": "悲運",
+    "reading": "ひうん",
+    "meaning": "sad fate; tragic doom; ill fate",
+    "context": "life-events",
+    "frequencyRank": 219
+  },
+  {
+    "word": "栄光",
+    "reading": "えいこう",
+    "meaning": "glory",
+    "context": "life-events",
+    "frequencyRank": 220
+  },
+  {
+    "word": "新卒",
+    "reading": "しんそつ",
+    "meaning": "new graduate; recent graduate",
+    "context": "life-events",
+    "frequencyRank": 221
+  },
+  {
+    "word": "遺作",
+    "reading": "いさく",
+    "meaning": "posthumous works",
+    "context": "life-events",
+    "frequencyRank": 222
+  },
+  {
+    "word": "孝行",
+    "reading": "こうこう",
+    "meaning": "filial piety",
+    "context": "life-events",
+    "frequencyRank": 223
+  },
+  {
+    "word": "忠孝",
+    "reading": "ちゅうこう",
+    "meaning": "loyalty and filial piety",
+    "context": "life-events",
+    "frequencyRank": 224
+  },
+  {
+    "word": "親不孝",
+    "reading": "おやふこう",
+    "meaning": "lack of filial piety",
+    "context": "life-events",
+    "frequencyRank": 225
+  },
+  {
+    "word": "就労",
+    "reading": "しゅうろう",
+    "meaning": "working; being employed; being hired",
+    "context": "life-events",
+    "frequencyRank": 226
+  },
+  {
+    "word": "誕生",
+    "reading": "たんじょう",
+    "meaning": "birth (of a person); nativity",
+    "context": "life-events",
+    "frequencyRank": 227
+  },
+  {
+    "word": "生誕",
+    "reading": "せいたん",
+    "meaning": "birth; nativity",
+    "context": "life-events",
+    "frequencyRank": 228
   }
 ]

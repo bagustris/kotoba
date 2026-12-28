@@ -339,5 +339,649 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "青年",
+    "reading": "せいねん",
+    "meaning": "youth; young man",
+    "context": "people-pronouns",
+    "frequencyRank": 34
+  },
+  {
+    "word": "女子",
+    "reading": "じょし",
+    "meaning": "girl; woman; women's",
+    "context": "people-pronouns",
+    "frequencyRank": 35
+  },
+  {
+    "word": "名人",
+    "reading": "めいじん",
+    "meaning": "virtuoso; master; expert",
+    "context": "people-pronouns",
+    "frequencyRank": 36
+  },
+  {
+    "word": "男子",
+    "reading": "だんし",
+    "meaning": "boy; man; men's",
+    "context": "people-pronouns",
+    "frequencyRank": 37
+  },
+  {
+    "word": "王冠",
+    "reading": "おうかん",
+    "meaning": "crown; diadem",
+    "context": "people-pronouns",
+    "frequencyRank": 38
+  },
+  {
+    "word": "国王",
+    "reading": "こくおう",
+    "meaning": "king; queen; monarch",
+    "context": "people-pronouns",
+    "frequencyRank": 39
+  },
+  {
+    "word": "船長",
+    "reading": "せんちょう",
+    "meaning": "ship's captain; skipper",
+    "context": "people-pronouns",
+    "frequencyRank": 40
+  },
+  {
+    "word": "父兄",
+    "reading": "ふけい",
+    "meaning": "guardians; parents",
+    "context": "people-pronouns",
+    "frequencyRank": 41
+  },
+  {
+    "word": "姉上",
+    "reading": "あねうえ",
+    "meaning": "older sister",
+    "context": "people-pronouns",
+    "frequencyRank": 42
+  },
+  {
+    "word": "少年",
+    "reading": "しょうねん",
+    "meaning": "boy; juvenile",
+    "context": "people-pronouns",
+    "frequencyRank": 43
+  },
+  {
+    "word": "校長",
+    "reading": "こうちょう",
+    "meaning": "principal; head teacher; headmaster",
+    "context": "people-pronouns",
+    "frequencyRank": 44
+  },
+  {
+    "word": "弱虫",
+    "reading": "よわむし",
+    "meaning": "coward; weakling; scaredy cat",
+    "context": "people-pronouns",
+    "frequencyRank": 45
+  },
+  {
+    "word": "家来",
+    "reading": "けらい",
+    "meaning": "retainer; vassal; follower",
+    "context": "people-pronouns",
+    "frequencyRank": 46
+  },
+  {
+    "word": "知人",
+    "reading": "ちじん",
+    "meaning": "friend; acquaintance",
+    "context": "people-pronouns",
+    "frequencyRank": 47
+  },
+  {
+    "word": "物知り",
+    "reading": "ものしり",
+    "meaning": "well-informed person; walking dictionary",
+    "context": "people-pronouns",
+    "frequencyRank": 48
+  },
+  {
+    "word": "委員長",
+    "reading": "いいんちょう",
+    "meaning": "chairperson (of a committee); chair; chairman",
+    "context": "people-pronouns",
+    "frequencyRank": 49
+  },
+  {
+    "word": "君主",
+    "reading": "くんしゅ",
+    "meaning": "monarch; sovereign; ruler",
+    "context": "people-pronouns",
+    "frequencyRank": 50
+  },
+  {
+    "word": "君たち",
+    "reading": "きみたち",
+    "meaning": "you (plural); all of you; you all",
+    "context": "people-pronouns",
+    "frequencyRank": 51
+  },
+  {
+    "word": "死者",
+    "reading": "ししゃ",
+    "meaning": "dead person; (the) deceased; (the) dead",
+    "context": "people-pronouns",
+    "frequencyRank": 52
+  },
+  {
+    "word": "詩人",
+    "reading": "しじん",
+    "meaning": "poet",
+    "context": "people-pronouns",
+    "frequencyRank": 53
+  },
+  {
+    "word": "学者",
+    "reading": "がくしゃ",
+    "meaning": "scholar; academic; scientist",
+    "context": "people-pronouns",
+    "frequencyRank": 54
+  },
+  {
+    "word": "勝者",
+    "reading": "しょうしゃ",
+    "meaning": "winner; victor",
+    "context": "people-pronouns",
+    "frequencyRank": 55
+  },
+  {
+    "word": "地主",
+    "reading": "じぬし",
+    "meaning": "landowner; landlord; landlady",
+    "context": "people-pronouns",
+    "frequencyRank": 56
+  },
+  {
+    "word": "人気者",
+    "reading": "にんきもの",
+    "meaning": "popular person; favorite; favourite",
+    "context": "people-pronouns",
+    "frequencyRank": 57
+  },
+  {
+    "word": "住人",
+    "reading": "じゅうにん",
+    "meaning": "dweller; inhabitant; resident",
+    "context": "people-pronouns",
+    "frequencyRank": 58
+  },
+  {
+    "word": "打者",
+    "reading": "だしゃ",
+    "meaning": "batter",
+    "context": "people-pronouns",
+    "frequencyRank": 59
+  },
+  {
+    "word": "投手",
+    "reading": "とうしゅ",
+    "meaning": "pitcher",
+    "context": "people-pronouns",
+    "frequencyRank": 60
+  },
+  {
+    "word": "学童",
+    "reading": "がくどう",
+    "meaning": "schoolchild; pupil",
+    "context": "people-pronouns",
+    "frequencyRank": 61
+  },
+  {
+    "word": "美人",
+    "reading": "びじん",
+    "meaning": "beautiful woman; (a) beauty; belle",
+    "context": "people-pronouns",
+    "frequencyRank": 62
+  },
+  {
+    "word": "人命",
+    "reading": "じんめい",
+    "meaning": "(human) life",
+    "context": "people-pronouns",
+    "frequencyRank": 63
+  },
+  {
+    "word": "勉強家",
+    "reading": "べんきょうか",
+    "meaning": "diligent student; studious person",
+    "context": "people-pronouns",
+    "frequencyRank": 64
+  },
+  {
+    "word": "旅人",
+    "reading": "たびびと",
+    "meaning": "traveller; traveler; wayfarer",
+    "context": "people-pronouns",
+    "frequencyRank": 65
+  },
+  {
+    "word": "億万長者",
+    "reading": "おくまんちょうじゃ",
+    "meaning": "billionaire; multimillionaire; very rich person",
+    "context": "people-pronouns",
+    "frequencyRank": 66
+  },
+  {
+    "word": "長官",
+    "reading": "ちょうかん",
+    "meaning": "director; head (of an agency)",
+    "context": "people-pronouns",
+    "frequencyRank": 67
+  },
+  {
+    "word": "器量",
+    "reading": "きりょう",
+    "meaning": "looks (esp. of a woman); features; facial beauty",
+    "context": "people-pronouns",
+    "frequencyRank": 68
+  },
+  {
+    "word": "泣き虫",
+    "reading": "なきむし",
+    "meaning": "crybaby; blubberer",
+    "context": "people-pronouns",
+    "frequencyRank": 69
+  },
+  {
+    "word": "芸人",
+    "reading": "げいにん",
+    "meaning": "entertainer; comedian",
+    "context": "people-pronouns",
+    "frequencyRank": 70
+  },
+  {
+    "word": "功労者",
+    "reading": "こうろうしゃ",
+    "meaning": "person who has rendered distinguished service",
+    "context": "people-pronouns",
+    "frequencyRank": 71
+  },
+  {
+    "word": "児童",
+    "reading": "じどう",
+    "meaning": "children; juvenile",
+    "context": "people-pronouns",
+    "frequencyRank": 72
+  },
+  {
+    "word": "司書",
+    "reading": "ししょ",
+    "meaning": "librarian",
+    "context": "people-pronouns",
+    "frequencyRank": 73
+  },
+  {
+    "word": "源氏",
+    "reading": "げんじ",
+    "meaning": "the Minamoto clan; Genji",
+    "context": "people-pronouns",
+    "frequencyRank": 74
+  },
+  {
+    "word": "園児",
+    "reading": "えんじ",
+    "meaning": "kindergarten pupil; kindergartener; preschooler",
+    "context": "people-pronouns",
+    "frequencyRank": 75
+  },
+  {
+    "word": "臣下",
+    "reading": "しんか",
+    "meaning": "retainer; subject; vassal",
+    "context": "people-pronouns",
+    "frequencyRank": 76
+  },
+  {
+    "word": "家臣",
+    "reading": "かしん",
+    "meaning": "vassal; retainer",
+    "context": "people-pronouns",
+    "frequencyRank": 77
+  },
+  {
+    "word": "大臣",
+    "reading": "だいじん",
+    "meaning": "cabinet minister",
+    "context": "people-pronouns",
+    "frequencyRank": 78
+  },
+  {
+    "word": "子孫",
+    "reading": "しそん",
+    "meaning": "descendant; progeny; offspring",
+    "context": "people-pronouns",
+    "frequencyRank": 79
+  },
+  {
+    "word": "達人",
+    "reading": "たつじん",
+    "meaning": "expert; master of a skill",
+    "context": "people-pronouns",
+    "frequencyRank": 80
+  },
+  {
+    "word": "努力家",
+    "reading": "どりょくか",
+    "meaning": "hard worker; hardworking person",
+    "context": "people-pronouns",
+    "frequencyRank": 81
+  },
+  {
+    "word": "博学",
+    "reading": "はくがく",
+    "meaning": "erudition; extensive learning",
+    "context": "people-pronouns",
+    "frequencyRank": 82
+  },
+  {
+    "word": "水夫",
+    "reading": "すいふ",
+    "meaning": "sailor; seaman",
+    "context": "people-pronouns",
+    "frequencyRank": 83
+  },
+  {
+    "word": "農夫",
+    "reading": "のうふ",
+    "meaning": "(male) farmer; peasant; farmhand",
+    "context": "people-pronouns",
+    "frequencyRank": 84
+  },
+  {
+    "word": "別人",
+    "reading": "べつじん",
+    "meaning": "different person; another person; someone else",
+    "context": "people-pronouns",
+    "frequencyRank": 85
+  },
+  {
+    "word": "兵隊",
+    "reading": "へいたい",
+    "meaning": "soldier; troops",
+    "context": "people-pronouns",
+    "frequencyRank": 86
+  },
+  {
+    "word": "勇者",
+    "reading": "ゆうしゃ",
+    "meaning": "hero; the brave; man of valour (valor)",
+    "context": "people-pronouns",
+    "frequencyRank": 87
+  },
+  {
+    "word": "老人",
+    "reading": "ろうじん",
+    "meaning": "old person; senior citizen; the aged",
+    "context": "people-pronouns",
+    "frequencyRank": 88
+  },
+  {
+    "word": "長老",
+    "reading": "ちょうろう",
+    "meaning": "elder; senior",
+    "context": "people-pronouns",
+    "frequencyRank": 89
+  },
+  {
+    "word": "人類",
+    "reading": "じんるい",
+    "meaning": "mankind; humanity",
+    "context": "people-pronouns",
+    "frequencyRank": 90
+  },
+  {
+    "word": "労働者",
+    "reading": "ろうどうしゃ",
+    "meaning": "worker",
+    "context": "people-pronouns",
+    "frequencyRank": 91
+  },
+  {
+    "word": "保護者",
+    "reading": "ほごしゃ",
+    "meaning": "guardian; protector; patron",
+    "context": "people-pronouns",
+    "frequencyRank": 92
+  },
+  {
+    "word": "故人",
+    "reading": "こじん",
+    "meaning": "the deceased; the departed",
+    "context": "people-pronouns",
+    "frequencyRank": 93
+  },
+  {
+    "word": "力士",
+    "reading": "りきし",
+    "meaning": "sumo wrestler; rikishi",
+    "context": "people-pronouns",
+    "frequencyRank": 94
+  },
+  {
+    "word": "保育士",
+    "reading": "ほいくし",
+    "meaning": "nursery school teacher; childcare worker",
+    "context": "people-pronouns",
+    "frequencyRank": 95
+  },
+  {
+    "word": "妻子",
+    "reading": "さいし",
+    "meaning": "wife and children",
+    "context": "people-pronouns",
+    "frequencyRank": 96
+  },
+  {
+    "word": "夫妻",
+    "reading": "ふさい",
+    "meaning": "husband and wife; married couple",
+    "context": "people-pronouns",
+    "frequencyRank": 97
+  },
+  {
+    "word": "祖先",
+    "reading": "そせん",
+    "meaning": "ancestor",
+    "context": "people-pronouns",
+    "frequencyRank": 98
+  },
+  {
+    "word": "総理大臣",
+    "reading": "そうりだいじん",
+    "meaning": "prime minister; premier",
+    "context": "people-pronouns",
+    "frequencyRank": 99
+  },
+  {
+    "word": "証人",
+    "reading": "しょうにん",
+    "meaning": "witness",
+    "context": "people-pronouns",
+    "frequencyRank": 100
+  },
+  {
+    "word": "消防士",
+    "reading": "しょうぼうし",
+    "meaning": "firefighter; fireman",
+    "context": "people-pronouns",
+    "frequencyRank": 101
+  },
+  {
+    "word": "新婦",
+    "reading": "しんぷ",
+    "meaning": "bride",
+    "context": "people-pronouns",
+    "frequencyRank": 102
+  },
+  {
+    "word": "武士",
+    "reading": "ぶし",
+    "meaning": "samurai; warrior",
+    "context": "people-pronouns",
+    "frequencyRank": 103
+  },
+  {
+    "word": "恩人",
+    "reading": "おんじん",
+    "meaning": "benefactor; patron",
+    "context": "people-pronouns",
+    "frequencyRank": 104
+  },
+  {
+    "word": "容疑者",
+    "reading": "ようぎしゃ",
+    "meaning": "suspect",
+    "context": "people-pronouns",
+    "frequencyRank": 105
+  },
+  {
+    "word": "我",
+    "reading": "われ",
+    "meaning": "I; me",
+    "context": "people-pronouns",
+    "frequencyRank": 106
+  },
+  {
+    "word": "我々",
+    "reading": "われわれ",
+    "meaning": "we",
+    "context": "people-pronouns",
+    "frequencyRank": 107
+  },
+  {
+    "word": "宇宙人",
+    "reading": "うちゅうじん",
+    "meaning": "space alien; alien; extraterrestrial being",
+    "context": "people-pronouns",
+    "frequencyRank": 108
+  },
+  {
+    "word": "皇子",
+    "reading": "おうじ",
+    "meaning": "imperial prince",
+    "context": "people-pronouns",
+    "frequencyRank": 109
+  },
+  {
+    "word": "天皇",
+    "reading": "てんのう",
+    "meaning": "Emperor of Japan",
+    "context": "people-pronouns",
+    "frequencyRank": 110
+  },
+  {
+    "word": "策士",
+    "reading": "さくし",
+    "meaning": "tactician; schemer; intriguer",
+    "context": "people-pronouns",
+    "frequencyRank": 111
+  },
+  {
+    "word": "皇后",
+    "reading": "こうごう",
+    "meaning": "empress (consort)",
+    "context": "people-pronouns",
+    "frequencyRank": 112
+  },
+  {
+    "word": "皇太后",
+    "reading": "こうたいごう",
+    "meaning": "Empress Dowager; Queen Mother",
+    "context": "people-pronouns",
+    "frequencyRank": 113
+  },
+  {
+    "word": "将軍",
+    "reading": "しょうぐん",
+    "meaning": "general",
+    "context": "people-pronouns",
+    "frequencyRank": 114
+  },
+  {
+    "word": "署長",
+    "reading": "しょちょう",
+    "meaning": "chief (of police); head (of office)",
+    "context": "people-pronouns",
+    "frequencyRank": 115
+  },
+  {
+    "word": "善人",
+    "reading": "ぜんにん",
+    "meaning": "good person; virtuous person",
+    "context": "people-pronouns",
+    "frequencyRank": 116
+  },
+  {
+    "word": "班長",
+    "reading": "はんちょう",
+    "meaning": "squad leader; group leader; team leader",
+    "context": "people-pronouns",
+    "frequencyRank": 117
+  },
+  {
+    "word": "著者",
+    "reading": "ちょしゃ",
+    "meaning": "author; writer",
+    "context": "people-pronouns",
+    "frequencyRank": 118
+  },
+  {
+    "word": "秘書",
+    "reading": "ひしょ",
+    "meaning": "(private) secretary",
+    "context": "people-pronouns",
+    "frequencyRank": 119
+  },
+  {
+    "word": "俳人",
+    "reading": "はいじん",
+    "meaning": "haiku poet",
+    "context": "people-pronouns",
+    "frequencyRank": 120
+  },
+  {
+    "word": "陛下",
+    "reading": "へいか",
+    "meaning": "Your Majesty; His Majesty; Her Majesty",
+    "context": "people-pronouns",
+    "frequencyRank": 121
+  },
+  {
+    "word": "女王陛下",
+    "reading": "じょおうへいか",
+    "meaning": "Her Majesty the Queen",
+    "context": "people-pronouns",
+    "frequencyRank": 122
+  },
+  {
+    "word": "国王陛下",
+    "reading": "こくおうへいか",
+    "meaning": "His Majesty the King",
+    "context": "people-pronouns",
+    "frequencyRank": 123
+  },
+  {
+    "word": "女優",
+    "reading": "じょゆう",
+    "meaning": "actress; female actor",
+    "context": "people-pronouns",
+    "frequencyRank": 124
+  },
+  {
+    "word": "幼児",
+    "reading": "ようじ",
+    "meaning": "young child; toddler",
+    "context": "people-pronouns",
+    "frequencyRank": 125
   }
 ]

@@ -1643,5 +1643,19 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "昼食",
+    "reading": "ちゅうしょく",
+    "meaning": "lunch; midday meal",
+    "context": "restaurant",
+    "frequencyRank": 188
+  },
+  {
+    "word": "飲食店",
+    "reading": "いんしょくてん",
+    "meaning": "restaurant",
+    "context": "restaurant",
+    "frequencyRank": 189
   }
 ]

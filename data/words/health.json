@@ -3113,5 +3113,628 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "左足",
+    "reading": "ひだりあし",
+    "meaning": "left foot",
+    "context": "health",
+    "frequencyRank": 346
+  },
+  {
+    "word": "右手",
+    "reading": "みぎて",
+    "meaning": "right hand",
+    "context": "health",
+    "frequencyRank": 347
+  },
+  {
+    "word": "力持ち",
+    "reading": "ちからもち",
+    "meaning": "muscleman; strong man",
+    "context": "health",
+    "frequencyRank": 348
+  },
+  {
+    "word": "足跡",
+    "reading": "あしあと",
+    "meaning": "footprints",
+    "context": "health",
+    "frequencyRank": 349
+  },
+  {
+    "word": "耳たぶ",
+    "reading": "みみたぶ",
+    "meaning": "earlobe",
+    "context": "health",
+    "frequencyRank": 350
+  },
+  {
+    "word": "口紅",
+    "reading": "くちべに",
+    "meaning": "lipstick",
+    "context": "health",
+    "frequencyRank": 351
+  },
+  {
+    "word": "目つき",
+    "reading": "めつき",
+    "meaning": "look (in someone's eyes); eyes",
+    "context": "health",
+    "frequencyRank": 352
+  },
+  {
+    "word": "怪力",
+    "reading": "かいりき",
+    "meaning": "superhuman strength",
+    "context": "health",
+    "frequencyRank": 353
+  },
+  {
+    "word": "体つき",
+    "reading": "からだつき",
+    "meaning": "body build; figure",
+    "context": "health",
+    "frequencyRank": 354
+  },
+  {
+    "word": "肉体",
+    "reading": "にくたい",
+    "meaning": "the body; the flesh; the outer man",
+    "context": "health",
+    "frequencyRank": 355
+  },
+  {
+    "word": "筋肉",
+    "reading": "きんにく",
+    "meaning": "muscle",
+    "context": "health",
+    "frequencyRank": 356
+  },
+  {
+    "word": "耳鳴り",
+    "reading": "みみなり",
+    "meaning": "tinnitus; ringing in the ears",
+    "context": "health",
+    "frequencyRank": 357
+  },
+  {
+    "word": "顔面",
+    "reading": "がんめん",
+    "meaning": "face (of person)",
+    "context": "health",
+    "frequencyRank": 358
+  },
+  {
+    "word": "頭上",
+    "reading": "ずじょう",
+    "meaning": "overhead; above one's head; high in the sky",
+    "context": "health",
+    "frequencyRank": 359
+  },
+  {
+    "word": "顔つき",
+    "reading": "かおつき",
+    "meaning": "(outward) looks; features; face",
+    "context": "health",
+    "frequencyRank": 360
+  },
+  {
+    "word": "石頭",
+    "reading": "いしあたま",
+    "meaning": "obstinate person; stubbornness; pigheadedness",
+    "context": "health",
+    "frequencyRank": 361
+  },
+  {
+    "word": "心臓",
+    "reading": "しんぞう",
+    "meaning": "heart",
+    "context": "health",
+    "frequencyRank": 362
+  },
+  {
+    "word": "黒目",
+    "reading": "くろめ",
+    "meaning": "pupil and iris of the eye",
+    "context": "health",
+    "frequencyRank": 363
+  },
+  {
+    "word": "顔色",
+    "reading": "かおいろ",
+    "meaning": "complexion; skin tone; skin colour",
+    "context": "health",
+    "frequencyRank": 364
+  },
+  {
+    "word": "発育",
+    "reading": "はついく",
+    "meaning": "(physical) growth; development",
+    "context": "health",
+    "frequencyRank": 365
+  },
+  {
+    "word": "医薬品",
+    "reading": "いやくひん",
+    "meaning": "medical and pharmaceutical products; drugs",
+    "context": "health",
+    "frequencyRank": 366
+  },
+  {
+    "word": "飲酒",
+    "reading": "いんしゅ",
+    "meaning": "drinking alcohol",
+    "context": "health",
+    "frequencyRank": 367
+  },
+  {
+    "word": "横顔",
+    "reading": "よこがお",
+    "meaning": "profile; face in profile",
+    "context": "health",
+    "frequencyRank": 368
+  },
+  {
+    "word": "出血",
+    "reading": "しゅっけつ",
+    "meaning": "bleeding; haemorrhage; hemorrhage",
+    "context": "health",
+    "frequencyRank": 369
+  },
+  {
+    "word": "血管",
+    "reading": "けっかん",
+    "meaning": "blood vessel; vein",
+    "context": "health",
+    "frequencyRank": 370
+  },
+  {
+    "word": "親指",
+    "reading": "おやゆび",
+    "meaning": "thumb",
+    "context": "health",
+    "frequencyRank": 371
+  },
+  {
+    "word": "消化",
+    "reading": "しょうか",
+    "meaning": "digestion (of food)",
+    "context": "health",
+    "frequencyRank": 372
+  },
+  {
+    "word": "休息",
+    "reading": "きゅうそく",
+    "meaning": "rest; relief; relaxation",
+    "context": "health",
+    "frequencyRank": 373
+  },
+  {
+    "word": "手相",
+    "reading": "てそう",
+    "meaning": "lines of the palm (in palm reading)",
+    "context": "health",
+    "frequencyRank": 374
+  },
+  {
+    "word": "ため息",
+    "reading": "ためいき",
+    "meaning": "sigh",
+    "context": "health",
+    "frequencyRank": 375
+  },
+  {
+    "word": "湯気",
+    "reading": "ゆげ",
+    "meaning": "steam; vapour; vapor",
+    "context": "health",
+    "frequencyRank": 376
+  },
+  {
+    "word": "鼻血",
+    "reading": "はなぢ",
+    "meaning": "nosebleed",
+    "context": "health",
+    "frequencyRank": 377
+  },
+  {
+    "word": "目鼻",
+    "reading": "めはな",
+    "meaning": "eyes and nose",
+    "context": "health",
+    "frequencyRank": 378
+  },
+  {
+    "word": "病",
+    "reading": "やまい",
+    "meaning": "illness; disease",
+    "context": "health",
+    "frequencyRank": 379
+  },
+  {
+    "word": "薬品",
+    "reading": "やくひん",
+    "meaning": "medicine; drug",
+    "context": "health",
+    "frequencyRank": 380
+  },
+  {
+    "word": "目薬",
+    "reading": "めぐすり",
+    "meaning": "eye drops; eyewash",
+    "context": "health",
+    "frequencyRank": 381
+  },
+  {
+    "word": "白衣",
+    "reading": "はくい",
+    "meaning": "white coat; lab coat",
+    "context": "health",
+    "frequencyRank": 382
+  },
+  {
+    "word": "塩分",
+    "reading": "えんぶん",
+    "meaning": "salt; salt content; amount of salt",
+    "context": "health",
+    "frequencyRank": 383
+  },
+  {
+    "word": "消化器官",
+    "reading": "しょうかきかん",
+    "meaning": "digestive organ",
+    "context": "health",
+    "frequencyRank": 384
+  },
+  {
+    "word": "管",
+    "reading": "くだ",
+    "meaning": "pipe; tube",
+    "context": "health",
+    "frequencyRank": 385
+  },
+  {
+    "word": "健全",
+    "reading": "けんぜん",
+    "meaning": "healthy; sound; wholesome",
+    "context": "health",
+    "frequencyRank": 386
+  },
+  {
+    "word": "健康食品",
+    "reading": "けんこうしょくひん",
+    "meaning": "health foods",
+    "context": "health",
+    "frequencyRank": 387
+  },
+  {
+    "word": "不健康",
+    "reading": "ふけんこう",
+    "meaning": "poor health; ill health; unhealthy",
+    "context": "health",
+    "frequencyRank": 388
+  },
+  {
+    "word": "小康",
+    "reading": "しょうこう",
+    "meaning": "lull; temporary improvement (in illness)",
+    "context": "health",
+    "frequencyRank": 389
+  },
+  {
+    "word": "副作用",
+    "reading": "ふくさよう",
+    "meaning": "side effect; adverse reaction",
+    "context": "health",
+    "frequencyRank": 390
+  },
+  {
+    "word": "養分",
+    "reading": "ようぶん",
+    "meaning": "nutrient; nourishment",
+    "context": "health",
+    "frequencyRank": 391
+  },
+  {
+    "word": "水浴び",
+    "reading": "みずあび",
+    "meaning": "bathing (in cold water); showering",
+    "context": "health",
+    "frequencyRank": 392
+  },
+  {
+    "word": "血液",
+    "reading": "けつえき",
+    "meaning": "blood (medical term)",
+    "context": "health",
+    "frequencyRank": 393
+  },
+  {
+    "word": "応急手当",
+    "reading": "おうきゅうてあて",
+    "meaning": "first-aid (treatment)",
+    "context": "health",
+    "frequencyRank": 394
+  },
+  {
+    "word": "眼球",
+    "reading": "がんきゅう",
+    "meaning": "eyeball",
+    "context": "health",
+    "frequencyRank": 395
+  },
+  {
+    "word": "近眼",
+    "reading": "きんがん",
+    "meaning": "nearsightedness; shortsightedness; myopia",
+    "context": "health",
+    "frequencyRank": 396
+  },
+  {
+    "word": "衛生",
+    "reading": "えいせい",
+    "meaning": "hygiene; sanitation; cleanliness",
+    "context": "health",
+    "frequencyRank": 397
+  },
+  {
+    "word": "検温",
+    "reading": "けんおん",
+    "meaning": "taking someone's temperature; thermometry",
+    "context": "health",
+    "frequencyRank": 398
+  },
+  {
+    "word": "血液型",
+    "reading": "けつえきがた",
+    "meaning": "blood type; blood group",
+    "context": "health",
+    "frequencyRank": 399
+  },
+  {
+    "word": "清潔",
+    "reading": "せいけつ",
+    "meaning": "clean; hygienic; sanitary",
+    "context": "health",
+    "frequencyRank": 400
+  },
+  {
+    "word": "不潔",
+    "reading": "ふけつ",
+    "meaning": "unclean; dirty; unsanitary",
+    "context": "health",
+    "frequencyRank": 401
+  },
+  {
+    "word": "毒",
+    "reading": "どく",
+    "meaning": "poison; toxicant; venom",
+    "context": "health",
+    "frequencyRank": 402
+  },
+  {
+    "word": "毒薬",
+    "reading": "どくやく",
+    "meaning": "poison",
+    "context": "health",
+    "frequencyRank": 403
+  },
+  {
+    "word": "消毒",
+    "reading": "しょうどく",
+    "meaning": "disinfection; sterilization; sterilisation",
+    "context": "health",
+    "frequencyRank": 404
+  },
+  {
+    "word": "回復",
+    "reading": "かいふく",
+    "meaning": "restoration; recovery; rehabilitation",
+    "context": "health",
+    "frequencyRank": 405
+  },
+  {
+    "word": "輸血",
+    "reading": "ゆけつ",
+    "meaning": "blood transfusion",
+    "context": "health",
+    "frequencyRank": 406
+  },
+  {
+    "word": "脈",
+    "reading": "みゃく",
+    "meaning": "pulse",
+    "context": "health",
+    "frequencyRank": 407
+  },
+  {
+    "word": "胃液",
+    "reading": "いえき",
+    "meaning": "gastric juice",
+    "context": "health",
+    "frequencyRank": 408
+  },
+  {
+    "word": "胃腸薬",
+    "reading": "いちょうやく",
+    "meaning": "digestive medicine",
+    "context": "health",
+    "frequencyRank": 409
+  },
+  {
+    "word": "深呼吸",
+    "reading": "しんこきゅう",
+    "meaning": "deep breath",
+    "context": "health",
+    "frequencyRank": 410
+  },
+  {
+    "word": "看病",
+    "reading": "かんびょう",
+    "meaning": "nursing (a patient)",
+    "context": "health",
+    "frequencyRank": 411
+  },
+  {
+    "word": "胸部",
+    "reading": "きょうぶ",
+    "meaning": "chest; breast",
+    "context": "health",
+    "frequencyRank": 412
+  },
+  {
+    "word": "正座",
+    "reading": "せいざ",
+    "meaning": "seiza",
+    "context": "health",
+    "frequencyRank": 413
+  },
+  {
+    "word": "呼吸",
+    "reading": "こきゅう",
+    "meaning": "breathing; respiration",
+    "context": "health",
+    "frequencyRank": 414
+  },
+  {
+    "word": "骨",
+    "reading": "ほね",
+    "meaning": "bone",
+    "context": "health",
+    "frequencyRank": 415
+  },
+  {
+    "word": "骨組み",
+    "reading": "ほねぐみ",
+    "meaning": "skeletal frame; skeleton; build",
+    "context": "health",
+    "frequencyRank": 416
+  },
+  {
+    "word": "筋骨",
+    "reading": "きんこつ",
+    "meaning": "muscles and bones; body build; physique",
+    "context": "health",
+    "frequencyRank": 417
+  },
+  {
+    "word": "姿勢",
+    "reading": "しせい",
+    "meaning": "posture; pose; position",
+    "context": "health",
+    "frequencyRank": 418
+  },
+  {
+    "word": "視力",
+    "reading": "しりょく",
+    "meaning": "eyesight; vision; visual acuity",
+    "context": "health",
+    "frequencyRank": 419
+  },
+  {
+    "word": "近視",
+    "reading": "きんし",
+    "meaning": "myopia; shortsightedness; nearsightedness",
+    "context": "health",
+    "frequencyRank": 420
+  },
+  {
+    "word": "傷病",
+    "reading": "しょうびょう",
+    "meaning": "injuries and sickness; wounds and illness",
+    "context": "health",
+    "frequencyRank": 421
+  },
+  {
+    "word": "軽傷",
+    "reading": "けいしょう",
+    "meaning": "minor injury",
+    "context": "health",
+    "frequencyRank": 422
+  },
+  {
+    "word": "内臓",
+    "reading": "ないぞう",
+    "meaning": "internal organs; viscera",
+    "context": "health",
+    "frequencyRank": 423
+  },
+  {
+    "word": "脳波",
+    "reading": "のうは",
+    "meaning": "brain waves",
+    "context": "health",
+    "frequencyRank": 424
+  },
+  {
+    "word": "頭脳",
+    "reading": "ずのう",
+    "meaning": "head; brains",
+    "context": "health",
+    "frequencyRank": 425
+  },
+  {
+    "word": "腸",
+    "reading": "ちょう",
+    "meaning": "intestine; bowel",
+    "context": "health",
+    "frequencyRank": 426
+  },
+  {
+    "word": "腸液",
+    "reading": "ちょうえき",
+    "meaning": "intestinal fluids (juices)",
+    "context": "health",
+    "frequencyRank": 427
+  },
+  {
+    "word": "胃腸",
+    "reading": "いちょう",
+    "meaning": "stomach and intestines; gastrointestinal tract",
+    "context": "health",
+    "frequencyRank": 428
+  },
+  {
+    "word": "糖分",
+    "reading": "とうぶん",
+    "meaning": "amount of sugar; sugar content",
+    "context": "health",
+    "frequencyRank": 429
+  },
+  {
+    "word": "背比べ",
+    "reading": "せいくらべ",
+    "meaning": "comparing heights; comparison of statures",
+    "context": "health",
+    "frequencyRank": 430
+  },
+  {
+    "word": "肺",
+    "reading": "はい",
+    "meaning": "lung",
+    "context": "health",
+    "frequencyRank": 431
+  },
+  {
+    "word": "肺活量",
+    "reading": "はいかつりょう",
+    "meaning": "lung capacity; breathing capacity",
+    "context": "health",
+    "frequencyRank": 432
+  },
+  {
+    "word": "肺呼吸",
+    "reading": "はいこきゅう",
+    "meaning": "pulmonary respiration",
+    "context": "health",
+    "frequencyRank": 433
+  },
+  {
+    "word": "乳",
+    "reading": "ちち",
+    "meaning": "milk; breast",
+    "context": "health",
+    "frequencyRank": 434
   }
 ]

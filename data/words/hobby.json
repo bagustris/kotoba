@@ -2286,5 +2286,404 @@
     "tags": [
       "dekiru-nihongo"
     ]
+  },
+  {
+    "word": "口笛",
+    "reading": "くちぶえ",
+    "meaning": "whistle",
+    "context": "hobby",
+    "frequencyRank": 235
+  },
+  {
+    "word": "魚釣り",
+    "reading": "さかなつり",
+    "meaning": "catching fish; fishing",
+    "context": "hobby",
+    "frequencyRank": 236
+  },
+  {
+    "word": "木馬",
+    "reading": "もくば",
+    "meaning": "wooden horse; rocking horse",
+    "context": "hobby",
+    "frequencyRank": 237
+  },
+  {
+    "word": "行進",
+    "reading": "こうしん",
+    "meaning": "march; parade",
+    "context": "hobby",
+    "frequencyRank": 238
+  },
+  {
+    "word": "力走",
+    "reading": "りきそう",
+    "meaning": "sprinting; running as fast as one can",
+    "context": "hobby",
+    "frequencyRank": 239
+  },
+  {
+    "word": "歌声",
+    "reading": "うたごえ",
+    "meaning": "singing voice; (sound of) singing",
+    "context": "hobby",
+    "frequencyRank": 240
+  },
+  {
+    "word": "合唱",
+    "reading": "がっしょう",
+    "meaning": "singing together; singing in union; chorus",
+    "context": "hobby",
+    "frequencyRank": 241
+  },
+  {
+    "word": "台本",
+    "reading": "だいほん",
+    "meaning": "script; libretto; scenario",
+    "context": "hobby",
+    "frequencyRank": 242
+  },
+  {
+    "word": "汽笛",
+    "reading": "きてき",
+    "meaning": "steam whistle",
+    "context": "hobby",
+    "frequencyRank": 243
+  },
+  {
+    "word": "弓道",
+    "reading": "きゅうどう",
+    "meaning": "kyūdō; kyudo; Japanese archery",
+    "context": "hobby",
+    "frequencyRank": 244
+  },
+  {
+    "word": "横転",
+    "reading": "おうてん",
+    "meaning": "toppling sideways; turning sideways",
+    "context": "hobby",
+    "frequencyRank": 245
+  },
+  {
+    "word": "平泳ぎ",
+    "reading": "ひらおよぎ",
+    "meaning": "breaststroke (swimming)",
+    "context": "hobby",
+    "frequencyRank": 246
+  },
+  {
+    "word": "名曲",
+    "reading": "めいきょく",
+    "meaning": "famous piece of music; excellent song",
+    "context": "hobby",
+    "frequencyRank": 247
+  },
+  {
+    "word": "決勝",
+    "reading": "けっしょう",
+    "meaning": "decision of a contest",
+    "context": "hobby",
+    "frequencyRank": 248
+  },
+  {
+    "word": "守備",
+    "reading": "しゅび",
+    "meaning": "defense; defence",
+    "context": "hobby",
+    "frequencyRank": 249
+  },
+  {
+    "word": "打球",
+    "reading": "だきゅう",
+    "meaning": "hitting (a ball with a bat, racket, golf club, etc.)",
+    "context": "hobby",
+    "frequencyRank": 250
+  },
+  {
+    "word": "着地",
+    "reading": "ちゃくち",
+    "meaning": "landing (on the ground)",
+    "context": "hobby",
+    "frequencyRank": 251
+  },
+  {
+    "word": "草笛",
+    "reading": "くさぶえ",
+    "meaning": "reed pipe",
+    "context": "hobby",
+    "frequencyRank": 252
+  },
+  {
+    "word": "投球",
+    "reading": "とうきゅう",
+    "meaning": "pitching; throwing a ball; bowling (in cricket)",
+    "context": "hobby",
+    "frequencyRank": 253
+  },
+  {
+    "word": "反転",
+    "reading": "はんてん",
+    "meaning": "reversal; turning over",
+    "context": "hobby",
+    "frequencyRank": 254
+  },
+  {
+    "word": "福の神",
+    "reading": "ふくのかみ",
+    "meaning": "god of fortune; god of wealth",
+    "context": "hobby",
+    "frequencyRank": 255
+  },
+  {
+    "word": "福引",
+    "reading": "ふくびき",
+    "meaning": "lottery; tombola; drawing",
+    "context": "hobby",
+    "frequencyRank": 256
+  },
+  {
+    "word": "図案",
+    "reading": "ずあん",
+    "meaning": "design; sketch",
+    "context": "hobby",
+    "frequencyRank": 257
+  },
+  {
+    "word": "競馬",
+    "reading": "けいば",
+    "meaning": "horse racing",
+    "context": "hobby",
+    "frequencyRank": 258
+  },
+  {
+    "word": "特訓",
+    "reading": "とっくん",
+    "meaning": "special training; intensive training",
+    "context": "hobby",
+    "frequencyRank": 259
+  },
+  {
+    "word": "軍配",
+    "reading": "ぐんばい",
+    "meaning": "gourd-shaped war fan",
+    "context": "hobby",
+    "frequencyRank": 260
+  },
+  {
+    "word": "園芸",
+    "reading": "えんげい",
+    "meaning": "horticulture; gardening",
+    "context": "hobby",
+    "frequencyRank": 261
+  },
+  {
+    "word": "手芸",
+    "reading": "しゅげい",
+    "meaning": "handicrafts",
+    "context": "hobby",
+    "frequencyRank": 262
+  },
+  {
+    "word": "種目",
+    "reading": "しゅもく",
+    "meaning": "event (in sports); item",
+    "context": "hobby",
+    "frequencyRank": 263
+  },
+  {
+    "word": "福笑い",
+    "reading": "ふくわらい",
+    "meaning": "fukuwarai",
+    "context": "hobby",
+    "frequencyRank": 264
+  },
+  {
+    "word": "縄跳び",
+    "reading": "なわとび",
+    "meaning": "skipping rope; jump rope",
+    "context": "hobby",
+    "frequencyRank": 265
+  },
+  {
+    "word": "対戦",
+    "reading": "たいせん",
+    "meaning": "fighting (against); taking on (an opponent)",
+    "context": "hobby",
+    "frequencyRank": 266
+  },
+  {
+    "word": "楽隊",
+    "reading": "がくたい",
+    "meaning": "band; orchestra",
+    "context": "hobby",
+    "frequencyRank": 267
+  },
+  {
+    "word": "徒競走",
+    "reading": "ときょうそう",
+    "meaning": "foot race",
+    "context": "hobby",
+    "frequencyRank": 268
+  },
+  {
+    "word": "海水浴",
+    "reading": "かいすいよく",
+    "meaning": "swimming in the ocean; sea bathing",
+    "context": "hobby",
+    "frequencyRank": 269
+  },
+  {
+    "word": "輪唱",
+    "reading": "りんしょう",
+    "meaning": "singing in a round; canon",
+    "context": "hobby",
+    "frequencyRank": 270
+  },
+  {
+    "word": "公演",
+    "reading": "こうえん",
+    "meaning": "public performance",
+    "context": "hobby",
+    "frequencyRank": 271
+  },
+  {
+    "word": "護身術",
+    "reading": "ごしんじゅつ",
+    "meaning": "art of self-defense",
+    "context": "hobby",
+    "frequencyRank": 272
+  },
+  {
+    "word": "競技",
+    "reading": "きょうぎ",
+    "meaning": "(sports) event; competition",
+    "context": "hobby",
+    "frequencyRank": 273
+  },
+  {
+    "word": "持久走",
+    "reading": "じきゅうそう",
+    "meaning": "long-distance running (in PE)",
+    "context": "hobby",
+    "frequencyRank": 274
+  },
+  {
+    "word": "採集",
+    "reading": "さいしゅう",
+    "meaning": "collecting; gathering",
+    "context": "hobby",
+    "frequencyRank": 275
+  },
+  {
+    "word": "準決勝",
+    "reading": "じゅんけっしょう",
+    "meaning": "semifinal",
+    "context": "hobby",
+    "frequencyRank": 276
+  },
+  {
+    "word": "序曲",
+    "reading": "じょきょく",
+    "meaning": "overture; prelude",
+    "context": "hobby",
+    "frequencyRank": 277
+  },
+  {
+    "word": "反則",
+    "reading": "はんそく",
+    "meaning": "foul; breaking the rules",
+    "context": "hobby",
+    "frequencyRank": 278
+  },
+  {
+    "word": "延長戦",
+    "reading": "えんちょうせん",
+    "meaning": "extended game; overtime; extra time",
+    "context": "hobby",
+    "frequencyRank": 279
+  },
+  {
+    "word": "劇",
+    "reading": "げき",
+    "meaning": "drama; play",
+    "context": "hobby",
+    "frequencyRank": 280
+  },
+  {
+    "word": "着物姿",
+    "reading": "きものすがた",
+    "meaning": "dressed in a kimono",
+    "context": "hobby",
+    "frequencyRank": 281
+  },
+  {
+    "word": "歌詞",
+    "reading": "かし",
+    "meaning": "song lyrics; words of a song; libretto",
+    "context": "hobby",
+    "frequencyRank": 282
+  },
+  {
+    "word": "射的",
+    "reading": "しゃてき",
+    "meaning": "target practice; marksmanship",
+    "context": "hobby",
+    "frequencyRank": 283
+  },
+  {
+    "word": "探検",
+    "reading": "たんけん",
+    "meaning": "exploration; expedition",
+    "context": "hobby",
+    "frequencyRank": 284
+  },
+  {
+    "word": "舌打ち",
+    "reading": "したうち",
+    "meaning": "clicking one's tongue; tut-tut",
+    "context": "hobby",
+    "frequencyRank": 285
+  },
+  {
+    "word": "合奏",
+    "reading": "がっそう",
+    "meaning": "ensemble; concert",
+    "context": "hobby",
+    "frequencyRank": 286
+  },
+  {
+    "word": "間奏",
+    "reading": "かんそう",
+    "meaning": "interlude; intermezzo",
+    "context": "hobby",
+    "frequencyRank": 287
+  },
+  {
+    "word": "創作",
+    "reading": "そうさく",
+    "meaning": "creation; production; creative work",
+    "context": "hobby",
+    "frequencyRank": 288
+  },
+  {
+    "word": "宙返り",
+    "reading": "ちゅうがえり",
+    "meaning": "somersault; looping-the-loop",
+    "context": "hobby",
+    "frequencyRank": 289
+  },
+  {
+    "word": "宙づり",
+    "reading": "ちゅうづり",
+    "meaning": "hanging in midair; suspended in midair",
+    "context": "hobby",
+    "frequencyRank": 290
+  },
+  {
+    "word": "棒立ち",
+    "reading": "ぼうだち",
+    "meaning": "standing upright; standing bolt upright; rearing",
+    "context": "hobby",
+    "frequencyRank": 291
   }
 ]
