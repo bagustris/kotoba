@@ -13,9 +13,15 @@ source of truth for the app version.
 ## [Unreleased]
 
 ### Added
-- 1,698 words met in elementary-school kanji study (grades 1-6), spread over the
+- 1,690 words met in elementary-school kanji study (grades 1-6), spread over the
   existing contexts. Readings and meanings are from JMdict. They have no example
   sentences yet, so they appear in word-only Reading and Meaning.
+
+### Fixed
+- Meaning questions no longer offer a wrong option that shares a meaning with the
+  correct answer ("duty; obligation" for 義務 "duty; obligation; responsibility").
+- Study now picks a context with enough new words to fill the round, instead of
+  the first one with any new word left.
 
 ## [2026-12-24.1]
 

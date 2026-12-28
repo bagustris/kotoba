@@ -9,9 +9,10 @@
 //
 // Flow: DistractorGenerator.generate(question, itemList)
 //         -> build candidate pool (every other item's readings, excluding
-//            the correct answer), tagging each candidate with how many
-//            times this learner has actually picked that reading wrong for
-//            this question before (ProgressManager.getConfusions)
+//            the correct answer and any that share a gloss with it), tagging
+//            each candidate with how many times this learner has actually
+//            picked that reading wrong for this question before
+//            (ProgressManager.getConfusions)
 //         -> SimilarityFeatures.compute(question, candidate) per candidate
 //         -> config.strategy.score(features, config)
 //         -> rank candidates
@@ -28,6 +29,24 @@ const DistractorGenerator = (() => {
     return entry.word ?? entry.sentence;
   }
 
+  // An answer can list alternatives ("duty; obligation"), and a candidate that
+  // shares any of them is a correct answer too. Splits an answer into those
+  // alternatives, dropping case, bracketed notes and a leading article/"to".
+  // Kana readings rarely have separators, so for them this is in effect an
+  // exact comparison.
+  const glossCache = new Map();
+
+  function answerGlosses(answer) {
+    let glosses = glossCache.get(answer);
+    if (!glosses) {
+      glosses = answer.toLowerCase().replace(/[(（][^)）]*[)）]/g, '').split(/[;,/]/)
+        .map((part) => part.trim().replace(/^(to be|to|an?|the) /, '').replace(/[.!]$/, ''))
+        .filter(Boolean);
+      glossCache.set(answer, glosses);
+    }
+    return glosses;
+  }
+
   // Every reading of every other item is a candidate, tagged with its
   // source item's metadata so SimilarityFeatures can compare against it,
   // plus how many times this learner has mistakenly picked that exact
@@ -40,11 +59,13 @@ const DistractorGenerator = (() => {
   // this question yet.
   function buildCandidatePool(question, itemList, confusions) {
     const candidates = [];
+    const correct = new Set(answerGlosses(question.reading));
     itemList.forEach((entry) => {
       const text = itemText(entry);
       if (text === question.text) return;
       entry.readings.forEach((reading) => {
         if (reading === question.reading) return;
+        if (answerGlosses(reading).some((gloss) => correct.has(gloss))) return;
         candidates.push({
           text,
           reading,

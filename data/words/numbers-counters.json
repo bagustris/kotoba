@@ -832,325 +832,304 @@
     "frequencyRank": 85
   },
   {
-    "word": "百点",
-    "reading": "ひゃくてん",
-    "meaning": "hundred points; perfect mark",
-    "context": "numbers-counters",
-    "frequencyRank": 86
-  },
-  {
     "word": "引き算",
     "reading": "ひきざん",
     "meaning": "subtraction",
     "context": "numbers-counters",
-    "frequencyRank": 87
+    "frequencyRank": 86
   },
   {
     "word": "一万円",
     "reading": "いちまんえん",
     "meaning": "10,000 yen",
     "context": "numbers-counters",
-    "frequencyRank": 88
+    "frequencyRank": 87
   },
   {
     "word": "万里",
     "reading": "ばんり",
     "meaning": "thousands of miles",
     "context": "numbers-counters",
-    "frequencyRank": 89
-  },
-  {
-    "word": "三角形",
-    "reading": "さんかくけい",
-    "meaning": "triangle",
-    "context": "numbers-counters",
-    "frequencyRank": 90
+    "frequencyRank": 88
   },
   {
     "word": "直角",
     "reading": "ちょっかく",
     "meaning": "right angle",
     "context": "numbers-counters",
-    "frequencyRank": 91
+    "frequencyRank": 89
   },
   {
     "word": "一里",
     "reading": "いちり",
     "meaning": "2.44 miles",
     "context": "numbers-counters",
-    "frequencyRank": 92
+    "frequencyRank": 90
   },
   {
     "word": "数式",
     "reading": "すうしき",
     "meaning": "numerical formula",
     "context": "numbers-counters",
-    "frequencyRank": 93
+    "frequencyRank": 91
   },
   {
     "word": "第一章",
     "reading": "だいいっしょう",
     "meaning": "chapter one; first chapter",
     "context": "numbers-counters",
-    "frequencyRank": 94
+    "frequencyRank": 92
   },
   {
     "word": "第一位",
     "reading": "だいいちい",
     "meaning": "first place",
     "context": "numbers-counters",
-    "frequencyRank": 95
+    "frequencyRank": 93
   },
   {
     "word": "第二次",
     "reading": "だいにじ",
     "meaning": "the second ...",
     "context": "numbers-counters",
-    "frequencyRank": 96
+    "frequencyRank": 94
   },
   {
     "word": "一対",
     "reading": "いっつい",
     "meaning": "pair; couple",
     "context": "numbers-counters",
-    "frequencyRank": 97
+    "frequencyRank": 95
   },
   {
     "word": "円柱",
     "reading": "えんちゅう",
     "meaning": "column; shaft; cylinder",
     "context": "numbers-counters",
-    "frequencyRank": 98
+    "frequencyRank": 96
   },
   {
     "word": "角度",
     "reading": "かくど",
     "meaning": "angle",
     "context": "numbers-counters",
-    "frequencyRank": 99
+    "frequencyRank": 97
   },
   {
     "word": "等分",
     "reading": "とうぶん",
     "meaning": "division into equal parts; equal parts",
     "context": "numbers-counters",
-    "frequencyRank": 100
+    "frequencyRank": 98
   },
   {
     "word": "百倍",
     "reading": "ひゃくばい",
     "meaning": "hundredfold; hundred times as much",
     "context": "numbers-counters",
-    "frequencyRank": 101
+    "frequencyRank": 99
   },
   {
     "word": "秒速",
     "reading": "びょうそく",
     "meaning": "speed per second; velocity per second",
     "context": "numbers-counters",
-    "frequencyRank": 102
+    "frequencyRank": 100
   },
   {
     "word": "秒読み",
     "reading": "びょうよみ",
     "meaning": "countdown",
     "context": "numbers-counters",
-    "frequencyRank": 103
-  },
-  {
-    "word": "一位",
-    "reading": "いちい",
-    "meaning": "first place; first rank",
-    "context": "numbers-counters",
-    "frequencyRank": 104
+    "frequencyRank": 101
   },
   {
     "word": "一億",
     "reading": "いちおく",
     "meaning": "100,000,000; one hundred million; 10^8",
     "context": "numbers-counters",
-    "frequencyRank": 105
+    "frequencyRank": 102
   },
   {
     "word": "直径",
     "reading": "ちょっけい",
     "meaning": "diameter",
     "context": "numbers-counters",
-    "frequencyRank": 106
+    "frequencyRank": 103
   },
   {
     "word": "半径",
     "reading": "はんけい",
     "meaning": "radius",
     "context": "numbers-counters",
-    "frequencyRank": 107
+    "frequencyRank": 104
   },
   {
     "word": "口径",
     "reading": "こうけい",
     "meaning": "aperture; bore; calibre",
     "context": "numbers-counters",
-    "frequencyRank": 108
+    "frequencyRank": 105
   },
   {
     "word": "最低",
     "reading": "さいてい",
     "meaning": "least; lowest; minimum",
     "context": "numbers-counters",
-    "frequencyRank": 109
+    "frequencyRank": 106
   },
   {
     "word": "一票",
     "reading": "いっぴょう",
     "meaning": "one vote; one ballot",
     "context": "numbers-counters",
-    "frequencyRank": 110
+    "frequencyRank": 107
   },
   {
     "word": "約数",
     "reading": "やくすう",
     "meaning": "divisor; factor; measure",
     "context": "numbers-counters",
-    "frequencyRank": 111
+    "frequencyRank": 108
   },
   {
     "word": "未満",
     "reading": "みまん",
     "meaning": "less than; under; below",
     "context": "numbers-counters",
-    "frequencyRank": 112
+    "frequencyRank": 109
   },
   {
     "word": "分量",
     "reading": "ぶんりょう",
     "meaning": "amount; quantity",
     "context": "numbers-counters",
-    "frequencyRank": 113
+    "frequencyRank": 110
   },
   {
     "word": "均等",
     "reading": "きんとう",
     "meaning": "equal; even; uniform",
     "context": "numbers-counters",
-    "frequencyRank": 114
+    "frequencyRank": 111
   },
   {
     "word": "検算",
     "reading": "けんざん",
     "meaning": "verification of a calculation",
     "context": "numbers-counters",
-    "frequencyRank": 115
+    "frequencyRank": 112
   },
   {
     "word": "半減",
     "reading": "はんげん",
     "meaning": "reduction by half; halving",
     "context": "numbers-counters",
-    "frequencyRank": 116
+    "frequencyRank": 113
   },
   {
     "word": "増減",
     "reading": "ぞうげん",
     "meaning": "increase and decrease; fluctuation",
     "context": "numbers-counters",
-    "frequencyRank": 117
+    "frequencyRank": 114
   },
   {
     "word": "確率",
     "reading": "かくりつ",
     "meaning": "probability; likelihood; chances",
     "context": "numbers-counters",
-    "frequencyRank": 118
+    "frequencyRank": 115
   },
   {
     "word": "単独",
     "reading": "たんどく",
     "meaning": "sole; single; solo",
     "context": "numbers-counters",
-    "frequencyRank": 119
+    "frequencyRank": 116
   },
   {
     "word": "比例",
     "reading": "ひれい",
     "meaning": "proportion",
     "context": "numbers-counters",
-    "frequencyRank": 120
+    "frequencyRank": 117
   },
   {
     "word": "対比",
     "reading": "たいひ",
     "meaning": "contrast; juxtaposition",
     "context": "numbers-counters",
-    "frequencyRank": 121
+    "frequencyRank": 118
   },
   {
     "word": "一団",
     "reading": "いちだん",
     "meaning": "group; party",
     "context": "numbers-counters",
-    "frequencyRank": 122
+    "frequencyRank": 119
   },
   {
     "word": "一巻",
     "reading": "いっかん",
     "meaning": "one volume; one roll",
     "context": "numbers-counters",
-    "frequencyRank": 123
+    "frequencyRank": 120
   },
   {
     "word": "割り算",
     "reading": "わりざん",
     "meaning": "division",
     "context": "numbers-counters",
-    "frequencyRank": 124
+    "frequencyRank": 121
   },
   {
     "word": "冊数",
     "reading": "さっすう",
     "meaning": "number of books",
     "context": "numbers-counters",
-    "frequencyRank": 125
+    "frequencyRank": 122
   },
   {
     "word": "尺度",
     "reading": "しゃくど",
     "meaning": "gauge; standard; measure",
     "context": "numbers-counters",
-    "frequencyRank": 126
+    "frequencyRank": 123
   },
   {
     "word": "一尺",
     "reading": "いっしゃく",
     "meaning": "approx. 30 cm",
     "context": "numbers-counters",
-    "frequencyRank": 127
+    "frequencyRank": 124
   },
   {
     "word": "縮尺",
     "reading": "しゅくしゃく",
     "meaning": "reduced scale; scaling down",
     "context": "numbers-counters",
-    "frequencyRank": 128
+    "frequencyRank": 125
   },
   {
     "word": "寸法",
     "reading": "すんぽう",
     "meaning": "measurement; size; extent",
     "context": "numbers-counters",
-    "frequencyRank": 129
+    "frequencyRank": 126
   },
   {
     "word": "一枚",
     "reading": "いちまい",
     "meaning": "one (thin, flat object); one sheet",
     "context": "numbers-counters",
-    "frequencyRank": 130
+    "frequencyRank": 127
   },
   {
     "word": "一律",
     "reading": "いちりつ",
     "meaning": "uniform; even; across-the-board",
     "context": "numbers-counters",
-    "frequencyRank": 131
+    "frequencyRank": 128
   }
 ]

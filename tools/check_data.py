@@ -6,9 +6,11 @@ Run from anywhere:  python3 tools/check_data.py
 Exits 1 with a listed diagnosis on any violation — wire it into review for
 any PR that adds or edits entries under data/.
 """
+import itertools
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / 'data'
@@ -55,6 +57,44 @@ def is_bound_form(word):
     return '～' in word or '〜' in word or '／' in word
 
 
+def surface_key(word):
+    """Spelling with brackets, kanji numerals and a leading お/ご folded away, so
+    ｢お｣寺/お寺 and 一位/1位 compare equal."""
+    s = unicodedata.normalize('NFKC', word)
+    s = re.sub(r'[｢｣「」()\s]', '', s)
+    s = re.sub(r'十', '10', s) if re.match(r'十[^一二三四五六七八九]', s) else s
+    s = re.sub(r'百', '100', s) if re.match(r'百[^一二三四五六七八九十]', s) else s
+    s = s.translate(str.maketrans('一二三四五六七八九', '123456789'))
+    return re.sub(r'^[おご](?=.)', '', s)
+
+
+def reading_key(reading):
+    s = re.sub(r'[^ぁ-んァ-ヶー]', '', unicodedata.normalize('NFKC', reading))
+    s = ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
+    return re.sub(r'^[おご](?=..)', '', s)
+
+
+def gloss_set(meaning):
+    parts = re.split(r'[;,/]', re.sub(r'\([^)]*\)', '', meaning.lower()))
+    return {re.sub(r'^(to be|to|an?|the) ', '', p.strip()) for p in parts if p.strip()}
+
+
+def respelled_duplicates(entries):
+    """Pairs of differently spelled words that look like the same word: same
+    reading, plus the same folded spelling or a shared gloss."""
+    groups = {}
+    for w in entries:
+        groups.setdefault(reading_key(w['reading']), []).append(w)
+    found = {}
+    for group in groups.values():
+        for a, b in itertools.combinations(group, 2):
+            if a['word'] != b['word'] and (
+                    surface_key(a['word']) == surface_key(b['word'])
+                    or gloss_set(a['meaning']) & gloss_set(b['meaning'])):
+                found.setdefault(frozenset((a['word'], b['word'])), (a, b))
+    return list(found.values())
+
+
 def main():
     contexts = json.loads((ROOT / 'contexts.json').read_text())
     ids = [c['id'] for c in contexts]
@@ -72,6 +112,7 @@ def main():
                 fail('contexts.json', f"bad modes {modes!r} for {c['id']}")
 
     all_word_readings = set()
+    all_words = []
     readings_by_word = {}  # word -> set of readings, across all contexts
     for ctx in ids:
         try:
@@ -86,6 +127,7 @@ def main():
         if not words or not sents:
             fail(ctx, 'empty dataset')
 
+        all_words += words
         ranks, wtexts, wmeanings = [], [], []
         for w in words:
             extra = set(w.keys()) - WORD_KEYS
@@ -211,6 +253,16 @@ def main():
         lines = '\n  '.join(f'{w} ({r})  vs stem {s} ({sr})' for w, r, s, sr in stem_hits)
         print(f'note[readings]: {len(stem_hits)} word(s) whose reading may '
               f'not match a shorter word they contain (verify by hand):\n  {lines}')
+
+    # The same word filed under two spellings is taught twice and counts twice
+    # toward the daily goal. A note, not a failure: some pairs are different
+    # words (回答/解答), and older ones carry stored progress.
+    respelled = respelled_duplicates(all_words)
+    if respelled:
+        lines = '\n  '.join(f"{a['word']} ({a['context']}) / {b['word']} ({b['context']}): "
+                            f"{a['meaning']} / {b['meaning']}" for a, b in respelled)
+        print(f'note[duplicates]: {len(respelled)} pair(s) that may be one word '
+              f'in two spellings (verify by hand):\n  {lines}')
 
     if issues:
         print(f'\n{len(issues)} ISSUE(S):')

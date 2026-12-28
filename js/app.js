@@ -503,7 +503,8 @@ function renderDailyGoal() {
 }
 
 // Starts a Reading/word round: in the context holding the most overdue review,
-// otherwise in the first context that still has a new word.
+// otherwise in the first context with enough new words to fill the round (or,
+// when none has, the one with the most), so a round isn't padded with repeats.
 let studyNowPending = false;
 
 async function studyNow() {
@@ -513,23 +514,27 @@ async function studyNow() {
   try {
     let overdue = null;
     let fresh = null;
+    const roundSize = SettingsManager.get('roundSize');
+    const wanted = roundSize === 'all' ? DAILY_NEW_WORDS : roundSize;
     const contexts = CONTEXTS.filter((c) => contextAllowsMode(c, 'reading'));
     const lists = await Promise.all(contexts.map((c) => fetchJSON(`data/words/${c.id}.json`)));
     // The learner moved elsewhere while the lists were loading.
     if (state.screen !== from) return;
     contexts.forEach((ctx, i) => {
+      let count = 0;
       for (const { word } of lists[i].filter((w) => hasKanji(w.word))) {
         const stats = ProgressManager.getQuestionStats(ProgressManager.getQuestionId('reading-word', ctx.id, word));
         if (stats.seen > 0 && stats.dueAt <= Date.now()) {
           if (!overdue || stats.dueAt < overdue.dueAt) overdue = { id: ctx.id, dueAt: stats.dueAt };
-        } else if (!fresh && !ProgressManager.isWordStudied(word)) {
-          fresh = ctx.id;
+        } else if (!ProgressManager.isWordStudied(word)) {
+          count++;
         }
       }
+      if (count > (fresh?.count || 0) && (fresh?.count || 0) < wanted) fresh = { id: ctx.id, count };
     });
     selectMode('reading');
     selectScope('word');
-    state.context = overdue?.id || fresh || CONTEXTS[0].id;
+    state.context = overdue?.id || fresh?.id || CONTEXTS[0].id;
     await startSession();
   } catch (err) {
     console.error(err);

@@ -2736,528 +2736,521 @@
     ]
   },
   {
-    "word": "一年生",
-    "reading": "いちねんせい",
-    "meaning": "first-year student; first-year pupil",
-    "context": "classroom",
-    "frequencyRank": 276
-  },
-  {
     "word": "下校",
     "reading": "げこう",
     "meaning": "leaving school; getting out of school",
     "context": "classroom",
-    "frequencyRank": 277
+    "frequencyRank": 276
   },
   {
     "word": "音符",
     "reading": "おんぷ",
     "meaning": "musical note; note symbol",
     "context": "classroom",
-    "frequencyRank": 278
+    "frequencyRank": 277
   },
   {
     "word": "学力",
     "reading": "がくりょく",
     "meaning": "scholarly ability; scholarship; knowledge",
     "context": "classroom",
-    "frequencyRank": 279
+    "frequencyRank": 278
   },
   {
     "word": "学年",
     "reading": "がくねん",
     "meaning": "academic year; school year",
     "context": "classroom",
-    "frequencyRank": 280
+    "frequencyRank": 279
   },
   {
     "word": "点字",
     "reading": "てんじ",
     "meaning": "braille",
     "context": "classroom",
-    "frequencyRank": 281
+    "frequencyRank": 280
   },
   {
     "word": "転校",
     "reading": "てんこう",
     "meaning": "changing schools",
     "context": "classroom",
-    "frequencyRank": 282
+    "frequencyRank": 281
   },
   {
     "word": "正解",
     "reading": "せいかい",
     "meaning": "correct answer; right solution",
     "context": "classroom",
-    "frequencyRank": 283
+    "frequencyRank": 282
   },
   {
     "word": "工作",
     "reading": "こうさく",
     "meaning": "handicraft; making things",
     "context": "classroom",
-    "frequencyRank": 284
+    "frequencyRank": 283
   },
   {
     "word": "図画",
     "reading": "ずが",
     "meaning": "drawing; painting; picture",
     "context": "classroom",
-    "frequencyRank": 285
+    "frequencyRank": 284
   },
   {
     "word": "図工",
     "reading": "ずこう",
     "meaning": "drawing and manual arts; arts and crafts",
     "context": "classroom",
-    "frequencyRank": 286
+    "frequencyRank": 285
   },
   {
     "word": "図書室",
     "reading": "としょしつ",
     "meaning": "library (usu. single-room); small library",
     "context": "classroom",
-    "frequencyRank": 287
+    "frequencyRank": 286
   },
   {
     "word": "室内",
     "reading": "しつない",
     "meaning": "indoor; inside the room",
     "context": "classroom",
-    "frequencyRank": 288
+    "frequencyRank": 287
   },
   {
     "word": "赤組",
     "reading": "あかぐみ",
     "meaning": "red team",
     "context": "classroom",
-    "frequencyRank": 289
+    "frequencyRank": 288
   },
   {
     "word": "当番",
     "reading": "とうばん",
     "meaning": "being on duty; person on duty; one's turn",
     "context": "classroom",
-    "frequencyRank": 290
+    "frequencyRank": 289
   },
   {
     "word": "校門",
     "reading": "こうもん",
     "meaning": "school gate",
     "context": "classroom",
-    "frequencyRank": 291
+    "frequencyRank": 290
   },
   {
     "word": "地下室",
     "reading": "ちかしつ",
     "meaning": "basement; cellar",
     "context": "classroom",
-    "frequencyRank": 292
+    "frequencyRank": 291
   },
   {
     "word": "母校",
     "reading": "ぼこう",
     "meaning": "alma mater",
     "context": "classroom",
-    "frequencyRank": 293
+    "frequencyRank": 292
   },
   {
     "word": "校内",
     "reading": "こうない",
     "meaning": "within a school",
     "context": "classroom",
-    "frequencyRank": 294
+    "frequencyRank": 293
   },
   {
     "word": "同級生",
     "reading": "どうきゅうせい",
     "meaning": "classmate",
     "context": "classroom",
-    "frequencyRank": 295
+    "frequencyRank": 294
   },
   {
     "word": "画用紙",
     "reading": "がようし",
     "meaning": "drawing paper",
     "context": "classroom",
-    "frequencyRank": 296
+    "frequencyRank": 295
   },
   {
     "word": "絵日記",
     "reading": "えにっき",
     "meaning": "illustrated diary; picture diary",
     "context": "classroom",
-    "frequencyRank": 297
+    "frequencyRank": 296
   },
   {
     "word": "音読",
     "reading": "おんどく",
     "meaning": "reading aloud",
     "context": "classroom",
-    "frequencyRank": 298
+    "frequencyRank": 297
   },
   {
     "word": "校歌",
     "reading": "こうか",
     "meaning": "school song; college song; school anthem",
     "context": "classroom",
-    "frequencyRank": 299
+    "frequencyRank": 298
   },
   {
     "word": "考古学",
     "reading": "こうこがく",
     "meaning": "archaeology; archeology",
     "context": "classroom",
-    "frequencyRank": 300
+    "frequencyRank": 299
   },
   {
     "word": "答案",
     "reading": "とうあん",
     "meaning": "examination paper; examination script",
     "context": "classroom",
-    "frequencyRank": 301
+    "frequencyRank": 300
   },
   {
     "word": "学界",
     "reading": "がっかい",
     "meaning": "academic world; academia; academic circles",
     "context": "classroom",
-    "frequencyRank": 302
+    "frequencyRank": 301
   },
   {
     "word": "漢文",
     "reading": "かんぶん",
     "meaning": "Chinese classical writing; Chinese classics",
     "context": "classroom",
-    "frequencyRank": 303
+    "frequencyRank": 302
   },
   {
     "word": "進級",
     "reading": "しんきゅう",
     "meaning": "promotion",
     "context": "classroom",
-    "frequencyRank": 304
+    "frequencyRank": 303
   },
   {
     "word": "学級",
     "reading": "がっきゅう",
     "meaning": "(school) class",
     "context": "classroom",
-    "frequencyRank": 305
+    "frequencyRank": 304
   },
   {
     "word": "給食係",
     "reading": "きゅうしょくがかり",
     "meaning": "lunch monitor",
     "context": "classroom",
-    "frequencyRank": 306
+    "frequencyRank": 305
   },
   {
     "word": "文具",
     "reading": "ぶんぐ",
     "meaning": "stationery",
     "context": "classroom",
-    "frequencyRank": 307
+    "frequencyRank": 306
   },
   {
     "word": "学校祭",
     "reading": "がっこうさい",
     "meaning": "school festival",
     "context": "classroom",
-    "frequencyRank": 308
+    "frequencyRank": 307
   },
   {
     "word": "始業式",
     "reading": "しぎょうしき",
     "meaning": "opening ceremony (of the school term)",
     "context": "classroom",
-    "frequencyRank": 309
+    "frequencyRank": 308
   },
   {
     "word": "入学式",
     "reading": "にゅうがくしき",
     "meaning": "school entrance ceremony",
     "context": "classroom",
-    "frequencyRank": 310
+    "frequencyRank": 309
   },
   {
     "word": "書写",
     "reading": "しょしゃ",
     "meaning": "transcription; copying",
     "context": "classroom",
-    "frequencyRank": 311
+    "frequencyRank": 310
   },
   {
     "word": "習字",
     "reading": "しゅうじ",
     "meaning": "penmanship; calligraphy",
     "context": "classroom",
-    "frequencyRank": 312
+    "frequencyRank": 311
   },
   {
     "word": "終業式",
     "reading": "しゅうぎょうしき",
     "meaning": "ceremony held at the end of a school term",
     "context": "classroom",
-    "frequencyRank": 313
+    "frequencyRank": 312
   },
   {
     "word": "校章",
     "reading": "こうしょう",
     "meaning": "school badge; school emblem; school insignia",
     "context": "classroom",
-    "frequencyRank": 314
+    "frequencyRank": 313
   },
   {
     "word": "内申書",
     "reading": "ないしんしょ",
     "meaning": "school record (on a student)",
     "context": "classroom",
-    "frequencyRank": 315
+    "frequencyRank": 314
   },
   {
     "word": "身長",
     "reading": "しんちょう",
     "meaning": "height (of a person); stature",
     "context": "classroom",
-    "frequencyRank": 316
+    "frequencyRank": 315
   },
   {
     "word": "落第",
     "reading": "らくだい",
     "meaning": "failure (in an examination)",
     "context": "classroom",
-    "frequencyRank": 317
+    "frequencyRank": 316
   },
   {
     "word": "帳面",
     "reading": "ちょうめん",
     "meaning": "notebook; account book; register",
     "context": "classroom",
-    "frequencyRank": 318
+    "frequencyRank": 317
   },
   {
     "word": "登校",
     "reading": "とうこう",
     "meaning": "attendance (at school); going to school",
     "context": "classroom",
-    "frequencyRank": 319
+    "frequencyRank": 318
   },
   {
     "word": "筆箱",
     "reading": "ふでばこ",
     "meaning": "pencil case; pencil box; writing brush case",
     "context": "classroom",
-    "frequencyRank": 320
+    "frequencyRank": 319
   },
   {
     "word": "勉学",
     "reading": "べんがく",
     "meaning": "study; pursuit of knowledge",
     "context": "classroom",
-    "frequencyRank": 321
+    "frequencyRank": 320
   },
   {
     "word": "学問",
     "reading": "がくもん",
     "meaning": "study; scholarship; learning",
     "context": "classroom",
-    "frequencyRank": 322
+    "frequencyRank": 321
   },
   {
     "word": "落書き",
     "reading": "らくがき",
     "meaning": "scrawl; scribble; graffiti",
     "context": "classroom",
-    "frequencyRank": 323
+    "frequencyRank": 322
   },
   {
     "word": "参観日",
     "reading": "さんかんび",
     "meaning": "parents' observation day; parents' visiting day",
     "context": "classroom",
-    "frequencyRank": 324
+    "frequencyRank": 323
   },
   {
     "word": "保健室",
     "reading": "ほけんしつ",
     "meaning": "infirmary; health center; nurse's office",
     "context": "classroom",
-    "frequencyRank": 325
+    "frequencyRank": 324
   },
   {
     "word": "席順",
     "reading": "せきじゅん",
     "meaning": "seating order",
     "context": "classroom",
-    "frequencyRank": 326
+    "frequencyRank": 325
   },
   {
     "word": "入選",
     "reading": "にゅうせん",
     "meaning": "being selected; being accepted; winning",
     "context": "classroom",
-    "frequencyRank": 327
+    "frequencyRank": 326
   },
   {
     "word": "着席",
     "reading": "ちゃくせき",
     "meaning": "taking a seat; sitting down (in one's seat)",
     "context": "classroom",
-    "frequencyRank": 328
+    "frequencyRank": 327
   },
   {
     "word": "節目",
     "reading": "ふしめ",
     "meaning": "turning point; critical juncture",
     "context": "classroom",
-    "frequencyRank": 329
+    "frequencyRank": 328
   },
   {
     "word": "卒園",
     "reading": "そつえん",
     "meaning": "finishing kindergarten",
     "context": "classroom",
-    "frequencyRank": 330
+    "frequencyRank": 329
   },
   {
     "word": "副校長",
     "reading": "ふくこうちょう",
     "meaning": "vice-principal",
     "context": "classroom",
-    "frequencyRank": 331
+    "frequencyRank": 330
   },
   {
     "word": "法学",
     "reading": "ほうがく",
     "meaning": "law; jurisprudence",
     "context": "classroom",
-    "frequencyRank": 332
+    "frequencyRank": 331
   },
   {
     "word": "解答",
     "reading": "かいとう",
     "meaning": "answer; solution",
     "context": "classroom",
-    "frequencyRank": 333
+    "frequencyRank": 332
   },
   {
     "word": "講演",
     "reading": "こうえん",
     "meaning": "lecture; address; speech",
     "context": "classroom",
-    "frequencyRank": 334
+    "frequencyRank": 333
   },
   {
     "word": "受講",
     "reading": "じゅこう",
     "meaning": "taking a lecture; attending a class",
     "context": "classroom",
-    "frequencyRank": 335
+    "frequencyRank": 334
   },
   {
     "word": "日本史",
     "reading": "にほんし",
     "meaning": "Japanese history; history of Japan",
     "context": "classroom",
-    "frequencyRank": 336
+    "frequencyRank": 335
   },
   {
     "word": "歴史学",
     "reading": "れきしがく",
     "meaning": "(study of) history",
     "context": "classroom",
-    "frequencyRank": 337
+    "frequencyRank": 336
   },
   {
     "word": "志望校",
     "reading": "しぼうこう",
     "meaning": "school of one's choice",
     "context": "classroom",
-    "frequencyRank": 338
+    "frequencyRank": 337
   },
   {
     "word": "寄宿舎",
     "reading": "きしゅくしゃ",
     "meaning": "boarding house; residence hall; dormitory",
     "context": "classroom",
-    "frequencyRank": 339
+    "frequencyRank": 338
   },
   {
     "word": "校舎",
     "reading": "こうしゃ",
     "meaning": "school building; schoolhouse",
     "context": "classroom",
-    "frequencyRank": 340
+    "frequencyRank": 339
   },
   {
     "word": "授賞式",
     "reading": "じゅしょうしき",
     "meaning": "award ceremony; prize-giving",
     "context": "classroom",
-    "frequencyRank": 341
+    "frequencyRank": 340
   },
   {
     "word": "学術",
     "reading": "がくじゅつ",
     "meaning": "science; learning; scholarship",
     "context": "classroom",
-    "frequencyRank": 342
+    "frequencyRank": 341
   },
   {
     "word": "職員室",
     "reading": "しょくいんしつ",
     "meaning": "staff room",
     "context": "classroom",
-    "frequencyRank": 343
+    "frequencyRank": 342
   },
   {
     "word": "給食費",
     "reading": "きゅうしょくひ",
     "meaning": "charge for a meal; school lunch fee",
     "context": "classroom",
-    "frequencyRank": 344
+    "frequencyRank": 343
   },
   {
     "word": "私立学校",
     "reading": "しりつがっこう",
     "meaning": "private school; non-government school",
     "context": "classroom",
-    "frequencyRank": 345
+    "frequencyRank": 344
   },
   {
     "word": "就学",
     "reading": "しゅうがく",
     "meaning": "entering school; school attendance",
     "context": "classroom",
-    "frequencyRank": 346
+    "frequencyRank": 345
   },
   {
     "word": "担任",
     "reading": "たんにん",
     "meaning": "being in charge of; taking charge of",
     "context": "classroom",
-    "frequencyRank": 347
+    "frequencyRank": 346
   },
   {
     "word": "同窓会",
     "reading": "どうそうかい",
     "meaning": "alumni association; graduates' association",
     "context": "classroom",
-    "frequencyRank": 348
+    "frequencyRank": 347
   },
   {
     "word": "班",
     "reading": "はん",
     "meaning": "group; party; team",
     "context": "classroom",
-    "frequencyRank": 349
+    "frequencyRank": 348
   },
   {
     "word": "欠席届",
     "reading": "けっせきとどけ",
     "meaning": "report of a school absence",
     "context": "classroom",
-    "frequencyRank": 350
+    "frequencyRank": 349
   }
 ]

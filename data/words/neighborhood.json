@@ -1166,213 +1166,206 @@
     "frequencyRank": 128
   },
   {
-    "word": "お寺",
-    "reading": "おてら",
-    "meaning": "temple",
-    "context": "neighborhood",
-    "frequencyRank": 129
-  },
-  {
     "word": "里帰り",
     "reading": "さとがえり",
     "meaning": "returning home to one's parents",
     "context": "neighborhood",
-    "frequencyRank": 130
+    "frequencyRank": 129
   },
   {
     "word": "山寺",
     "reading": "やまでら",
     "meaning": "mountain temple",
     "context": "neighborhood",
-    "frequencyRank": 131
+    "frequencyRank": 130
   },
   {
     "word": "市場",
     "reading": "いちば",
     "meaning": "(town) market; (street) market; marketplace",
     "context": "neighborhood",
-    "frequencyRank": 132
+    "frequencyRank": 131
   },
   {
     "word": "店先",
     "reading": "みせさき",
     "meaning": "storefront; shopfront",
     "context": "neighborhood",
-    "frequencyRank": 133
+    "frequencyRank": 132
   },
   {
     "word": "王宮",
     "reading": "おうきゅう",
     "meaning": "royal palace",
     "context": "neighborhood",
-    "frequencyRank": 134
+    "frequencyRank": 133
   },
   {
     "word": "神宮",
     "reading": "じんぐう",
     "meaning": "high-status Shinto shrine with connection to imperial family",
     "context": "neighborhood",
-    "frequencyRank": 135
+    "frequencyRank": 134
   },
   {
     "word": "お宮",
     "reading": "おみや",
     "meaning": "Shinto shrine",
     "context": "neighborhood",
-    "frequencyRank": 136
+    "frequencyRank": 135
   },
   {
     "word": "畑作",
     "reading": "はたさく",
     "meaning": "dry field farming; dry field crop",
     "context": "neighborhood",
-    "frequencyRank": 137
+    "frequencyRank": 136
   },
   {
     "word": "田畑",
     "reading": "たはた",
     "meaning": "fields (of rice and other crops)",
     "context": "neighborhood",
-    "frequencyRank": 138
+    "frequencyRank": 137
   },
   {
     "word": "郡部",
     "reading": "ぐんぶ",
     "meaning": "rural districts; counties",
     "context": "neighborhood",
-    "frequencyRank": 139
+    "frequencyRank": 138
   },
   {
     "word": "城下町",
     "reading": "じょうかまち",
     "meaning": "castle town",
     "context": "neighborhood",
-    "frequencyRank": 140
+    "frequencyRank": 139
   },
   {
     "word": "門松",
     "reading": "かどまつ",
     "meaning": "New Year's pine decoration",
     "context": "neighborhood",
-    "frequencyRank": 141
+    "frequencyRank": 140
   },
   {
     "word": "灯台",
     "reading": "とうだい",
     "meaning": "lighthouse",
     "context": "neighborhood",
-    "frequencyRank": 142
+    "frequencyRank": 141
   },
   {
     "word": "飛び石",
     "reading": "とびいし",
     "meaning": "stepping stones",
     "context": "neighborhood",
-    "frequencyRank": 143
+    "frequencyRank": 142
   },
   {
     "word": "都道府県",
     "reading": "とどうふけん",
     "meaning": "prefectures (of Japan)",
     "context": "neighborhood",
-    "frequencyRank": 144
+    "frequencyRank": 143
   },
   {
     "word": "基地",
     "reading": "きち",
     "meaning": "(military) base",
     "context": "neighborhood",
-    "frequencyRank": 145
+    "frequencyRank": 144
   },
   {
     "word": "耕作",
     "reading": "こうさく",
     "meaning": "cultivation; farming",
     "context": "neighborhood",
-    "frequencyRank": 146
+    "frequencyRank": 145
   },
   {
     "word": "農耕",
     "reading": "のうこう",
     "meaning": "farming; agriculture; cultivation",
     "context": "neighborhood",
-    "frequencyRank": 147
+    "frequencyRank": 146
   },
   {
     "word": "牛舎",
     "reading": "ぎゅうしゃ",
     "meaning": "cow shed; cattle barn",
     "context": "neighborhood",
-    "frequencyRank": 148
+    "frequencyRank": 147
   },
   {
     "word": "議事堂",
     "reading": "ぎじどう",
     "meaning": "assembly hall; parliament house; diet building",
     "context": "neighborhood",
-    "frequencyRank": 149
+    "frequencyRank": 148
   },
   {
     "word": "郷土",
     "reading": "きょうど",
     "meaning": "native place; birth-place; one's old home",
     "context": "neighborhood",
-    "frequencyRank": 150
+    "frequencyRank": 149
   },
   {
     "word": "警報",
     "reading": "けいほう",
     "meaning": "warning; alarm; alert",
     "context": "neighborhood",
-    "frequencyRank": 151
+    "frequencyRank": 150
   },
   {
     "word": "裁判所",
     "reading": "さいばんしょ",
     "meaning": "court; courthouse",
     "context": "neighborhood",
-    "frequencyRank": 152
+    "frequencyRank": 151
   },
   {
     "word": "高層ビル",
     "reading": "こうそうビル",
     "meaning": "high-rise building; tower block; skyscraper",
     "context": "neighborhood",
-    "frequencyRank": 153
+    "frequencyRank": 152
   },
   {
     "word": "聖堂",
     "reading": "せいどう",
     "meaning": "church; sanctuary; temple",
     "context": "neighborhood",
-    "frequencyRank": 154
+    "frequencyRank": 153
   },
   {
     "word": "銭湯",
     "reading": "せんとう",
     "meaning": "public bath; bathhouse",
     "context": "neighborhood",
-    "frequencyRank": 155
+    "frequencyRank": 154
   },
   {
     "word": "庁舎",
     "reading": "ちょうしゃ",
     "meaning": "government office building",
     "context": "neighborhood",
-    "frequencyRank": 156
+    "frequencyRank": 155
   },
   {
     "word": "都庁",
     "reading": "とちょう",
     "meaning": "Tokyo Metropolitan Government",
     "context": "neighborhood",
-    "frequencyRank": 157
+    "frequencyRank": 156
   },
   {
     "word": "秘密基地",
     "reading": "ひみつきち",
     "meaning": "secret base; hideout; hidden position",
     "context": "neighborhood",
-    "frequencyRank": 158
+    "frequencyRank": 157
   }
 ]
