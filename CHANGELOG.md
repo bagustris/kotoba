@@ -12,16 +12,20 @@ source of truth for the app version.
 
 ## [Unreleased]
 
-### Added
-- 1,690 words met in elementary-school kanji study (grades 1-6), spread over the
-  existing contexts. Readings and meanings are from JMdict. They have no example
-  sentences yet, so they appear in word-only Reading and Meaning.
-
 ### Fixed
 - Meaning questions no longer offer a wrong option that shares a meaning with the
   correct answer ("duty; obligation" for 義務 "duty; obligation; responsibility").
 - Study now picks a context with enough new words to fill the round, instead of
   the first one with any new word left.
+- Removed eight words that repeated existing ones in another spelling: 今日, 十年,
+  祭, 三角形, 一位, 百点, 一年生 and お寺.
+
+## [2026-12-29.1]
+
+### Added
+- 1,698 words met in elementary-school kanji study (grades 1-6), spread over the
+  existing contexts. Readings and meanings are from JMdict. They have no example
+  sentences yet, so they appear in word-only Reading and Meaning.
 
 ## [2026-12-24.1]
 
