@@ -10,7 +10,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-29.1]
 
 ### Added
 - 1,698 words met in elementary-school kanji study (grades 1-6), spread over the
