@@ -128,7 +128,7 @@
     ]
   },
   {
-    "word": "きょう",
+    "word": "今日",
     "reading": "きょう",
     "meaning": "Today",
     "context": "calendar-time",
@@ -1342,367 +1342,353 @@
     "frequencyRank": 130
   },
   {
-    "word": "十年",
-    "reading": "じゅうねん",
-    "meaning": "ten years; decade",
-    "context": "calendar-time",
-    "frequencyRank": 131
-  },
-  {
     "word": "百年",
     "reading": "ひゃくねん",
     "meaning": "century; hundred years; a long time",
     "context": "calendar-time",
-    "frequencyRank": 132
+    "frequencyRank": 131
   },
   {
     "word": "千年",
     "reading": "せんねん",
     "meaning": "thousand years; millennium; long time",
     "context": "calendar-time",
-    "frequencyRank": 133
+    "frequencyRank": 132
   },
   {
     "word": "十月",
     "reading": "じゅうがつ",
     "meaning": "October",
     "context": "calendar-time",
-    "frequencyRank": 134
+    "frequencyRank": 133
   },
   {
     "word": "二月",
     "reading": "にがつ",
     "meaning": "February",
     "context": "calendar-time",
-    "frequencyRank": 135
+    "frequencyRank": 134
   },
   {
     "word": "九月",
     "reading": "くがつ",
     "meaning": "September",
     "context": "calendar-time",
-    "frequencyRank": 136
+    "frequencyRank": 135
   },
   {
     "word": "百日",
     "reading": "ひゃくにち",
     "meaning": "hundred days; lengthy time",
     "context": "calendar-time",
-    "frequencyRank": 137
+    "frequencyRank": 136
   },
   {
     "word": "夕暮れ",
     "reading": "ゆうぐれ",
     "meaning": "evening; dusk; twilight",
     "context": "calendar-time",
-    "frequencyRank": 138
+    "frequencyRank": 137
   },
   {
     "word": "一日中",
     "reading": "いちにちじゅう",
     "meaning": "all day long; all the day; throughout the day",
     "context": "calendar-time",
-    "frequencyRank": 139
+    "frequencyRank": 138
   },
   {
     "word": "休日",
     "reading": "きゅうじつ",
     "meaning": "holiday; day off",
     "context": "calendar-time",
-    "frequencyRank": 140
+    "frequencyRank": 139
   },
   {
     "word": "新春",
     "reading": "しんしゅん",
     "meaning": "New Year",
     "context": "calendar-time",
-    "frequencyRank": 141
+    "frequencyRank": 140
   },
   {
     "word": "夏休み",
     "reading": "なつやすみ",
     "meaning": "summer vacation; summer holiday",
     "context": "calendar-time",
-    "frequencyRank": 142
+    "frequencyRank": 141
   },
   {
     "word": "冬休み",
     "reading": "ふゆやすみ",
     "meaning": "winter vacation; winter holidays",
     "context": "calendar-time",
-    "frequencyRank": 143
+    "frequencyRank": 142
   },
   {
     "word": "春先",
     "reading": "はるさき",
     "meaning": "beginning of spring",
     "context": "calendar-time",
-    "frequencyRank": 144
+    "frequencyRank": 143
   },
   {
     "word": "昼夜",
     "reading": "ちゅうや",
     "meaning": "day and night",
     "context": "calendar-time",
-    "frequencyRank": 145
+    "frequencyRank": 144
   },
   {
     "word": "前夜",
     "reading": "ぜんや",
     "meaning": "the night before; previous night",
     "context": "calendar-time",
-    "frequencyRank": 146
+    "frequencyRank": 145
   },
   {
     "word": "一週間",
     "reading": "いっしゅうかん",
     "meaning": "one week",
     "context": "calendar-time",
-    "frequencyRank": 147
+    "frequencyRank": 146
   },
   {
     "word": "夜明け",
     "reading": "よあけ",
     "meaning": "dawn; daybreak",
     "context": "calendar-time",
-    "frequencyRank": 148
+    "frequencyRank": 147
   },
   {
     "word": "正午",
     "reading": "しょうご",
     "meaning": "noon; midday",
     "context": "calendar-time",
-    "frequencyRank": 149
-  },
-  {
-    "word": "今日",
-    "reading": "きょう",
-    "meaning": "today; this day",
-    "context": "calendar-time",
-    "frequencyRank": 150
+    "frequencyRank": 148
   },
   {
     "word": "火曜",
     "reading": "かよう",
     "meaning": "Tue.; Tuesday",
     "context": "calendar-time",
-    "frequencyRank": 151
+    "frequencyRank": 149
   },
   {
     "word": "後日",
     "reading": "ごじつ",
     "meaning": "in the future; another day; later",
     "context": "calendar-time",
-    "frequencyRank": 152
+    "frequencyRank": 150
   },
   {
     "word": "新学期",
     "reading": "しんがっき",
     "meaning": "new school term",
     "context": "calendar-time",
-    "frequencyRank": 153
+    "frequencyRank": 151
   },
   {
     "word": "冬期",
     "reading": "とうき",
     "meaning": "winter; wintertime; winter term",
     "context": "calendar-time",
-    "frequencyRank": 154
+    "frequencyRank": 152
   },
   {
     "word": "祭日",
     "reading": "さいじつ",
     "meaning": "national holiday; festival day",
     "context": "calendar-time",
-    "frequencyRank": 155
+    "frequencyRank": 153
   },
   {
     "word": "最終日",
     "reading": "さいしゅうび",
     "meaning": "last day; final day",
     "context": "calendar-time",
-    "frequencyRank": 156
+    "frequencyRank": 154
   },
   {
     "word": "昭和時代",
     "reading": "しょうわじだい",
     "meaning": "Shōwa period (1926-1989); Showa period",
     "context": "calendar-time",
-    "frequencyRank": 157
+    "frequencyRank": 155
   },
   {
     "word": "深夜",
     "reading": "しんや",
     "meaning": "late at night",
     "context": "calendar-time",
-    "frequencyRank": 158
+    "frequencyRank": 156
   },
   {
     "word": "二十世紀",
     "reading": "にじっせいき",
     "meaning": "twentieth century",
     "context": "calendar-time",
-    "frequencyRank": 159
+    "frequencyRank": 157
   },
   {
     "word": "大昔",
     "reading": "おおむかし",
     "meaning": "ancient times; prehistoric times",
     "context": "calendar-time",
-    "frequencyRank": 160
+    "frequencyRank": 158
   },
   {
     "word": "以来",
     "reading": "いらい",
     "meaning": "since; henceforth",
     "context": "calendar-time",
-    "frequencyRank": 161
+    "frequencyRank": 159
   },
   {
     "word": "日課",
     "reading": "にっか",
     "meaning": "daily routine; daily work; daily lesson",
     "context": "calendar-time",
-    "frequencyRank": 162
+    "frequencyRank": 160
   },
   {
     "word": "夏季",
     "reading": "かき",
     "meaning": "summer season; summer; summertime",
     "context": "calendar-time",
-    "frequencyRank": 163
+    "frequencyRank": 161
   },
   {
     "word": "昨年",
     "reading": "さくねん",
     "meaning": "last year",
     "context": "calendar-time",
-    "frequencyRank": 164
+    "frequencyRank": 162
   },
   {
     "word": "昨夜",
     "reading": "さくや",
     "meaning": "last night; yesterday evening",
     "context": "calendar-time",
-    "frequencyRank": 165
+    "frequencyRank": 163
   },
   {
     "word": "昨今",
     "reading": "さっこん",
     "meaning": "these days; nowadays; recently",
     "context": "calendar-time",
-    "frequencyRank": 166
+    "frequencyRank": 164
   },
   {
     "word": "周期",
     "reading": "しゅうき",
     "meaning": "cycle; period",
     "context": "calendar-time",
-    "frequencyRank": 167
+    "frequencyRank": 165
   },
   {
     "word": "祝日",
     "reading": "しゅくじつ",
     "meaning": "national holiday; public holiday",
     "context": "calendar-time",
-    "frequencyRank": 168
+    "frequencyRank": 166
   },
   {
     "word": "入梅",
     "reading": "にゅうばい",
     "meaning": "entering the rainy season",
     "context": "calendar-time",
-    "frequencyRank": 169
+    "frequencyRank": 167
   },
   {
     "word": "末期",
     "reading": "まっき",
     "meaning": "last years; closing years; last days",
     "context": "calendar-time",
-    "frequencyRank": 170
+    "frequencyRank": 168
   },
   {
     "word": "月末",
     "reading": "げつまつ",
     "meaning": "end of the month",
     "context": "calendar-time",
-    "frequencyRank": 171
+    "frequencyRank": 169
   },
   {
     "word": "永遠",
     "reading": "えいえん",
     "meaning": "eternity; perpetuity; permanence",
     "context": "calendar-time",
-    "frequencyRank": 172
+    "frequencyRank": 170
   },
   {
     "word": "紀元",
     "reading": "きげん",
     "meaning": "era",
     "context": "calendar-time",
-    "frequencyRank": 173
+    "frequencyRank": 171
   },
   {
     "word": "期限",
     "reading": "きげん",
     "meaning": "term; period; time frame",
     "context": "calendar-time",
-    "frequencyRank": 174
+    "frequencyRank": 172
   },
   {
     "word": "歴代",
     "reading": "れきだい",
     "meaning": "successive generations; successive emperors",
     "context": "calendar-time",
-    "frequencyRank": 175
+    "frequencyRank": 173
   },
   {
     "word": "刻一刻",
     "reading": "こくいっこく",
     "meaning": "moment by moment; hour by hour",
     "context": "calendar-time",
-    "frequencyRank": 176
+    "frequencyRank": 174
   },
   {
     "word": "時刻",
     "reading": "じこく",
     "meaning": "time; (the) hour",
     "context": "calendar-time",
-    "frequencyRank": 177
+    "frequencyRank": 175
   },
   {
     "word": "至急",
     "reading": "しきゅう",
     "meaning": "urgent; pressing; immediate",
     "context": "calendar-time",
-    "frequencyRank": 178
+    "frequencyRank": 176
   },
   {
     "word": "従来",
     "reading": "じゅうらい",
     "meaning": "up to now; so far",
     "context": "calendar-time",
-    "frequencyRank": 179
+    "frequencyRank": 177
   },
   {
     "word": "朝晩",
     "reading": "あさばん",
     "meaning": "morning and evening",
     "context": "calendar-time",
-    "frequencyRank": 180
+    "frequencyRank": 178
   },
   {
     "word": "潮時",
     "reading": "しおどき",
     "meaning": "the right time; tidal hour",
     "context": "calendar-time",
-    "frequencyRank": 181
+    "frequencyRank": 179
   },
   {
     "word": "翌月",
     "reading": "よくげつ",
     "meaning": "following month",
     "context": "calendar-time",
-    "frequencyRank": 182
+    "frequencyRank": 180
   }
 ]

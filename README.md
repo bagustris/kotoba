@@ -194,7 +194,7 @@ Fill-in-blank: 昨日、ラーメンを＿＿ました。   → 食べ
   match; no ranking data or the list itself is stored in this repo.
   Wiktionary content is CC BY-SA; see the warning below.
 - [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) — readings and meanings
-  of the 1,698 words added in December 2026. © Electronic Dictionary Research and
+  of the 1,690 words added in December 2026. © Electronic Dictionary Research and
   Development Group, used under its
   [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0).
 - [Kanjium](https://github.com/mifunetoshiro/kanjium) — `data/pitch-accent.json`
@@ -238,10 +238,11 @@ index.html              Screens: mode picker, context picker, quiz, summary
 style.css                Layout and theming
 js/app.js                Screen navigation, quiz flow
 js/progress.js           ProgressManager — localStorage read/write (only module that touches it)
-js/learning/             Spaced-repetition scheduling, question/distractor selection
+js/learning/             Spaced-repetition scheduling, question/distractor/Study now selection
 data/contexts.json       Context list + display metadata (restaurant, hospital, ...)
 data/words/<context>.json     Word entries for one context
 data/sentences/<context>.json Example-sentence entries for one context
+tests/                   Regression tests: run `node --test` (no dependencies)
 ```
 
 ### Data shape

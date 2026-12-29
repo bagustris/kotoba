@@ -10,6 +10,18 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Fixed
+- Meaning questions no longer offer a wrong option that shares a meaning with the
+  correct answer ("duty; obligation" for 義務 "duty; obligation; responsibility").
+- Study now picks a context with enough new words to fill the round, instead of
+  the first one with any new word left. With the round size set to All, it picks
+  the one where the largest share of words is new.
+- Eight words were listed twice in different spellings and are now listed once: 今日
+  (was also きょう), 10年, お祭り, 三角（形）, 1位, 100点, 1年生 and ｢お｣寺. Progress saved
+  under the dropped spelling moves to the kept one, review schedule included.
+
 ## [2026-12-29.1]
 
 ### Added

@@ -502,8 +502,8 @@ function renderDailyGoal() {
   el.btnSummaryStudy.classList.toggle('hidden', met);
 }
 
-// Starts a Reading/word round: in the context holding the most overdue review,
-// otherwise in the first context that still has a new word.
+// Starts a Reading/word round in the context StudyNowSelector picks: reviews
+// that are due first, otherwise wherever the round has the fewest repeats.
 let studyNowPending = false;
 
 async function studyNow() {
@@ -511,25 +511,14 @@ async function studyNow() {
   studyNowPending = true;
   const from = state.screen;
   try {
-    let overdue = null;
-    let fresh = null;
     const contexts = CONTEXTS.filter((c) => contextAllowsMode(c, 'reading'));
     const lists = await Promise.all(contexts.map((c) => fetchJSON(`data/words/${c.id}.json`)));
     // The learner moved elsewhere while the lists were loading.
     if (state.screen !== from) return;
-    contexts.forEach((ctx, i) => {
-      for (const { word } of lists[i].filter((w) => hasKanji(w.word))) {
-        const stats = ProgressManager.getQuestionStats(ProgressManager.getQuestionId('reading-word', ctx.id, word));
-        if (stats.seen > 0 && stats.dueAt <= Date.now()) {
-          if (!overdue || stats.dueAt < overdue.dueAt) overdue = { id: ctx.id, dueAt: stats.dueAt };
-        } else if (!fresh && !ProgressManager.isWordStudied(word)) {
-          fresh = ctx.id;
-        }
-      }
-    });
+    const pools = contexts.map((c, i) => ({ id: c.id, words: lists[i].map((w) => w.word).filter(hasKanji) }));
     selectMode('reading');
     selectScope('word');
-    state.context = overdue?.id || fresh || CONTEXTS[0].id;
+    state.context = StudyNowSelector.select(pools, SettingsManager.get('roundSize')) || CONTEXTS[0].id;
     await startSession();
   } catch (err) {
     console.error(err);
