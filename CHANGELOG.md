@@ -15,6 +15,11 @@ source of truth for the app version.
 ### Fixed
 - Removed stray text ("@ 65-2 Same here.") from the translation of
   今日はごちそうさまでした。楽しかったです。 in two contexts.
+- 772 sentences had kanji in the reading that is spoken aloud, leaving the
+  pronunciation to the device's voice. They now have full kana readings.
+- Corrected 今日はこうされましたか? to 今日はどうされましたか?, mismatched brackets in
+  two sentences, the reading of もみじ庵 (もみじあん), and the garbled translation of
+  「ぼご」は、どういう意味ですか? Progress on the corrected sentences is kept.
 
 ## [2026-12-30.1]
 

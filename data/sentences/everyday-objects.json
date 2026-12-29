@@ -145,7 +145,7 @@
   },
   {
     "sentence": "募金はまだ目標額に達しない。",
-    "fullReading": "募金はまだ目標額に達しない。",
+    "fullReading": "ぼきんはまだもくひょうがくにたっしない。",
     "translation": "The amount donated still falls short of the goal.",
     "source": "jed",
     "note": "verbatim",
@@ -165,7 +165,7 @@
   },
   {
     "sentence": "彼女はハート型のイヤリングをしていた。",
-    "fullReading": "彼女はハート型のイヤリングをしていた。",
+    "fullReading": "かのじょはハートがたのイヤリングをしていた。",
     "translation": "She wore heart-shaped earrings.",
     "source": "jed",
     "note": "verbatim",
@@ -212,7 +212,7 @@
   },
   {
     "sentence": "この本は間違いだらけだ。",
-    "fullReading": "この本は間違いだらけだ。",
+    "fullReading": "このほんはまちがいだらけだ。",
     "translation": "This book is full of mistakes.",
     "target": "違い",
     "reading": "ちがい",
@@ -239,7 +239,7 @@
   },
   {
     "sentence": "彼らは雨が止むまでポーチで待った。",
-    "fullReading": "彼らは雨が止むまでポーチで待った。",
+    "fullReading": "かれらはあめがやむまでポーチでまった。",
     "translation": "They waited on the porch until it stopped raining.",
     "source": "jed",
     "note": "verbatim",
@@ -250,7 +250,7 @@
   },
   {
     "sentence": "ハトは平和のシンボルである。",
-    "fullReading": "ハトは平和のシンボルである。",
+    "fullReading": "ハトはへいわのシンボルである。",
     "translation": "The dove is a symbol of peace.",
     "source": "jed",
     "note": "verbatim",
