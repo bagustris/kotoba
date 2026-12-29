@@ -238,10 +238,11 @@ index.html              Screens: mode picker, context picker, quiz, summary
 style.css                Layout and theming
 js/app.js                Screen navigation, quiz flow
 js/progress.js           ProgressManager — localStorage read/write (only module that touches it)
-js/learning/             Spaced-repetition scheduling, question/distractor selection
+js/learning/             Spaced-repetition scheduling, question/distractor/Study now selection
 data/contexts.json       Context list + display metadata (restaurant, hospital, ...)
 data/words/<context>.json     Word entries for one context
 data/sentences/<context>.json Example-sentence entries for one context
+tests/                   Regression tests: run `node --test` (no dependencies)
 ```
 
 ### Data shape

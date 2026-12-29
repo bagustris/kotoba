@@ -24,6 +24,7 @@ const CORE_ASSETS = [
   'js/learning/strategies/SpacedRepetitionStrategy.js',
   'js/learning/QuestionSelectorConfig.js',
   'js/learning/QuestionSelector.js',
+  'js/learning/StudyNowSelector.js',
   'js/learning/distractors/DistractorStrategy.js',
   'js/learning/distractors/features/SimilarityFeatures.js',
   'js/learning/distractors/strategies/WeightedDistractorStrategy.js',

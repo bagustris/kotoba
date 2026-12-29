@@ -17,9 +17,15 @@ will fail to load quiz data — always serve it:
 python3 -m http.server 8000
 ```
 
-There is no build, lint, or test command — there's no toolchain to run.
-Verify changes by loading the app in a browser and exercising the affected
-quiz mode(s) directly.
+There is no build or lint command. Regression tests for the learning modules
+and progress migration run with Node's built-in runner, no install needed:
+
+```bash
+node --test
+```
+
+They don't cover `js/app.js` or the DOM: verify those changes by loading the app
+in a browser and exercising the affected quiz mode(s) directly.
 
 **Service worker caching**: `sw.js` caches every JS/data file by exact path
 in `CORE_ASSETS`. If you add or rename a file under `js/` or `data/`, update
@@ -33,7 +39,9 @@ changes, so a failed release run means they stay on the old version.
 
 **Data validation**: `python3 tools/check_data.py` checks every invariant the
 quiz pipeline relies on (see its header docstring). Run it after editing or
-extending anything under `data/`.
+extending anything under `data/`. If you drop or respell an entry, add it to
+`PROGRESS_RESPELLINGS` in `js/progress-context-renames.js`, or learners lose
+their progress on it.
 
 ## Architecture
 
@@ -65,6 +73,8 @@ right position, and add its path to `sw.js`'s `CORE_ASSETS`.
    `SpacedRepetitionStrategy`; `WeightedScoreStrategy` also exists). This is
    the only file in the selection module that touches `ProgressManager` or
    owns randomness/recency state.
+   Which context a Study now round opens in is decided before that, by
+   `js/learning/StudyNowSelector.js`.
 4. **`js/learning/distractors/DistractorGenerator.js`** builds the wrong
    answer options the same way — orchestration here, scoring delegated to
    `DistractorConfig.strategy` (`WeightedDistractorStrategy`), features from

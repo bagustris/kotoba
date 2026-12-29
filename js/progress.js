@@ -137,6 +137,21 @@ const ProgressManager = (() => {
     return qId.slice(0, second);
   }
 
+  // Recomputes the per-context answered/correct totals from the question stats,
+  // after a migration has moved questions between contexts.
+  function rebuildContextTotals(progress) {
+    const rebuilt = {};
+    for (const qId of Object.keys(progress.questions)) {
+      const cKey = contextKeyFromQuestionId(qId);
+      const stat = progress.questions[qId];
+      const agg = rebuilt[cKey] || { answered: 0, correct: 0 };
+      agg.answered += stat.seen || 0;
+      agg.correct += stat.correct || 0;
+      rebuilt[cKey] = agg;
+    }
+    progress.contexts = rebuilt;
+  }
+
   // One-time content migration, distinct from the shape-defaulting `normalize()`
   // does: two vocabulary reorganizations (see CHANGELOG 2026-09-22/2026-09-29)
   // moved words and sentences to new context ids without changing their
@@ -175,20 +190,58 @@ const ProgressManager = (() => {
       }
     }
 
-    if (changed) {
-      const rebuilt = {};
-      for (const qId of Object.keys(progress.questions)) {
-        const cKey = contextKeyFromQuestionId(qId);
-        const stat = progress.questions[qId];
-        const agg = rebuilt[cKey] || { answered: 0, correct: 0 };
-        agg.answered += stat.seen || 0;
-        agg.correct += stat.correct || 0;
-        rebuilt[cKey] = agg;
-      }
-      progress.contexts = rebuilt;
-    }
+    if (changed) rebuildContextTotals(progress);
 
     progress.contextRenameVersion = CONTEXT_RENAME_VERSION;
+    save(progress);
+  }
+
+  // Combines the records of two spellings of one word. Counts add up. The longer
+  // interval is kept, since it was earned on the same word, unless the latest
+  // answer was wrong: that resets the interval, as in ReviewScheduler.
+  function mergeStats(a, b) {
+    const [older, newer] = (a.lastSeen || 0) <= (b.lastSeen || 0) ? [a, b] : [b, a];
+    const lapsed = newer.lastCorrect === false;
+    const schedule = lapsed || (newer.interval || 0) >= (older.interval || 0) ? newer : older;
+    const confusions = { ...older.confusions };
+    Object.entries(newer.confusions || {}).forEach(([answer, times]) => {
+      confusions[answer] = (confusions[answer] || 0) + times;
+    });
+    return {
+      ...older,
+      ...newer,
+      seen: (older.seen || 0) + (newer.seen || 0),
+      correct: (older.correct || 0) + (newer.correct || 0),
+      wrong: (older.wrong || 0) + (newer.wrong || 0),
+      confusions,
+      latencies: [...(older.latencies || []), ...(newer.latencies || [])].slice(-LATENCY_SAMPLE_LIMIT),
+      interval: schedule.interval,
+      dueAt: schedule.dueAt,
+    };
+  }
+
+  // Moves progress stored under a dropped spelling to the kept one (see
+  // PROGRESS_RESPELLINGS). Needs no version guard: the old key is gone after the
+  // first run, and running every time also catches answers saved by a tab still
+  // open on the previous release.
+  function migrateRespellings() {
+    const respellings = typeof PROGRESS_RESPELLINGS !== 'undefined' ? PROGRESS_RESPELLINGS : [];
+    const progress = load();
+    let changed = false;
+    for (const [oldContext, oldText, keptContext, keptText] of respellings) {
+      for (const mode of Object.keys(MODE_PREFIX)) {
+        const oldId = questionId(mode, oldContext, oldText);
+        const stat = progress.questions[oldId];
+        if (!stat) continue;
+        const keptId = questionId(mode, keptContext, keptText);
+        const kept = progress.questions[keptId];
+        progress.questions[keptId] = kept ? mergeStats(kept, stat) : stat;
+        delete progress.questions[oldId];
+        changed = true;
+      }
+    }
+    if (!changed) return;
+    rebuildContextTotals(progress);
     save(progress);
   }
 
@@ -479,10 +532,12 @@ const ProgressManager = (() => {
     return daily?.date === today() ? daily.newWords : 0;
   }
 
-  // Runs once per stored blob (guarded by contextRenameVersion above), before
-  // any other module reads progress — readSnapshot()'s cache is still empty
-  // at this point, so it's guaranteed to see the migrated data below.
+  // Run before any other module reads progress — readSnapshot()'s cache is still
+  // empty at this point, so it's guaranteed to see the migrated data below.
+  // Renames (once per stored blob, guarded by contextRenameVersion above) go
+  // first: they move old entries into the contexts the respellings start from.
   migrateContextRenames();
+  migrateRespellings();
 
   return {
     load,

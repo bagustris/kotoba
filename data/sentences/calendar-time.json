@@ -101,8 +101,8 @@
     "note": "verbatim"
   },
   {
-    "sentence": "きょうは、お客さんがたくさん来ました。",
-    "target": "きょう",
+    "sentence": "今日は、お客さんがたくさん来ました。",
+    "target": "今日",
     "reading": "きょう",
     "fullReading": "きょうは、おきゃくさんがたくさんきました。",
     "meaning": "Today",
