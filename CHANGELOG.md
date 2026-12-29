@@ -10,6 +10,12 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Fixed
+- Removed stray text ("@ 65-2 Same here.") from the translation of
+  今日はごちそうさまでした。楽しかったです。 in two contexts.
+
 ## [2026-12-30.1]
 
 ### Fixed
