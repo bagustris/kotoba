@@ -192,6 +192,9 @@ def main():
                 # highlightTarget/blankSentence use indexOf -> first occurrence;
                 # multiple occurrences would highlight the wrong one.
                 fail(ctx, f'target {t!r} occurs {sent.count(t)}x (ambiguous): {sent[:32]}')
+            if 'こんにちは' in s.get('fullReading', '') and 'こんにちは' not in sent:
+                # Automatic readings take 今日は for the greeting; it is spoken aloud.
+                fail(ctx, f'今日は read as こんにちは: {sent[:32]}')
             pairs.append((sent, t))
             hits.add(t)
         # An existing sentence may illustrate more than one word.  The

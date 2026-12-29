@@ -482,7 +482,7 @@
     "sentence": "今日は遅くなります。",
     "target": "遅く",
     "reading": "おそく",
-    "fullReading": "こんにちはおそくなります。",
+    "fullReading": "きょうはおそくなります。",
     "meaning": "Late (time)",
     "translation": "I'm sorry, but I'm running late today.",
     "context": "calendar-time"
