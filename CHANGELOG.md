@@ -21,6 +21,8 @@ source of truth for the app version.
   (ひと, not にん) and 38度5分 (ごぶ, not ごふん).
 - 得 is glossed as "good deal, advantageous", not "good at", いいです in questions no
   longer as "No thank you", and stray characters are gone from 12 translations.
+- 41 whole-sentence questions offered "source example sentence" as the right meaning.
+  They now give the English meaning of the sentence.
 - Progress on every changed or removed sentence is kept.
 
 ## [2026-12-30.2]
