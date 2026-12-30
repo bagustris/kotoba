@@ -10,6 +10,17 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Fixed
+- Six meanings that stopped mid-sentence are complete again, for example "halal
+  (ingredients and dishes that Muslims are allowed to consume)" for ハラル. The others
+  are バインセオ, 大事に, そうだなあ, それ、何ですか？ and お世話になりました.
+- 大事に in the Health word list is read だいじに, not おだいじに, and 便秘をする is read
+  べんぴをする, not べんびをする.
+- 菓子 was misspelled 貸子, and よんぶんのいち is gone because 4分の1 is the same word.
+  Progress on both carries over.
+
 ## [2026-12-30.3]
 
 ### Fixed
