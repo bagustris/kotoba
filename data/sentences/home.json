@@ -360,21 +360,21 @@
     "context": "home"
   },
   {
-    "sentence": "パソコンを使いすぎて、肩が痛いです。",
+    "sentence": "いすに座ってください。",
     "target": "いす",
     "reading": "いす",
-    "fullReading": "パソコンをつかいすぎて、かたがいたいです。",
+    "fullReading": "いすにすわってください。",
     "meaning": "Chair",
-    "translation": "My shoulders hurt from using the computer too much.",
+    "translation": "Please sit on the chair.",
     "context": "home"
   },
   {
-    "sentence": "館内は撮影禁止です。",
+    "sentence": "内に帰って、休みます。",
     "target": "内",
     "reading": "うち",
-    "fullReading": "かんないはさつえいきんしです。",
+    "fullReading": "うちにかえって、やすみます。",
     "meaning": "House (in this pronunciation)",
-    "translation": "No photography inside the building.",
+    "translation": "I'll go home and rest.",
     "context": "home"
   },
   {
@@ -529,10 +529,10 @@
     "context": "home"
   },
   {
-    "sentence": "3分待つて、お湯を捨てます。",
+    "sentence": "3分待って、お湯を捨てます。",
     "target": "捨てます",
     "reading": "すてます",
-    "fullReading": "3ふんまつて、おゆをすてます。",
+    "fullReading": "3ぷんまって、おゆをすてます。",
     "meaning": "Throw away",
     "translation": "Wait for three minutes and then drain the hot water.",
     "context": "home"
@@ -660,10 +660,10 @@
     "context": "home"
   },
   {
-    "sentence": "ッオドブレームに日本でみんなど撮った写真を入れて、飾ります。",
+    "sentence": "フォトフレームに日本でみんなと撮った写真を入れて、飾ります。",
     "target": "飾ります",
     "reading": "かざります",
-    "fullReading": "っおどぶれーむににっぽんでみんなどとったしゃしんをいれて、かざります。",
+    "fullReading": "ふぉとふれーむににほんでみんなととったしゃしんをいれて、かざります。",
     "meaning": "Display, Decorate",
     "translation": "I will put the picture taken with everyone in Japan in the photo frame and display it.",
     "context": "home"
@@ -782,15 +782,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "彼の大風呂敷はいつものこと。",
+    "sentence": "お土産を風呂敷に包みました。",
     "target": "風呂敷",
     "reading": "ふろしき",
-    "fullReading": "かれのおおぶろしきはいつものこと。",
+    "fullReading": "おみやげをふろしきにつつみました。",
     "meaning": "Wrapping cloth used to carry things",
-    "translation": "He is always talking big.",
-    "context": "home",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I wrapped the gift in a wrapping cloth.",
+    "context": "home"
   },
   {
     "sentence": "この暖房装置は石油を燃料とする。",
@@ -824,15 +822,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "彼女の厚化粧が嫌らしい。",
+    "sentence": "姉は毎朝、化粧をします。",
     "target": "化粧",
     "reading": "けしょう",
-    "fullReading": "かのじょのあつげしょうがいやらしい。",
+    "fullReading": "あねはまいあさ、けしょうをします。",
     "meaning": "Make up",
-    "translation": "Her thick makeup is disgusting.",
-    "context": "home",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "My older sister puts on makeup every morning.",
+    "context": "home"
   },
   {
     "sentence": "ただ今気流の関係で揺れております。",
@@ -886,11 +882,9 @@
     "context": "home"
   },
   {
-    "sentence": "心機一転して出直すのが一番だね。",
-    "fullReading": "しんきいってんしてでなおすのがいちばんだね。",
-    "translation": "You'll have to turn over a new leaf.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "父が壊れたいすを直す。",
+    "fullReading": "ちちがこわれたいすをなおす。",
+    "translation": "My father repairs the broken chair.",
     "target": "直す",
     "reading": "なおす",
     "meaning": "fix, correct, repair",
@@ -992,9 +986,9 @@
     "context": "home"
   },
   {
-    "sentence": "鍵をなくしてしまいました。",
-    "fullReading": "かぎをなくしてしまいました。",
-    "translation": "I lost my key.",
+    "sentence": "くしで髪をとかします。",
+    "fullReading": "くしでかみをとかします。",
+    "translation": "I comb my hair with a comb.",
     "target": "くし",
     "reading": "くし",
     "meaning": "hair comb",

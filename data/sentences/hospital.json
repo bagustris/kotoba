@@ -381,7 +381,7 @@
     "sentence": "風邪気味なので、内科を受診します。",
     "target": "内科",
     "reading": "ないか",
-    "fullReading": "かぜぎみなので、ないかにじゅしんします。",
+    "fullReading": "かぜぎみなので、ないかをじゅしんします。",
     "meaning": "internal medicine",
     "translation": "I'm coming down with something, so I'll see internal medicine.",
     "context": "hospital"
@@ -390,7 +390,7 @@
     "sentence": "転んで足を骨折し、外科に通っています。",
     "target": "外科",
     "reading": "げか",
-    "fullReading": "ころんであしをおって、げかにかよっています。",
+    "fullReading": "ころんであしをこっせつし、げかにかよっています。",
     "meaning": "surgery (department)",
     "translation": "I fell and broke my leg; I go to the surgery department.",
     "context": "hospital"
@@ -1106,7 +1106,7 @@
     "sentence": "転んで足を骨折し、外科に通っています。",
     "target": "骨折",
     "reading": "こっせつ",
-    "fullReading": "ころんであしをおって、げかにかよっています。",
+    "fullReading": "ころんであしをこっせつし、げかにかよっています。",
     "meaning": "Bone Fracture",
     "translation": "I fell and broke my leg; I go to the surgery department.",
     "context": "hospital"

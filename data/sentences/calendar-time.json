@@ -72,12 +72,12 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "夜中に破水しました。",
+    "sentence": "夜は家で本を読みます。",
     "target": "夜",
     "reading": "よる",
-    "fullReading": "よなかにはすいしました。",
+    "fullReading": "よるはいえでほんをよみます。",
     "meaning": "Evening",
-    "translation": "My water broke in the middle of the night.",
+    "translation": "I read books at home in the evening.",
     "context": "calendar-time"
   },
   {
@@ -198,7 +198,7 @@
     "sentence": "料理教室は、毎月第3木曜日にあります。",
     "target": "木曜日",
     "reading": "もくようび",
-    "fullReading": "りょうりきょうしつは、まいげつだい3もくようびにあります。",
+    "fullReading": "りょうりきょうしつは、まいつきだい3もくようびにあります。",
     "meaning": "Thursday",
     "translation": "The cooking class is on the third Thursday of each month.",
     "context": "calendar-time"
@@ -260,12 +260,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "東京は、遊ぶところがいろいろあるから、一日中遊べるよ。",
+    "sentence": "来月の一日に引っ越します。",
     "target": "一日",
     "reading": "ついたち",
-    "fullReading": "とうきょうは、あそぶところがいろいろあるから、いちにちじゅうあそべるよ。",
+    "fullReading": "らいげつのついたちにひっこします。",
     "meaning": "First day of the month",
-    "translation": "There are many different places to have fun in Tokyo. You can have fun all day long.",
+    "translation": "I'm moving on the first of next month.",
     "context": "calendar-time"
   },
   {
@@ -309,15 +309,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "彼は三十日で太平洋を渡った。",
+    "sentence": "十日に友達と会います。",
     "target": "十日",
     "reading": "とおか",
-    "fullReading": "かれはさんじゅうにちでたいへいようをわたった。",
+    "fullReading": "とおかにともだちとあいます。",
     "meaning": "Tenth, Tenth day of the month",
-    "translation": "He crossed the Pacific Ocean in thirty days.",
-    "context": "calendar-time",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I'm meeting a friend on the tenth.",
+    "context": "calendar-time"
   },
   {
     "sentence": "私は二十日までに帰るつもりです。",
@@ -340,12 +338,12 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "私たちはいつも一緒です。",
+    "sentence": "夏休みはいつですか。",
     "target": "いつ",
     "reading": "いつ",
-    "fullReading": "わたしたちはいつもいっしょです。",
+    "fullReading": "なつやすみはいつですか。",
     "meaning": "When",
-    "translation": "We are always together.",
+    "translation": "When is the summer vacation?",
     "context": "calendar-time"
   },
   {
@@ -385,12 +383,12 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "また空いていますか?",
+    "sentence": "また明日来ます。",
     "target": "また",
     "reading": "また",
-    "fullReading": "またあいていますか?",
+    "fullReading": "またあしたきます。",
     "meaning": "Again",
-    "translation": "Is there still availability?",
+    "translation": "I'll come again tomorrow.",
     "context": "calendar-time"
   },
   {
@@ -414,12 +412,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "初めまして。リンと申します。",
+    "sentence": "来月の初めに旅行に行きます。",
     "target": "初め",
     "reading": "はじめ",
-    "fullReading": "はじめまして。リンともうします。",
+    "fullReading": "らいげつのはじめにりょこうにいきます。",
     "meaning": "The beginning",
-    "translation": "How do you do? My name is Rin.",
+    "translation": "I'm going on a trip at the beginning of next month.",
     "context": "calendar-time"
   },
   {
@@ -452,21 +450,21 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "子どもが、ドアをたたいています。",
+    "sentence": "週末はたいてい家にいます。",
     "target": "たいてい",
     "reading": "たいてい",
-    "fullReading": "こどもが、どあをたたいています。",
+    "fullReading": "しゅうまつはたいていいえにいます。",
     "meaning": "Usually, mostly",
-    "translation": "A child is knocking on the door.",
+    "translation": "I'm usually at home on weekends.",
     "context": "calendar-time"
   },
   {
-    "sentence": "去年の9月に来ました。",
+    "sentence": "月に二回、図書館に行きます。",
     "target": "月に",
     "reading": "つきに",
-    "fullReading": "きょねんのくがつにきました。",
+    "fullReading": "つきににかい、としょかんにいきます。",
     "meaning": "Per month",
-    "translation": "I came in September of last year.",
+    "translation": "I go to the library twice a month.",
     "context": "calendar-time"
   },
   {
@@ -645,12 +643,12 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "静かなところに住みたいです。",
+    "sentence": "子どものころ、よく川で遊びました。",
     "target": "ころ",
     "reading": "ころ",
-    "fullReading": "しずかなところにすみたいです。",
+    "fullReading": "こどものころ、よくかわであそびました。",
     "meaning": "Times, day",
-    "translation": "I want to live in a quiet place.",
+    "translation": "When I was a child, I often played in the river.",
     "context": "calendar-time"
   },
   {
@@ -723,11 +721,9 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "近頃は就職難だ。",
-    "fullReading": "ちかごろはしゅうしょくなんだ。",
-    "translation": "Nowadays jobs are hard to come by.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "学生の頃、東京に住んでいました。",
+    "fullReading": "がくせいのころ、とうきょうにすんでいました。",
+    "translation": "I lived in Tokyo when I was a student.",
     "target": "頃",
     "reading": "ころ",
     "meaning": "when I was ~",

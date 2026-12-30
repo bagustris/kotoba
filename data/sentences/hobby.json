@@ -816,7 +816,7 @@
     "sentence": "夫と娘の3人の家族です。",
     "target": "3人",
     "reading": "さんにん",
-    "fullReading": "おっととむすめの3にんのかぞくです。",
+    "fullReading": "おっととむすめのさんにんのかぞくです。",
     "meaning": "three people",
     "translation": "We're three in the family, including my husband and daughter.",
     "context": "hobby",
@@ -904,15 +904,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "腕相撲しよう。",
+    "sentence": "祖父は相撲を見るのが好きです。",
     "target": "相撲",
     "reading": "すもう",
-    "fullReading": "うでずもうしよう。",
+    "fullReading": "そふはすもうをみるのがすきです。",
     "meaning": "Sumo",
-    "translation": "Let's arm wrestle.",
-    "context": "hobby",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "My grandfather likes watching sumo.",
+    "context": "hobby"
   },
   {
     "sentence": "柔道では力より技のほうが大切である。",
@@ -991,12 +989,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "袋の中身をボウルにあける。",
+    "sentence": "子どもがボールをける。",
     "target": "ける",
     "reading": "ける",
-    "fullReading": "ふくろのなかみをボウルにあける。",
+    "fullReading": "こどもがボールをける。",
     "meaning": "Kick",
-    "translation": "Empty the contents of the bag into the bowl.",
+    "translation": "The child kicks the ball.",
     "context": "hobby"
   },
   {
@@ -1360,9 +1358,9 @@
     "context": "hobby"
   },
   {
-    "sentence": "クライブは電子工学の技術者になりたい。",
-    "fullReading": "クライブはでんしこうがくのぎじゅつしゃになりたい。",
-    "translation": "Clive wants to be an electronic engineer.",
+    "sentence": "週末に好きなバンドのライブに行きます。",
+    "fullReading": "しゅうまつにすきなバンドのライブにいきます。",
+    "translation": "I'm going to see my favorite band live this weekend.",
     "target": "ライブ",
     "reading": "ライブ",
     "meaning": "live (concert, broadcast)",

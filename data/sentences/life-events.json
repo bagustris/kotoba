@@ -487,7 +487,7 @@
     "sentence": "7月7日は七夕っていって、笹の葉に飾りをつけて飾るんです。",
     "target": "七夕",
     "reading": "たなばた",
-    "fullReading": "7がつ7かはたなばたっていって、ささのはにかざりをつけてかざるんです。",
+    "fullReading": "しちがつなのかはたなばたっていって、ささのはにかざりをつけてかざるんです。",
     "meaning": "Tanabata (Star Festival)",
     "translation": "July 7th is Tanabata, when we attach decorations to bamboo leaves.",
     "context": "life-events",
@@ -1375,15 +1375,13 @@
     "note": "reconstructed"
   },
   {
-    "sentence": "水が無料なのがいいよね。何杯でもおかわりできるし。",
+    "sentence": "水を二杯飲みました。",
     "target": "杯",
     "reading": "はい",
-    "fullReading": "みずがむりょうなのがいいよね。なんばいでもおかわりできるし。",
+    "fullReading": "みずをにはいのみました。",
     "meaning": "～ glass(es)",
-    "translation": "It's great that the water is free. You can also refill your glass as much as you like.",
-    "context": "life-events",
-    "source": "irodori2-l10",
-    "note": "verbatim"
+    "translation": "I drank two glasses of water.",
+    "context": "life-events"
   },
   {
     "sentence": "鉢植えを庭に置きました。",
@@ -2126,11 +2124,9 @@
     "context": "life-events"
   },
   {
-    "sentence": "新しい年金制度が実施されることになっている日より前に、彼は退職する。",
-    "fullReading": "あたらしいねんきんせいどがじっしされることになっているひよりまえに、かれはたいしょくする。",
-    "translation": "He retires before the new pension scheme is due to come into effect.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "もうすぐ新しい年が始まります。",
+    "fullReading": "もうすぐあたらしいとしがはじまります。",
+    "translation": "A new year will begin soon.",
     "target": "新しい年",
     "reading": "あたらしいとし",
     "meaning": "a new year, the coming year",

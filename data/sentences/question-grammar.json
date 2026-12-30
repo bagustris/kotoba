@@ -18,12 +18,12 @@
     "context": "question-grammar"
   },
   {
-    "sentence": "お茶をどうぞ。",
+    "sentence": "新しい仕事はどうですか。",
     "target": "どう",
     "reading": "どう",
-    "fullReading": "おちゃをどうぞ。",
+    "fullReading": "あたらしいしごとはどうですか。",
     "meaning": "How",
-    "translation": "Please have some tea.",
+    "translation": "How is your new job?",
     "context": "question-grammar"
   },
   {
@@ -47,12 +47,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "明日までもちますか?",
+    "sentence": "この店は高いです。でも、とてもおいしいです。",
     "target": "でも",
     "reading": "でも",
-    "fullReading": "あしたまでもちますか?",
+    "fullReading": "このみせはたかいです。でも、とてもおいしいです。",
     "meaning": "But",
-    "translation": "Will this soba keep until tomorrow?",
+    "translation": "This restaurant is expensive. But it's very good.",
     "context": "question-grammar"
   },
   {
@@ -205,9 +205,9 @@
     "context": "question-grammar"
   },
   {
-    "sentence": "もしかしたら、雨が降るかもしれません。",
-    "fullReading": "もしかしたら、あめがふるかもしれません。",
-    "translation": "It might rain.",
+    "sentence": "薬を飲みました。しかし、熱が下がりません。",
+    "fullReading": "くすりをのみました。しかし、ねつがさがりません。",
+    "translation": "I took medicine. However, my fever hasn't gone down.",
     "target": "しかし",
     "reading": "しかし",
     "meaning": "however, but",

@@ -169,11 +169,9 @@
     "context": "emotions-reactions"
   },
   {
-    "sentence": "あまり強気になるなよ。",
-    "fullReading": "あまりつよきになるなよ。",
-    "translation": "Don't press your luck, kid.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "明日の天気が気になる。",
+    "fullReading": "あしたのてんきがきになる。",
+    "translation": "I'm worried about tomorrow's weather.",
     "target": "気になる",
     "reading": "きになる",
     "meaning": "worry about, care about, be interested in, feel like doing",

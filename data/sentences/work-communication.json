@@ -13,8 +13,8 @@
   {
     "sentence": "資料は上の右の扉を開けて、棚のいちばん下です。",
     "target": "開けて",
-    "reading": "ひらけて",
-    "fullReading": "しりょうはうえのみぎのとびらをひらけて、たなのいちばんしたです。",
+    "reading": "あけて",
+    "fullReading": "しりょうはうえのみぎのとびらをあけて、たなのいちばんしたです。",
     "meaning": "to open",
     "translation": "The document is at the bottom shelf after opening the top right door.",
     "context": "work-communication",
@@ -66,10 +66,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "来週金曜日の打ち合わせは、木曜日の午後に変更になりましたのでお知ちらせします。",
+    "sentence": "来週金曜日の打ち合わせは、木曜日の午後に変更になりましたのでお知らせします。",
     "target": "打ち合わせ",
     "reading": "うちあわせ",
-    "fullReading": "らいしゅうきんようびのうちあわせは、もくようびのごごにへんこうになりましたのでおしちらせします。",
+    "fullReading": "らいしゅうきんようびのうちあわせは、もくようびのごごにへんこうになりましたのでおしらせします。",
     "meaning": "meeting",
     "translation": "This is to inform you that the meeting on Friday next week has been changed to Thursday afternoon.",
     "context": "work-communication",
@@ -110,22 +110,20 @@
     "note": "verbatim"
   },
   {
-    "sentence": "どのぐらいかかりそうですか?",
+    "sentence": "電車が止まりました。で、遅れました。",
     "target": "で",
     "reading": "で",
-    "fullReading": "どのぐらいかかりそうですか?",
+    "fullReading": "でんしゃがとまりました。で、おくれました。",
     "meaning": "because of that (a casual way of saying それで )",
-    "translation": "How long will it take?",
-    "context": "work-communication",
-    "source": "irodori-l13",
-    "note": "verbatim"
+    "translation": "The train stopped. So I was late.",
+    "context": "work-communication"
   },
   {
     "sentence": "拡大コピーしたいときは、どうすればいいですか?",
     "target": "いいです",
     "reading": "いいです",
     "fullReading": "かくだいこぴーしたいときは、どうすればいいですか?",
-    "meaning": "No thank you.",
+    "meaning": "to be all right, to be okay",
     "translation": "What should I do to enlarge it with the copy machine?",
     "context": "work-communication",
     "source": "irodori-l13",
@@ -190,7 +188,7 @@
     "sentence": "ここに件名を書いてください。",
     "target": "書いて",
     "reading": "かいて",
-    "fullReading": "ここにしめいをかいてください。",
+    "fullReading": "ここにけんめいをかいてください。",
     "meaning": "to write",
     "translation": "Please write the subject here.",
     "context": "work-communication",
@@ -257,7 +255,7 @@
     "target": "いいです",
     "reading": "いいです",
     "fullReading": "しゅくしょうこぴーしたいときは、どうすればいいですか?",
-    "meaning": "No thank you.",
+    "meaning": "to be all right, to be okay",
     "translation": "What should I do if I want to make a reduced copy?",
     "context": "work-communication",
     "source": "irodori-l13",
@@ -309,10 +307,10 @@
   },
   {
     "sentence": "ソートしたいときは、どうすればいいですか?",
-    "target": "いいです",
-    "reading": "いいです",
+    "target": "ソートしたい",
+    "reading": "ソートしたい",
     "fullReading": "そーとしたいときは、どうすればいいですか?",
-    "meaning": "sort",
+    "meaning": "to sort",
     "translation": "What should I do if I want to sort?",
     "context": "work-communication",
     "source": "irodori-l13",
@@ -374,10 +372,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "あのう、レットペベペーパーがなくなったんですが…。",
+    "sentence": "あのう、トイレットペーパーがなくなったんですが…。",
     "target": "なくなった",
     "reading": "なくなった",
-    "fullReading": "あのう、れっとぺべぺーぱーがなくなったんですが…。",
+    "fullReading": "あのう、といれっとぺーぱーがなくなったんですが…。",
     "meaning": "to be out of",
     "translation": "Excuse me, but I've run out of toilet paper...",
     "context": "work-communication",
@@ -411,17 +409,6 @@
     "target": "並べて",
     "reading": "ならべて",
     "fullReading": "しりょうをにんずうぶんこぴーして、つくえのうえに1ぶずつならべてください。",
-    "meaning": "to line up",
-    "translation": "Please make copies of the material for each person and arrange them one by one on the desk.",
-    "context": "work-communication",
-    "source": "irodori-l13",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "資料を人数分コピーして、机の上に11部ずつ並べてください。",
-    "target": "並べて",
-    "reading": "ならべて",
-    "fullReading": "しりょうをにんずうぶんこぴーして、つくえのうえに11ぶずつならべてください。",
     "meaning": "to line up",
     "translation": "Please make copies of the material for each person and arrange them one by one on the desk.",
     "context": "work-communication",
@@ -473,11 +460,11 @@
     "note": "verbatim"
   },
   {
-    "sentence": "両面コピビーしたいときは、どうすればいいですか?",
+    "sentence": "両面コピーしたいときは、どうすればいいですか?",
     "target": "いいです",
     "reading": "いいです",
-    "fullReading": "りょうめんこぴびーしたいときは、どうすればいいですか?",
-    "meaning": "No thank you.",
+    "fullReading": "りょうめんこぴーしたいときは、どうすればいいですか?",
+    "meaning": "to be all right, to be okay",
     "translation": "What should I do to make double-sided copies?",
     "context": "work-communication",
     "source": "irodori-l13",
@@ -510,7 +497,7 @@
     "target": "いいです",
     "reading": "いいです",
     "fullReading": "いま、おいのりにいってもいいですか?",
-    "meaning": "No thank you.",
+    "meaning": "to be all right, to be okay",
     "translation": "Can I go to pray now?",
     "context": "work-communication",
     "source": "irodori-l14",
@@ -550,22 +537,11 @@
     "note": "verbatim"
   },
   {
-    "sentence": "お休みを取るときは、体暇届を出してください。",
-    "target": "休みを取る",
-    "reading": "やすみをとる",
-    "fullReading": "おやすみをとるときは、からだひまとどけをだしてください。",
-    "meaning": "to take a day off / to get a leave",
-    "translation": "When taking a day off, please submit a leave form.",
-    "context": "work-communication",
-    "source": "irodori-l14",
-    "note": "verbatim"
-  },
-  {
     "sentence": "あのう、ちょっと休憩してもいいですか?",
     "target": "いいです",
     "reading": "いいです",
     "fullReading": "あのう、ちょっときゅうけいしてもいいですか?",
-    "meaning": "No thank you.",
+    "meaning": "to be all right, to be okay",
     "translation": "Excuse me, may I take a short break?",
     "context": "work-communication",
     "source": "irodori-l14",
@@ -594,10 +570,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "昨日からせきがひどくて、ここれから病院に行きます。",
+    "sentence": "昨日からせきがひどくて、これから病院に行きます。",
     "target": "ひどくて",
     "reading": "ひどくて",
-    "fullReading": "きのうからせきがひどくて、ここれからびょういんにいきます。",
+    "fullReading": "きのうからせきがひどくて、これからびょういんにいきます。",
     "meaning": "bad / awful",
     "translation": "I am going to the hospital now because I have had a bad cough since yesterday.",
     "context": "work-communication",
@@ -641,7 +617,7 @@
     "sentence": "主任、あのう、すみません。来月20日の月曜日、休みを取ってもいいでしょうか?",
     "target": "来月",
     "reading": "らいげつ",
-    "fullReading": "しゅにん、あのう、すみません。らいげつ20にちのげつようび、やすみをとってもいいでしょうか?",
+    "fullReading": "しゅにん、あのう、すみません。らいげつはつかのげつようび、やすみをとってもいいでしょうか?",
     "meaning": "next month",
     "translation": "Excuse me, Chief. May I take a day off on Monday the 20th of next month?",
     "context": "work-communication",
@@ -675,7 +651,7 @@
     "target": "いいです",
     "reading": "いいです",
     "fullReading": "ちょっとそとでたばこをすってきてもいいですか?",
-    "meaning": "No thank you.",
+    "meaning": "to be all right, to be okay",
     "translation": "Can I go and smoke outside for a while?",
     "context": "work-communication",
     "source": "irodori-l14",
@@ -721,17 +697,6 @@
     "fullReading": "おやすみをとるときは、きゅうかとどけをだしてください。",
     "meaning": "to take a day off / to get a leave",
     "translation": "When taking a day off, please submit a leave form.",
-    "context": "work-communication",
-    "source": "irodori-l14",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "ちょっと外でたばこを吸っつて来てもいいですか?",
-    "target": "いいです",
-    "reading": "いいです",
-    "fullReading": "ちょっとそとでたばこをすっつてきてもいいですか?",
-    "meaning": "No thank you.",
-    "translation": "Can I go and smoke outside for a while?",
     "context": "work-communication",
     "source": "irodori-l14",
     "note": "verbatim"
@@ -836,10 +801,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "来週の月曜日、役所に行かかなければならないんです。",
+    "sentence": "来週の月曜日、役所に行かなければならないんです。",
     "target": "役所",
     "reading": "やくしょ",
-    "fullReading": "らいしゅうのげつようび、やくしょにいかかなければならないんです。",
+    "fullReading": "らいしゅうのげつようび、やくしょにいかなければならないんです。",
     "meaning": "city hall",
     "translation": "I have to go to city hall next Monday.",
     "context": "work-communication",
@@ -847,10 +812,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ごごに休み中の連絡先を書いてください。",
+    "sentence": "ここに休み中の連絡先を書いてください。",
     "target": "連絡先",
     "reading": "れんらくさき",
-    "fullReading": "ごごにやすみちゅうのれんらくさきをかいてください。",
+    "fullReading": "ここにやすみちゅうのれんらくさきをかいてください。",
     "meaning": "contact information",
     "translation": "Please write your contact information during your leave here.",
     "context": "work-communication",
@@ -869,17 +834,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "こに休み中の連絡先を書いてください。",
-    "target": "連絡先",
-    "reading": "れんらくさき",
-    "fullReading": "こにやすみちゅうのれんらくさきをかいてください。",
-    "meaning": "contact information",
-    "translation": "see write your contact information during your leave here.",
-    "context": "work-communication",
-    "source": "irodori-l14",
-    "note": "verbatim"
-  },
-  {
     "sentence": "家に財布を忘れました。",
     "target": "忘れました",
     "reading": "わすれました",
@@ -891,21 +845,19 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ちょっと、いいでしょうか?",
+    "sentence": "熱がありました。で、会社を休みました。",
     "target": "で",
     "reading": "で",
-    "fullReading": "ちょっと、いいでしょうか?",
+    "fullReading": "ねつがありました。で、かいしゃをやすみました。",
     "meaning": "because of that (a casual way of saying それで )",
-    "translation": "Excuse me, but may I interrupt?",
-    "context": "work-communication",
-    "source": "irodori-l14",
-    "note": "verbatim"
+    "translation": "I had a fever. So I took the day off work.",
+    "context": "work-communication"
   },
   {
     "sentence": "A:来月20日の月曜日、休みを取ってもいいでしょうか?",
     "target": "休みを取って",
     "reading": "やすみをとって",
-    "fullReading": "A:らいげつ20にちのげつようび、やすみをとってもいいでしょうか?",
+    "fullReading": "A:らいげつはつかのげつようび、やすみをとってもいいでしょうか?",
     "meaning": "to take a day off / to get a leave",
     "translation": "A: May I take a day off on Monday the 20th of next month?",
     "context": "work-communication",
@@ -1397,7 +1349,7 @@
     "sentence": "2色で印刷できますか。",
     "target": "2色",
     "reading": "にしょく",
-    "fullReading": "2しょくでいんさつできますか。",
+    "fullReading": "にしょくでいんさつできますか。",
     "meaning": "two colors",
     "translation": "Can you print in two colors?",
     "context": "work-communication"
@@ -1952,12 +1904,12 @@
     "context": "work-communication"
   },
   {
-    "sentence": "今から出かけます。",
+    "sentence": "午後、会社に電話をかけます。",
     "target": "かけます",
     "reading": "かけます",
-    "fullReading": "いまからでかけます。",
+    "fullReading": "ごご、かいしゃにでんわをかけます。",
     "meaning": "Make (a telephone call)",
-    "translation": "I'm going out now.",
+    "translation": "I'll call the company this afternoon.",
     "context": "work-communication"
   },
   {

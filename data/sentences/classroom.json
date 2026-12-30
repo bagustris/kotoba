@@ -427,12 +427,12 @@
     "context": "classroom"
   },
   {
-    "sentence": "日本語は文字が難しいです。",
+    "sentence": "この字は何と読みますか。",
     "target": "字",
     "reading": "じ",
-    "fullReading": "にほんごはもじがむずかしいです。",
+    "fullReading": "このじはなんとよみますか。",
     "meaning": "Letter, Character",
-    "translation": "The characters are a difficult part of Japanese.",
+    "translation": "How do you read this character?",
     "context": "classroom"
   },
   {
@@ -728,15 +728,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "君はその義務を果たすべきである。",
+    "sentence": "二たす三は五です。",
     "target": "たす",
     "reading": "たす",
-    "fullReading": "きみはそのぎむをはたすべきである。",
+    "fullReading": "にたすさんはごです。",
     "meaning": "Plus (math operator)",
-    "translation": "You must perform your duty.",
-    "context": "classroom",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "Two plus three is five.",
+    "context": "classroom"
   },
   {
     "sentence": "かぜをひくと、せきが出るのは普通です。",
@@ -748,21 +746,21 @@
     "context": "classroom"
   },
   {
-    "sentence": "会議は3時に終わる予定です。",
+    "sentence": "十わる二は五です。",
     "target": "わる",
     "reading": "わる",
-    "fullReading": "かいぎは3じにおわるよていです。",
+    "fullReading": "じゅうわるにはごです。",
     "meaning": "Divide (math operator)",
-    "translation": "The meeting is scheduled to finish at 3 o'clock.",
+    "translation": "Ten divided by two is five.",
     "context": "classroom"
   },
   {
-    "sentence": "B:はい。",
+    "sentence": "一たす一は二です。",
     "target": "は",
     "reading": "は",
-    "fullReading": "B:はい。",
+    "fullReading": "いちたすいちはにです。",
     "meaning": "Equal (math operator)",
-    "translation": "B : Yes.",
+    "translation": "One plus one equals two.",
     "context": "classroom"
   },
   {
@@ -810,12 +808,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "次の交差点を左に曲がります。",
+    "sentence": "テストでいい点を取りました。",
     "target": "点",
     "reading": "てん",
-    "fullReading": "つぎのこうさてんをひだりにまがります。",
+    "fullReading": "テストでいいてんをとりました。",
     "meaning": "Point, score",
-    "translation": "I'll turn left at the next intersection.",
+    "translation": "I got a good score on the test.",
     "context": "classroom"
   },
   {
@@ -934,11 +932,9 @@
     "context": "classroom"
   },
   {
-    "sentence": "私は市長に嘆願書を提出した。",
-    "fullReading": "わたしはしちょうにたんがんしょをていしゅつした。",
-    "translation": "I addressed a petition to the mayor.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "大学に願書を出しました。",
+    "fullReading": "だいがくにがんしょをだしました。",
+    "translation": "I submitted an application to the university.",
     "target": "願書",
     "reading": "がんしょ",
     "meaning": "application",
@@ -967,11 +963,9 @@
     "context": "classroom"
   },
   {
-    "sentence": "漢文の試験で満点を取る生徒はほとんどいません。",
-    "fullReading": "かんぶんのしけんでまんてんをとるせいとはほとんどいません。",
-    "translation": "Almost no students get full marks in Chinese classics.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "次の試験でいい点を取るつもりです。",
+    "fullReading": "つぎのしけんでいいてんをとるつもりです。",
+    "translation": "I intend to get good marks on the next exam.",
     "target": "点を取る",
     "reading": "てんをとる",
     "meaning": "get points, get marks",
@@ -1086,11 +1080,9 @@
     "context": "classroom"
   },
   {
-    "sentence": "そのパラグラフは内容を重視しています。",
-    "fullReading": "そのパラグラフはないようをじゅうししています。",
-    "translation": "The paragraph emphasises the message.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "売り上げをグラフにしました。",
+    "fullReading": "うりあげをグラフにしました。",
+    "translation": "I made a graph of the sales.",
     "target": "グラフ",
     "reading": "グラフ",
     "meaning": "graph",

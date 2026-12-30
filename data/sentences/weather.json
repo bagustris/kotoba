@@ -1079,22 +1079,18 @@
     "context": "weather"
   },
   {
-    "sentence": "蚊帳が破けちゃった。",
-    "fullReading": "かやがやぶけちゃった。",
-    "translation": "The mosquito net was torn.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "夏は蚊が多いです。",
+    "fullReading": "なつはかがおおいです。",
+    "translation": "There are a lot of mosquitoes in summer.",
     "target": "蚊",
     "reading": "か",
     "meaning": "mosquito",
     "context": "weather"
   },
   {
-    "sentence": "それでは角度が小さすぎよう。",
-    "fullReading": "それではかくどがちいさすぎよう。",
-    "translation": "The angle would be too narrow.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "雨が降ってきたので、傘をさす。",
+    "fullReading": "あめがふってきたので、かさをさす。",
+    "translation": "It has started raining, so I put up my umbrella.",
     "target": "さす",
     "reading": "さす",
     "meaning": "hold over one’s head",

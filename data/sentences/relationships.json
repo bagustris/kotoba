@@ -121,17 +121,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "日本のお宅におじゃましたのは、はじめてでしたかがから、とてもいい経験になりました。",
-    "target": "おじゃました",
-    "reading": "おじゃました",
-    "fullReading": "にっぽんのおたくにおじゃましたのは、はじめてでしたかがから、とてもいいけいけんになりました。",
-    "meaning": "to visit",
-    "translation": "It was my first time to visit a Japanese home, so it was a great experience.",
-    "context": "relationships",
-    "source": "irodori-l17",
-    "note": "verbatim"
-  },
-  {
     "sentence": "その帽子、おしゃれだね。",
     "target": "おしゃれ",
     "reading": "おしゃれ",
@@ -146,7 +135,7 @@
     "sentence": "日本のお宅におじゃましたのは、はじめてでしたから、とてもいい経験になりました。",
     "target": "おじゃました",
     "reading": "おじゃました",
-    "fullReading": "にっぽんのおたくにおじゃましたのは、はじめてでしたから、とてもいいけいけんになりました。",
+    "fullReading": "にほんのおたくにおじゃましたのは、はじめてでしたから、とてもいいけいけんになりました。",
     "meaning": "to visit",
     "translation": "It was my first time to visit a Japanese home, so it was a great experience.",
     "context": "relationships",
@@ -176,10 +165,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "これは、タイから持つて来たお守りです。",
+    "sentence": "これは、タイから持って来たお守りです。",
     "target": "お守り",
     "reading": "おまもり",
-    "fullReading": "これは、たいからもつてきたおまもりです。",
+    "fullReading": "これは、たいからもってきたおまもりです。",
     "meaning": "amulet",
     "translation": "This is an amulet I brought from Thailand.",
     "context": "relationships",
@@ -187,10 +176,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "こここれ、どうぞ。カンボジアのお土産です。",
+    "sentence": "これ、どうぞ。カンボジアのお土産です。",
     "target": "カンボジア",
     "reading": "かんぼじあ",
-    "fullReading": "こここれ、どうぞ。かんぼじあのおみやげです。",
+    "fullReading": "これ、どうぞ。かんぼじあのおみやげです。",
     "meaning": "Cambodia",
     "translation": "This is for you. It's a souvenir from Cambodia.",
     "context": "relationships",
@@ -220,10 +209,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "これは、ネパールから持つて来たカップです。",
+    "sentence": "これは、ネパールから持って来たカップです。",
     "target": "ネパール",
     "reading": "ねぱーる",
-    "fullReading": "これは、ねぱーるからもつてきたかっぷです。",
+    "fullReading": "これは、ねぱーるからもってきたかっぷです。",
     "meaning": "Nepal",
     "translation": "This is a cup I brought from Nepal.",
     "context": "relationships",
@@ -231,10 +220,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "このかばん、ミャヤンマーの母が作ったんです。",
+    "sentence": "このかばん、ミャンマーの母が作ったんです。",
     "target": "かばん",
     "reading": "かばん",
-    "fullReading": "このかばん、みゃやんまーのははがつくったんです。",
+    "fullReading": "このかばん、みゃんまーのははがつくったんです。",
     "meaning": "bag",
     "translation": "This bag was made by my mother in Myanmar.",
     "context": "relationships",
@@ -341,10 +330,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "これはカンボジアのお漂です。ちょっと強いですから、飲みすぎないでくださいね。",
+    "sentence": "これはカンボジアのお酒です。ちょっと強いですから、飲みすぎないでくださいね。",
     "target": "カンボジア",
     "reading": "かんぼじあ",
-    "fullReading": "これはかんぼじあのおひょうです。ちょっとつよいですから、のみすぎないでくださいね。",
+    "fullReading": "これはかんぼじあのおさけです。ちょっとつよいですから、のみすぎないでくださいね。",
     "meaning": "Cambodia",
     "translation": "This is an alcoholic drink from Cambodia. It's a little strong, so please don't drink too much.",
     "context": "relationships",
@@ -363,10 +352,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ここれは、フィリピンから持って来た人形です。",
+    "sentence": "これは、フィリピンから持って来た人形です。",
     "target": "フィリピン",
     "reading": "ふぃりぴん",
-    "fullReading": "ここれは、ふぃりぴんからもってきたにんぎょうです。",
+    "fullReading": "これは、ふぃりぴんからもってきたにんぎょうです。",
     "meaning": "the Philippines",
     "translation": "This is a doll I brought from Philippines.",
     "context": "relationships",
@@ -377,20 +366,9 @@
     "sentence": "この帽子、日本でネットで買ったんです。",
     "target": "帽子",
     "reading": "ぼうし",
-    "fullReading": "このぼうし、にっぽんでねっとでかったんです。",
+    "fullReading": "このぼうし、にほんでねっとでかったんです。",
     "meaning": "hat / cap",
     "translation": "I bought this hat online in Japan.",
-    "context": "relationships",
-    "source": "irodori-l17",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "ここれは、ネパールから持つて来たカップです。",
-    "target": "ネパール",
-    "reading": "ねぱーる",
-    "fullReading": "ここれは、ねぱーるからもつてきたかっぷです。",
-    "meaning": "Nepal",
-    "translation": "This is a cup I brought from Nepal.",
     "context": "relationships",
     "source": "irodori-l17",
     "note": "verbatim"
@@ -418,10 +396,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "これ、カンボジアのお漂です。プレゼントです。",
+    "sentence": "これ、カンボジアのお酒です。プレゼントです。",
     "target": "プレゼント",
     "reading": "ぷれぜんと",
-    "fullReading": "これ、かんぼじあのおひょうです。ぷれぜんとです。",
+    "fullReading": "これ、かんぼじあのおさけです。ぷれぜんとです。",
     "meaning": "present",
     "translation": "This is an alcoholic drink from Cambodia. It's a present for you.",
     "context": "relationships",
@@ -451,10 +429,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ここれは、ネパールから持って来た魔よけけです。",
+    "sentence": "これは、ネパールから持って来た魔よけです。",
     "target": "ネパール",
     "reading": "ねぱーる",
-    "fullReading": "ここれは、ねぱーるからもってきたまよけけです。",
+    "fullReading": "これは、ねぱーるからもってきたまよけです。",
     "meaning": "Nepal",
     "translation": "This is a talisman I brought from Nepal.",
     "context": "relationships",
@@ -572,17 +550,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "・いらっつしやい。ようごそ。さ、上がって。",
-    "target": "上がって",
-    "reading": "あがって",
-    "fullReading": "・いらっつしやい。ようごそ。さ、あがって。",
-    "meaning": "to come in",
-    "translation": "B : Come in. Welcome. Here, get in.",
-    "context": "relationships",
-    "source": "irodori-l17",
-    "note": "verbatim"
-  },
-  {
     "sentence": "アナさん、あいさつをお願いします。",
     "target": "あいさつ",
     "reading": "あいさつ",
@@ -597,7 +564,7 @@
     "sentence": "A:お相手は、どんな人ですか?",
     "target": "相手",
     "reading": "あいて",
-    "fullReading": "A:おあいては、どんなにんですか?",
+    "fullReading": "A:おあいては、どんなひとですか?",
     "meaning": "spouse",
     "translation": "A: What is your spouse like?",
     "context": "relationships",
@@ -607,8 +574,8 @@
   {
     "sentence": "B:うーんと、まあ、普通の人。",
     "target": "B:うーんと、まあ、普通の人。",
-    "reading": "B:うーんと、まあ、ふつうのにん。",
-    "fullReading": "B:うーんと、まあ、ふつうのにん。",
+    "reading": "B:うーんと、まあ、ふつうのひと。",
+    "fullReading": "B:うーんと、まあ、ふつうのひと。",
     "meaning": "source example sentence",
     "translation": "B : Well he's just an ordinary person.",
     "context": "relationships",
@@ -616,10 +583,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "アナさんへのプレゼント、アクセサリーはごどうですか?",
+    "sentence": "アナさんへのプレゼント、アクセサリーはどうですか?",
     "target": "アクセサリー",
     "reading": "あくせさりー",
-    "fullReading": "あなさんへのぷれぜんと、あくせさりーはごどうですか?",
+    "fullReading": "あなさんへのぷれぜんと、あくせさりーはどうですか?",
     "meaning": "accessory",
     "translation": "How about accessories for Ana-san's present?",
     "context": "relationships",
@@ -748,10 +715,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ッオドブレームに日本でみんなど撮った写真を入れて、飾ります。",
+    "sentence": "フォトフレームに日本でみんなと撮った写真を入れて、飾ります。",
     "target": "飾ります",
     "reading": "かざります",
-    "fullReading": "っおどぶれーむににっぽんでみんなどとったしゃしんをいれて、かざります。",
+    "fullReading": "ふぉとふれーむににほんでみんなととったしゃしんをいれて、かざります。",
     "meaning": "to display",
     "translation": "I will put the picture taken with everyone in Japan in the photo frame and display it.",
     "context": "relationships",
@@ -814,10 +781,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "明日は、トアンさんの誕生日ですね。みんなで、ケーキと花をあげましよつ。",
+    "sentence": "明日は、トアンさんの誕生日ですね。みんなで、ケーキと花をあげましょう。",
     "target": "誕生日",
     "reading": "たんじょうび",
-    "fullReading": "あしたは、とあんさんのたんじょうびですね。みんなで、けーきとはなをあげましよつ。",
+    "fullReading": "あしたは、とあんさんのたんじょうびですね。みんなで、けーきとはなをあげましょう。",
     "meaning": "birthday",
     "translation": "Tomorrow is Toan-san's birthday. Let's give her some cake and flowers.",
     "context": "relationships",
@@ -850,7 +817,7 @@
     "sentence": "私の国では、誕生日の人がみんなにケーキをごちそうしますよ。",
     "target": "ごちそうします",
     "reading": "ごちそうします",
-    "fullReading": "わたしのくにでは、たんじょうびのにんがみんなにけーきをごちそうしますよ。",
+    "fullReading": "わたしのくにでは、たんじょうびのひとがみんなにけーきをごちそうしますよ。",
     "meaning": "to treat a meal",
     "translation": "In my country, the person celebrating their birthday treats everyone with cake.",
     "context": "relationships",
@@ -858,10 +825,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "誕生日の夜は、友だちといっしょに、カラオケに行きました。そして、プレゼントをもらました。ケグーキはお店二からのサービスでした。",
+    "sentence": "誕生日の夜は、友だちといっしょに、カラオケに行きました。そして、プレゼントをもらいました。ケーキはお店からのサービスでした。",
     "target": "プレゼント",
     "reading": "ぷれぜんと",
-    "fullReading": "たんじょうびのよるは、ともだちといっしょに、からおけにいきました。そして、ぷれぜんとをもらました。けぐーきはおみせにからのさーびすでした。",
+    "fullReading": "たんじょうびのよるは、ともだちといっしょに、からおけにいきました。そして、ぷれぜんとをもらいました。けーきはおみせからのさーびすでした。",
     "meaning": "present",
     "translation": "I went to karaoke with friends on the night of my birthday. Then I received a present. The cake was given free of charge by the karaoke box.",
     "context": "relationships",
@@ -907,7 +874,7 @@
     "reading": "そうべつかい",
     "fullReading": "みんなであなさんのそうべつかいをしませんか?",
     "meaning": "farewell party",
-    "translation": "Why don't we alI have a farewell party for Ana-san?",
+    "translation": "Why don't we all have a farewell party for Ana-san?",
     "context": "relationships",
     "source": "irodori-l18",
     "note": "verbatim"
@@ -938,7 +905,7 @@
     "sentence": "日本に来て、はじめての誕生日。そして、私もとうとう30代です!",
     "target": "とうとう",
     "reading": "とうとう",
-    "fullReading": "にっぽんにきて、はじめてのたんじょうび。そして、わたしもとうとう30だいです!",
+    "fullReading": "にほんにきて、はじめてのたんじょうび。そして、わたしもとうとう30だいです!",
     "meaning": "finally",
     "translation": "This is my first birthday after coming to Japan. Also, I too am finally in my thirties!",
     "context": "relationships",
@@ -946,10 +913,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "フォトフレーム!うれしいです。太切にします。",
+    "sentence": "フォトフレーム!うれしいです。大切にします。",
     "target": "フォトフレーム",
     "reading": "ふぉとふれーむ",
-    "fullReading": "ふぉとふれーむ!うれしいです。たせつにします。",
+    "fullReading": "ふぉとふれーむ!うれしいです。たいせつにします。",
     "meaning": "photo frame",
     "translation": "It's a photo frame! I'm so happy. I'll treasure it.",
     "context": "relationships",
@@ -993,9 +960,9 @@
     "sentence": "みなさん、いろいろお世話になりました。日本に来て、はじめはさびしかったけど、いろいろな国の友だちができて、よかったです。",
     "target": "お世話になりました",
     "reading": "おせわになりました",
-    "fullReading": "みなさん、いろいろおせわになりました。にっぽんにきて、はじめはさびしかったけど、いろいろなくにのともだちができて、よかったです。",
+    "fullReading": "みなさん、いろいろおせわになりました。にほんにきて、はじめはさびしかったけど、いろいろなくにのともだちができて、よかったです。",
     "meaning": "Thank you for everything you have done for",
-    "translation": "You alI have done so much for me. When I came to Japan, I was lonely at first, but I'm glad because I made friends from various countries.",
+    "translation": "You all have done so much for me. When I came to Japan, I was lonely at first, but I'm glad because I made friends from various countries.",
     "context": "relationships",
     "source": "irodori-l18",
     "note": "verbatim"
@@ -1004,7 +971,7 @@
     "sentence": "周さんへのプレゼント、ネクタイはどうですか?",
     "target": "プレゼント",
     "reading": "ぷれぜんと",
-    "fullReading": "まわさんへのぷれぜんと、ねくたいはどうですか?",
+    "fullReading": "しゅうさんへのぷれぜんと、ねくたいはどうですか?",
     "meaning": "present",
     "translation": "How about a necktie for Shu-san's present?",
     "context": "relationships",
@@ -1023,10 +990,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "日本に来て、はじめはさびしかったけど、いろいろな国の友だちができて、よかつたです。",
+    "sentence": "日本に来て、はじめはさびしかったけど、いろいろな国の友だちができて、よかったです。",
     "target": "友だちができて",
     "reading": "ともだちができて",
-    "fullReading": "にっぽんにきて、はじめはさびしかったけど、いろいろなくにのともだちができて、よかつたです。",
+    "fullReading": "にほんにきて、はじめはさびしかったけど、いろいろなくにのともだちができて、よかったです。",
     "meaning": "to make friends",
     "translation": "When I came to Japan, I was lonely at first, but I'm glad because I made friends from various countries.",
     "context": "relationships",
@@ -1058,8 +1025,8 @@
   {
     "sentence": "A:どうぞ、開けてみてください。",
     "target": "A:どうぞ、開けてみてください。",
-    "reading": "A:どうぞ、ひらけてみてください。",
-    "fullReading": "A:どうぞ、ひらけてみてください。",
+    "reading": "A:どうぞ、あけてみてください。",
+    "fullReading": "A:どうぞ、あけてみてください。",
     "meaning": "source example sentence",
     "translation": "A: Please go ahead and open it.",
     "context": "relationships",
@@ -1100,10 +1067,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "そうべつかい上アナさんの送別会、キムさんとかウエンさんもみんな呼びましょう。",
+    "sentence": "アナさんの送別会、キムさんとかウエンさんもみんな呼びましょう。",
     "target": "送別会",
     "reading": "そうべつかい",
-    "fullReading": "そうべつかいうえあなさんのそうべつかい、きむさんとかうえんさんもみんなよびましょう。",
+    "fullReading": "あなさんのそうべつかい、きむさんとかうえんさんもみんなよびましょう。",
     "meaning": "farewell party",
     "translation": "For Ana-san's farewell party, let's call everyone, including Kimu-san and Uen-san.",
     "context": "relationships",
@@ -1848,12 +1815,12 @@
     "context": "relationships"
   },
   {
-    "sentence": "彼女を大切にする。",
+    "sentence": "彼は私の友達です。",
     "target": "彼",
     "reading": "かれ",
-    "fullReading": "かのじょをたいせつにする。",
+    "fullReading": "かれはわたしのともだちです。",
     "meaning": "He, boyfriend, lover",
-    "translation": "I will take good care of her.",
+    "translation": "He is my friend.",
     "context": "relationships"
   },
   {
@@ -1913,12 +1880,12 @@
     "context": "relationships"
   },
   {
-    "sentence": "私の母語は英語です。",
+    "sentence": "母は毎朝、散歩をします。",
     "target": "母",
     "reading": "はは",
-    "fullReading": "わたしのぼごはえいごです。",
+    "fullReading": "はははまいあさ、さんぽをします。",
     "meaning": "(my) Mother",
-    "translation": "My mother tongue is English.",
+    "translation": "My mother takes a walk every morning.",
     "context": "relationships"
   },
   {
@@ -2599,9 +2566,9 @@
     "context": "relationships"
   },
   {
-    "sentence": "どうもご親切さま。",
-    "fullReading": "どうもごしんせつさま。",
-    "translation": "That's very kind of you.",
+    "sentence": "親と一緒に住んでいます。",
+    "fullReading": "おやといっしょにすんでいます。",
+    "translation": "I live with my parents.",
     "target": "親",
     "reading": "おや",
     "meaning": "parent",

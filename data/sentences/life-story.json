@@ -1297,24 +1297,22 @@
     "context": "life-story"
   },
   {
-    "sentence": "この便は国内線です。",
+    "sentence": "将来、いろいろな国に行きたいです。",
     "target": "国",
     "reading": "くに",
-    "fullReading": "このびんはこくないせんです。",
+    "fullReading": "しょうらい、いろいろなくににいきたいです。",
     "meaning": "Nation",
-    "translation": "This flight is a domestic flight.",
+    "translation": "I want to visit many countries in the future.",
     "context": "life-story"
   },
   {
-    "sentence": "悪夢に魘された。",
+    "sentence": "私の夢は医者になることです。",
     "target": "夢",
     "reading": "ゆめ",
-    "fullReading": "あくむにうなされた。",
+    "fullReading": "わたしのゆめはいしゃになることです。",
     "meaning": "Dream",
-    "translation": "I had a nightmare.",
-    "context": "life-story",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "My dream is to become a doctor.",
+    "context": "life-story"
   },
   {
     "sentence": "将来のことをよく考える。",

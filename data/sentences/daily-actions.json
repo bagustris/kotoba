@@ -103,15 +103,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "１週間以内に電話します。",
+    "sentence": "毎晩、家族と電話で話します。",
     "target": "話します",
     "reading": "はなします",
-    "fullReading": "いっしゅうかんいないにでんわします。",
+    "fullReading": "まいばん、かぞくとでんわではなします。",
     "meaning": "Speak, Talk",
-    "translation": "I'll call you within a week.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I talk with my family on the phone every night.",
+    "context": "daily-actions"
   },
   {
     "sentence": "入国審査でパスポートを見せます。",
@@ -195,15 +193,13 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "発信音の後にメッセージをお願いしますが、できるだけ早く折り返します。",
+    "sentence": "来週、この本を返します。",
     "target": "返します",
     "reading": "かえします",
-    "fullReading": "はっしんおんのあとにメッセージをおねがいしますが、できるだけはやくおりかえします。",
+    "fullReading": "らいしゅう、このほんをかえします。",
     "meaning": "Give Back, Return",
-    "translation": "Please leave a message after the beep and I will get back to you as soon as possible.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I'll return this book next week.",
+    "context": "daily-actions"
   },
   {
     "sentence": "旅行にドライヤーを持っていきます。",
@@ -229,21 +225,19 @@
     "sentence": "2色で印刷できますか。",
     "target": "できます",
     "reading": "できます",
-    "fullReading": "2しょくでいんさつできますか。",
+    "fullReading": "にしょくでいんさつできますか。",
     "meaning": "Be able to, can",
     "translation": "Can you print in two colors?",
     "context": "daily-actions"
   },
   {
-    "sentence": "現在のバージョンは、アップグレード版で置き換えます。",
+    "sentence": "銀行で円をドルに換えます。",
     "target": "換えます",
     "reading": "かえます",
-    "fullReading": "げんざいのバージョンは、アップグレードばんでおきかえます。",
+    "fullReading": "ぎんこうでえんをドルにかえます。",
     "meaning": "Exchange, Change",
-    "translation": "We will replace the current version with the upgrade.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I exchange yen for dollars at the bank.",
+    "context": "daily-actions"
   },
   {
     "sentence": "蜂は花から花に飛ぶ。",
@@ -257,26 +251,22 @@
     "note": "verbatim"
   },
   {
-    "sentence": "私はうつぶせに寝た。",
+    "sentence": "赤ちゃんが床をはう。",
     "target": "はう",
     "reading": "はう",
-    "fullReading": "わたしはうつぶせにねた。",
+    "fullReading": "あかちゃんがゆかをはう。",
     "meaning": "Crawl",
-    "translation": "I lay on my face.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "The baby crawls on the floor.",
+    "context": "daily-actions"
   },
   {
-    "sentence": "傍若無人の振る舞いだね。",
+    "sentence": "友達に手を振る。",
     "target": "振る",
     "reading": "ふる",
-    "fullReading": "ぼうじゃくぶじんのふるまいだね。",
+    "fullReading": "ともだちにてをふる。",
     "meaning": "Wave",
-    "translation": "They are cutting loose.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I wave to my friend.",
+    "context": "daily-actions"
   },
   {
     "sentence": "この箱、持ち上げるとズシッと重いね。中に何が入ってるんだ。",
@@ -486,12 +476,12 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "勉強の前に机の上を片付けます。",
+    "sentence": "かばんに名札を付けます。",
     "target": "付けます",
     "reading": "つけます",
-    "fullReading": "べんきょうのまえにつくえのうえをかたづけます。",
+    "fullReading": "かばんになふだをつけます。",
     "meaning": "Attach, Put on",
-    "translation": "I clear off my desk before studying.",
+    "translation": "I attach a name tag to my bag.",
     "context": "daily-actions"
   },
   {
@@ -535,24 +525,22 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "お客様のお呼び出しを申し上げます。",
+    "sentence": "質問があるとき、手を上げます。",
     "target": "上げます",
     "reading": "あげます",
-    "fullReading": "おきゃくさまのおよびだしをもうしあげます。",
+    "fullReading": "しつもんがあるとき、てをあげます。",
     "meaning": "Raise, Lift",
-    "translation": "We would like to call on a customer.",
+    "translation": "I raise my hand when I have a question.",
     "context": "daily-actions"
   },
   {
-    "sentence": "多勢に無勢。私の企画は残念ながら取り下げますよ。",
+    "sentence": "暑いので、エアコンの温度を下げます。",
     "target": "下げます",
     "reading": "さげます",
-    "fullReading": "たぜいにぶぜい。わたしのきかくはざんねんながらとりさげますよ。",
+    "fullReading": "あついので、エアコンのおんどをさげます。",
     "meaning": "Lower, Pull down",
-    "translation": "It looks like I'm outnumbered here. I hate to do it but I'll withdraw my plan.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "It's hot, so I'll lower the air conditioner's temperature.",
+    "context": "daily-actions"
   },
   {
     "sentence": "北極星は、とても簡単に見つかります。",
@@ -679,23 +667,21 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "ウィッチヘーゼルは、乾燥させずに毛穴を引き締めます。",
+    "sentence": "ねじをしっかり締めます。",
     "target": "締めます",
     "reading": "しめます",
-    "fullReading": "ウィッチヘーゼルは、かんそうさせずにけあなをひきしめます。",
+    "fullReading": "ねじをしっかりしめます。",
     "meaning": "Tighten",
-    "translation": "Witch hazel tightens pores without drying skin.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I tighten the screw firmly.",
+    "context": "daily-actions"
   },
   {
-    "sentence": "お勤め先やご自宅近くの郵便局でも受け取れます。",
+    "sentence": "このボタンはすぐ取れます。",
     "target": "取れます",
     "reading": "とれます",
-    "fullReading": "おつとめさきやごじたくちかくのゆうびんきょくでもうけとれます。",
+    "fullReading": "このボタンはすぐとれます。",
     "meaning": "[a button] Come off",
-    "translation": "You can receive it at your place of work or at a post office near your home.",
+    "translation": "This button comes off easily.",
     "context": "daily-actions"
   },
   {
@@ -704,7 +690,7 @@
     "reading": "よういします",
     "fullReading": "しょどうのどうぐはぜんぶこちらでよういしますから、だいじょうぶですよ。",
     "meaning": "Prepare",
-    "translation": "It's okay, because all the calligraphy tooIs will be provided here.",
+    "translation": "It's okay, because all the calligraphy tools will be provided here.",
     "context": "daily-actions"
   },
   {
@@ -857,11 +843,9 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "彼は立ち上るように言われ、ゆっくりとそうした。",
-    "fullReading": "かれはたちあがるようにいわれ、ゆっくりとそうした。",
-    "translation": "He was told to stand up, and he did so slowly.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "長い階段を上る。",
+    "fullReading": "ながいかいだんをのぼる。",
+    "translation": "I go up a long flight of stairs.",
     "target": "上る",
     "reading": "のぼる",
     "meaning": "move upward",
@@ -890,11 +874,9 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "彼の政権はきっと崩壊する。",
-    "fullReading": "かれのせいけんはきっとほうかいする。",
-    "translation": "His regime is bound to collapse.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "弟はよくおもちゃを壊す。",
+    "fullReading": "おとうとはよくおもちゃをこわす。",
+    "translation": "My little brother often breaks his toys.",
     "target": "壊す",
     "reading": "こわす",
     "meaning": "break, destroy",
@@ -923,9 +905,9 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "電気がつくと、部屋が明るくなります。",
-    "fullReading": "でんきがつくと、へやがあかるくなります。",
-    "translation": "When the light turns on, the room becomes bright.",
+    "sentence": "彼はいつも小さな間違いに気がつく。",
+    "fullReading": "かれはいつもちいさなまちがいにきがつく。",
+    "translation": "He always notices small mistakes.",
     "target": "気がつく",
     "reading": "きがつく",
     "meaning": "notice, realize",
@@ -952,9 +934,9 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "見渡す限り、野原は真っ白だった。",
-    "fullReading": "みわたすかぎり、のはらはまっしろだった。",
-    "translation": "The field was white as far as the eye could see.",
+    "sentence": "受付の人に書類を渡す。",
+    "fullReading": "うけつけのひとにしょるいをわたす。",
+    "translation": "I hand over the documents to the person at reception.",
     "target": "渡す",
     "reading": "わたす",
     "meaning": "hand over",
@@ -1089,11 +1071,9 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "タイヤはゴムと路面の摩擦によってすり減る。",
-    "fullReading": "タイヤはゴムとろめんのまさつによってすりへる。",
-    "translation": "Tires wear down because of friction between the rubber and the road surface.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "冬は公園に来る人が減る。",
+    "fullReading": "ふゆはこうえんにくるひとがへる。",
+    "translation": "Fewer people come to the park in winter.",
     "target": "減る",
     "reading": "へる",
     "meaning": "decrease, reduce in number",

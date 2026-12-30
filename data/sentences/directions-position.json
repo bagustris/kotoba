@@ -1,29 +1,29 @@
 [
   {
-    "sentence": "日本語、上手ね。",
+    "sentence": "机の上に本があります。",
     "target": "上",
     "reading": "うえ",
-    "fullReading": "にほんご、じょうずね。",
+    "fullReading": "つくえのうえにほんがあります。",
     "meaning": "On, above, over",
-    "translation": "Your Japanese is good.",
+    "translation": "There is a book on the desk.",
     "context": "directions-position"
   },
   {
-    "sentence": "お皿を下げてもらえますか。",
+    "sentence": "猫がいすの下にいます。",
     "target": "下",
     "reading": "した",
-    "fullReading": "おさらをさげてもらえますか。",
+    "fullReading": "ねこがいすのしたにいます。",
     "meaning": "Under, below, beneath",
-    "translation": "Could you take away the plates?",
+    "translation": "The cat is under the chair.",
     "context": "directions-position"
   },
   {
-    "sentence": "前菜は何がありますか。",
+    "sentence": "駅の前で会いましょう。",
     "target": "前",
     "reading": "まえ",
-    "fullReading": "ぜんさいはなにがありますか。",
+    "fullReading": "えきのまえであいましょう。",
     "meaning": "Front, before",
-    "translation": "What appetizers do you have?",
+    "translation": "Let's meet in front of the station.",
     "context": "directions-position"
   },
   {
@@ -38,12 +38,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "背中が痛いです。",
+    "sentence": "かばんの中に財布があります。",
     "target": "中",
     "reading": "なか",
-    "fullReading": "せなかがいたいです。",
+    "fullReading": "かばんのなかにさいふがあります。",
     "meaning": "In, inside",
-    "translation": "My back hurts.",
+    "translation": "My wallet is in my bag.",
     "context": "directions-position"
   },
   {
@@ -76,15 +76,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "その島は隅々まで探索されている。",
+    "sentence": "部屋の隅に本棚を置きました。",
     "target": "隅",
     "reading": "すみ",
-    "fullReading": "そのしまはすみずみまでたんさくされている。",
+    "fullReading": "へやのすみにほんだなをおきました。",
     "meaning": "Corner",
-    "translation": "Every part of the island has been explored.",
-    "context": "directions-position",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I put a bookshelf in the corner of the room.",
+    "context": "directions-position"
   },
   {
     "sentence": "彼の正位置はサードだ。",
@@ -98,12 +96,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "A:トアンさん、うちの奥さんです。",
+    "sentence": "店の奥に席があります。",
     "target": "奥",
     "reading": "おく",
-    "fullReading": "A:とあんさん、うちのおくさんです。",
+    "fullReading": "みせのおくにせきがあります。",
     "meaning": "Inner part",
-    "translation": "A : Toan-san, my wife.",
+    "translation": "There are seats at the back of the shop.",
     "context": "directions-position"
   },
   {
@@ -147,12 +145,12 @@
     "context": "directions-position"
   },
   {
-    "sentence": "時刻表を確認しました。",
+    "sentence": "封筒の表に住所を書きます。",
     "target": "表",
     "reading": "おもて",
-    "fullReading": "じこくひょうをかくにんしました。",
+    "fullReading": "ふうとうのおもてにじゅうしょをかきます。",
     "meaning": "Face, Front",
-    "translation": "I checked the timetable.",
+    "translation": "I write the address on the front of the envelope.",
     "context": "directions-position"
   },
   {

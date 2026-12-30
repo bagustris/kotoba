@@ -2,8 +2,8 @@
   {
     "sentence": "この薬を飲むときは、6時間ぐらい間をあけてください。",
     "target": "間をあけて",
-    "reading": "かんをあけて",
-    "fullReading": "このくすりをのむときは、6じかんぐらいかんをあけてください。",
+    "reading": "あいだをあけて",
+    "fullReading": "このくすりをのむときは、6じかんぐらいあいだをあけてください。",
     "meaning": "to take at a time interval",
     "translation": "Please wait about six hours before taking this medicine.",
     "context": "health",
@@ -58,7 +58,7 @@
     "sentence": "こちらの薬は、熱が38度5分以上あるときに、飲んでください。",
     "target": "飲んで",
     "reading": "のんで",
-    "fullReading": "こちらのくすりは、ねつが38ど5ふんいじょうあるときに、のんでください。",
+    "fullReading": "こちらのくすりは、ねつが38どごぶいじょうあるときに、のんでください。",
     "meaning": "to take (e.g. take medicine)",
     "translation": "Please take this medicine if your fever is 38.5 degrees or higher.",
     "context": "health",
@@ -113,7 +113,7 @@
     "sentence": "インフルエンザですね。A型です。",
     "target": "インフルエンザ",
     "reading": "いんふるえんざ",
-    "fullReading": "いんふるえんざですね。Aかたです。",
+    "fullReading": "いんふるえんざですね。Aがたです。",
     "meaning": "influenzas",
     "translation": "It's influenza. Type A.",
     "context": "health",
@@ -190,7 +190,7 @@
     "sentence": "1週間ぐらい前から、目がかゆくて、鼻水も出るんです。",
     "target": "かゆくて",
     "reading": "かゆくて",
-    "fullReading": "1しゅうかんぐらいぜんから、めがかゆくて、はなみずもでるんです。",
+    "fullReading": "1しゅうかんぐらいまえから、めがかゆくて、はなみずもでるんです。",
     "meaning": "itchy",
     "translation": "My eyes are itchy and I have runny nose since about a week ago.",
     "context": "health",
@@ -198,10 +198,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "こちらの問診ク票に記入してお待ちください。",
+    "sentence": "こちらの問診票に記入してお待ちください。",
     "target": "記入して",
     "reading": "きにゅうして",
-    "fullReading": "こちらのもんしんくひょうにきにゅうしておまちください。",
+    "fullReading": "こちらのもんしんひょうにきにゅうしておまちください。",
     "meaning": "to fill out",
     "translation": "Please fill out this questionnaire and wait.",
     "context": "health",
@@ -209,10 +209,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "昨日、道で転んで、足をくしじいたんです。",
+    "sentence": "昨日、道で転んで、足をくじいたんです。",
     "target": "転んで",
     "reading": "ころんで",
-    "fullReading": "きのう、みちでころんで、あしをくしじいたんです。",
+    "fullReading": "きのう、みちでころんで、あしをくじいたんです。",
     "meaning": "to fall",
     "translation": "I fell down on the street and sprained my foot yesterday.",
     "context": "health",
@@ -220,10 +220,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "この薬は、くしゃみや上鼻水を抑えます。",
+    "sentence": "この薬は、くしゃみや鼻水を抑えます。",
     "target": "抑えます",
     "reading": "おさえます",
-    "fullReading": "このくすりは、くしゃみやうえはなみずをおさえます。",
+    "fullReading": "このくすりは、くしゃみやはなみずをおさえます。",
     "meaning": "to suppress",
     "translation": "This medicine suppresses sneezing and runny nose.",
     "context": "health",
@@ -242,10 +242,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "のごどを見ますね。口を開けてください。",
+    "sentence": "のどを見ますね。口を開けてください。",
     "target": "口",
     "reading": "くち",
-    "fullReading": "のごどをみますね。くちをひらけてください。",
+    "fullReading": "のどをみますね。くちをあけてください。",
     "meaning": "mouth",
     "translation": "I'm going to look at your throat. Please open your mouth.",
     "context": "health",
@@ -264,10 +264,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "現在、楽を飲んでいますか?",
+    "sentence": "現在、薬を飲んでいますか?",
     "target": "飲んで",
     "reading": "のんで",
-    "fullReading": "げんざい、らくをのんでいますか?",
+    "fullReading": "げんざい、くすりをのんでいますか?",
     "meaning": "to take (e.g. take medicine)",
     "translation": "Are you currently taking medication?",
     "context": "health",
@@ -286,10 +286,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "この楽の効能は何ですか?",
+    "sentence": "この薬の効能は何ですか?",
     "target": "効能",
     "reading": "こうのう",
-    "fullReading": "このらくのこうのうはなんですか?",
+    "fullReading": "このくすりのこうのうはなんですか?",
     "meaning": "efficacy",
     "translation": "What's the efficacy of this medicine?",
     "context": "health",
@@ -314,17 +314,6 @@
     "fullReading": "ここに、しめいをかいてください。",
     "meaning": "source example sentence",
     "translation": "Please write your name here.",
-    "context": "health",
-    "source": "irodori-l15",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "138周間ぐらい前から、目がかゆくて、鼻水も出るんです。",
-    "target": "かゆくて",
-    "reading": "かゆくて",
-    "fullReading": "138しゅうかんぐらいぜんから、めがかゆくて、はなみずもでるんです。",
-    "meaning": "itchy",
-    "translation": "My eyes are itchy and I have runny nose since about a week ago.",
     "context": "health",
     "source": "irodori-l15",
     "note": "verbatim"
@@ -365,8 +354,8 @@
   {
     "sentence": "ご飯は食べてますか?",
     "target": "ご飯は食べてますか?",
-    "reading": "ごめしはたべてますか?",
-    "fullReading": "ごめしはたべてますか?",
+    "reading": "ごはんはたべてますか?",
+    "fullReading": "ごはんはたべてますか?",
     "meaning": "source example sentence",
     "translation": "A: Have you been eating?",
     "context": "health",
@@ -429,23 +418,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ごごに、性別を書いてください。",
+    "sentence": "ここに、性別を書いてください。",
     "target": "性別",
     "reading": "せいべつ",
-    "fullReading": "ごごに、せいべつをかいてください。",
+    "fullReading": "ここに、せいべつをかいてください。",
     "meaning": "gender",
     "translation": "Please write your sex here.",
-    "context": "health",
-    "source": "irodori-l15",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "こちらは、せきを抑える楽です。",
-    "target": "抑える",
-    "reading": "おさえる",
-    "fullReading": "こちらは、せきをおさえるらくです。",
-    "meaning": "to suppress",
-    "translation": "This is a medicine to suppress coughing.",
     "context": "health",
     "source": "irodori-l15",
     "note": "verbatim"
@@ -487,7 +465,7 @@
     "sentence": "昨日の夜から、熱が38度5分あるんです。",
     "target": "熱",
     "reading": "ねつ",
-    "fullReading": "きのうのよるから、ねつが38ど5ふんあるんです。",
+    "fullReading": "きのうのよるから、ねつが38どごぶあるんです。",
     "meaning": "fever",
     "translation": "I've had a 38.5 degree fever since last night.",
     "context": "health",
@@ -506,10 +484,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "楽を飲んで、よく寝てください。熱はすぐ下がります。",
+    "sentence": "薬を飲んで、よく寝てください。熱はすぐ下がります。",
     "target": "下がります",
     "reading": "さがります",
-    "fullReading": "らくをのんで、よくねてください。ねつはすぐさがります。",
+    "fullReading": "くすりをのんで、よくねてください。ねつはすぐさがります。",
     "meaning": "to go down (e.g. fever goes down)",
     "translation": "Please take the medicine and sleep well. Your fever will go down immediately.",
     "context": "health",
@@ -539,10 +517,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "今までに大きながな病気にかかったことはありますか?",
+    "sentence": "今までに大きな病気にかかったことはありますか?",
     "target": "病気にかかった",
     "reading": "びょうきにかかった",
-    "fullReading": "いままでにおおきながなびょうきにかかったことはありますか?",
+    "fullReading": "いままでにおおきなびょうきにかかったことはありますか?",
     "meaning": "to get sick",
     "translation": "Have you ever had a major illness until now?",
     "context": "health",
@@ -572,28 +550,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "この薬は、胃を守る楽といっしょに飲んでください。",
-    "target": "飲んで",
-    "reading": "のんで",
-    "fullReading": "このくすりは、いをまもるらくといっしょにのんでください。",
-    "meaning": "to take (e.g. take medicine)",
-    "translation": "Please take it with a medicine to protect your stomach.",
-    "context": "health",
-    "source": "irodori-l15",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "ここちらが処方せんです。薬局に行って、薬をもらってください。",
-    "target": "もらって",
-    "reading": "もらって",
-    "fullReading": "ここちらがしょほうせんです。やっきょくにいって、くすりをもらってください。",
-    "meaning": "to receive",
-    "translation": "Here is your prescription. Please go to the pharmacy and get your medication.",
-    "context": "health",
-    "source": "irodori-l15",
-    "note": "verbatim"
-  },
-  {
     "sentence": "問診票に記入してお待ちください。",
     "target": "記入して",
     "reading": "きにゅうして",
@@ -611,17 +567,6 @@
     "fullReading": "このくすりは、あさゆう2かいのんでください。",
     "meaning": "to take (e.g. take medicine)",
     "translation": "Please take this medicine twice, once in the morning and once in the evening.",
-    "context": "health",
-    "source": "irodori-l15",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "楽の用法と用量をよく読んでください。",
-    "target": "用量",
-    "reading": "ようりょう",
-    "fullReading": "らくのようほうとようりょうをよくよんでください。",
-    "meaning": "dosage",
-    "translation": "Please read the medicine's directions for use and dosage carefully.",
     "context": "health",
     "source": "irodori-l15",
     "note": "verbatim"
@@ -718,7 +663,7 @@
     "sentence": "胃の調子が悪いときは、お腹を温めるといいですよ。",
     "target": "調子が悪い",
     "reading": "ちょうしがわるい",
-    "fullReading": "いのちょうしがわるいときは、おなかをあためるといいですよ。",
+    "fullReading": "いのちょうしがわるいときは、おなかをあたためるといいですよ。",
     "meaning": "feel unwell",
     "translation": "You should warm up your belly when you have an upset stomach.",
     "context": "health",
@@ -786,7 +731,7 @@
     "reading": "いんふるえんざ",
     "fullReading": "いんふるえんざのよぼうには、みんなの「かからない」「うつさない」というきもちがたいせつです。",
     "meaning": "influenzas",
-    "translation": "To prevent influenza, it's important that everyone takes care to \"not get sick\" and \"not pass it on to others.\" IC Ban arm",
+    "translation": "To prevent influenza, it's important that everyone takes care to \"not get sick\" and \"not pass it on to others.\"\" IC Ban arm",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -816,8 +761,8 @@
   {
     "sentence": "よく眠れないときは、ぬるいお風呂に入るといいですよ。",
     "target": "お風呂に入る",
-    "reading": "おふろにいる",
-    "fullReading": "よくねむれないときは、ぬるいおふろにいるといいですよ。",
+    "reading": "おふろにはいる",
+    "fullReading": "よくねむれないときは、ぬるいおふろにはいるといいですよ。",
     "meaning": "to take a bath",
     "translation": "Have a nice bath in lukewarm water if you cannot sleep well.",
     "context": "health",
@@ -825,21 +770,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "健康のためにプールで泳いだり、できるだけり運動したりするようにしています。",
-    "target": "泳いだ",
-    "reading": "およいだ",
-    "fullReading": "けんこうのためにぷーるでおよいだり、できるだけりうんどうしたりするようにしています。",
-    "meaning": "to swim",
-    "translation": "I try to exercise as much as I can by swimming in the pool and such to stay fit.",
-    "context": "health",
-    "source": "irodori-l16",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "プロワイルズは、汚染されたカキなどの只を、生、または十分に加熱しないで食べるこことが原因で感染します。",
+    "sentence": "ノロウイルスは、汚染されたカキなどの貝を、生、または十分に加熱しないで食べることが原因で感染します。",
     "target": "感染します",
     "reading": "かんせんします",
-    "fullReading": "ぷろわいるずは、おせんされたかきなどのただを、なま、またはじゅうぶんにかねつしないでたべるこことがげんいんでかんせんします。",
+    "fullReading": "のろういるすは、おせんされたかきなどのかいを、なま、またはじゅうぶんにかねつしないでたべることがげんいんでかんせんします。",
     "meaning": "to get infected",
     "translation": "You can get infected by the norovirus as a result of eating raw, or insufficiently heated, contaminated oysters and other shellfish.",
     "context": "health",
@@ -872,7 +806,7 @@
     "sentence": "インフルエンザの症状には、関節痛などがあります。",
     "target": "インフルエンザ",
     "reading": "いんふるえんざ",
-    "fullReading": "いんふるえんざのしょうじょうには、かんせついたなどがあります。",
+    "fullReading": "いんふるえんざのしょうじょうには、かんせつつうなどがあります。",
     "meaning": "influenzas",
     "translation": "The symptoms of influenza include joint pain.",
     "context": "health",
@@ -924,23 +858,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "二日酔いのときは、薬を飲びかな。けっこういいよ。",
+    "sentence": "二日酔いのときは、薬を飲むかな。けっこういいよ。",
     "target": "二日酔い",
     "reading": "ふつかよい",
-    "fullReading": "ふつかよいのときは、くすりをいんびかな。けっこういいよ。",
+    "fullReading": "ふつかよいのときは、くすりをのむかな。けっこういいよ。",
     "meaning": "hangover",
     "translation": "I think I'd take some medicine if I have a hangover. It's really good.",
-    "context": "health",
-    "source": "irodori-l16",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "ノロウイルスは、汚染されたカキなどの内を、生、または十分に加熱しないで食べるこことが原因で感染します。",
-    "target": "ノロウイルス",
-    "reading": "のろういるす",
-    "fullReading": "のろういるすは、おせんされたかきなどのないを、なま、またはじゅうぶんにかねつしないでたべるこことがげんいんでかんせんします。",
-    "meaning": "norovirus",
-    "translation": "You can get infected by the norovirus as a result of eating raw, Or insufficiently heated, contaminated oysters and other shellfish.",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -1023,10 +946,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "いつもだいたい夜9時に翌ます。",
+    "sentence": "いつもだいたい夜9時に寝ます。",
     "target": "だいたい",
     "reading": "だいたい",
-    "fullReading": "いつもだいたいよる9ときによくます。",
+    "fullReading": "いつもだいたいよる9じにねます。",
     "meaning": "about / around",
     "translation": "I always go to sleep at around 9 pm.",
     "context": "health",
@@ -1050,7 +973,7 @@
     "reading": "とまとじゅーす",
     "fullReading": "わたしは、ちきんさらだととまとじゅーすにします。",
     "meaning": "tomato juice",
-    "translation": "I'lI have chicken salad and tomato juice.",
+    "translation": "I'll have chicken salad and tomato juice.",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -1081,7 +1004,7 @@
     "sentence": "石けんでよく手を洗ってください。",
     "target": "洗って",
     "reading": "あらって",
-    "fullReading": "いしけんでよくてをあらってください。",
+    "fullReading": "せっけんでよくてをあらってください。",
     "meaning": "to wash",
     "translation": "Please wash your hands thoroughly with soap.",
     "context": "health",
@@ -1092,7 +1015,7 @@
     "sentence": "よく眠れないときは、ぬるいお風呂にゆっくり入るといいですよ。",
     "target": "眠れない",
     "reading": "ねむれない",
-    "fullReading": "よくねむれないときは、ぬるいおふろにゆっくりいるといいですよ。",
+    "fullReading": "よくねむれないときは、ぬるいおふろにゆっくりはいるといいですよ。",
     "meaning": "can’t sleep",
     "translation": "Have a nice long relaxing bath in lukewarm water if you cannot sleep well.",
     "context": "health",
@@ -1111,11 +1034,11 @@
     "note": "verbatim"
   },
   {
-    "sentence": "毎日忙しくて、ちょっと憶不足です。",
-    "target": "足",
-    "reading": "あし",
-    "fullReading": "まいにちいそがしくて、ちょっとおくふそくです。",
-    "meaning": "leg / foot",
+    "sentence": "毎日忙しくて、ちょっと寝不足です。",
+    "target": "寝不足",
+    "reading": "ねぶそく",
+    "fullReading": "まいにちいそがしくて、ちょっとねぶそくです。",
+    "meaning": "lack of sleep",
     "translation": "It's busy every day and I'm a little short of sleep.",
     "context": "health",
     "source": "irodori-l16",
@@ -1133,10 +1056,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "健康のために、歩いたり、走つたり、できるだけ運動するようにしています。",
+    "sentence": "健康のために、歩いたり、走ったり、できるだけ運動するようにしています。",
     "target": "歩いた",
     "reading": "あるいた",
-    "fullReading": "けんこうのために、あるいたり、はしつたり、できるだけうんどうするようにしています。",
+    "fullReading": "けんこうのために、あるいたり、はしったり、できるだけうんどうするようにしています。",
     "meaning": "to walk",
     "translation": "I try to exercise, such as walking or running, as much as I can for my health.",
     "context": "health",
@@ -1213,7 +1136,7 @@
     "sentence": "せきやくしゃみが出ている間はマスクをしましょう。",
     "target": "マスク",
     "reading": "ますく",
-    "fullReading": "せきやくしゃみがでているかんはますくをしましょう。",
+    "fullReading": "せきやくしゃみがでているあいだはますくをしましょう。",
     "meaning": "mask",
     "translation": "Make sure to wear a mask while you're coughing or sneezing.",
     "context": "health",
@@ -1279,7 +1202,7 @@
     "sentence": "指と指の間まで、こまめにしっかりと手を洗いましょう。",
     "target": "しっかりと",
     "reading": "しっかりと",
-    "fullReading": "ゆびとゆびのかんまで、こまめにしっかりとてをあらいましょう。",
+    "fullReading": "ゆびとゆびのあいだまで、こまめにしっかりとてをあらいましょう。",
     "meaning": "properly",
     "translation": "Make sure to wash your hands frequently and properly, including the area between your fingers.",
     "context": "health",
@@ -1299,10 +1222,10 @@
   },
   {
     "sentence": "食中毒の予防法は、手洗いです。",
-    "target": "洗いで",
-    "reading": "あらいで",
+    "target": "手洗い",
+    "reading": "てあらい",
     "fullReading": "しょくちゅうどくのよぼうほうは、てあらいです。",
-    "meaning": "to wash",
+    "meaning": "hand washing",
     "translation": "The way to prevent food poisoning is hand washing.",
     "context": "health",
     "source": "irodori-l16",
@@ -1342,10 +1265,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "三日酔いの薬を飲むおかな。",
+    "sentence": "二日酔いの薬を飲むかな。",
     "target": "飲む",
     "reading": "のむ",
-    "fullReading": "みっかよいのくすりをのむおかな。",
+    "fullReading": "ふつかよいのくすりをのむかな。",
     "meaning": "to take (e.g. take medicine)",
     "translation": "I think I'd take some medicine if I have a hangover.",
     "context": "health",
@@ -2775,12 +2698,12 @@
     "context": "health"
   },
   {
-    "sentence": "遅れても大丈夫です。",
+    "sentence": "祖母は体が丈夫です。",
     "target": "丈夫",
     "reading": "じょうぶ",
-    "fullReading": "おくれてもだいじょうぶです。",
+    "fullReading": "そぼはからだがじょうぶです。",
     "meaning": "Strong, Healthy",
-    "translation": "It's fine even if you're late.",
+    "translation": "My grandmother is strong and healthy.",
     "context": "health"
   },
   {
@@ -2892,9 +2815,9 @@
     "context": "health"
   },
   {
-    "sentence": "やがて起こる事件はその前に影を投げる。",
-    "fullReading": "やがておこるじけんはそのまえにかげをなげる。",
-    "translation": "Coming events cast their shadows before.",
+    "sentence": "長く座っていると、肩がこる。",
+    "fullReading": "ながくすわっていると、かたがこる。",
+    "translation": "My shoulders get stiff when I sit for a long time.",
     "target": "こる",
     "reading": "こる",
     "meaning": "become stiff",

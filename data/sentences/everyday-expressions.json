@@ -67,12 +67,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "春節は、どんなふうに祝うんですか？",
+    "sentence": "うん、いいよ。",
     "target": "うん",
     "reading": "うん",
-    "fullReading": "しゅんせつは、どんなふうにいわうんですか？",
+    "fullReading": "うん、いいよ。",
     "meaning": "Informal way of saying Yes",
-    "translation": "How do you celebrate Chinese New Year?",
+    "translation": "Yeah, sure.",
     "context": "everyday-expressions"
   },
   {
@@ -114,15 +114,13 @@
     "context": "everyday-expressions"
   },
   {
-    "sentence": "お祖父さまはお風邪を召していらっしゃいます。",
+    "sentence": "先生は大学で研究をしていらっしゃいます。",
     "target": "していらっしゃいます",
     "reading": "していらっしゃいます",
-    "fullReading": "おじいさまはおかぜをめしていらっしゃいます。",
+    "fullReading": "せんせいはだいがくでけんきゅうをしていらっしゃいます。",
     "meaning": "Be doing (respectful equivalent of しています）",
-    "translation": "Grandfather has caught a cold.",
-    "context": "everyday-expressions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "The professor is doing research at a university.",
+    "context": "everyday-expressions"
   },
   {
     "sentence": "妹さんが手術後危機を脱したそうで、よかったですね。",
@@ -136,12 +134,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "強い風でろうそくの火が消えました。",
+    "sentence": "うそをつかないでください。",
     "target": "うそ",
     "reading": "うそ",
-    "fullReading": "つよいかぜでろうそくのひがきえました。",
+    "fullReading": "うそをつかないでください。",
     "meaning": "Lie, Fib",
-    "translation": "The candle flame went out due to the strong wind.",
+    "translation": "Please don't tell lies.",
     "context": "everyday-expressions"
   },
   {
@@ -165,23 +163,21 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ひところで言えば、彼はおべっか使いだ。",
+    "sentence": "ところで、お昼はもう食べましたか。",
     "target": "ところで",
     "reading": "ところで",
-    "fullReading": "ひところでいえば、かれはおべっかつかいだ。",
+    "fullReading": "ところで、おひるはもうたべましたか。",
     "meaning": "By the way",
-    "translation": "In a word, he is a flatterer.",
-    "context": "everyday-expressions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "By the way, have you had lunch yet?",
+    "context": "everyday-expressions"
   },
   {
-    "sentence": "出口はあちらです。",
+    "sentence": "はあ、そうですか。",
     "target": "はあ",
     "reading": "はあ",
-    "fullReading": "でぐちはあちらです。",
+    "fullReading": "はあ、そうですか。",
     "meaning": "Yes, I see",
-    "translation": "The exit is over there.",
+    "translation": "I see, is that so?",
     "context": "everyday-expressions"
   },
   {
@@ -224,7 +220,7 @@
     "source": "jed",
     "note": "verbatim",
     "target": "ふーん",
-    "reading": "ふん",
+    "reading": "ふーん",
     "meaning": "well ...",
     "context": "everyday-expressions"
   },
