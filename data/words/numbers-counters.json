@@ -312,21 +312,11 @@
     ]
   },
   {
-    "word": "よんぶんのいち",
-    "reading": "４ぶんの１",
-    "meaning": "One fourth",
-    "context": "numbers-counters",
-    "frequencyRank": 31,
-    "tags": [
-      "minna-no-nihongo"
-    ]
-  },
-  {
     "word": "～代",
     "reading": "～だい",
     "meaning": "Charge, Fare, fee",
     "context": "numbers-counters",
-    "frequencyRank": 32,
+    "frequencyRank": 31,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -336,7 +326,7 @@
     "reading": "～ごうしつ",
     "meaning": "Room number ～",
     "context": "numbers-counters",
-    "frequencyRank": 33,
+    "frequencyRank": 32,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -346,7 +336,7 @@
     "reading": "～こ",
     "meaning": "Counter for small objects",
     "context": "numbers-counters",
-    "frequencyRank": 34,
+    "frequencyRank": 33,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -356,7 +346,7 @@
     "reading": "～ほん、～ぽん、～ぼん",
     "meaning": "Counter for long objects",
     "context": "numbers-counters",
-    "frequencyRank": 35,
+    "frequencyRank": 34,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -366,7 +356,7 @@
     "reading": "～いじょう",
     "meaning": "Not less than~, Over~",
     "context": "numbers-counters",
-    "frequencyRank": 36,
+    "frequencyRank": 35,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -376,7 +366,7 @@
     "reading": "～いか",
     "meaning": "Not more than~, Under~",
     "context": "numbers-counters",
-    "frequencyRank": 37,
+    "frequencyRank": 36,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -386,7 +376,7 @@
     "reading": "いちぶぶん",
     "meaning": "One part",
     "context": "numbers-counters",
-    "frequencyRank": 38,
+    "frequencyRank": 37,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -396,7 +386,7 @@
     "reading": "びょう",
     "meaning": "Second",
     "context": "numbers-counters",
-    "frequencyRank": 39,
+    "frequencyRank": 38,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -406,7 +396,7 @@
     "reading": "～メートル",
     "meaning": "meter (units of measurement)",
     "context": "numbers-counters",
-    "frequencyRank": 40,
+    "frequencyRank": 39,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -416,7 +406,7 @@
     "reading": "～キロ",
     "meaning": "~ kilometers, ~ kilograms",
     "context": "numbers-counters",
-    "frequencyRank": 41,
+    "frequencyRank": 40,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -426,7 +416,7 @@
     "reading": "にじゅっこずつ",
     "meaning": "20 each",
     "context": "numbers-counters",
-    "frequencyRank": 42,
+    "frequencyRank": 41,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -436,7 +426,7 @@
     "reading": "かず",
     "meaning": "number (quantity/count)",
     "context": "numbers-counters",
-    "frequencyRank": 43,
+    "frequencyRank": 42,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -447,7 +437,7 @@
     "reading": "とし",
     "meaning": "age, year",
     "context": "numbers-counters",
-    "frequencyRank": 44,
+    "frequencyRank": 43,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -458,7 +448,7 @@
     "reading": "パクさんのとし",
     "meaning": "Pak’s age",
     "context": "numbers-counters",
-    "frequencyRank": 45,
+    "frequencyRank": 44,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -468,7 +458,7 @@
     "reading": "かいすう",
     "meaning": "number of times",
     "context": "numbers-counters",
-    "frequencyRank": 46,
+    "frequencyRank": 45,
     "tags": [
       "dekiru-nihongo",
       "5000"
@@ -479,7 +469,7 @@
     "reading": "～さい",
     "meaning": "~years old",
     "context": "numbers-counters",
-    "frequencyRank": 47,
+    "frequencyRank": 46,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -489,7 +479,7 @@
     "reading": "なんがい",
     "meaning": "what floor",
     "context": "numbers-counters",
-    "frequencyRank": 48,
+    "frequencyRank": 47,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -499,7 +489,7 @@
     "reading": "～にち",
     "meaning": "~th day of the month, ~ days",
     "context": "numbers-counters",
-    "frequencyRank": 49,
+    "frequencyRank": 48,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -509,7 +499,7 @@
     "reading": "～だんめ",
     "meaning": "the ~th shelf",
     "context": "numbers-counters",
-    "frequencyRank": 50,
+    "frequencyRank": 49,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -519,7 +509,7 @@
     "reading": "だん",
     "meaning": "shelf, step (counter)",
     "context": "numbers-counters",
-    "frequencyRank": 51,
+    "frequencyRank": 50,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -529,7 +519,7 @@
     "reading": "～ばん",
     "meaning": "number ~",
     "context": "numbers-counters",
-    "frequencyRank": 52,
+    "frequencyRank": 51,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -537,9 +527,9 @@
   {
     "word": "4分の1",
     "reading": "よんぶんのいち",
-    "meaning": "one fourth (written with a numeral)",
+    "meaning": "one fourth",
     "context": "numbers-counters",
-    "frequencyRank": 53,
+    "frequencyRank": 52,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -549,7 +539,7 @@
     "reading": "ひゃくえんショップ",
     "meaning": "100 yen shop",
     "context": "numbers-counters",
-    "frequencyRank": 54,
+    "frequencyRank": 53,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -559,7 +549,7 @@
     "reading": "～つ",
     "meaning": "counter",
     "context": "numbers-counters",
-    "frequencyRank": 55,
+    "frequencyRank": 54,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -569,7 +559,7 @@
     "reading": "～ひき",
     "meaning": "counter for small animals",
     "context": "numbers-counters",
-    "frequencyRank": 56,
+    "frequencyRank": 55,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -579,7 +569,7 @@
     "reading": "はちじかんいじょう",
     "meaning": "～ or more/ more than ～ (e.g. \"8 hours or more\")",
     "context": "numbers-counters",
-    "frequencyRank": 57,
+    "frequencyRank": 56,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -589,7 +579,7 @@
     "reading": "いっかいも",
     "meaning": "once",
     "context": "numbers-counters",
-    "frequencyRank": 58,
+    "frequencyRank": 57,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -599,7 +589,7 @@
     "reading": "さんさいいか",
     "meaning": "～ or less/ less than ～ (e.g. \"3 years old or younger\")",
     "context": "numbers-counters",
-    "frequencyRank": 59,
+    "frequencyRank": 58,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -609,7 +599,7 @@
     "reading": "～パーセント",
     "meaning": "～percent",
     "context": "numbers-counters",
-    "frequencyRank": 60,
+    "frequencyRank": 59,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -619,7 +609,7 @@
     "reading": "じゅっパーセントびき",
     "meaning": "～discount (e.g. 10% discount)",
     "context": "numbers-counters",
-    "frequencyRank": 61,
+    "frequencyRank": 60,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -629,7 +619,7 @@
     "reading": "へいきん",
     "meaning": "average",
     "context": "numbers-counters",
-    "frequencyRank": 62,
+    "frequencyRank": 61,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -639,7 +629,7 @@
     "reading": "さんぶんのに",
     "meaning": "xx parts of xx (two thirds)",
     "context": "numbers-counters",
-    "frequencyRank": 63,
+    "frequencyRank": 62,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -649,7 +639,7 @@
     "reading": "わりあい",
     "meaning": "ratio",
     "context": "numbers-counters",
-    "frequencyRank": 64,
+    "frequencyRank": 63,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -659,7 +649,7 @@
     "reading": "けんすう",
     "meaning": "number of cases (incidents, items, etc.)",
     "context": "numbers-counters",
-    "frequencyRank": 65,
+    "frequencyRank": 64,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -669,7 +659,7 @@
     "reading": "サンプルすう",
     "meaning": "no. of samples",
     "context": "numbers-counters",
-    "frequencyRank": 66,
+    "frequencyRank": 65,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -679,7 +669,7 @@
     "reading": "にっすう",
     "meaning": "number of days",
     "context": "numbers-counters",
-    "frequencyRank": 67,
+    "frequencyRank": 66,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -689,7 +679,7 @@
     "reading": "ごうけいする",
     "meaning": "to add up, to total",
     "context": "numbers-counters",
-    "frequencyRank": 68,
+    "frequencyRank": 67,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -699,7 +689,7 @@
     "reading": "ばいすう",
     "meaning": "multiple",
     "context": "numbers-counters",
-    "frequencyRank": 69,
+    "frequencyRank": 68,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -709,7 +699,7 @@
     "reading": "ろっかしょ",
     "meaning": "place (6 places)",
     "context": "numbers-counters",
-    "frequencyRank": 70,
+    "frequencyRank": 69,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -719,7 +709,7 @@
     "reading": "にトン",
     "meaning": "tonne (2 tonnes)",
     "context": "numbers-counters",
-    "frequencyRank": 71,
+    "frequencyRank": 70,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -729,7 +719,7 @@
     "reading": "ちょう",
     "meaning": "1 trillion",
     "context": "numbers-counters",
-    "frequencyRank": 72,
+    "frequencyRank": 71,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -739,7 +729,7 @@
     "reading": "すうち",
     "meaning": "(numerical) value, figure",
     "context": "numbers-counters",
-    "frequencyRank": 73,
+    "frequencyRank": 72,
     "tags": [
       "dekiru-nihongo"
     ]
@@ -749,7 +739,7 @@
     "reading": "～ぶん",
     "meaning": "portion (counter of quantity)",
     "context": "numbers-counters",
-    "frequencyRank": 74,
+    "frequencyRank": 73,
     "tags": [
       "minna-no-nihongo"
     ]
@@ -759,377 +749,377 @@
     "reading": "いっぴき",
     "meaning": "one (small animal)",
     "context": "numbers-counters",
-    "frequencyRank": 75
+    "frequencyRank": 74
   },
   {
     "word": "三本",
     "reading": "さんぼん",
     "meaning": "three",
     "context": "numbers-counters",
-    "frequencyRank": 76
+    "frequencyRank": 75
   },
   {
     "word": "六本",
     "reading": "ろっぽん",
     "meaning": "six",
     "context": "numbers-counters",
-    "frequencyRank": 77
+    "frequencyRank": 76
   },
   {
     "word": "百円",
     "reading": "ひゃくえん",
     "meaning": "100 yen",
     "context": "numbers-counters",
-    "frequencyRank": 78
+    "frequencyRank": 77
   },
   {
     "word": "千円",
     "reading": "せんえん",
     "meaning": "1000 yen",
     "context": "numbers-counters",
-    "frequencyRank": 79
+    "frequencyRank": 78
   },
   {
     "word": "円形",
     "reading": "えんけい",
     "meaning": "round shape; circle; circular form",
     "context": "numbers-counters",
-    "frequencyRank": 80
+    "frequencyRank": 79
   },
   {
     "word": "一足",
     "reading": "いっそく",
     "meaning": "a pair (of shoes or socks)",
     "context": "numbers-counters",
-    "frequencyRank": 81
+    "frequencyRank": 80
   },
   {
     "word": "百円玉",
     "reading": "ひゃくえんだま",
     "meaning": "100 yen coin",
     "context": "numbers-counters",
-    "frequencyRank": 82
+    "frequencyRank": 81
   },
   {
     "word": "算数",
     "reading": "さんすう",
     "meaning": "arithmetic",
     "context": "numbers-counters",
-    "frequencyRank": 83
+    "frequencyRank": 82
   },
   {
     "word": "足し算",
     "reading": "たしざん",
     "meaning": "addition",
     "context": "numbers-counters",
-    "frequencyRank": 84
+    "frequencyRank": 83
   },
   {
     "word": "一画",
     "reading": "いっかく",
     "meaning": "one stroke (of a kanji); one plot (of land)",
     "context": "numbers-counters",
-    "frequencyRank": 85
+    "frequencyRank": 84
   },
   {
     "word": "引き算",
     "reading": "ひきざん",
     "meaning": "subtraction",
     "context": "numbers-counters",
-    "frequencyRank": 86
+    "frequencyRank": 85
   },
   {
     "word": "一万円",
     "reading": "いちまんえん",
     "meaning": "10,000 yen",
     "context": "numbers-counters",
-    "frequencyRank": 87
+    "frequencyRank": 86
   },
   {
     "word": "万里",
     "reading": "ばんり",
     "meaning": "thousands of miles",
     "context": "numbers-counters",
-    "frequencyRank": 88
+    "frequencyRank": 87
   },
   {
     "word": "直角",
     "reading": "ちょっかく",
     "meaning": "right angle",
     "context": "numbers-counters",
-    "frequencyRank": 89
+    "frequencyRank": 88
   },
   {
     "word": "一里",
     "reading": "いちり",
     "meaning": "2.44 miles",
     "context": "numbers-counters",
-    "frequencyRank": 90
+    "frequencyRank": 89
   },
   {
     "word": "数式",
     "reading": "すうしき",
     "meaning": "numerical formula",
     "context": "numbers-counters",
-    "frequencyRank": 91
+    "frequencyRank": 90
   },
   {
     "word": "第一章",
     "reading": "だいいっしょう",
     "meaning": "chapter one; first chapter",
     "context": "numbers-counters",
-    "frequencyRank": 92
+    "frequencyRank": 91
   },
   {
     "word": "第一位",
     "reading": "だいいちい",
     "meaning": "first place",
     "context": "numbers-counters",
-    "frequencyRank": 93
+    "frequencyRank": 92
   },
   {
     "word": "第二次",
     "reading": "だいにじ",
     "meaning": "the second ...",
     "context": "numbers-counters",
-    "frequencyRank": 94
+    "frequencyRank": 93
   },
   {
     "word": "一対",
     "reading": "いっつい",
     "meaning": "pair; couple",
     "context": "numbers-counters",
-    "frequencyRank": 95
+    "frequencyRank": 94
   },
   {
     "word": "円柱",
     "reading": "えんちゅう",
     "meaning": "column; shaft; cylinder",
     "context": "numbers-counters",
-    "frequencyRank": 96
+    "frequencyRank": 95
   },
   {
     "word": "角度",
     "reading": "かくど",
     "meaning": "angle",
     "context": "numbers-counters",
-    "frequencyRank": 97
+    "frequencyRank": 96
   },
   {
     "word": "等分",
     "reading": "とうぶん",
     "meaning": "division into equal parts; equal parts",
     "context": "numbers-counters",
-    "frequencyRank": 98
+    "frequencyRank": 97
   },
   {
     "word": "百倍",
     "reading": "ひゃくばい",
     "meaning": "hundredfold; hundred times as much",
     "context": "numbers-counters",
-    "frequencyRank": 99
+    "frequencyRank": 98
   },
   {
     "word": "秒速",
     "reading": "びょうそく",
     "meaning": "speed per second; velocity per second",
     "context": "numbers-counters",
-    "frequencyRank": 100
+    "frequencyRank": 99
   },
   {
     "word": "秒読み",
     "reading": "びょうよみ",
     "meaning": "countdown",
     "context": "numbers-counters",
-    "frequencyRank": 101
+    "frequencyRank": 100
   },
   {
     "word": "一億",
     "reading": "いちおく",
     "meaning": "100,000,000; one hundred million; 10^8",
     "context": "numbers-counters",
-    "frequencyRank": 102
+    "frequencyRank": 101
   },
   {
     "word": "直径",
     "reading": "ちょっけい",
     "meaning": "diameter",
     "context": "numbers-counters",
-    "frequencyRank": 103
+    "frequencyRank": 102
   },
   {
     "word": "半径",
     "reading": "はんけい",
     "meaning": "radius",
     "context": "numbers-counters",
-    "frequencyRank": 104
+    "frequencyRank": 103
   },
   {
     "word": "口径",
     "reading": "こうけい",
     "meaning": "aperture; bore; calibre",
     "context": "numbers-counters",
-    "frequencyRank": 105
+    "frequencyRank": 104
   },
   {
     "word": "最低",
     "reading": "さいてい",
     "meaning": "least; lowest; minimum",
     "context": "numbers-counters",
-    "frequencyRank": 106
+    "frequencyRank": 105
   },
   {
     "word": "一票",
     "reading": "いっぴょう",
     "meaning": "one vote; one ballot",
     "context": "numbers-counters",
-    "frequencyRank": 107
+    "frequencyRank": 106
   },
   {
     "word": "約数",
     "reading": "やくすう",
     "meaning": "divisor; factor; measure",
     "context": "numbers-counters",
-    "frequencyRank": 108
+    "frequencyRank": 107
   },
   {
     "word": "未満",
     "reading": "みまん",
     "meaning": "less than; under; below",
     "context": "numbers-counters",
-    "frequencyRank": 109
+    "frequencyRank": 108
   },
   {
     "word": "分量",
     "reading": "ぶんりょう",
     "meaning": "amount; quantity",
     "context": "numbers-counters",
-    "frequencyRank": 110
+    "frequencyRank": 109
   },
   {
     "word": "均等",
     "reading": "きんとう",
     "meaning": "equal; even; uniform",
     "context": "numbers-counters",
-    "frequencyRank": 111
+    "frequencyRank": 110
   },
   {
     "word": "検算",
     "reading": "けんざん",
     "meaning": "verification of a calculation",
     "context": "numbers-counters",
-    "frequencyRank": 112
+    "frequencyRank": 111
   },
   {
     "word": "半減",
     "reading": "はんげん",
     "meaning": "reduction by half; halving",
     "context": "numbers-counters",
-    "frequencyRank": 113
+    "frequencyRank": 112
   },
   {
     "word": "増減",
     "reading": "ぞうげん",
     "meaning": "increase and decrease; fluctuation",
     "context": "numbers-counters",
-    "frequencyRank": 114
+    "frequencyRank": 113
   },
   {
     "word": "確率",
     "reading": "かくりつ",
     "meaning": "probability; likelihood; chances",
     "context": "numbers-counters",
-    "frequencyRank": 115
+    "frequencyRank": 114
   },
   {
     "word": "単独",
     "reading": "たんどく",
     "meaning": "sole; single; solo",
     "context": "numbers-counters",
-    "frequencyRank": 116
+    "frequencyRank": 115
   },
   {
     "word": "比例",
     "reading": "ひれい",
     "meaning": "proportion",
     "context": "numbers-counters",
-    "frequencyRank": 117
+    "frequencyRank": 116
   },
   {
     "word": "対比",
     "reading": "たいひ",
     "meaning": "contrast; juxtaposition",
     "context": "numbers-counters",
-    "frequencyRank": 118
+    "frequencyRank": 117
   },
   {
     "word": "一団",
     "reading": "いちだん",
     "meaning": "group; party",
     "context": "numbers-counters",
-    "frequencyRank": 119
+    "frequencyRank": 118
   },
   {
     "word": "一巻",
     "reading": "いっかん",
     "meaning": "one volume; one roll",
     "context": "numbers-counters",
-    "frequencyRank": 120
+    "frequencyRank": 119
   },
   {
     "word": "割り算",
     "reading": "わりざん",
     "meaning": "division",
     "context": "numbers-counters",
-    "frequencyRank": 121
+    "frequencyRank": 120
   },
   {
     "word": "冊数",
     "reading": "さっすう",
     "meaning": "number of books",
     "context": "numbers-counters",
-    "frequencyRank": 122
+    "frequencyRank": 121
   },
   {
     "word": "尺度",
     "reading": "しゃくど",
     "meaning": "gauge; standard; measure",
     "context": "numbers-counters",
-    "frequencyRank": 123
+    "frequencyRank": 122
   },
   {
     "word": "一尺",
     "reading": "いっしゃく",
     "meaning": "approx. 30 cm",
     "context": "numbers-counters",
-    "frequencyRank": 124
+    "frequencyRank": 123
   },
   {
     "word": "縮尺",
     "reading": "しゅくしゃく",
     "meaning": "reduced scale; scaling down",
     "context": "numbers-counters",
-    "frequencyRank": 125
+    "frequencyRank": 124
   },
   {
     "word": "寸法",
     "reading": "すんぽう",
     "meaning": "measurement; size; extent",
     "context": "numbers-counters",
-    "frequencyRank": 126
+    "frequencyRank": 125
   },
   {
     "word": "一枚",
     "reading": "いちまい",
     "meaning": "one (thin, flat object); one sheet",
     "context": "numbers-counters",
-    "frequencyRank": 127
+    "frequencyRank": 126
   },
   {
     "word": "一律",
     "reading": "いちりつ",
     "meaning": "uniform; even; across-the-board",
     "context": "numbers-counters",
-    "frequencyRank": 128
+    "frequencyRank": 127
   }
 ]

@@ -34,6 +34,8 @@ const PROGRESS_RESPELLINGS = [
   ['numbers-counters', '百点', 'classroom', '100点'],
   ['classroom', '一年生', 'life-story', '1年生'],
   ['neighborhood', 'お寺', 'neighborhood', '｢お｣寺'],
+  ['cooking', '貸子', 'cooking', '菓子'],
+  ['numbers-counters', 'よんぶんのいち', 'numbers-counters', '4分の1'],
   ['calendar-time', '夜中に破水しました。', 'calendar-time', '夜は家で本を読みます。'],
   ['calendar-time', '東京は、遊ぶところがいろいろあるから、一日中遊べるよ。', 'calendar-time', '来月の一日に引っ越します。'],
   ['calendar-time', '彼は三十日で太平洋を渡った。', 'calendar-time', '十日に友達と会います。'],
