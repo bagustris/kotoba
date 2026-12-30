@@ -1,77 +1,82 @@
-// Cross-context word search: `tag:minna-no-nihongo` / `tag:dekiru-nihongo`
+// Word search across all contexts: `tag:minna-no-nihongo` / `tag:dekiru-nihongo`
 // filters by book/lesson origin (js/progress.js and app.js never touch this —
 // it's read-only over the word pools, independent of the quiz/context flow).
+//
+// A plain scan over prepared text: for a few thousand words that takes a few
+// milliseconds, and unlike a full-text index it matches Japanese, which has no
+// spaces to split words at.
 const KotobaSearch = (function () {
   'use strict';
 
-  let index = null;
-  let byId = [];
+  let index = [];
 
-  // `tag:foo` matches any tag *starting with* foo (so `tag:minna` finds
-  // `minna-no-nihongo`) without requiring the user to type the full tag or
-  // lunr's own `*` wildcard syntax. Bare terms get the same trailing-wildcard
-  // treatment for search-as-you-type.
-  function expandQuery(raw) {
-    return raw
-      .trim()
-      .split(/\s+/)
-      .map((token) => {
-        if (!token) return token;
-        const m = token.match(/^(-?)tag:(.+)$/);
-        if (m) {
-          const [, neg, val] = m;
-          return val.endsWith('*') ? token : `${neg}tag:${val}*`;
-        }
-        return token.endsWith('*') ? token : `${token}*`;
-      })
-      .join(' ');
+  // One spelling for comparing: kana as hiragana, half width, lower case, one kind
+  // of apostrophe (What’s, What's), and hyphens as spaces (T-shirt, T shirt). ～
+  // marks a pattern word (～けど).
+  function fold(text) {
+    return JapaneseText.toHiragana(text).toLowerCase().replace(/[‘’]/g, "'").replace(/[-‐–~〜]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  // Meanings are written both ways: "Go" and "to go".
+  const withoutArticle = (text) => text.replace(/^(to|an?|the) /, '');
+  const stripBrackets = (text) => text.replace(/[｢｣「」()（）[\]]/g, '');
+  const dropBracketed = (text) => text.replace(/｢.*?｣|「.*?」|\(.*?\)|（.*?）|\[.*?\]/g, '');
+
+  // Everything a word can be found by, all folded. `japanese` has the spellings
+  // and readings with their dictionary forms (食べます: 食べる), with and without
+  // the bracketed part (｢お｣寺: お寺, 寺). `glosses` has each English meaning.
+  function prepare(entry) {
+    const japanese = [entry.word, entry.reading]
+      .flatMap((text) => [stripBrackets(text), dropBracketed(text)])
+      .flatMap((text) => [text, ...JapaneseText.dictionaryForms(text)])
+      .map(fold).filter(Boolean);
+    const glosses = [stripBrackets(entry.meaning), dropBracketed(entry.meaning)]
+      .flatMap((text) => text.split(/[;,/]/))
+      .map((gloss) => withoutArticle(fold(gloss.replace(/[.!?“”"]/g, '')))).filter(Boolean);
+    return {
+      entry,
+      japanese: [...new Set(japanese)],
+      glosses: [...new Set(glosses)],
+      english: ` ${fold(stripBrackets(entry.meaning)).replace(/[^\p{L}\p{N}']+/gu, ' ')}`,
+      tags: entry.tags || [],
+    };
   }
 
   // entries: flat array of raw word objects from data/words/*.json (each
   // already carries word/reading/meaning/context, optionally tags).
   function build(entries) {
-    byId = entries;
-    index = lunr(function () {
-      // lunr's default trimmer/stemmer/stopWordFilter assume Latin-alphabet
-      // words (their regexes match \w = [A-Za-z0-9_] only) and silently
-      // reduce any Japanese-only token to an empty string, breaking every
-      // word/reading match. Index and search raw tokens instead.
-      this.pipeline.remove(lunr.trimmer);
-      this.pipeline.remove(lunr.stemmer);
-      this.pipeline.remove(lunr.stopWordFilter);
-      this.searchPipeline.remove(lunr.stemmer);
-      this.searchPipeline.remove(lunr.stopWordFilter);
-      this.ref('id');
-      this.field('word');
-      this.field('reading');
-      this.field('meaning');
-      this.field('tag');
-      this.field('context');
-      entries.forEach((entry, i) => {
-        this.add({
-          id: String(i),
-          word: entry.word || '',
-          reading: entry.reading || '',
-          meaning: entry.meaning || '',
-          tag: (entry.tags || []).join(' '),
-          context: entry.context || '',
-        });
-      });
-    });
+    index = entries.map(prepare);
   }
 
+  // 0 for the word itself, 1 when a word or meaning starts with the query, 2 when
+  // the query is only somewhere in it.
+  function rank(item, query) {
+    if (item.japanese.includes(query) || item.glosses.includes(query)) return 0;
+    if ([...item.japanese, ...item.glosses].some((text) => text.startsWith(query))) return 1;
+    return 2;
+  }
+
+  // `tag:foo` matches any tag *starting with* foo (so `tag:minna` finds
+  // `minna-no-nihongo`); `-tag:foo` leaves those out. Every other typed term must
+  // match: anywhere in the Japanese, or the start of a word in the meaning.
   function search(rawQuery) {
-    if (!index || !rawQuery || !rawQuery.trim()) return [];
-    const expanded = expandQuery(rawQuery);
-    let results;
-    try {
-      results = index.search(expanded);
-    } catch (e) {
-      // Malformed query syntax (stray ':', unbalanced quotes, etc.) — fail
-      // closed to no results rather than throwing into the caller.
-      return [];
-    }
-    return results.map((r) => byId[Number(r.ref)]).filter(Boolean);
+    const terms = rawQuery.trim().split(/\s+/);
+    const isTag = (term) => /^-?tag:/.test(term);
+    const tags = terms.filter(isTag).map((term) => ({ exclude: term[0] === '-', prefix: term.replace(/^-?tag:/, '') }))
+      .filter(({ prefix }) => prefix);
+    const query = withoutArticle(fold(stripBrackets(terms.filter((term) => !isTag(term)).join(' ')).replace(/[.,!?“”"]/g, '')));
+    const words = query.split(' ').filter(Boolean);
+    if (words.length === 0 && tags.length === 0) return [];
+
+    const matches = index.filter((item) =>
+      tags.every(({ exclude, prefix }) => item.tags.some((tag) => tag.startsWith(prefix)) !== exclude)
+      && words.every((word) => item.japanese.some((text) => text.includes(word)) || item.english.includes(` ${word}`)));
+    if (words.length === 0) return matches.map((item) => item.entry);
+    // Shorter text first within a rank: closer to what was typed.
+    return matches
+      .map((item) => ({ item, rank: rank(item, query), length: item.entry.word.length + item.entry.meaning.length }))
+      .sort((a, b) => a.rank - b.rank || a.length - b.length)
+      .map(({ item }) => item.entry);
   }
 
   return { build, search };

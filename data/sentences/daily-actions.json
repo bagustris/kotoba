@@ -130,12 +130,12 @@
     "context": "daily-actions"
   },
   {
-    "sentence": "寒い日は使い捨てカイロが役に立ちます。",
+    "sentence": "先生が来たら、立ちます。",
     "target": "立ちます",
     "reading": "たちます",
-    "fullReading": "さむいひはつかいすてカイロがやくにたちます。",
+    "fullReading": "せんせいがきたら、たちます。",
     "meaning": "Stand Up",
-    "translation": "Disposable heating pads are useful on cold days.",
+    "translation": "When the teacher comes in, I stand up.",
     "context": "daily-actions"
   },
   {
@@ -456,15 +456,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ひと騒動起こしてやります。",
+    "sentence": "夕食のあとで、宿題をやります。",
     "target": "やります",
     "reading": "やります",
-    "fullReading": "ひとそうどうおこしてやります。",
+    "fullReading": "ゆうしょくのあとで、しゅくだいをやります。",
     "meaning": "Do",
-    "translation": "I'm going to rock the boat.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I do my homework after dinner.",
+    "context": "daily-actions"
   },
   {
     "sentence": "遠くで雷が鳴る音が聞こえます。",
@@ -554,12 +552,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "何を注文しますか。",
+    "sentence": "結婚式にはネクタイをします。",
     "target": "します",
     "reading": "します",
-    "fullReading": "なにをちゅうもんしますか。",
+    "fullReading": "けっこんしきにはネクタイをします。",
     "meaning": "Put on (a tie)",
-    "translation": "What will you order?",
+    "translation": "I wear a tie to weddings.",
     "context": "daily-actions"
   },
   {
@@ -594,15 +592,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "脳波をとります。",
+    "sentence": "泥棒は人の物をとります。",
     "target": "とります",
     "reading": "とります",
-    "fullReading": "のうはをとります。",
+    "fullReading": "どろぼうはひとのものをとります。",
     "meaning": "Rob, Steal",
-    "translation": "I'll take your EEG.",
-    "context": "daily-actions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "A thief steals other people's things.",
+    "context": "daily-actions"
   },
   {
     "sentence": "物取りなので、物を盗ったら帰ります。通報したら刺します。",

@@ -143,10 +143,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "この料理は生肉と野菜を使います。",
+    "sentence": "この料理は牛肉と野菜を使います。",
     "target": "肉",
     "reading": "にく",
-    "fullReading": "このりょうりはなまにくとやさいをつかいます。",
+    "fullReading": "このりょうりはぎゅうにくとやさいをつかいます。",
     "meaning": "meat",
     "translation": "This dish uses beef and vegetables.",
     "context": "cooking",
@@ -1024,10 +1024,10 @@
   },
   {
     "sentence": "A:もう少し食べる?",
-    "target": "もう",
-    "reading": "もう",
+    "target": "もう少し",
+    "reading": "もうすこし",
     "fullReading": "A:もうすこしたべる?",
-    "meaning": "to be good for",
+    "meaning": "a little more",
     "translation": "A: How about a little more?",
     "context": "cooking",
     "source": "irodori-l12",
@@ -1047,8 +1047,8 @@
   {
     "sentence": "卵焼き、もう1つどうですか?",
     "target": "もう1つ",
-    "reading": "もう1つ",
-    "fullReading": "たまごやき、もう1つどうですか?",
+    "reading": "もうひとつ",
+    "fullReading": "たまごやき、もうひとつどうですか?",
     "meaning": "another one",
     "translation": "How about another tamago-yaki?",
     "context": "cooking",
@@ -2843,12 +2843,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "びんやかんは、中身が見える袋に入れてください。",
+    "sentence": "やかんでお湯を沸かします。",
     "target": "やかん",
     "reading": "やかん",
-    "fullReading": "びんやかんは、なかみがみえるふくろにいれてください。",
+    "fullReading": "やかんでおゆをわかします。",
     "meaning": "Kettle",
-    "translation": "Please put bottles and cans in a bag where you can see the contents.",
+    "translation": "I boil water in a kettle.",
     "context": "cooking"
   },
   {
@@ -2958,7 +2958,7 @@
     "target": "麦",
     "reading": "むぎ",
     "fullReading": "このりょうり、こむぎをつかってますか?",
-    "meaning": "Barely, wheat",
+    "meaning": "Barley, wheat",
     "translation": "Does this dish use wheat?",
     "context": "cooking"
   },
@@ -3303,9 +3303,9 @@
     "context": "cooking"
   },
   {
-    "sentence": "ふれあいコーナーで、中国ゴマを回す体験ができます。",
-    "fullReading": "ふれあいこーなーで、ちゅうごくごまをまわすたいけんができます。",
-    "translation": "At the community corner, you can experience spinning a diabolo.",
+    "sentence": "ご飯にゴマをかけます。",
+    "fullReading": "ごはんにゴマをかけます。",
+    "translation": "I sprinkle sesame on the rice.",
     "target": "ゴマ",
     "reading": "ごま",
     "meaning": "sesame",

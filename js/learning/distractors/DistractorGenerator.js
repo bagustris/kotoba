@@ -12,10 +12,11 @@
 //            the correct answer and any that share a gloss with it), tagging
 //            each candidate with how many times this learner has actually
 //            picked that reading wrong for this question before
-//            (ProgressManager.getConfusions)
+//            (ProgressManager.getConfusions), and in Fill-in-the-blank with
+//            whether its word would be right too (alsoFits)
 //         -> SimilarityFeatures.compute(question, candidate) per candidate
 //         -> config.strategy.score(features, config)
-//         -> rank candidates
+//         -> rank candidates, those that also fit last
 //         -> take the highest-scoring, skipping duplicate reading strings
 //         -> return up to config.selection.distractorCount reading strings
 //
@@ -47,6 +48,20 @@ const DistractorGenerator = (() => {
     return glosses;
   }
 
+  // In Fill-in-the-blank the answers are the words themselves, and only their own
+  // meaning and reading tell that another one is right too: 値段 and 価格, 三人 and
+  // 3人, しまう and しまいます. Always false in the other modes, whose items have no
+  // targetMeaning.
+  function alsoFits(question, entry) {
+    if (!question.targetMeaning || !entry.targetMeaning) return false;
+    const forms = ({ hintReading: reading }) =>
+      (reading ? [reading, ...JapaneseText.dictionaryForms(reading)].map(JapaneseText.toHiragana) : []);
+    const own = forms(question);
+    if (forms(entry).some((form) => own.includes(form))) return true;
+    const correct = new Set(answerGlosses(question.targetMeaning));
+    return answerGlosses(entry.targetMeaning).some((gloss) => correct.has(gloss));
+  }
+
   // Every reading of every other item is a candidate, tagged with its
   // source item's metadata so SimilarityFeatures can compare against it,
   // plus how many times this learner has mistakenly picked that exact
@@ -60,6 +75,7 @@ const DistractorGenerator = (() => {
   function buildCandidatePool(question, itemList, confusions) {
     const candidates = [];
     const correct = new Set(answerGlosses(question.reading));
+    const fitting = new Set(itemList.filter((entry) => alsoFits(question, entry)).flatMap((entry) => entry.readings));
     itemList.forEach((entry) => {
       const text = itemText(entry);
       if (text === question.text) return;
@@ -72,6 +88,7 @@ const DistractorGenerator = (() => {
           meaning: entry.meaning,
           frequency: entry.frequencyRank,
           confusionCount: confusions[reading] || 0,
+          alsoFits: fitting.has(reading),
         });
       });
     });
@@ -98,8 +115,10 @@ const DistractorGenerator = (() => {
    * Generates plausible multiple-choice distractors for one question.
    *
    * @param {{text: string, reading: string, meaning: string,
-   *   frequency?: number, id?: string}} question - the target being quizzed;
-   *   `reading` is the correct answer. `id` (ProgressManager's stable
+   *   frequency?: number, id?: string, targetMeaning?: string,
+   *   hintReading?: string}} question - the target being quizzed; `reading` is
+   *   the correct answer, and Fill-in-the-blank adds that word's own meaning and
+   *   reading (see alsoFits). `id` (ProgressManager's stable
    *   question ID, e.g. from `ProgressManager.getQuestionId(mode, context,
    *   text)`) is optional — when present, past mistakes on this exact
    *   question boost matching candidates via `confusionSimilarity`.
@@ -125,7 +144,7 @@ const DistractorGenerator = (() => {
         candidate,
         score: config.strategy.score(SimilarityFeatures.compute(question, candidate), config),
       }))
-      .sort((a, b) => b.score - a.score);
+      .sort((a, b) => a.candidate.alsoFits - b.candidate.alsoFits || b.score - a.score);
 
     return selectTopDistractors(ranked, config.selection.distractorCount);
   }

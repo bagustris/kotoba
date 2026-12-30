@@ -145,7 +145,7 @@
     "target": "できます",
     "reading": "できます",
     "fullReading": "このぼたんをおすと、からーこぴーができます。",
-    "meaning": "to finish",
+    "meaning": "can, be able to",
     "translation": "Press this start button to make color copies.",
     "context": "work-communication",
     "source": "irodori-l13",
@@ -418,8 +418,8 @@
   {
     "sentence": "ホチキス止めしたいときは、どうすればいいですか?",
     "target": "ホチキス止め",
-    "reading": "ほちきすとめ",
-    "fullReading": "ほちきすとめしたいときは、どうすればいいですか?",
+    "reading": "ほちきすどめ",
+    "fullReading": "ほちきすどめしたいときは、どうすればいいですか?",
     "meaning": "staple",
     "translation": "What should I do if I want to staple?",
     "context": "work-communication",
@@ -2128,7 +2128,7 @@
     "reading": "おもちです",
     "fullReading": "おくすりはおもちですか?",
     "meaning": "Have (respectful of もっています)",
-    "translation": "Do you have?",
+    "translation": "Do you have any medicine?",
     "context": "work-communication"
   },
   {

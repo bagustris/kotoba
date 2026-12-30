@@ -1,12 +1,14 @@
 [
   {
-    "sentence": "どのぐらいかかりそうですか?",
+    "sentence": "B:そうですか。試してみます。",
     "target": "そうですか",
     "reading": "そうですか",
-    "fullReading": "どのぐらいかかりそうですか?",
+    "fullReading": "B:そうですか。ためしてみます。",
     "meaning": "I see, Is that so?",
-    "translation": "How long will it take?",
-    "context": "everyday-expressions"
+    "translation": "B: Is that so. I'll give it a try.",
+    "context": "everyday-expressions",
+    "source": "irodori-l16",
+    "note": "verbatim"
   },
   {
     "sentence": "あのう、ちょっと休憩してもいいですか?",
@@ -81,7 +83,7 @@
     "reading": "ううん",
     "fullReading": "B:ううん、まだ。これからかんがえる。A:たのしみですね。",
     "meaning": "Informal way of saying No",
-    "translation": "A : I'm looking forward to it. : Hmm, not yet. I'll be thinking about it.",
+    "translation": "B: Hmm, not yet. I'll be thinking about it. A: I'm looking forward to it.",
     "context": "everyday-expressions"
   },
   {
@@ -192,15 +194,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "どうもご親切さま。",
+    "sentence": "どうも風邪をひいたようです。",
     "target": "どうも",
     "reading": "どうも",
-    "fullReading": "どうもごしんせつさま。",
+    "fullReading": "どうもかぜをひいたようです。",
     "meaning": "It appears that",
-    "translation": "That's very kind of you.",
-    "context": "everyday-expressions",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "It seems I have caught a cold.",
+    "context": "everyday-expressions"
   },
   {
     "sentence": "この不良少女をどうしよう。",

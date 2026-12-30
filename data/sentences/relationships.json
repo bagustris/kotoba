@@ -66,17 +66,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "B:トアンです。はじめまして。",
-    "target": "はじめ",
-    "reading": "はじめ",
-    "fullReading": "B:とあんです。はじめまして。",
-    "meaning": "at first",
-    "translation": "B: I'm Toan. Nice to meet you.",
-    "context": "relationships",
-    "source": "irodori-l17",
-    "note": "verbatim"
-  },
-  {
     "sentence": "これは、ベトナムから持って来た絵葉書です。",
     "target": "絵葉書",
     "reading": "えはがき",
@@ -1001,6 +990,17 @@
     "note": "verbatim"
   },
   {
+    "sentence": "日本に来て、はじめはさびしかったけど、いろいろな国の友だちができて、よかったです。",
+    "target": "はじめ",
+    "reading": "はじめ",
+    "fullReading": "にほんにきて、はじめはさびしかったけど、いろいろなくにのともだちができて、よかったです。",
+    "meaning": "at first",
+    "translation": "When I came to Japan, I was lonely at first, but I'm glad because I made friends from various countries.",
+    "context": "relationships",
+    "source": "irodori-l18",
+    "note": "verbatim"
+  },
+  {
     "sentence": "アナさんへのプレゼント、花はどうですか?",
     "target": "プレゼント",
     "reading": "ぷれぜんと",
@@ -1116,7 +1116,7 @@
     "reading": "たのしみですね",
     "fullReading": "B:ううん、まだ。これからかんがえる。A:たのしみですね。",
     "meaning": "That sounds exciting.",
-    "translation": "A : I'm looking forward to it. : Hmm, not yet. I'll be thinking about it.",
+    "translation": "B: Hmm, not yet. I'll be thinking about it. A: I'm looking forward to it.",
     "context": "relationships",
     "source": "irodori-l18",
     "note": "verbatim"

@@ -1153,15 +1153,13 @@
     "context": "restaurant"
   },
   {
-    "sentence": "晩酌はしないよ。",
+    "sentence": "はしでうどんを食べます。",
     "target": "はし",
     "reading": "はし",
-    "fullReading": "ばんしゃくはしないよ。",
+    "fullReading": "はしでうどんをたべます。",
     "meaning": "Chopsticks",
-    "translation": "I don't drink with my evening meal.",
-    "context": "restaurant",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I eat udon with chopsticks.",
+    "context": "restaurant"
   },
   {
     "sentence": "食後にコーヒーはいかがですか？",
@@ -1276,15 +1274,13 @@
     "context": "restaurant"
   },
   {
-    "sentence": "仮のブリッジをいれます。",
+    "sentence": "お客さんにコーヒーをいれます。",
     "target": "いれます",
     "reading": "いれます",
-    "fullReading": "かりのブリッジをいれます。",
+    "fullReading": "おきゃくさんにコーヒーをいれます。",
     "meaning": "Make (coffee)",
-    "translation": "You'll need a temporary bridge.",
-    "context": "restaurant",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I make coffee for the customers.",
+    "context": "restaurant"
   },
   {
     "sentence": "お客様は何名ですか。",

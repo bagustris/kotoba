@@ -397,10 +397,10 @@
   },
   {
     "sentence": "ここに、生活習慣について書いてください。",
-    "target": "ついて",
-    "reading": "ついて",
+    "target": "生活習慣",
+    "reading": "せいかつしゅうかん",
     "fullReading": "ここに、せいかつしゅうかんについてかいてください。",
-    "meaning": "to stick (e.g. virus sticks)",
+    "meaning": "lifestyle",
     "translation": "Please write about your lifestyle here.",
     "context": "health",
     "source": "irodori-l15",
@@ -621,7 +621,7 @@
     "reading": "くすり",
     "fullReading": "おくすりはおもちですか?",
     "meaning": "medicine",
-    "translation": "Do you have?",
+    "translation": "Do you have any medicine?",
     "context": "health",
     "source": "irodori-l15",
     "note": "verbatim"
@@ -808,7 +808,7 @@
     "reading": "のろういるす",
     "fullReading": "のろういるすは、おせんされたかきなどのかいを、なま、またはじゅうぶんにかねつしないでたべることがげんいんでかんせんします。",
     "meaning": "norovirus",
-    "translation": "You can get infected by the norovirus as a result of eating raw, Or insufficiently heated, contaminated oysters and other shellfish.",
+    "translation": "You can get infected by the norovirus as a result of eating raw, or insufficiently heated, contaminated oysters and other shellfish.",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -2824,11 +2824,9 @@
     "context": "health"
   },
   {
-    "sentence": "そんなことが本当でたまるか。",
-    "fullReading": "そんなことがほんとうでたまるか。",
-    "translation": "I'll be damned if it's true.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "ストレスがたまると、よく眠れません。",
+    "fullReading": "ストレスがたまると、よくねむれません。",
+    "translation": "When stress builds up, I can't sleep well.",
     "target": "たまる",
     "reading": "たまる",
     "meaning": "build up",
