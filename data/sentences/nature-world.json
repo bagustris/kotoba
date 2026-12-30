@@ -1,11 +1,11 @@
 [
   {
-    "sentence": "料理教室は、毎月第3木曜日にあります。",
+    "sentence": "庭に大きな木があります。",
     "target": "木",
     "reading": "き",
-    "fullReading": "りょうりきょうしつは、まいげつだい3もくようびにあります。",
+    "fullReading": "にわにおおきなきがあります。",
     "meaning": "Tree",
-    "translation": "The cooking class is on the third Thursday of each month.",
+    "translation": "There is a big tree in the garden.",
     "context": "nature-world"
   },
   {
@@ -29,15 +29,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "四月馬鹿だよ！",
+    "sentence": "馬が草を食べています。",
     "target": "馬",
     "reading": "うま",
-    "fullReading": "しがつばかだよ！",
+    "fullReading": "うまがくさをたべています。",
     "meaning": "Horse",
-    "translation": "April Fool's!",
-    "context": "nature-world",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "A horse is eating grass.",
+    "context": "nature-world"
   },
   {
     "sentence": "物価は上がる一方だ。",
@@ -192,15 +190,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "猿まねはやめろ。",
+    "sentence": "山で猿を見ました。",
     "target": "猿",
     "reading": "さる",
-    "fullReading": "さるまねはやめろ。",
+    "fullReading": "やまでさるをみました。",
     "meaning": "Ape, Monkey",
-    "translation": "Don't be a copycat.",
-    "context": "nature-world",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I saw a monkey in the mountains.",
+    "context": "nature-world"
   },
   {
     "sentence": "パンダはささをえさにする。",
@@ -247,12 +243,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "石井さん、注文は決まりましたか。",
+    "sentence": "川で丸い石を拾いました。",
     "target": "石",
     "reading": "いし",
-    "fullReading": "いしいさん、ちゅうもんはきまりましたか。",
+    "fullReading": "かわでまるいいしをひろいました。",
     "meaning": "Stone",
-    "translation": "Ishii-san, have you decided on your order?",
+    "translation": "I picked up a round stone at the river.",
     "context": "nature-world"
   },
   {
@@ -331,11 +327,9 @@
     "context": "nature-world"
   },
   {
-    "sentence": "サーカスのアシカは曲芸を見せた。",
-    "fullReading": "サーカスのアシカはきょくげいをみせた。",
-    "translation": "The circus sea lion did a trick.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "公園にシカがたくさんいます。",
+    "fullReading": "こうえんにシカがたくさんいます。",
+    "translation": "There are many deer in the park.",
     "target": "シカ",
     "reading": "しか",
     "meaning": "deer",
@@ -351,18 +345,18 @@
     "context": "nature-world"
   },
   {
-    "sentence": "レストランを予約する。",
-    "fullReading": "レストランをよやくする。",
-    "translation": "I make a reservation at the restaurant.",
+    "sentence": "動物園でトラを見ました。",
+    "fullReading": "どうぶつえんでトラをみました。",
+    "translation": "I saw a tiger at the zoo.",
     "target": "トラ",
     "reading": "とら",
     "meaning": "tiger",
     "context": "nature-world"
   },
   {
-    "sentence": "カメラをこちらに向けてください。",
-    "fullReading": "カメラをこちらにむけてください。",
-    "translation": "Please point the camera this way.",
+    "sentence": "カメはゆっくり歩きます。",
+    "fullReading": "カメはゆっくりあるきます。",
+    "translation": "Turtles walk slowly.",
     "target": "カメ",
     "reading": "かめ",
     "meaning": "turtle, tortoise",

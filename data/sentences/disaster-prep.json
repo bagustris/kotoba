@@ -278,7 +278,7 @@
     "sentence": "節電中です。３階までは階段を使いましょう。",
     "target": "節電",
     "reading": "せつでん",
-    "fullReading": "せつでんちゅうです。3かいまではかいだんをつかいましょう。",
+    "fullReading": "せつでんちゅうです。さんがいまではかいだんをつかいましょう。",
     "meaning": "saving electricity",
     "translation": "We're saving electricity. Please use the stairs until the third floor.",
     "context": "disaster-prep",
@@ -3228,15 +3228,13 @@
     "context": "disaster-prep"
   },
   {
-    "sentence": "水瓶座だよ。",
+    "sentence": "瓶に水を入れておきます。",
     "target": "瓶",
     "reading": "びん",
-    "fullReading": "みずがめざだよ。",
+    "fullReading": "びんにみずをいれておきます。",
     "meaning": "Bottle",
-    "translation": "I'm an Aquarius.",
-    "context": "disaster-prep",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I fill the bottle with water in advance.",
+    "context": "disaster-prep"
   },
   {
     "sentence": "その部屋は紙くずだらけだった。",
@@ -3250,12 +3248,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "地震のあと、津波が発生しました。",
+    "sentence": "今日は海の波が高いです。",
     "target": "波",
     "reading": "なみ",
-    "fullReading": "じしんのあと、つなみがはっせいしました。",
+    "fullReading": "きょうはうみのなみがたかいです。",
     "meaning": "Wave",
-    "translation": "A tsunami occurred after the earthquake.",
+    "translation": "The waves at sea are high today.",
     "context": "disaster-prep"
   },
   {
@@ -3314,21 +3312,21 @@
     "note": "verbatim"
   },
   {
-    "sentence": "台風15号は、明日の夕方関東地方に上陸する見込みです。",
+    "sentence": "船が陸に近づいています。",
     "target": "陸",
     "reading": "りく",
-    "fullReading": "たいふう15ごうは、あしたのゆうがたかんとうちほうにじょうりくするみこみです。",
+    "fullReading": "ふねがりくにちかづいています。",
     "meaning": "Land, Shore",
-    "translation": "Typhoon no. 15 is expected to make landfall in the Kanto region tomorrow evening.",
+    "translation": "The ship is approaching land.",
     "context": "disaster-prep"
   },
   {
-    "sentence": "お店の中は禁煙です。",
+    "sentence": "台所から煙が出ています。",
     "target": "煙",
     "reading": "けむり",
-    "fullReading": "おみせのなかはきんえんです。",
+    "fullReading": "だいどころからけむりがでています。",
     "meaning": "Smoke",
-    "translation": "The restaurant is non-smoking indoors.",
+    "translation": "Smoke is coming from the kitchen.",
     "context": "disaster-prep"
   },
   {

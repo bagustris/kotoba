@@ -57,6 +57,13 @@ def is_bound_form(word):
     return '～' in word or '〜' in word or '／' in word
 
 
+def spoken(reading):
+    """Reading with script, width and optional-part brackets levelled out."""
+    text = unicodedata.normalize('NFKC', reading)
+    text = ''.join(chr(ord(ch) - 0x60) if 'ァ' <= ch <= 'ヶ' else ch for ch in text)
+    return re.sub(r'[()]', '', text)
+
+
 def surface_key(word):
     """Spelling with brackets, kanji numerals and a leading お/ご folded away, so
     ｢お｣寺/お寺 and 一位/1位 compare equal."""
@@ -197,6 +204,10 @@ def main():
             if 'こんにちは' in s.get('fullReading', '') and 'こんにちは' not in sent:
                 # Automatic readings take 今日は for the greeting; it is spoken aloud.
                 fail(ctx, f'今日は read as こんにちは: {sent[:32]}')
+            if spoken(s.get('reading', '')) not in spoken(s.get('fullReading', '')):
+                # Either reading is wrong, or the target is only part of another
+                # word there (所 in 台所), so the quiz asks about the wrong word.
+                fail(ctx, f"reading {s.get('reading')!r} of {t!r} is not in the fullReading of: {sent[:32]}")
             pairs.append((sent, t))
             hits.add(t)
         # An existing sentence may illustrate more than one word.  The

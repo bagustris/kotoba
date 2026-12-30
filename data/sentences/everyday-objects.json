@@ -36,21 +36,21 @@
     "context": "everyday-objects"
   },
   {
-    "sentence": "台所で料理を作りました。",
+    "sentence": "ここは静かな所です。",
     "target": "所",
     "reading": "ところ",
-    "fullReading": "だいどころでりょうりをつくりました。",
+    "fullReading": "ここはしずかなところです。",
     "meaning": "Place",
-    "translation": "I cooked in the kitchen.",
+    "translation": "This is a quiet place.",
     "context": "everyday-objects"
   },
   {
-    "sentence": "この荷物は重いです。",
+    "sentence": "机の上に物を置かないでください。",
     "target": "物",
     "reading": "もの",
-    "fullReading": "このにもつはおもいです。",
+    "fullReading": "つくえのうえにものをおかないでください。",
     "meaning": "Thing",
-    "translation": "This luggage is heavy.",
+    "translation": "Please don't put things on the desk.",
     "context": "everyday-objects"
   },
   {
@@ -99,12 +99,12 @@
     "context": "everyday-objects"
   },
   {
-    "sentence": "娘に人形をプレゼントした。",
+    "sentence": "この石はおもしろい形をしています。",
     "target": "形",
     "reading": "かたち",
-    "fullReading": "むすめににんぎょうをプレゼントした。",
+    "fullReading": "このいしはおもしろいかたちをしています。",
     "meaning": "Shape",
-    "translation": "I gave my daughter a doll as a present.",
+    "translation": "This stone has an interesting shape.",
     "context": "everyday-objects"
   },
   {
@@ -117,21 +117,21 @@
     "context": "everyday-objects"
   },
   {
-    "sentence": "煙の中を低い姿勢で進みました。",
+    "sentence": "遠くに友達の姿が見えました。",
     "target": "姿",
     "reading": "すがた",
-    "fullReading": "けむりのなかをひくいしせいですすみました。",
+    "fullReading": "とおくにともだちのすがたがみえました。",
     "meaning": "Figure, Appearance",
-    "translation": "I moved forward through the smoke in a low posture.",
+    "translation": "I saw my friend's figure in the distance.",
     "context": "everyday-objects"
   },
   {
-    "sentence": "何か心当たりはありますか？",
+    "sentence": "彼女は心が優しい人です。",
     "target": "心",
     "reading": "こころ",
-    "fullReading": "なにかこころあたりはありますか？",
+    "fullReading": "かのじょはこころがやさしいひとです。",
     "meaning": "Heart, mind",
-    "translation": "Do you have any idea?",
+    "translation": "She is a kind-hearted person.",
     "context": "everyday-objects"
   },
   {
@@ -175,9 +175,9 @@
     "context": "everyday-objects"
   },
   {
-    "sentence": "そのチョコレートバニラクリームラテ、革そうですね。",
-    "fullReading": "そのちょこれーとばにらくりーむらて、かわそうですね。",
-    "translation": "That chocolate vanilla cream latte looks sweet.",
+    "sentence": "これは革のかばんです。",
+    "fullReading": "これはかわのかばんです。",
+    "translation": "This is a leather bag.",
     "target": "革",
     "reading": "かわ",
     "meaning": "leather",
@@ -211,9 +211,9 @@
     "context": "everyday-objects"
   },
   {
-    "sentence": "この本は間違いだらけだ。",
-    "fullReading": "このほんはまちがいだらけだ。",
-    "translation": "This book is full of mistakes.",
+    "sentence": "二つの絵の違いがわかりますか。",
+    "fullReading": "ふたつのえのちがいがわかりますか。",
+    "translation": "Can you tell the difference between the two pictures?",
     "target": "違い",
     "reading": "ちがい",
     "meaning": "difference",

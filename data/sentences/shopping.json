@@ -5,16 +5,16 @@
     "reading": "しょっぴんぐもーる",
     "fullReading": "しょっぴんぐもーるは、いろんなみせとか、すーぱーとかあるところです。",
     "meaning": "shopping mall",
-    "translation": "Shopping malIs are places with all kinds of shops and a supermarket.",
+    "translation": "Shopping malls are places with all kinds of shops and a supermarket.",
     "context": "shopping",
     "source": "irodori-l5",
     "note": "verbatim"
   },
   {
-    "sentence": "マルイチデパートは、あの信号を右に曲がっつて、そのあと、ずっとまっすぐですよ。",
+    "sentence": "マルイチデパートは、あの信号を右に曲がって、そのあと、ずっとまっすぐですよ。",
     "target": "デパート",
     "reading": "でぱーと",
-    "fullReading": "まるいちでぱーとは、あのしんごうをみぎにまがっつて、そのあと、ずっとまっすぐですよ。",
+    "fullReading": "まるいちでぱーとは、あのしんごうをみぎにまがって、そのあと、ずっとまっすぐですよ。",
     "meaning": "department store",
     "translation": "To get to the Maruichi Department Store, turn right at the light and go straight without turning.",
     "context": "shopping",
@@ -80,7 +80,7 @@
     "sentence": "このセーターは、サイズは、S、M、Lがあります。",
     "target": "S",
     "reading": "エス",
-    "fullReading": "このセーターは、さいずは、S、M、Lがあります。",
+    "fullReading": "このセーターは、さいずは、えす、えむ、えるがあります。",
     "meaning": "small (size)",
     "translation": "This sweater is available in small, medium, and large sizes.",
     "context": "shopping",
@@ -91,7 +91,7 @@
     "sentence": "このセーター、XLはありますか？",
     "target": "XL",
     "reading": "エックスエル",
-    "fullReading": "このセーター、XLはありますか？",
+    "fullReading": "このセーター、えっくすえるはありますか？",
     "meaning": "extra large (size)",
     "translation": "Do you have this sweater in extra large size?",
     "context": "shopping",
@@ -102,7 +102,7 @@
     "sentence": "Mサイズはありますか？",
     "target": "M",
     "reading": "エム",
-    "fullReading": "Mさいずはありますか？",
+    "fullReading": "えむさいずはありますか？",
     "meaning": "medium (size)",
     "translation": "Do you have a size M?",
     "context": "shopping",
@@ -113,7 +113,7 @@
     "sentence": "Lサイズはありますか？",
     "target": "L",
     "reading": "エル",
-    "fullReading": "Lさいずはありますか？",
+    "fullReading": "えるさいずはありますか？",
     "meaning": "large (size)",
     "translation": "Do you have a size L?",
     "context": "shopping",
@@ -718,7 +718,7 @@
     "sentence": "この商品の重さは、約2kgです。",
     "target": "重さ",
     "reading": "おもさ",
-    "fullReading": "このしょうひんのおもさは、やく2kgです。",
+    "fullReading": "このしょうひんのおもさは、やく2キログラムです。",
     "meaning": "weight",
     "translation": "This product weighs about 2 kg.",
     "context": "shopping",
@@ -1048,7 +1048,7 @@
     "sentence": "手元に届くまで、2日しかかかりませんでした。",
     "target": "手元",
     "reading": "てもと",
-    "fullReading": "てもとにとどくまで、2にちしかかかりませんでした。",
+    "fullReading": "てもとにとどくまで、ふつかしかかかりませんでした。",
     "meaning": "at hand / me",
     "translation": "It took only two days to arrive at my home.",
     "context": "shopping",
@@ -1754,15 +1754,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "そんなわけでダチョウの肉は牛肉や豚肉の２倍以上の値段となる。",
+    "sentence": "駅前の肉やでコロッケを買いました。",
     "target": "肉や",
     "reading": "にくや",
-    "fullReading": "そんなわけでダチョウのにくはぎゅうにくやぶたにくの２ばいいじょうのねだんとなる。",
+    "fullReading": "えきまえのにくやでコロッケをかいました。",
     "meaning": "Butcher's Shop",
-    "translation": "That's why ostrich meat costs more than twice as much as beef and pork.",
-    "context": "shopping",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I bought croquettes at the butcher's shop in front of the station.",
+    "context": "shopping"
   },
   {
     "sentence": "サムは魚屋の店を持っている。",
@@ -1776,12 +1774,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "盆踊りが終わったら、いっしょに居酒屋に行きましょう。",
+    "sentence": "酒屋でワインを買いました。",
     "target": "酒屋",
     "reading": "さかや",
-    "fullReading": "ぼんおどりがおわったら、いっしょにいざかやにいきましょう。",
+    "fullReading": "さかやでワインをかいました。",
     "meaning": "Liquor Shop",
-    "translation": "After the Bon Odori, let's go together to a pub.",
+    "translation": "I bought wine at the liquor shop.",
     "context": "shopping"
   },
   {
@@ -1827,15 +1825,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "危ない空模様だ。",
+    "sentence": "この着物の模様はきれいです。",
     "target": "模様",
     "reading": "もよう",
-    "fullReading": "あぶないそらもようだ。",
+    "fullReading": "このきもののもようはきれいです。",
     "meaning": "Pattern, Figure, Design",
-    "translation": "The weather is threatening.",
-    "context": "shopping",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "The pattern on this kimono is beautiful.",
+    "context": "shopping"
   },
   {
     "sentence": "彼女のドレスは青い地に白の水玉模様がある。",
@@ -1923,7 +1919,7 @@
   },
   {
     "sentence": "Mサイズはありますか？",
-    "fullReading": "Mさいずはありますか？",
+    "fullReading": "えむさいずはありますか？",
     "translation": "Do you have a size M?",
     "target": "サイズ",
     "reading": "サイズ",

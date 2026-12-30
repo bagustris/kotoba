@@ -1028,11 +1028,9 @@
     "context": "travel-trip"
   },
   {
-    "sentence": "鯨はプランクトンと小魚を餌にしている。",
-    "fullReading": "くじらはプランクトンとこざかなをえさにしている。",
-    "translation": "Whales feed on plankton and small fish.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "旅行のプランを立てました。",
+    "fullReading": "りょこうのプランをたてました。",
+    "translation": "I made a plan for the trip.",
     "target": "プラン",
     "reading": "プラン",
     "meaning": "plan",

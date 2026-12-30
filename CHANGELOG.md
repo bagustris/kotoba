@@ -10,6 +10,21 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Fixed
+- 128 sentences quizzed a word that is not really in them, such as 話します in
+  電話します or いつ in いつも. Each now has a new sentence that uses the word itself.
+- Repaired 61 sentences garbled by scanning errors (楽を飲んで for 薬を飲んで) and
+  removed 26 garbled or cut-off copies of a sentence that was already there.
+- Corrected about 100 readings that are spoken aloud, such as 角 (かど, not かく), 人
+  (ひと, not にん) and 38度5分 (ごぶ, not ごふん).
+- 得 is glossed as "good deal, advantageous", not "good at", いいです in questions no
+  longer as "No thank you", and stray characters are gone from 16 translations.
+- 41 whole-sentence questions offered "source example sentence" as the right meaning.
+  They now give the English meaning of the sentence.
+- Progress on the changed and removed sentences carries over to what replaced them.
+
 ## [2026-12-30.2]
 
 ### Fixed

@@ -18,12 +18,12 @@
     "context": "descriptive-qualities"
   },
   {
-    "sentence": "休暇届を提出してください。",
+    "sentence": "明日は暇ですか。",
     "target": "暇",
     "reading": "ひま",
-    "fullReading": "きゅうかとどけをていしゅつしてください。",
+    "fullReading": "あしたはひまですか。",
     "meaning": "Free (time)",
-    "translation": "Please submit the vacation request form.",
+    "translation": "Are you free tomorrow?",
     "context": "descriptive-qualities"
   },
   {
@@ -123,15 +123,13 @@
     "context": "descriptive-qualities"
   },
   {
-    "sentence": "彼は女嫌いだ。",
+    "sentence": "私は虫が嫌いです。",
     "target": "嫌い",
     "reading": "きらい",
-    "fullReading": "かれはおんなぎらいだ。",
+    "fullReading": "わたしはむしがきらいです。",
     "meaning": "Dislike",
-    "translation": "He is a woman hater.",
-    "context": "descriptive-qualities",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I dislike insects.",
+    "context": "descriptive-qualities"
   },
   {
     "sentence": "毎日、よく降りますね。",
@@ -296,15 +294,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "避雷針って何？",
+    "sentence": "時計の針が十二時を指しています。",
     "target": "針",
     "reading": "はり",
-    "fullReading": "ひらいしんってなに？",
+    "fullReading": "とけいのはりがじゅうにじをさしています。",
     "meaning": "Hands (of a clock）",
-    "translation": "What's a lightning rod?",
-    "context": "descriptive-qualities",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "The hands of the clock are pointing to twelve.",
+    "context": "descriptive-qualities"
   },
   {
     "sentence": "彼は決断力に欠けている。",
@@ -332,7 +328,7 @@
     "sentence": "B:うーんと、まあ、普通の人。",
     "target": "普通の",
     "reading": "ふつうの",
-    "fullReading": "B:うーんと、まあ、ふつうのにん。",
+    "fullReading": "B:うーんと、まあ、ふつうのひと。",
     "meaning": "Ordinary, common, usual",
     "translation": "B : Well he's just an ordinary person.",
     "context": "descriptive-qualities"
@@ -402,23 +398,21 @@
     "note": "verbatim"
   },
   {
-    "sentence": "紺屋の白袴。",
+    "sentence": "父は紺のスーツを着ています。",
     "target": "紺",
     "reading": "こん",
-    "fullReading": "こうやのしろばかま。",
+    "fullReading": "ちちはこんのスーツをきています。",
     "meaning": "Navy blue, dark blue",
-    "translation": "Shoemakers' children go barefoot.",
-    "context": "descriptive-qualities",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "My father is wearing a navy blue suit.",
+    "context": "descriptive-qualities"
   },
   {
-    "sentence": "みんなで楽しく踊る。",
+    "sentence": "このいすは座ると楽です。",
     "target": "楽",
     "reading": "らく",
-    "fullReading": "みんなでたのしくおどる。",
+    "fullReading": "このいすはすわるとらくです。",
     "meaning": "Comfortable, Easy",
-    "translation": "Everyone dances happily together.",
+    "translation": "This chair is comfortable to sit in.",
     "context": "descriptive-qualities"
   },
   {
@@ -440,12 +434,12 @@
     "context": "descriptive-qualities"
   },
   {
-    "sentence": "丸いテーブルは会議室にあります。",
+    "sentence": "正しい答えに丸をつけてください。",
     "target": "丸",
     "reading": "まる",
-    "fullReading": "まるいテーブルはかいぎしつにあります。",
+    "fullReading": "ただしいこたえにまるをつけてください。",
     "meaning": "Circle",
-    "translation": "The round table is in the meeting room.",
+    "translation": "Please circle the correct answers.",
     "context": "descriptive-qualities"
   },
   {
@@ -577,15 +571,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "その水は飲むのに不適当だ。",
+    "sentence": "適当な大きさの箱を探しています。",
     "target": "適当",
     "reading": "てきとう",
-    "fullReading": "そのみずはのむのにふてきとうだ。",
+    "fullReading": "てきとうなおおきさのはこをさがしています。",
     "meaning": "Suitable, Proper",
-    "translation": "The water is not fit to drink.",
-    "context": "descriptive-qualities",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I'm looking for a box of a suitable size.",
+    "context": "descriptive-qualities"
   },
   {
     "sentence": "虎にぴったりねらいをつけなさい。",
@@ -619,12 +611,12 @@
     "context": "descriptive-qualities"
   },
   {
-    "sentence": "彼女は博士号を取得した。",
-    "fullReading": "かのじょははかせごうをしゅとくした。",
-    "translation": "She received a doctor's degree.",
+    "sentence": "セットで買うと得です。",
+    "fullReading": "セットでかうととくです。",
+    "translation": "It's a better deal if you buy it as a set.",
     "target": "得",
     "reading": "とく",
-    "meaning": "good at (something)",
+    "meaning": "good deal, advantageous",
     "context": "descriptive-qualities"
   },
   {
@@ -692,7 +684,7 @@
     "source": "jed",
     "note": "verbatim",
     "target": "あんまり",
-    "reading": "あまり",
+    "reading": "あんまり",
     "meaning": "not much, not very",
     "context": "descriptive-qualities"
   },

@@ -90,8 +90,8 @@
   {
     "sentence": "コップやお皿は、バーベキュー場にあります。",
     "target": "バーベキュー場",
-    "reading": "ばーべきゅーば",
-    "fullReading": "こっぷやおさらは、ばーべきゅーばにあります。",
+    "reading": "ばーべきゅーじょう",
+    "fullReading": "こっぷやおさらは、ばーべきゅーじょうにあります。",
     "meaning": "barbecue area",
     "translation": "Drinking cups and plates are available at the barbecue area.",
     "context": "cooking",
@@ -200,8 +200,8 @@
   {
     "sentence": "わりばしやごみ袋は、バーベキュー場にあります。",
     "target": "バーベキュー場",
-    "reading": "ばーべきゅーば",
-    "fullReading": "わりばしやごみふくろは、ばーべきゅーばにあります。",
+    "reading": "ばーべきゅーじょう",
+    "fullReading": "わりばしやごみぶくろは、ばーべきゅーじょうにあります。",
     "meaning": "barbecue area",
     "translation": "Disposable chopsticks and trash bags are available at the barbecue area.",
     "context": "cooking",
@@ -264,17 +264,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "焼き島は塩とたれ、どっちがいいですか?",
-    "target": "どっち",
-    "reading": "どっち",
-    "fullReading": "やきしまはしおとたれ、どっちがいいですか?",
-    "meaning": "which (out of two, and casual style of speech)",
-    "translation": "Which would you like for yakitori, salt or tare?",
-    "context": "cooking",
-    "source": "irodori-l11",
-    "note": "verbatim"
-  },
-  {
     "sentence": "ジュースとお茶と、どちらがいいですか?",
     "target": "ジュース",
     "reading": "じゅーす",
@@ -286,10 +275,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "来週のバーベキューですけど、準代はどうしますか?",
+    "sentence": "来週のバーベキューですけど、準備はどうしますか?",
     "target": "バーベキュー",
     "reading": "ばーべきゅー",
-    "fullReading": "らいしゅうのばーべきゅーですけど、じゅんかはどうしますか?",
+    "fullReading": "らいしゅうのばーべきゅーですけど、じゅんびはどうしますか?",
     "meaning": "barbecue",
     "translation": "What should we do to prepare for the barbecue next week?",
     "context": "cooking",
@@ -308,10 +297,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "このお上菓子、消費期限はいつですか?",
+    "sentence": "このお菓子、消費期限はいつですか?",
     "target": "消費期限",
     "reading": "しょうひきげん",
-    "fullReading": "このおうえかし、しょうひきげんはいつですか?",
+    "fullReading": "このおかし、しょうひきげんはいつですか?",
     "meaning": "expiration date",
     "translation": "When is the expiration date of this sweet?",
     "context": "cooking",
@@ -365,8 +354,8 @@
   {
     "sentence": "この料理、そば粉を使ってますか?",
     "target": "そば粉",
-    "reading": "そばこな",
-    "fullReading": "このりょうり、そばこなをつかってますか?",
+    "reading": "そばこ",
+    "fullReading": "このりょうり、そばこをつかってますか?",
     "meaning": "buckwheat flour",
     "translation": "Does this dish use buckwheat flour?",
     "context": "cooking",
@@ -412,6 +401,17 @@
     "reading": "やきとり",
     "fullReading": "やきとりはしおとたれ、どっちがいいですか?",
     "meaning": "yakitori (grilled chicken)",
+    "translation": "Which would you like for yakitori, salt or tare?",
+    "context": "cooking",
+    "source": "irodori-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "焼き鳥は塩とたれ、どっちがいいですか?",
+    "target": "どっち",
+    "reading": "どっち",
+    "fullReading": "やきとりはしおとたれ、どっちがいいですか?",
+    "meaning": "which (out of two, and casual style of speech)",
     "translation": "Which would you like for yakitori, salt or tare?",
     "context": "cooking",
     "source": "irodori-l11",
@@ -467,7 +467,7 @@
     "reading": "ばーべきゅー",
     "fullReading": "らいしゅうのばーべきゅー、わたしはにくとやさいをかっていきます。",
     "meaning": "barbecue",
-    "translation": "I will buy meat and eetBIeS for the barbecue next week.",
+    "translation": "I will buy meat and vegetables for the barbecue next week.",
     "context": "cooking",
     "source": "irodori-l11",
     "note": "verbatim"
@@ -487,7 +487,7 @@
     "sentence": "このチョコレート、乳成分が入ってますか?",
     "target": "チョコレート",
     "reading": "ちょこれーと",
-    "fullReading": "このちょこれーと、ちちせいぶんがはいってますか?",
+    "fullReading": "このちょこれーと、にゅうせいぶんがはいってますか?",
     "meaning": "chocolate",
     "translation": "Does this chocolate have dairy in it?",
     "context": "cooking",
@@ -605,12 +605,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "来週のバーベキュー、私はバナナを持って行きます。焼いて食べましょ",
+    "sentence": "来週のバーベキュー、私はバナナを持って行きます。焼いて食べましょう。",
     "target": "持って行きます",
     "reading": "もっていきます",
-    "fullReading": "らいしゅうのばーべきゅー、わたしはばななをもっていきます。やいてたべましょ",
+    "fullReading": "らいしゅうのばーべきゅー、わたしはばななをもっていきます。やいてたべましょう。",
     "meaning": "to take (something with you)",
-    "translation": "De I will bring bananas to the barbecue next week. Let's grill and eat them.",
+    "translation": "I will bring bananas to the barbecue next week. Let's grill and eat them.",
     "context": "cooking",
     "source": "irodori-l11",
     "note": "verbatim"
@@ -653,7 +653,7 @@
     "target": "～が入ってますか?",
     "reading": "～がはいってますか?",
     "fullReading": "～がはいってますか?",
-    "meaning": "source example sentence",
+    "meaning": "Does it have ~ in it?",
     "translation": "Does it have ~ in it?",
     "context": "cooking",
     "source": "irodori-l11",
@@ -675,7 +675,7 @@
     "target": "～を使ってますか?",
     "reading": "～をつかってますか?",
     "fullReading": "～をつかってますか?",
-    "meaning": "source example sentence",
+    "meaning": "Does it use ~?",
     "translation": "Does it use ~?",
     "context": "cooking",
     "source": "irodori-l11",
@@ -704,22 +704,11 @@
     "note": "verbatim"
   },
   {
-    "sentence": "そのチョコレートバニラクリームラテ、革そうですね。",
-    "target": "チョコレートバニラクリームラテ",
-    "reading": "ちょこれーとばにらくりーむらて",
-    "fullReading": "そのちょこれーとばにらくりーむらて、かわそうですね。",
-    "meaning": "chocolate vanilla cream latte",
-    "translation": "That chocolate vanilla cream latte looks sweet.",
-    "context": "cooking",
-    "source": "irodori-l12",
-    "note": "verbatim"
-  },
-  {
     "sentence": "これは私の国のカレーです。",
     "target": "これは私の国のカレーです。",
     "reading": "これはわたしのくにのかれーです。",
     "fullReading": "これはわたしのくにのかれーです。",
-    "meaning": "source example sentence",
+    "meaning": "This is my country's curry.",
     "translation": "This is my country's curry.",
     "context": "cooking",
     "source": "irodori-l12",
@@ -803,22 +792,11 @@
     "note": "verbatim"
   },
   {
-    "sentence": "かやくをめんの上にあけ、熱湯を内側の線まで注ぎず、フタをします。",
-    "target": "フタをします",
-    "reading": "ふたをします",
-    "fullReading": "かやくをめんのうえにあけ、ねっとうをうちがわのせんまでそそぎず、ふたをします。",
-    "meaning": "to put the lid on",
-    "translation": "Open the condiment packet on top of the noodles, pour boiling water up to the line inside the cup and cover.",
-    "context": "cooking",
-    "source": "irodori-l12",
-    "note": "verbatim"
-  },
-  {
     "sentence": "それ、辛そうな料理ですね。",
     "target": "それ、辛そうな料理ですね。",
     "reading": "それ、からそうなりょうりですね。",
     "fullReading": "それ、からそうなりょうりですね。",
-    "meaning": "source example sentence",
+    "meaning": "This looks like a spicy dish.",
     "translation": "This looks like a spicy dish.",
     "context": "cooking",
     "source": "irodori-l12",
@@ -869,10 +847,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "すき焼ききおいしいですね。",
+    "sentence": "すき焼き、おいしいですね。",
     "target": "すき焼き",
     "reading": "すきやき",
-    "fullReading": "すきやききおいしいですね。",
+    "fullReading": "すきやき、おいしいですね。",
     "meaning": "sukiyaki (Japanese beef hot pot)",
     "translation": "The sukiyaki is delicious.",
     "context": "cooking",
@@ -891,10 +869,10 @@
     "note": "verbatim"
   },
   {
-    "sentence": "3分待つて、お湯を捨てます。",
+    "sentence": "3分待って、お湯を捨てます。",
     "target": "捨てます",
     "reading": "すてます",
-    "fullReading": "3ふんまつて、おゆをすてます。",
+    "fullReading": "3ぷんまって、おゆをすてます。",
     "meaning": "to discard",
     "translation": "Wait for three minutes and then drain the hot water.",
     "context": "cooking",
@@ -993,7 +971,7 @@
     "sentence": "生の卵は苦手です。",
     "target": "苦手",
     "reading": "にがて",
-    "fullReading": "うのたまごはにがてです。",
+    "fullReading": "なまのたまごはにがてです。",
     "meaning": "dislike",
     "translation": "I'm not fond of raw eggs.",
     "context": "cooking",
@@ -1027,7 +1005,7 @@
     "target": "この食べ物、ちょっとまずそうですね…。",
     "reading": "このたべもの、ちょっとまずそうですね…。",
     "fullReading": "このたべもの、ちょっとまずそうですね…。",
-    "meaning": "source example sentence",
+    "meaning": "This food looks a little unappetizing, doesn't it?",
     "translation": "This food looks a little unappetizing, doesn't it?",
     "context": "cooking",
     "source": "irodori-l12",
@@ -2716,15 +2694,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "彼は赤葡萄酒を一杯飲んだ。",
+    "sentence": "葡萄を一房買いました。",
     "target": "葡萄",
     "reading": "ぶどう",
-    "fullReading": "かれはあかぶどうしゅをいっぱいのんだ。",
+    "fullReading": "ぶどうをひとふさかいました。",
     "meaning": "Grape",
-    "translation": "He drank a glass of red wine.",
-    "context": "cooking",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I bought a bunch of grapes.",
+    "context": "cooking"
   },
   {
     "sentence": "男の子たちが、私の柿の木になっている熟した実を全部持ち去ってしまった。",
@@ -2767,15 +2743,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "私はりんごの甘酸っぱい味が好きだ。",
+    "sentence": "このレモンはとても酸っぱいです。",
     "target": "酸っぱい",
     "reading": "すっぱい",
-    "fullReading": "わたしはりんごのあまずっぱいあじがすきだ。",
+    "fullReading": "このレモンはとてもすっぱいです。",
     "meaning": "Sour (taste)",
-    "translation": "I like the sweet-tart taste of apples.",
-    "context": "cooking",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "This lemon is very sour.",
+    "context": "cooking"
   },
   {
     "sentence": "頭上の空は濃い水色だった。",
@@ -2889,15 +2863,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "鯉がおたまじゃくしを食べるって知ってた？",
+    "sentence": "おたまでスープをすくいます。",
     "target": "おたま",
     "reading": "おたま",
-    "fullReading": "こいがおたまじゃくしをたべるってしってた？",
+    "fullReading": "おたまでスープをすくいます。",
     "meaning": "Ladle",
-    "translation": "Did you know that carp eat tadpoles?",
-    "context": "cooking",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I scoop the soup with a ladle.",
+    "context": "cooking"
   },
   {
     "sentence": "まな板が生臭いです。",
@@ -2942,15 +2914,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "俺様はニャンコでござるぞ。",
+    "sentence": "洗った野菜をざるに入れます。",
     "target": "ざる",
     "reading": "ざる",
-    "fullReading": "おれさまはニャンコでござるぞ。",
+    "fullReading": "あらったやさいをざるにいれます。",
     "meaning": "Colander",
-    "translation": "I'm a kitty cat.",
-    "context": "cooking",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "Put the washed vegetables in a colander.",
+    "context": "cooking"
   },
   {
     "sentence": "部屋の換気扇を回すとドアの隙間から冷たい風が入り込んでくる。",
@@ -2964,12 +2934,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "このお菓子、どのぐらいもちますか?",
+    "sentence": "いもの皮をむいてください。",
     "target": "いも",
     "reading": "いも",
-    "fullReading": "このおかし、どのぐらいもちますか?",
+    "fullReading": "いものかわをむいてください。",
     "meaning": "Potatoes",
-    "translation": "How long will these sweets keep?",
+    "translation": "Please peel the potatoes.",
     "context": "cooking"
   },
   {
@@ -3008,17 +2978,6 @@
     "fullReading": "やかんのおゆがわいている。",
     "meaning": "Kettle",
     "translation": "The kettle is boiling.",
-    "context": "cooking",
-    "source": "jed",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "私は時々はさみを缶切りとして使う。",
-    "target": "缶切",
-    "reading": "かんきり",
-    "fullReading": "わたしはときどきはさみをかんきりとしてつかう。",
-    "meaning": "Can opener",
-    "translation": "I sometimes use scissors as a can opener.",
     "context": "cooking",
     "source": "jed",
     "note": "verbatim"
@@ -3113,11 +3072,9 @@
     "note": "verbatim"
   },
   {
-    "sentence": "メキシコと言えば、やっぱタコスでしょ。",
-    "fullReading": "メキシコといえば、やっぱタコスでしょ。",
-    "translation": "Mention Mexico, and tacos come to mind.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "タコの刺身を食べました。",
+    "fullReading": "タコのさしみをたべました。",
+    "translation": "I ate octopus sashimi.",
     "target": "タコ",
     "reading": "たこ",
     "meaning": "octopus",
@@ -3188,19 +3145,17 @@
     "context": "cooking"
   },
   {
-    "sentence": "タマネギだけは食べれないの。",
-    "fullReading": "タマネギだけはたべれないの。",
-    "translation": "I can eat anything but onions.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "ラーメンにネギをたくさん入れます。",
+    "fullReading": "ラーメンにネギをたくさんいれます。",
+    "translation": "I put a lot of green onion in my ramen.",
     "target": "ネギ",
     "reading": "ねぎ",
     "meaning": "green onion",
     "context": "cooking"
   },
   {
-    "sentence": "そのチョコレートバニラクリームラテ、革そうですね。",
-    "fullReading": "そのちょこれーとばにらくりーむらて、かわそうですね。",
+    "sentence": "そのチョコレートバニラクリームラテ、甘そうですね。",
+    "fullReading": "そのちょこれーとばにらくりーむらて、あまそうですね。",
     "translation": "That chocolate vanilla cream latte looks sweet.",
     "target": "クリーム",
     "reading": "クリーム",
@@ -3217,9 +3172,9 @@
     "context": "cooking"
   },
   {
-    "sentence": "たれは、ポン酢とごまだれがあります。",
-    "fullReading": "たれは、ポンずとごまだれがあります。",
-    "translation": "For the dipping sauce, there's ponzu vinegar and sesame sauce.",
+    "sentence": "野菜に酢を少しかけます。",
+    "fullReading": "やさいにすをすこしかけます。",
+    "translation": "I put a little vinegar on the vegetables.",
     "target": "酢",
     "reading": "す",
     "meaning": "vinegar",
@@ -3259,9 +3214,9 @@
     "context": "cooking"
   },
   {
-    "sentence": "花火の音に、びっくりした。",
-    "fullReading": "はなびのおとに、びっくりした。",
-    "translation": "I was surprised by the sound of the fireworks.",
+    "sentence": "鍋を火にかけてください。",
+    "fullReading": "なべをひにかけてください。",
+    "translation": "Please put the pot on the heat.",
     "target": "火",
     "reading": "ひ",
     "meaning": "heat",
@@ -3286,9 +3241,9 @@
     "context": "cooking"
   },
   {
-    "sentence": "懐かしい１２小節のブルース。",
-    "fullReading": "なつかしい１２しょうせつのブルース。",
-    "translation": "There go the twelve bars blues.",
+    "sentence": "最後にカレーのルーを入れます。",
+    "fullReading": "さいごにカレーのルーをいれます。",
+    "translation": "Add the curry roux at the end.",
     "target": "ルー",
     "reading": "ルー",
     "meaning": "roux, thickening agent for soup or sauce",

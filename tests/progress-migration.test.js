@@ -49,16 +49,60 @@ test('the respelled sentence keeps its progress', () => {
   assert.deepEqual(questions, { 'fb:calendar-time:今日は、お客さんがたくさん来ました。': s });
 });
 
+// What a mode stores progress under in one context, as app.js builds it: see
+// loadItemList() and withProgressText() there.
+const textsByMode = new Map();
+function progressTexts(id, mode) {
+  const key = `${mode}:${id}`;
+  if (textsByMode.has(key)) return textsByMode.get(key);
+  const isDrilled = (text) => !mode.startsWith('reading-') || /[一-龯]/.test(text);
+  const texts = new Set();
+  if (mode.endsWith('-word')) {
+    readJSON(`data/words/${id}.json`).filter((w) => isDrilled(w.word)).forEach((w) => texts.add(w.word));
+  } else {
+    readJSON(`data/sentences/${id}.json`).filter((s) => isDrilled(s.target))
+      .forEach((s) => texts.add(texts.has(s.sentence) ? `${s.sentence}|${s.target}` : s.sentence));
+  }
+  textsByMode.set(key, texts);
+  return texts;
+}
+
+const MODES = ['reading-word', 'meaning-word', 'reading-sentence', 'meaning-sentence', 'fillblank'];
+
 test('every respelling leads from a dropped entry to one that exists', () => {
   const { PROGRESS_RESPELLINGS } = loadApp();
-  const texts = (id) => new Set([
-    ...readJSON(`data/words/${id}.json`).map((w) => w.word),
-    ...readJSON(`data/sentences/${id}.json`).map((s) => s.sentence),
-  ]);
-  for (const [oldContext, oldText, context, text] of PROGRESS_RESPELLINGS) {
-    assert.ok(!texts(oldContext).has(oldText), `${oldText} is still in ${oldContext}`);
-    assert.ok(texts(context).has(text), `${text} is not in ${context}`);
+  for (const [oldContext, oldText, context, text, modes] of PROGRESS_RESPELLINGS) {
+    for (const mode of modes ?? MODES) {
+      assert.ok(!progressTexts(oldContext, mode).has(oldText), `${oldText} is still in ${oldContext} (${mode})`);
+    }
+    const isKept = (mode) => progressTexts(context, mode).has(text);
+    assert.ok(modes ? modes.every(isKept) : MODES.some(isKept), `${text} is not in ${context}`);
   }
+});
+
+test('words that shared a sentence each keep their own progress', () => {
+  const [first, second] = [stat({ seen: 5, correct: 5 }), stat({ seen: 2, correct: 2 })];
+  const { questions } = migrate({
+    'ms:disaster-prep:地震のあと、津波が発生しました。': first,
+    'ms:disaster-prep:地震のあと、津波が発生しました。|波': second,
+  });
+  assert.deepEqual(questions, {
+    'ms:disaster-prep:地震のあと、津波が発生しました。': first,
+    'ms:disaster-prep:今日は海の波が高いです。': second,
+  });
+});
+
+test('a respelling limited to one mode leaves the others alone', () => {
+  // Reading only ever asked for 酢 here; the other modes ask for ごまだれ first.
+  const [reading, meaning] = [stat({ seen: 5, correct: 5 }), stat({ seen: 2, correct: 2 })];
+  const { questions } = migrate({
+    'rs:cooking:たれは、ポン酢とごまだれがあります。': reading,
+    'ms:cooking:たれは、ポン酢とごまだれがあります。': meaning,
+  });
+  assert.deepEqual(questions, {
+    'rs:cooking:野菜に酢を少しかけます。': reading,
+    'ms:cooking:たれは、ポン酢とごまだれがあります。': meaning,
+  });
 });
 
 test('今日 can be drilled in Reading mode', () => {

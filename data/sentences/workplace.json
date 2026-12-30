@@ -1449,9 +1449,9 @@
     "context": "workplace"
   },
   {
-    "sentence": "彼の卒業論文は私のと関係がある。",
-    "fullReading": "かれのそつぎょうろんぶんはわたしのとかんけいがある。",
-    "translation": "His thesis is related to mine.",
+    "sentence": "受付の係に聞いてください。",
+    "fullReading": "うけつけのかかりにきいてください。",
+    "translation": "Please ask the person in charge of reception.",
     "target": "係",
     "reading": "かかり",
     "meaning": "person in charge",

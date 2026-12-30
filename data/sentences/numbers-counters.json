@@ -36,15 +36,13 @@
     "context": "numbers-counters"
   },
   {
-    "sentence": "女王万歳。",
+    "sentence": "この自転車は二万円です。",
     "target": "万",
     "reading": "まん",
-    "fullReading": "じょおうばんざい。",
+    "fullReading": "このじてんしゃはにまんえんです。",
     "meaning": "Ten Thousand",
-    "translation": "Long live the Queen!",
-    "context": "numbers-counters",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "This bicycle is twenty thousand yen.",
+    "context": "numbers-counters"
   },
   {
     "sentence": "お客様の電話番号をお願いします。",
@@ -125,21 +123,21 @@
     "note": "verbatim"
   },
   {
-    "sentence": "昨夜は十二時に寝ました。",
+    "sentence": "息子は今年で十になります。",
     "target": "十",
     "reading": "とお",
-    "fullReading": "さくやはじゅうにじにねました。",
+    "fullReading": "むすこはことしでとおになります。",
     "meaning": "Ten of …",
-    "translation": "Last night I went to bed at twelve.",
+    "translation": "My son turns ten this year.",
     "context": "numbers-counters"
   },
   {
-    "sentence": "仕事のときは、黒いくつをはきます。",
+    "sentence": "りんごをいくつ買いましたか。",
     "target": "いくつ",
     "reading": "いくつ",
-    "fullReading": "しごとのときは、くろいくつをはきます。",
+    "fullReading": "りんごをいくつかいましたか。",
     "meaning": "How many",
-    "translation": "I wear black shoes for work.",
+    "translation": "How many apples did you buy?",
     "context": "numbers-counters"
   },
   {
@@ -214,18 +212,18 @@
     "context": "numbers-counters"
   },
   {
-    "sentence": "数日留守にします。",
-    "fullReading": "すうじつるすにします。",
-    "translation": "I am leaving town for a few days.",
+    "sentence": "参加する人の数が増えました。",
+    "fullReading": "さんかするひとのかずがふえました。",
+    "translation": "The number of participants has increased.",
     "target": "数",
     "reading": "かず",
     "meaning": "number",
     "context": "numbers-counters"
   },
   {
-    "sentence": "年中休まず営業中！",
-    "fullReading": "ねんじゅうやすまずえいぎょうちゅう！",
-    "translation": "Open all year round!",
+    "sentence": "兄と私は年が近いです。",
+    "fullReading": "あにとわたしはとしがちかいです。",
+    "translation": "My older brother and I are close in age.",
     "target": "年",
     "reading": "とし",
     "meaning": "age, year",

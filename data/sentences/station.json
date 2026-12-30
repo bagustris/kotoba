@@ -404,15 +404,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "零細小売店などは新年度には利益を上げるでしょう。",
+    "sentence": "駅の売店で新聞を買いました。",
     "target": "売店",
     "reading": "ばいてん",
-    "fullReading": "れいさいこうりてんなどはしんねんどにはりえきをあげるでしょう。",
+    "fullReading": "えきのばいてんでしんぶんをかいました。",
     "meaning": "Kiosk",
-    "translation": "Mom-and-pop stores will turn a profit in the new fiscal year.",
-    "context": "station",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I bought a newspaper at the station kiosk.",
+    "context": "station"
   },
   {
     "sentence": "運賃は片道1ドルです。",

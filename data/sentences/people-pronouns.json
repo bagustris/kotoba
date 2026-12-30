@@ -180,11 +180,9 @@
     "context": "people-pronouns"
   },
   {
-    "sentence": "女王様に万歳三唱。",
-    "fullReading": "じょおうさまにばんざいさんしょう。",
-    "translation": "Three cheers for my Queen!",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "王様はお城に住んでいます。",
+    "fullReading": "おうさまはおしろにすんでいます。",
+    "translation": "The king lives in a castle.",
     "target": "王様",
     "reading": "おうさま",
     "meaning": "king",
