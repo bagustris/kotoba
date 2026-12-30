@@ -264,17 +264,6 @@
     "note": "verbatim"
   },
   {
-    "sentence": "焼き鳥は塩とたれ、どっちがいいですか?",
-    "target": "どっち",
-    "reading": "どっち",
-    "fullReading": "やきとりはしおとたれ、どっちがいいですか?",
-    "meaning": "which (out of two, and casual style of speech)",
-    "translation": "Which would you like for yakitori, salt or tare?",
-    "context": "cooking",
-    "source": "irodori-l11",
-    "note": "verbatim"
-  },
-  {
     "sentence": "ジュースとお茶と、どちらがいいですか?",
     "target": "ジュース",
     "reading": "じゅーす",
@@ -412,6 +401,17 @@
     "reading": "やきとり",
     "fullReading": "やきとりはしおとたれ、どっちがいいですか?",
     "meaning": "yakitori (grilled chicken)",
+    "translation": "Which would you like for yakitori, salt or tare?",
+    "context": "cooking",
+    "source": "irodori-l11",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "焼き鳥は塩とたれ、どっちがいいですか?",
+    "target": "どっち",
+    "reading": "どっち",
+    "fullReading": "やきとりはしおとたれ、どっちがいいですか?",
+    "meaning": "which (out of two, and casual style of speech)",
     "translation": "Which would you like for yakitori, salt or tare?",
     "context": "cooking",
     "source": "irodori-l11",

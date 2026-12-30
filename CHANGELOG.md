@@ -20,10 +20,10 @@ source of truth for the app version.
 - Corrected about 100 readings that are spoken aloud, such as 角 (かど, not かく), 人
   (ひと, not にん) and 38度5分 (ごぶ, not ごふん).
 - 得 is glossed as "good deal, advantageous", not "good at", いいです in questions no
-  longer as "No thank you", and stray characters are gone from 12 translations.
+  longer as "No thank you", and stray characters are gone from 16 translations.
 - 41 whole-sentence questions offered "source example sentence" as the right meaning.
   They now give the English meaning of the sentence.
-- Progress on every changed or removed sentence is kept.
+- Progress on the changed and removed sentences carries over to what replaced them.
 
 ## [2026-12-30.2]
 

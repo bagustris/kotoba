@@ -357,7 +357,7 @@
     "reading": "ごはんはたべてますか?",
     "fullReading": "ごはんはたべてますか?",
     "meaning": "Have you been eating?",
-    "translation": "A: Have you been eating?",
+    "translation": "Have you been eating?",
     "context": "health",
     "source": "irodori-l15",
     "note": "verbatim"
@@ -731,7 +731,7 @@
     "reading": "いんふるえんざ",
     "fullReading": "いんふるえんざのよぼうには、みんなの「かからない」「うつさない」というきもちがたいせつです。",
     "meaning": "influenzas",
-    "translation": "To prevent influenza, it's important that everyone takes care to \"not get sick\" and \"not pass it on to others.\"\" IC Ban arm",
+    "translation": "To prevent influenza, it's important that everyone takes care to \"not get sick\" and \"not pass it on to others.\"",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -765,17 +765,6 @@
     "fullReading": "よくねむれないときは、ぬるいおふろにはいるといいですよ。",
     "meaning": "to take a bath",
     "translation": "Have a nice bath in lukewarm water if you cannot sleep well.",
-    "context": "health",
-    "source": "irodori-l16",
-    "note": "verbatim"
-  },
-  {
-    "sentence": "ノロウイルスは、汚染されたカキなどの貝を、生、または十分に加熱しないで食べることが原因で感染します。",
-    "target": "感染します",
-    "reading": "かんせんします",
-    "fullReading": "のろういるすは、おせんされたかきなどのかいを、なま、またはじゅうぶんにかねつしないでたべることがげんいんでかんせんします。",
-    "meaning": "to get infected",
-    "translation": "You can get infected by the norovirus as a result of eating raw, or insufficiently heated, contaminated oysters and other shellfish.",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"
@@ -820,6 +809,17 @@
     "fullReading": "のろういるすは、おせんされたかきなどのかいを、なま、またはじゅうぶんにかねつしないでたべることがげんいんでかんせんします。",
     "meaning": "norovirus",
     "translation": "You can get infected by the norovirus as a result of eating raw, Or insufficiently heated, contaminated oysters and other shellfish.",
+    "context": "health",
+    "source": "irodori-l16",
+    "note": "verbatim"
+  },
+  {
+    "sentence": "ノロウイルスは、汚染されたカキなどの貝を、生、または十分に加熱しないで食べることが原因で感染します。",
+    "target": "感染します",
+    "reading": "かんせんします",
+    "fullReading": "のろういるすは、おせんされたかきなどのかいを、なま、またはじゅうぶんにかねつしないでたべることがげんいんでかんせんします。",
+    "meaning": "to get infected",
+    "translation": "You can get infected by the norovirus as a result of eating raw, or insufficiently heated, contaminated oysters and other shellfish.",
     "context": "health",
     "source": "irodori-l16",
     "note": "verbatim"

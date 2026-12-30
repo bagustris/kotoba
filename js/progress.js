@@ -228,8 +228,8 @@ const ProgressManager = (() => {
     const respellings = typeof PROGRESS_RESPELLINGS !== 'undefined' ? PROGRESS_RESPELLINGS : [];
     const progress = load();
     let changed = false;
-    for (const [oldContext, oldText, keptContext, keptText] of respellings) {
-      for (const mode of Object.keys(MODE_PREFIX)) {
+    for (const [oldContext, oldText, keptContext, keptText, modes = Object.keys(MODE_PREFIX)] of respellings) {
+      for (const mode of modes) {
         const oldId = questionId(mode, oldContext, oldText);
         const stat = progress.questions[oldId];
         if (!stat) continue;
