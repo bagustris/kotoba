@@ -10,6 +10,14 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Fixed
+- Six meanings that stopped mid-sentence are complete again, for example "halal
+  (ingredients and dishes that Muslims are allowed to consume)" for ハラル. The others
+  are バインセオ, 大事に, そうだなあ, それ、何ですか？ and お世話になりました.
+- 大事に in the Health word list is read だいじに, not おだいじに.
+
 ## [2026-12-30.3]
 
 ### Fixed
