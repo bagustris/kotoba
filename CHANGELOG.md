@@ -10,7 +10,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-30.5]
 
 ### Fixed
 - 皆様にお願いいたします means "We have a request for everyone". It had read "We would
