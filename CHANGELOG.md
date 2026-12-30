@@ -10,7 +10,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2026-12-30.4]
 
 ### Fixed
 - Six meanings that stopped mid-sentence are complete again, for example "halal
