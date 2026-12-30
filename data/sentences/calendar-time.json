@@ -269,12 +269,12 @@
     "context": "calendar-time"
   },
   {
-    "sentence": "二日酔いのときは、どうしていますか?",
+    "sentence": "来月の二日は休みです。",
     "target": "二日",
     "reading": "ふつか",
-    "fullReading": "ふつかよいのときは、どうしていますか?",
+    "fullReading": "らいげつのふつかはやすみです。",
     "meaning": "Second, Second day of the month",
-    "translation": "What do you do when you have a hangover?",
+    "translation": "The second of next month is a day off.",
     "context": "calendar-time"
   },
   {

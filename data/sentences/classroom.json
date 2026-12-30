@@ -407,12 +407,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ドアに指をはさみました。",
+    "sentence": "私は時々はさみを缶切りとして使う。",
     "target": "はさみ",
     "reading": "はさみ",
-    "fullReading": "ドアにゆびをはさみました。",
+    "fullReading": "わたしはときどきはさみをかんきりとしてつかう。",
     "meaning": "Scissors",
-    "translation": "I caught my finger in the door.",
+    "translation": "I sometimes use scissors as a can opener.",
     "context": "classroom",
     "source": "jed",
     "note": "verbatim"
@@ -737,12 +737,12 @@
     "context": "classroom"
   },
   {
-    "sentence": "かぜをひくと、せきが出るのは普通です。",
+    "sentence": "五ひく二は三です。",
     "target": "ひく",
     "reading": "ひく",
-    "fullReading": "かぜをひくと、せきがでるのはふつうです。",
+    "fullReading": "ごひくにはさんです。",
     "meaning": "Minus (math operator)",
-    "translation": "It's normal to have a cough when you catch a cold.",
+    "translation": "Five minus two is three.",
     "context": "classroom"
   },
   {

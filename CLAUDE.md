@@ -17,14 +17,15 @@ will fail to load quiz data — always serve it:
 python3 -m http.server 8000
 ```
 
-There is no build or lint command. Regression tests for the learning modules
-and progress migration run with Node's built-in runner, no install needed:
+There is no build or lint command. Regression tests for everything without a DOM
+(learning modules, progress, backup, search, examples, furigana) run with Node's
+built-in runner, no install needed:
 
 ```bash
 node --test
 ```
 
-They don't cover `js/app.js` or the DOM: verify those changes by loading the app
+They don't cover `js/app.js`, `js/search-ui.js` or the DOM: verify those changes by loading the app
 in a browser and exercising the affected quiz mode(s) directly.
 
 **Service worker caching**: `sw.js` caches every JS/data file by exact path
@@ -38,10 +39,11 @@ that list too.
 changes, so a failed release run means they stay on the old version.
 
 **Data validation**: `python3 tools/check_data.py` checks every invariant the
-quiz pipeline relies on (see its header docstring). Run it after editing or
-extending anything under `data/`. If you drop or respell an entry, add it to
-`PROGRESS_RESPELLINGS` in `js/progress-context-renames.js`, or learners lose
-their progress on it.
+quiz pipeline relies on (see its header docstring), and the content errors found
+so far: wrong readings, targets cut out of a longer word, placeholder meanings,
+scanning errors. Run it after editing or extending anything under `data/`. If you
+drop or respell an entry, add it to `PROGRESS_RESPELLINGS` in
+`js/progress-context-renames.js`, or learners lose their progress on it.
 
 ## Architecture
 
@@ -85,10 +87,13 @@ right position, and add its path to `sw.js`'s `CORE_ASSETS`.
    (SM-2-derived: correct multiplies the interval, wrong resets it, a slow
    correct answer gets a much smaller bump — see the file's own comments).
 6. **`js/progress.js`** (`ProgressManager`) is the *only* module that reads
-   or writes `localStorage`, under a single key (`kotoba-progress`).
-   `js/settings.js` (`SettingsManager`) owns a separate key
+   or writes the learner's record in `localStorage`, under a single key
+   (`kotoba-progress`). It keeps the parsed record in memory, so every write must
+   go through it. `js/settings.js` (`SettingsManager`) owns a separate key
    (`kotoba-settings`) for user prefs, deliberately kept apart so resetting
    progress never wipes settings.
+   Both hand `js/backup.js` a `backup` object to read, check and write their own
+   record. When you store a new field, add it to `isValidRecord` there.
 
 ### Strategy contracts (swap-in points)
 

@@ -1,35 +1,97 @@
-// DOM glue for KotobaSearch: fetches every context's word pool, builds the
-// index once, and renders results as the user types. Read-only — it never
-// touches ProgressManager or the quiz flow, only data/words/*.json.
+// DOM glue for KotobaSearch: loads every context's words the first time the
+// search box is used, renders results as the user types, and plays a tapped
+// result and opens its example. Read-only — it never touches ProgressManager or
+// the quiz flow, only data/words/*.json and data/sentences/*.json.
 const SearchUI = (function () {
   'use strict';
 
   const MAX_RESULTS = 50;
-  let ready = false;
-  let contextLabels = new Map();
 
-  async function init(contexts, fetchJSON) {
-    contextLabels = new Map(contexts.map((c) => [c.id, c.label]));
+  // `say(reading)` speaks a reading, or does nothing where there is no speech.
+  function init(contexts, fetchJSON, say) {
     const input = document.getElementById('search-input');
     const results = document.getElementById('search-results');
     if (!input || !results) return;
+    const contextLabels = new Map(contexts.map((c) => [c.id, c.label]));
+    let state = 'idle'; // idle, loading, ready, failed
+    let shown = [];
 
-    wire(input, results);
-
-    try {
-      const lists = await Promise.all(
-        contexts.map(({ id }) => fetchJSON(`data/words/${id}.json`))
-      );
-      KotobaSearch.build(lists.flat());
-      ready = true;
-      if (input.value.trim()) render(input.value, results);
-    } catch (err) {
-      console.error('search index build failed', err);
+    async function load() {
+      if (state === 'loading' || state === 'ready') return;
+      state = 'loading';
+      try {
+        const lists = await Promise.all(contexts.map(({ id }) => fetchJSON(`data/words/${id}.json`)));
+        KotobaSearch.build(lists.flat());
+        state = 'ready';
+      } catch (err) {
+        console.error('search load failed', err);
+        state = 'failed'; // the next focus or key tries again
+      }
+      update();
     }
+
+    function update() {
+      const query = input.value.trim();
+      results.classList.toggle('hidden', !query);
+      shown = [];
+      if (!query) results.innerHTML = '';
+      else if (state === 'failed') results.innerHTML = status('読み込めませんでした', 'Could not load the words');
+      else if (state !== 'ready') results.innerHTML = status('読み込み中…', 'Loading…');
+      else {
+        const matches = KotobaSearch.search(query);
+        shown = matches.slice(0, MAX_RESULTS);
+        const more = matches.length - shown.length;
+        results.innerHTML = shown.map(row).join('')
+          + (more ? status(`+${more} more`, 'もっとあります') : '')
+          || status('見つかりません', 'No matches');
+      }
+    }
+
+    function row(entry) {
+      const meta = [contextLabels.get(entry.context) || entry.context, (entry.tags || []).join(', ')].filter(Boolean).join(' · ');
+      return `<div class="search-item">
+        <button type="button" class="search-result" aria-expanded="false">
+          <span class="search-result-word">${escapeHtml(entry.word)}</span>
+          <span class="search-result-reading">${escapeHtml(entry.reading)}</span>
+          <span class="search-result-meaning">${escapeHtml(entry.meaning)}</span>
+          <span class="search-result-meta">${escapeHtml(meta)}</span>
+        </button>
+        <div class="search-example hidden"></div>
+      </div>`;
+    }
+
+    // Opens or closes a result's example, filling it the first time.
+    async function toggleExample(button, entry) {
+      const panel = button.nextElementSibling;
+      const open = panel.classList.toggle('hidden') === false;
+      button.setAttribute('aria-expanded', String(open));
+      if (!open || panel.innerHTML) return;
+      const sentences = await fetchJSON(`data/sentences/${entry.context}.json`).catch(() => []);
+      const [example] = ExampleFinder.find(entry, sentences);
+      if (!example) {
+        panel.innerHTML = '<span class="ex-gloss">例文はありません No example sentence</span>';
+        return;
+      }
+      panel.innerHTML = `<button type="button" class="ex-sentence" aria-label="例文を読み上げる Play example sentence">${escapeHtml(example.sentence)}</button>
+        <span class="ex-gloss">${escapeHtml(example.translation || '')}</span>`;
+      panel.firstElementChild.addEventListener('click', () => say(example.fullReading || example.sentence));
+    }
+
+    input.addEventListener('focus', load);
+    input.addEventListener('input', () => { load(); update(); });
+    results.addEventListener('click', (e) => {
+      const button = e.target.closest('.search-result');
+      if (!button) return;
+      const entry = shown[[...results.querySelectorAll('.search-result')].indexOf(button)];
+      say(entry.reading);
+      toggleExample(button, entry);
+    });
+    // Typed before the contexts were loaded, or kept by the browser on reload.
+    if (input.value.trim()) { load(); update(); }
   }
 
-  function wire(input, results) {
-    input.addEventListener('input', () => render(input.value, results));
+  function status(main, sub) {
+    return `<p class="search-status">${main}<span>${sub}</span></p>`;
   }
 
   function escapeHtml(str) {
@@ -37,41 +99,6 @@ const SearchUI = (function () {
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;');
-  }
-
-  function render(query, results) {
-    const q = query.trim();
-    if (!q) {
-      results.classList.add('hidden');
-      results.innerHTML = '';
-      return;
-    }
-    results.classList.remove('hidden');
-    if (!ready) {
-      results.innerHTML = '<p class="search-status">読み込み中…<span>Loading…</span></p>';
-      return;
-    }
-    const matches = KotobaSearch.search(q);
-    if (!matches.length) {
-      results.innerHTML = '<p class="search-status">見つかりません<span>No matches</span></p>';
-      return;
-    }
-    const shown = matches.slice(0, MAX_RESULTS);
-    const rows = shown.map((e) => {
-      const ctxLabel = contextLabels.get(e.context) || e.context;
-      const tags = (e.tags || []).join(', ');
-      const meta = tags ? `${ctxLabel} · ${tags}` : ctxLabel;
-      return `<div class="search-result">
-        <span class="search-result-word">${escapeHtml(e.word)}</span>
-        <span class="search-result-reading">${escapeHtml(e.reading)}</span>
-        <span class="search-result-meaning">${escapeHtml(e.meaning)}</span>
-        <span class="search-result-meta">${escapeHtml(meta)}</span>
-      </div>`;
-    }).join('');
-    const more = matches.length > MAX_RESULTS
-      ? `<p class="search-status">+${matches.length - MAX_RESULTS} more<span>もっとあります</span></p>`
-      : '';
-    results.innerHTML = rows + more;
   }
 
   return { init };

@@ -17,7 +17,7 @@ const PROGRESS_CONTEXT_RENAMES = {"core-vocabulary":{"私":"people-pronouns","�
 // both have progress. When a word goes this way, add a row here.
 //
 // A sentence that quizzes several words stores the second and later ones under
-// `sentence|target` (see withProgressText() in app.js), so those need their own row.
+// `sentence|target` (see withProgressText() in progress.js), so those need their own row.
 // `modes` limits a row to some modes, for text another word still uses in the rest.
 //
 // Shape: [oldContextId, oldText, keptContextId, keptText, modes?]
@@ -254,4 +254,29 @@ const PROGRESS_RESPELLINGS = [
   ['work-communication', 'ちょっと、いいでしょうか?', 'work-communication', '熱がありました。で、会社を休みました。'],
   ['work-communication', '今から出かけます。', 'work-communication', '午後、会社に電話をかけます。'],
   ['workplace', '彼の卒業論文は私のと関係がある。', 'workplace', '受付の係に聞いてください。'],
+  ['cooking', 'この料理は生肉と野菜を使います。', 'cooking', 'この料理は牛肉と野菜を使います。'],
+  ['classroom', 'かぜをひくと、せきが出るのは普通です。', 'classroom', '五ひく二は三です。'],
+  ['classroom', 'ドアに指をはさみました。', 'classroom', '私は時々はさみを缶切りとして使う。'],
+  ['home', '短冊に願い事を書いて、笹につけます。', 'home', '部屋の電気をつけます。'],
+  ['home', 'お正月には、新しいお米でお餅をつきます。', 'home', 'ドアを開けると、電気がつきます。'],
+  ['home', '何かおつまみない？', 'home', 'つまみを右に回してください。'],
+  ['home', 'ちょっとしたことで直ぐに落ち込んでしまいます。', 'home', '食器を棚にしまいます。'],
+  ['home', '無洗米でもつい研いでしまう。', 'home', '冬の服を箱にしまう。'],
+  ['cooking', 'びんやかんは、中身が見える袋に入れてください。', 'cooking', 'やかんでお湯を沸かします。'],
+  ['cooking', 'ふれあいコーナーで、中国ゴマを回す体験ができます。', 'cooking', 'ご飯にゴマをかけます。'],
+  ['relationships', 'B:トアンです。はじめまして。', 'relationships', '日本に来て、はじめはさびしかったけど、いろいろな国の友だちができて、よかったです。|はじめ'],
+  ['calendar-time', '二日酔いのときは、どうしていますか?', 'calendar-time', '来月の二日は休みです。'],
+  ['question-grammar', 'スキーをすると日焼けする。', 'question-grammar', '窓を開けました。すると、鳥の声が聞こえました。'],
+  ['question-grammar', 'なしはこの工場で缶詰にされます。', 'question-grammar', '今日の会議はなしです。'],
+  ['daily-actions', '何を注文しますか。', 'daily-actions', '結婚式にはネクタイをします。'],
+  ['daily-actions', 'ひと騒動起こしてやります。', 'daily-actions', '夕食のあとで、宿題をやります。'],
+  ['daily-actions', '脳波をとります。', 'daily-actions', '泥棒は人の物をとります。'],
+  ['restaurant', '晩酌はしないよ。', 'restaurant', 'はしでうどんを食べます。'],
+  ['restaurant', '仮のブリッジをいれます。', 'restaurant', 'お客さんにコーヒーをいれます。'],
+  ['health', 'そんなことが本当でたまるか。', 'health', 'ストレスがたまると、よく眠れません。'],
+  ['everyday-expressions', 'どうもご親切さま。', 'everyday-expressions', 'どうも風邪をひいたようです。'],
+  ['everyday-expressions', 'どのぐらいかかりそうですか?', 'everyday-expressions', 'B:そうですか。試してみます。'],
+  // These sentences lost their first record, so the second one has the plain key now.
+  ['daily-actions', '寒い日は使い捨てカイロが役に立ちます。|役に立ちます', 'daily-actions', '寒い日は使い捨てカイロが役に立ちます。'],
+  ['streets-traffic', '改札を通ります。|通ります', 'streets-traffic', '改札を通ります。'],
 ];

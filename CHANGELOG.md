@@ -10,6 +10,43 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Added
+- Search finds words the way you would type them: "go" and "to eat" list 行きます and
+  食べます first, and 食べる, てれび and お寺 find 食べます, テレビ and ｢お｣寺. Tap a result to
+  hear it and see an example sentence.
+- バックアップ Backup in Settings: save progress and settings to a file, and restore
+  them from it, for example on another phone.
+- The daily goal line shows how many reviews are due.
+
+### Changed
+- Search needs every typed word to match and no longer looks at context names. Its
+  data loads on first use instead of at every start.
+- A context's percentage now counts the different questions answered, not the
+  number of answers, so some percentages go down. Saved progress is unchanged.
+
+### Fixed
+- 25 more sentences quizzed a word that is not in them or means something else there,
+  such as はし "chopsticks" in 晩酌はしないよ。 Now 23 have a sentence that uses the word
+  itself, and two quiz a word that is in them.
+- 弱い means "weak" (not "break"), 髪 "hair", 旅行者 "traveler" and 麦 "barley"; four
+  more meanings, six translations and four readings are corrected, and 生肉 is 牛肉
+  where the translation says beef. Progress on all changed sentences is kept.
+- `tools/check_data.py` also finds quizzed words cut out of a longer word, readings
+  that differ from the word list or the full reading, and typical scanning errors.
+- Typing in the search box no longer starts a quiz or changes the mode.
+- `tag:minna-no-nihongo` finds only words with that tag, and a query with a
+  hyphen no longer freezes the page.
+- Fill in the blank no longer offers a second right answer (価格 for 値段, しまいます
+  for しまう).
+- Long phrases and long English options fit a phone screen.
+- Pitch accent is shown again.
+- Starting an All round no longer freezes the page.
+- Picking another context or mode while one is loading no longer mixes the two.
+- The example sentence after an answer is no longer one for a different word (トラ
+  in レストラン), and more words have one (質問します).
+
 ## [2026-12-30.5]
 
 ### Fixed

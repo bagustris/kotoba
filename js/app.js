@@ -13,7 +13,8 @@ const state = {
   scope: 'word', // 'word' | 'sentence' — irrelevant (always 'sentence') for fillblank
   context: null,
   itemList: [],
-  questions: [],
+  picks: [], // the round's items, in order
+  questions: [], // the ones shown so far, as built by buildQuestion
   index: 0,
   score: 0,
   missed: [],
@@ -53,6 +54,7 @@ const el = {
   summaryScore: document.getElementById('summary-score'),
   summaryGoal: document.getElementById('summary-goal'),
   dailyGoalText: document.getElementById('daily-goal-text'),
+  searchResults: document.getElementById('search-results'),
   btnStudyNow: document.getElementById('btn-study-now'),
   btnSummaryStudy: document.getElementById('btn-summary-study'),
   summaryMissed: document.getElementById('summary-missed'),
@@ -75,6 +77,10 @@ const el = {
   updateButton: document.getElementById('btn-update'),
   updateHint: document.getElementById('settings-update-hint'),
   aboutVersion: document.getElementById('about-version'),
+  btnBackupSave: document.getElementById('btn-backup-save'),
+  btnBackupRestore: document.getElementById('btn-backup-restore'),
+  backupFile: document.getElementById('backup-file'),
+  backupHint: document.getElementById('settings-backup-hint'),
 };
 
 function showScreen(name) {
@@ -127,8 +133,11 @@ function hasKanji(str) {
   return /[一-龯]/.test(str || '');
 }
 
+// One <ruby> per kanji run, so a long phrase can wrap (see JapaneseText.furigana).
 function rubyHTML(word, reading) {
-  return `<ruby>${word}<rt>${reading}</rt></ruby>`;
+  return JapaneseText.furigana(word, reading)
+    .map((run) => (run.reading === null ? run.text : `<ruby>${run.text}<rt>${run.reading}</rt></ruby>`))
+    .join('');
 }
 
 // Escapes text before it's written into innerHTML. Quiz text is data-file
@@ -236,17 +245,20 @@ function progressModeKey() {
   return state.mode === 'fillblank' ? 'fillblank' : `${state.mode}-${state.scope}`;
 }
 
-async function registerTotalQuestionCounts() {
+async function registerQuestions() {
   await Promise.all(CONTEXTS.map(async ({ id }) => {
     const [words, sentences] = await Promise.all([
       fetchJSON(`data/words/${id}.json`),
       fetchJSON(`data/sentences/${id}.json`),
     ]);
-    ProgressManager.setTotalQuestions('reading-word', id, words.filter((entry) => hasKanji(entry.word)).length);
-    ProgressManager.setTotalQuestions('reading-sentence', id, sentences.filter((entry) => hasKanji(entry.target)).length);
-    ProgressManager.setTotalQuestions('meaning-word', id, words.length);
-    ProgressManager.setTotalQuestions('meaning-sentence', id, sentences.length);
-    ProgressManager.setTotalQuestions('fillblank', id, sentences.length);
+    // The same items as loadItemList asks.
+    const wordTexts = words.map((entry) => entry.word);
+    const sentenceTexts = (entries) => ProgressManager.withProgressText(entries).map((entry) => entry.progressText);
+    ProgressManager.setQuestions('reading-word', id, wordTexts.filter(hasKanji));
+    ProgressManager.setQuestions('reading-sentence', id, sentenceTexts(sentences.filter((entry) => hasKanji(entry.target))));
+    ProgressManager.setQuestions('meaning-word', id, wordTexts);
+    ProgressManager.setQuestions('meaning-sentence', id, sentenceTexts(sentences));
+    ProgressManager.setQuestions('fillblank', id, sentenceTexts(sentences));
   }));
 }
 
@@ -322,7 +334,9 @@ el.scopeButtons.forEach((btn) => btn.addEventListener('click', () => selectScope
 el.btnQuit.addEventListener('click', () => showScreen('home'));
 el.btnHome.addEventListener('click', () => showScreen('home'));
 el.btnHomeTitle.addEventListener('click', () => showScreen('home'));
-el.btnRetry.addEventListener('click', () => startRound());
+// Loads the items again: a Study now that is still loading, or that failed, has
+// already changed the mode and context, and the old items don't belong to those.
+el.btnRetry.addEventListener('click', () => startSession());
 
 // The only way to advance past a revealed answer when autoNext is off —
 // tapping elsewhere on the page (including the word/sentence, see below) no
@@ -340,76 +354,6 @@ el.quizWord.addEventListener('click', () => {
   if (awaitingContinue) replayReading();
 });
 
-// Word-only scope has no sentence of its own, but data/sentences/<context>.json
-// often carries a sentence related to this word — reused (never invented, see
-// CLAUDE.md "Data conventions") as the optional post-answer example (see
-// renderExamples). Matching is graded, best first: sentences whose target IS
-// the word, then inflected targets sharing the word's stem (食べる → 食べて),
-// then any sentence mentioning the word at all. Words with no related sentence
-// get an empty array.
-async function loadExamplesByWord(context) {
-  // Best-effort: examples are an optional enhancement, so a fetch failure here
-  // must not take down the word quiz itself. init() already fetches every
-  // sentences file (registerTotalQuestionCounts), so in practice this only
-  // guards an offline/cache-miss race — the empty map just disables the
-  // example panel gracefully for that round.
-  try {
-    const sentences = await fetchJSON(`data/sentences/${context}.json`);
-    const byWord = new Map();
-    sentences.forEach((s) => {
-      if (!byWord.has(s.target)) byWord.set(s.target, []);
-      byWord.get(s.target).push(s);
-    });
-    // Graded fallback for words without an exact-target sentence: the word's
-    // parts (split on ～/〜 for pattern words like ～ずつ, まったく～ない) must
-    // all appear in the text, or their stems do (word minus final char:
-    // 決める → 決め matches 決めて). Exact matches always win and stay first.
-    const partsOf = (word) => word.split(/[～〜]/).filter((p) => p.length > 0);
-    const partsCache = new Map([...byWord.keys()].map((word) => [word, partsOf(word)]));
-    const matchesWord = (text, parts) =>
-      parts.every((p) => text.includes(p))
-      || parts.every((p) => (p.length >= 3 ? text.includes(p.slice(0, -1)) : text.includes(p)));
-    const byStem = new Map();
-    const byMention = new Map();
-    sentences.forEach((s) => {
-      for (const word of byWord.keys()) {
-        const parts = partsCache.get(word);
-        if (matchesWord(s.target, parts)) {
-          if (!byStem.has(word)) byStem.set(word, []);
-          byStem.get(word).push(s);
-        }
-        if (matchesWord(s.sentence, parts)) {
-          if (!byMention.has(word)) byMention.set(word, []);
-          byMention.get(word).push(s);
-        }
-      }
-    });
-    return new Map([...byWord.keys()].map((word) => {
-      const seen = new Set();
-      const matches = byWord.get(word)
-        .concat(byStem.get(word) ?? [], byMention.get(word) ?? [])
-        .filter((s) => (seen.has(s) ? false : (seen.add(s), true)));
-      return [word, matches];
-    }));
-  } catch {
-    return new Map();
-  }
-}
-
-// Progress is keyed by an item's text, but one sentence can carry several
-// records that quiz different targets. The first keeps the bare sentence (so
-// stored progress still applies); later ones add their target to stay distinct.
-// Run after any mode filtering: a record the mode never drills must not take
-// the bare key. Keys are namespaced by mode, so they may differ between modes.
-function withProgressText(entries) {
-  const seen = new Set();
-  return entries.map((e) => {
-    const progressText = seen.has(e.sentence) ? `${e.sentence}|${e.target}` : e.sentence;
-    seen.add(e.sentence);
-    return { ...e, progressText };
-  });
-}
-
 function progressTextOf(item) {
   return item.progressText ?? itemText(item);
 }
@@ -421,15 +365,20 @@ function progressTextOf(item) {
 // (answer = reading, hint = English meaning) and Meaning (answer = English
 // meaning, hint = reading, rendered as furigana — see wordMarkup).
 async function loadItemList(mode, scope, context) {
+  const { withProgressText } = ProgressManager;
   if (mode === 'fillblank') {
     const entries = withProgressText(await fetchJSON(`data/sentences/${context}.json`));
-    return entries.map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.target], meaning: e.translation, hintReading: e.reading, fullReading: e.fullReading }));
+    return entries.map((e) => ({ progressText: e.progressText, sentence: e.sentence, target: e.target, readings: [e.target], meaning: e.translation, targetMeaning: e.meaning, hintReading: e.reading, fullReading: e.fullReading }));
   }
   if (scope === 'word') {
-    const [entries, examplesByWord] = await Promise.all([
+    // Word-only scope has no sentence of its own, but the context's sentences
+    // serve as the optional post-answer example (see renderExamples). They are
+    // an extra: failing to load them must not take down the word quiz itself.
+    const [entries, sentences] = await Promise.all([
       fetchJSON(`data/words/${context}.json`),
-      loadExamplesByWord(context),
+      fetchJSON(`data/sentences/${context}.json`).catch(() => []),
     ]);
+    const findExamples = (e) => () => ExampleFinder.find(e, sentences);
     if (mode === 'reading') {
       // Kana-only words (メニュー, ノート, ...) read identically to their
       // surface form, so quizzing their reading is trivial — the correct answer
@@ -437,9 +386,9 @@ async function loadItemList(mode, scope, context) {
       // drilled in Meaning (non-trivial gloss) and Fill-in-blank (word hidden).
       return entries
         .filter((e) => hasKanji(e.word))
-        .map((e) => ({ word: e.word, readings: [e.reading], meaning: e.meaning, frequencyRank: e.frequencyRank, examples: examplesByWord.get(e.word) }));
+        .map((e) => ({ word: e.word, readings: [e.reading], meaning: e.meaning, frequencyRank: e.frequencyRank, findExamples: findExamples(e) }));
     }
-    return entries.map((e) => ({ word: e.word, readings: [e.meaning], meaning: e.reading, frequencyRank: e.frequencyRank, examples: examplesByWord.get(e.word) }));
+    return entries.map((e) => ({ word: e.word, readings: [e.meaning], meaning: e.reading, frequencyRank: e.frequencyRank, findExamples: findExamples(e) }));
   }
   const entries = await fetchJSON(`data/sentences/${context}.json`);
   // Reading-scope-sentence's hint is the sentence's full translation (not
@@ -464,7 +413,7 @@ function pickQuestions(itemList, pMode, context, count) {
   const now = Date.now();
   const due = candidates
     .map((c) => ({ c, stats: ProgressManager.getQuestionStats(c.id) }))
-    .filter(({ stats }) => stats.seen > 0 && (stats.dueAt || 0) <= now)
+    .filter(({ stats }) => ProgressManager.isDue(stats, now))
     .sort((a, b) => (a.stats.dueAt || 0) - (b.stats.dueAt || 0))
     .slice(0, count)
     .map(({ c }) => c);
@@ -492,9 +441,13 @@ const DAILY_NEW_WORDS = 10;
 function renderDailyGoal() {
   const done = ProgressManager.getNewWordsToday();
   const met = done >= DAILY_NEW_WORDS;
-  const text = met
+  // Study now asks these before any new word.
+  const due = ProgressManager.getDueCount('reading-word');
+  let text = met
     ? `今日の目標達成！ 新しい単語 ${done}語`
     : `今日はあと${DAILY_NEW_WORDS - done}語！ 新しい単語 ${done} / ${DAILY_NEW_WORDS}`;
+  // Shorter, to stay on one line on a phone.
+  if (due > 0) text = `${met ? '今日の目標達成！' : `新しい単語はあと${DAILY_NEW_WORDS - done}語！`} 復習 ${due} due`;
   el.dailyGoalText.textContent = text;
   el.summaryGoal.textContent = text;
   el.btnStudyNow.textContent = met ? 'もっと勉強する Study more' : '勉強する Study now';
@@ -539,6 +492,8 @@ function buildQuestion(target, itemList, pMode, context) {
     reading: correctAnswer,
     meaning: target.meaning,
     frequency: target.frequencyRank,
+    targetMeaning: target.targetMeaning, // fillblank only, like hintReading
+    hintReading: target.hintReading,
   };
   const distractors = DistractorGenerator.generate(question, itemList);
   const options = shuffle([correctAnswer, ...distractors]);
@@ -550,19 +505,26 @@ function buildQuestion(target, itemList, pMode, context) {
     meaning: target.meaning,
     hintReading: target.hintReading, // fillblank only; undefined otherwise
     fullReading: target.fullReading, // sentence scope and fillblank; undefined otherwise
-    examples: target.examples, // word scope only; undefined otherwise (see loadExamplesByWord)
+    examples: target.findExamples?.(), // word scope only
     correctAnswer,
     options,
   };
 }
 
 async function startSession() {
+  const { mode, scope, context, screen } = state;
+  // On a slow connection the learner can pick something else while this loads:
+  // then this round is dropped, or it would run, and be saved, as the other one.
+  const isCurrent = () => state.mode === mode && state.scope === scope && state.context === context && state.screen === screen;
   el.loadError.classList.add('hidden');
   try {
-    state.itemList = await loadItemList(state.mode, state.scope, state.context);
+    const itemList = await loadItemList(mode, scope, context);
+    if (!isCurrent()) return;
+    state.itemList = itemList;
     startRound();
   } catch (err) {
     console.error(err);
+    if (!isCurrent()) return;
     el.loadError.textContent = location.protocol === 'file:'
       ? '読み込みに失敗しました。サーバー経由で開いてください（上の注意を参照）。'
       : '読み込みに失敗しました。ページを再読み込みしてください。';
@@ -607,7 +569,7 @@ function advanceQuestion() {
   cancelContinue();
   el.quizContinue.classList.add('hidden');
   state.index++;
-  if (state.index < state.questions.length) renderQuestion();
+  if (state.index < state.picks.length) renderQuestion();
   else showSummary();
 }
 
@@ -671,15 +633,18 @@ function speakReading(reading, onEnd) {
   }
 }
 
-// Tapping the revealed word/sentence while awaiting a manual continue
-// replays its reading — a deliberate, explicit request, so unlike
-// speakReading() it ignores the playAudio setting (which only gates the
+// Speaks a reading the learner tapped — a deliberate, explicit request, so
+// unlike speakReading() it ignores the playAudio setting (which only gates the
 // automatic speech-on-reveal) and only needs Web Speech support.
+function playReading(reading) {
+  const text = speechText(reading);
+  if (text && AudioPlayer.isSupported()) AudioPlayer.speak(text);
+}
+
+// Tapping the revealed word/sentence while awaiting a manual continue.
 function replayReading() {
   const q = state.questions[state.index];
-  if (!q || !AudioPlayer.isSupported()) return;
-  const text = readingToSpeak(q);
-  if (text) AudioPlayer.speak(speechText(text));
+  if (q) playReading(readingToSpeak(q));
 }
 
 // How long the reveal stays on screen before auto-advancing, scaled to how much
@@ -709,7 +674,7 @@ function hasVisibleExamples(q) {
 }
 
 // Renders the answer-reveal example-sentence panel: existing sentences from
-// data/sentences/ whose target matches this word (see loadExamplesByWord). A
+// data/sentences/ whose target matches this word (see ExampleFinder). A
 // no-op — hiding the panel — when there's nothing to show, so words with no
 // matching sentence simply show nothing.
 function renderExamples(q) {
@@ -757,14 +722,10 @@ function startRound() {
   const roundSize = configuredSize === 'all' ? state.itemList.length : configuredSize;
   const count = Math.min(roundSize, state.itemList.length);
   const pMode = progressModeKey();
-  // Register the real pool size as this mode+context's total, since Reading
-  // mode drops kana-only items (see loadItemList) and so has fewer than the
-  // registerTotalQuestionCounts default. Use the pool length, not `count` —
-  // `count` is capped by roundSize and would falsely read as 100% after one
-  // small round. Idempotent, so the retry path re-setting it is harmless.
-  ProgressManager.setTotalQuestions(pMode, state.context, state.itemList.length);
-  const picks = pickQuestions(state.itemList, pMode, state.context, count);
-  state.questions = picks.map((entry) => buildQuestion(entry, state.itemList, pMode, state.context));
+  // Only picked here: choosing the wrong options for a whole context at once
+  // would freeze the page, so renderQuestion builds each question when it's due.
+  state.picks = pickQuestions(state.itemList, pMode, state.context, count);
+  state.questions = [];
   state.index = 0;
   state.score = 0;
   state.missed = [];
@@ -790,10 +751,12 @@ function applyHintVisibility() {
 
 function renderQuestion() {
   renderGen++; // invalidates any pending audio-gated advance from a prior question
-  const q = state.questions[state.index];
+  // Kept once built: a re-render must show the same options.
+  const q = state.questions[state.index]
+    ??= buildQuestion(state.picks[state.index], state.itemList, progressModeKey(), state.context);
   // Cut off any reading still being spoken from the previous reveal.
   AudioPlayer.stop();
-  const counter = `${state.index + 1} / ${state.questions.length}`;
+  const counter = `${state.index + 1} / ${state.picks.length}`;
   el.quizProgress.textContent = counter;
 
   // Pitch is only ever shown post-answer (see handleAnswer) — reset it here
@@ -838,6 +801,7 @@ function renderQuestion() {
   q.options.forEach((answer, i) => {
     const btn = document.createElement('button');
     btn.className = 'option-btn';
+    if (state.mode === 'meaning') btn.lang = 'en'; // lets long words be hyphenated
     btn.innerHTML = `<span class="key-badge key-badge-corner">${i + 1}</span>${answer}`;
     btn.dataset.answer = answer;
     btn.addEventListener('click', () => handleAnswer(answer, btn));
@@ -886,7 +850,7 @@ function handleAnswer(selected, btnEl) {
 
   if (state.scope === 'word' && state.mode !== 'fillblank') {
     const targetReading = state.mode === 'reading' ? q.correctAnswer : q.meaning;
-    renderPitchAccent(q.target, targetReading);
+    renderPitchAccent(q.text, targetReading);
   }
 
   // Word-only Reading/Meaning questions reveal an example sentence that uses
@@ -981,7 +945,7 @@ function summaryRow(q) {
 function showSummary() {
   showScreen('summary');
   renderDailyGoal();
-  el.summaryScore.innerHTML = `${state.score} / ${state.questions.length} 正解<span>Correct</span>`;
+  el.summaryScore.innerHTML = `${state.score} / ${state.picks.length} 正解<span>Correct</span>`;
 
   el.summaryMissed.innerHTML = '';
   if (state.missed.length > 0) {
@@ -1131,6 +1095,50 @@ function initUpdateButton() {
   });
 }
 
+// Saves all progress and settings to a file, and reads them back (js/backup.js).
+function initBackup() {
+  const stores = [ProgressManager.backup, SettingsManager.backup];
+  const say = (text) => {
+    el.backupHint.textContent = text;
+    el.backupHint.classList.remove('hidden');
+    el.backupHint.scrollIntoView({ block: 'nearest' }); // it's the last line of a long panel
+  };
+
+  el.btnBackupSave.addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([Backup.create(stores)], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = Backup.fileName();
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  });
+
+  el.btnBackupRestore.addEventListener('click', () => {
+    el.backupHint.classList.add('hidden'); // what it says is about the last file
+    el.backupFile.value = ''; // so choosing the same file again counts as a change
+    el.backupFile.click();
+  });
+
+  el.backupFile.addEventListener('change', async () => {
+    const [file] = el.backupFile.files;
+    if (!file) return;
+    let data;
+    try {
+      data = Backup.parse(await file.text(), stores);
+    } catch (err) {
+      say(err.message);
+      return;
+    }
+    const { key, read, count } = ProgressManager.backup;
+    const [held, current] = [count(data[key]), count(read())];
+    if (!confirm(`このファイルの記録は${held}問です。いまの記録${current}問と設定を置きかえますか？\n`
+      + `This file holds ${held} items. Replace the ${current} items and the settings on this device?`)) return;
+    // Reloading runs the migrations in progress.js on the restored record.
+    if (Backup.restore(data, stores)) location.reload();
+    else say('空き容量が足りません。記録は元のままです — Not enough storage. Nothing was changed');
+  });
+}
+
 function initSettingsPanel() {
   el.settingShowHint.checked = SettingsManager.get('showHint');
 
@@ -1216,7 +1224,11 @@ function initSettingsPanel() {
 // browser behavior — no extra handling needed here.
 function getNavGroups() {
   if (state.screen === 'home') {
-    const groups = [{ items: [el.btnStudyNow], cols: 1 }, { items: [...el.modeButtons], cols: el.modeButtons.length }];
+    const groups = [
+      { items: [el.btnStudyNow], cols: 1 },
+      { items: [...el.searchResults.querySelectorAll('.search-result, .search-example:not(.hidden) button')], cols: 1 },
+      { items: [...el.modeButtons], cols: el.modeButtons.length },
+    ];
     if (state.mode !== 'fillblank') groups.push({ items: [...el.scopeButtons], cols: el.scopeButtons.length });
     groups.push({ items: [...el.contextGrid.children], cols: 2 });
     return groups;
@@ -1309,6 +1321,8 @@ document.addEventListener('keydown', (e) => {
   }
 
   if (e.ctrlKey || e.metaKey || e.altKey) return;
+  // Typing in the search box is not a shortcut.
+  if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
 
   // While a revealed answer waits for a manual continue (autoNext off),
   // →/Enter/Space move on and 0 still quits; other keys are swallowed (the
@@ -1383,6 +1397,7 @@ async function init() {
   initSettingsPanel();
   loadAppVersion();
   initUpdateButton();
+  initBackup();
   ProgressView.init();
   ProgressView.renderAll();
   renderDailyGoal();
@@ -1399,11 +1414,13 @@ async function init() {
 
   try {
     CONTEXTS = await fetchJSON('data/contexts.json');
-    await registerTotalQuestionCounts();
+    await registerQuestions();
+    renderDailyGoal(); // the reviews due are known now
     renderContextGrid();
     renderContextProgressList();
     el.btnStudyNow.disabled = false;
-    SearchUI.init(CONTEXTS, fetchJSON);
+    el.searchResults.classList.toggle('has-audio', AudioPlayer.isSupported());
+    SearchUI.init(CONTEXTS, fetchJSON, playReading);
     PitchAccent.load(fetchJSON);
   } catch (err) {
     console.error(err);

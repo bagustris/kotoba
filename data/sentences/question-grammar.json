@@ -116,12 +116,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "スキーをすると日焼けする。",
+    "sentence": "窓を開けました。すると、鳥の声が聞こえました。",
     "target": "すると",
     "reading": "すると",
-    "fullReading": "スキーをするとひやけする。",
+    "fullReading": "まどをあけました。すると、とりのこえがきこえました。",
     "meaning": "And, then",
-    "translation": "If you go skiing, you get sunburned.",
+    "translation": "I opened the window. Then I heard birds singing.",
     "context": "question-grammar"
   },
   {
@@ -158,9 +158,9 @@
     "note": "verbatim"
   },
   {
-    "sentence": "なしはこの工場で缶詰にされます。",
-    "fullReading": "なしはこのこうじょうでかんづめにされます。",
-    "translation": "Nashi are tinned in this factory.",
+    "sentence": "今日の会議はなしです。",
+    "fullReading": "きょうのかいぎはなしです。",
+    "translation": "There is no meeting today.",
     "target": "なし",
     "reading": "なし",
     "meaning": "none",

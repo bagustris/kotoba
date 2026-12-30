@@ -102,6 +102,109 @@ def respelled_duplicates(entries):
     return list(found.values())
 
 
+KANJI = '[㐀-鿿々〆]'
+PUNCTUATION = re.compile(r"""[\s、。,.!?「」『』()・:;~…\-—―"'“”\[\]｢｣/<>→*]""")
+# Katakana words whose quizzed part is a word of its own (ハイヒール: ヒール).
+KATAKANA_COMPOUNDS = {
+    'アジアレストラン', 'インスタントラーメン', 'インフォメーションカウンター',
+    'シングルルーム', 'スタートボタン', 'スーツケース', 'ダンスコンテスト',
+    'チョコレートバニラクリームラテ', 'トマトスープ', 'ハイヒール',
+    'ファッションショー', 'フリマサイト', 'ポートタワー', 'マニュアルシフト',
+    'マルイチデパート', 'モバイルバッテリー', 'レトルトカレー',
+}
+# Kana targets right after a kanji or another kana word, written with the
+# character before them. Each was checked by eye to start a word there.
+KANA_WORD_STARTS = {
+    '々はさみ', 'いくつをはきます', 'いくつをはく', 'いですから', 'いにおい',
+    'いもちます', 'いもの', 'ういっぱい', 'うなさいます', 'くきれいだった',
+    'くきれいでした', 'くとれる', 'くねぼうする', 'ぐできる', 'けおじゃまする',
+    'しだけ', 'しつまらない', 'しまずい', 'すよね', 'ずひらがな', 'たいつでも',
+    'たきっかけ', 'たこと', 'つずつ', 'なおしゃれをして', 'なところ', 'なぶどう',
+    'なやさしい', 'ぶすずしい', 'りぬるい', 'りほかに', 'んおしゃべりして',
+    '一は', '二たす', '五ひく', '十わる', '中のみ', '分かかります', '分ほど',
+    '分ゆでます', '刷できます', '国なさる', '室において', '席がございます',
+    '日もつ', '書つき', '朝ごはん', '朝りんご', '杯のみ', '段こんなに',
+    '点のうち', '然いなくなる', '礼いたします', '話による', '金くださる',
+    '間かかります', '間につき',
+}
+PARTICLE_ENDS = 'はがをにでとものへやかねよてばら'
+# What scanned textbook pages turned into: っ and ょ read as つ and よ, doubled
+# kana, ここ read as ごご.
+SCAN_ERRORS = re.compile(
+    r'こここ|っつ|ここれ|ここち|どここ|ごごに|まつすぐ|よかつた|とごろ|けけ'
+    r'|[まで]しよ|しやい|[持待走行買言取使作乗知切]つ[たて]')
+
+
+def fold_kana(text):
+    """Kana folded to hiragana, without punctuation or width differences."""
+    s = unicodedata.normalize('NFKC', text)
+    s = ''.join(chr(ord(c) - 0x60) if 'ァ' <= c <= 'ヶ' else c for c in s)
+    return PUNCTUATION.sub('', s)
+
+
+def reading_matches(sentence, target, reading, full_reading):
+    """Whether fullReading has the target's reading at the target's place. Kana
+    around the target must match; kanji and digits stand for any reading."""
+    def pattern(text):
+        return ''.join(re.escape(p) if re.match('[ぁ-んーゔ]', p) else '.+?'
+                       for p in re.split('([ぁ-んーゔ]+)', fold_kana(text)) if p)
+    before, after = sentence.split(target, 1)
+    target, optional = re.fullmatch('(.*?)(（.*）)?', target).groups()  # 利用（する）
+    word = fold_kana(reading)
+    # The first kana may be voiced in a compound: 一泊 (ぱく), 台所 (どころ).
+    first = [unicodedata.normalize('NFC', word[0] + mark) for mark in ('', '\u3099', '\u309a')]
+    options = [re.escape(fold_kana(target))]
+    options += [re.escape(f + word[1:]) for f in first if len(f) == 1]
+    if re.search(r'\d', unicodedata.normalize('NFKC', target)):
+        options.append(pattern(target))  # 3人 keeps its digit: 3にん
+    return re.fullmatch(f"{pattern(before)}(?:{'|'.join(options)})"
+                        f"{pattern((optional or '') + after)}",
+                        fold_kana(full_reading)) is not None
+
+
+def cut_word(ctx, sentence, target):
+    """The longer word a target was cut out of (カメ in カメラ), or None."""
+    start = sentence.index(target)
+    before = sentence[:start][-1:]
+    if re.fullmatch('[ァ-ヶー]+', target):
+        run = next(m.group() for m in re.finditer('[ァ-ヶー]+', sentence)
+                   if m.start() <= start < m.end())
+        if run != target and run not in KATAKANA_COMPOUNDS:
+            return run
+    elif re.fullmatch('[ぁ-んー]+', target) and ctx != 'particle':
+        if re.match(f'{KANJI}|[ぁ-んー]', before) and before not in PARTICLE_ENDS \
+                and before + target not in KANA_WORD_STARTS:
+            return before + target
+    return None
+
+
+def check_content(ctx, words, sents):
+    """Mistakes that quiz the learner on something wrong: see each message."""
+    for text, entry in [(w['word'], w) for w in words] + [(s['sentence'], s) for s in sents]:
+        meaning = unicodedata.normalize('NFKC', entry['meaning'])
+        if meaning.count('(') != meaning.count(')'):
+            fail(ctx, f'meaning is cut off ({entry["meaning"]!r}): {text[:32]}')
+    word_readings = {w['word']: w['reading'] for w in words}
+    for s in sents:
+        sent, t = s['sentence'], s['target']
+        if t not in sent:
+            continue  # reported by main()
+        if fold_kana(s['reading']) != fold_kana(word_readings.get(t, s['reading'])):
+            fail(ctx, f'reading {s["reading"]!r} of {t!r} differs from the word '
+                      f'list ({word_readings[t]!r}): {sent[:32]}')
+        if s['meaning'] == 'source example sentence':
+            fail(ctx, f'placeholder meaning: {sent[:32]}')
+        if not reading_matches(sent, t, s['reading'], s['fullReading']):
+            fail(ctx, f'reading {s["reading"]!r} of {t!r} is not in fullReading at '
+                      f'that place: {s["fullReading"][:40]}')
+        word = cut_word(ctx, sent, t)
+        if word:
+            fail(ctx, f'target {t!r} looks cut out of {word!r} (if it is a word there, '
+                      f'add it to the reviewed lists in this file): {sent[:32]}')
+        if SCAN_ERRORS.search(sent) or sent.count('「') != sent.count('」'):
+            fail(ctx, f'looks like a scanning error: {sent[:40]}')
+
+
 def main():
     contexts = json.loads((ROOT / 'contexts.json').read_text())
     ids = [c['id'] for c in contexts]
@@ -215,6 +318,8 @@ def main():
         # identical sentence/target pair would be redundant.
         if len(set(pairs)) != len(pairs):
             fail(ctx, 'duplicate sentence/target pairs')
+
+        check_content(ctx, words, sents)
 
         uncovered = [w['word'] for w in words
                      if w['word'] not in hits and not is_counter(w['word'])

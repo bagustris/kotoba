@@ -90,8 +90,8 @@
   {
     "sentence": "A:次の信号を左に曲がって、2つ目の角を右に曲がってください。",
     "target": "2つ目",
-    "reading": "2つめ",
-    "fullReading": "A:つぎのしんごうをひだりにまがって、2つめのかどをみぎにまがってください。",
+    "reading": "ふたつめ",
+    "fullReading": "A:つぎのしんごうをひだりにまがって、ふたつめのかどをみぎにまがってください。",
     "meaning": "the second",
     "translation": "A: Please turn left at the next traffic light, then turn right at the second corner.",
     "context": "streets-traffic",
@@ -349,12 +349,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "改札を通ります。",
+    "sentence": "この通りは車が多いです。",
     "target": "通り",
     "reading": "とおり",
-    "fullReading": "かいさつをとおります。",
+    "fullReading": "このとおりはくるまがおおいです。",
     "meaning": "Street",
-    "translation": "I go through the ticket gate.",
+    "translation": "This street has a lot of cars.",
     "context": "streets-traffic"
   },
   {

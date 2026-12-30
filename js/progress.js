@@ -45,6 +45,20 @@ const ProgressManager = (() => {
     return `${contextKey(mode, context)}:${text}`;
   }
 
+  // Progress is keyed by an item's text, but one sentence can carry several
+  // records that quiz different targets. The first keeps the bare sentence (so
+  // stored progress still applies); later ones add their target to stay distinct.
+  // Run after any mode filtering: a record the mode never drills must not take
+  // the bare key. Keys are namespaced by mode, so they may differ between modes.
+  function withProgressText(entries) {
+    const seen = new Set();
+    return entries.map((e) => {
+      const progressText = seen.has(e.sentence) ? `${e.sentence}|${e.target}` : e.sentence;
+      seen.add(e.sentence);
+      return { ...e, progressText };
+    });
+  }
+
   function emptyProgress() {
     return { version: VERSION, lastUpdated: null, contexts: {}, questions: {}, history: [], contextRenameVersion: 0 };
   }
@@ -94,31 +108,28 @@ const ProgressManager = (() => {
     }
   }
 
-  let cachedRaw = null;
-  let cachedSnapshot = null;
+  let snapshot = null;
 
-  // Read-only view of stored progress, memoized against the raw string it was
-  // parsed from — every getter below used to re-parse the entire blob, and
-  // QuestionSelector asks for stats once per candidate per question.
-  //
-  // Invalidation is by string comparison rather than a manual dirty flag, so a
-  // write from this tab *or another one* is picked up automatically; getItem
-  // is cheap next to JSON.parse.
+  // Read-only view of stored progress, parsed once and kept until something is
+  // written: every getter below needs it, and a round asks for the stats of
+  // hundreds of candidates. Storage isn't even read to look for a change, since
+  // that alone copies the whole record. Instead every write in this file calls
+  // forgetSnapshot(), and so does a write from another tab (`storage` event).
   //
   // The returned object is SHARED and must never be mutated. Every getter
   // below hands back a copy (`{...stat}`, `.slice()`, or a derived number).
   function readSnapshot() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw === null) return emptyProgress();
-      if (raw !== cachedRaw) {
-        cachedSnapshot = normalize(JSON.parse(raw));
-        cachedRaw = raw;
-      }
-      return cachedSnapshot;
-    } catch {
-      return emptyProgress();
-    }
+    if (!snapshot) snapshot = load();
+    return snapshot;
+  }
+
+  function forgetSnapshot() {
+    snapshot = null;
+  }
+
+  // Not there in the Node tests.
+  if (typeof addEventListener === 'function') {
+    addEventListener('storage', (e) => { if (e.key === null || e.key === STORAGE_KEY) forgetSnapshot(); });
   }
 
   function save(progress) {
@@ -128,6 +139,7 @@ const ProgressManager = (() => {
     } catch {
       // localStorage unavailable (private mode, quota, etc.) — fail silently
     }
+    forgetSnapshot();
   }
 
   // A qId is `${prefix}:${context}:${text}`; context ids never contain ':',
@@ -338,6 +350,7 @@ const ProgressManager = (() => {
     } catch {
       // localStorage unavailable — nothing to clear
     }
+    forgetSnapshot();
   }
 
   // 'new' -> never seen, 'learning' -> shaky, 'familiar' -> decent, 'mastered' -> solid
@@ -472,27 +485,38 @@ const ProgressManager = (() => {
     return { ...totals, accuracy: getAccuracy(totals) };
   }
 
-  // Total question counts per context/mode aren't tracked in localStorage —
-  // they come from the static dataset. Callers register them once so the
-  // dashboard can compute a completion percentage without ProgressManager
-  // needing to know about the DOM or fetch data.
-  const totalQuestionsByContextKey = {};
+  // What each context asks in each mode isn't stored: it comes from the static
+  // dataset. Callers register it once, as the progress texts of every question,
+  // so completion and due reviews can be counted without ProgressManager needing
+  // to fetch data. Records of questions no longer in the data are left out.
+  const questionIdsByContextKey = {};
 
-  function setTotalQuestions(mode, context, total) {
-    totalQuestionsByContextKey[contextKey(mode, context)] = total;
-  }
-
-  function getTotalQuestions(mode, context) {
-    return totalQuestionsByContextKey[contextKey(mode, context)] ?? null;
+  function setQuestions(mode, context, texts) {
+    questionIdsByContextKey[contextKey(mode, context)] = texts.map((text) => questionId(mode, context, text));
   }
 
   // Percentage of a context's question pool answered at least once so far, or
-  // null when the total is unknown (caller should hide the percentage then).
+  // null when the pool is unknown (caller should hide the percentage then).
   function getContextProgressPercent(mode, context) {
-    const total = getTotalQuestions(mode, context);
-    if (!total) return null;
-    const { answered } = getContextStats(mode, context);
-    return Math.min(100, Math.round((answered / total) * 100));
+    const ids = questionIdsByContextKey[contextKey(mode, context)];
+    if (!ids?.length) return null;
+    const { questions } = readSnapshot();
+    return Math.round((ids.filter((id) => questions[id]?.seen > 0).length / ids.length) * 100);
+  }
+
+  // Answered before, and its next review date has come. Progress saved before
+  // scheduling existed has no date and is due.
+  function isDue(stat, now = Date.now()) {
+    return stat?.seen > 0 && (stat.dueAt || 0) <= now;
+  }
+
+  // How many of a mode's questions are due, in every context.
+  function getDueCount(mode) {
+    const { questions } = readSnapshot();
+    const now = Date.now();
+    return Object.entries(questionIdsByContextKey)
+      .filter(([key]) => key.startsWith(`${MODE_PREFIX[mode]}:`))
+      .reduce((sum, [, ids]) => sum + ids.filter((id) => isDue(questions[id], now)).length, 0);
   }
 
   // Context-level status, analogous to mastery() above but computed from the
@@ -532,6 +556,44 @@ const ProgressManager = (() => {
     return daily?.date === today() ? daily.newWords : 0;
   }
 
+  // Whether a backup's record can be loaded safely (js/backup.js). Fields that
+  // may be missing are the ones every reader above already defaults.
+  const isCount = (value) => Number.isFinite(value) && value >= 0;
+  const optional = (test) => (value) => value === undefined || value === null || test(value);
+  const isBoolean = (value) => typeof value === 'boolean';
+  const isString = (value) => typeof value === 'string';
+  const listOf = (test) => (value) => Array.isArray(value) && value.every(test);
+  const mapOf = (test) => (value) => Backup.isRecord(value) && Object.values(value).every(test);
+  const shapeOf = (shape) => (value) => Backup.isRecord(value)
+    && Object.entries(shape).every(([field, test]) => test(value[field]));
+
+  const isValidRecord = shapeOf({
+    version: optional((version) => version === VERSION),
+    lastUpdated: optional(isString),
+    contexts: optional(mapOf(shapeOf({ answered: isCount, correct: isCount }))),
+    questions: mapOf(shapeOf({
+      seen: isCount, correct: isCount, wrong: isCount,
+      lastSeen: optional(isCount), lastCorrect: optional(isBoolean),
+      interval: optional(isCount), dueAt: optional(isCount),
+      latencies: optional(listOf(isCount)), confusions: optional(mapOf(isCount)),
+    })),
+    history: optional(listOf(isBoolean)),
+    daily: optional(shapeOf({ date: isString, newWords: isCount })),
+    contextRenameVersion: optional(isCount),
+  });
+
+  const backup = {
+    key: STORAGE_KEY,
+    read: load,
+    isValid: isValidRecord,
+    count: (record) => Object.values(record.questions).filter((stat) => stat.seen > 0).length,
+    write(record) {
+      const undo = Backup.replaceRecord(STORAGE_KEY, record);
+      forgetSnapshot();
+      return () => { undo(); forgetSnapshot(); };
+    },
+  };
+
   // Run before any other module reads progress — readSnapshot()'s cache is still
   // empty at this point, so it's guaranteed to see the migrated data below.
   // Renames (once per stored blob, guarded by contextRenameVersion above) go
@@ -542,10 +604,13 @@ const ProgressManager = (() => {
   return {
     load,
     save,
+    backup,
     recordAnswer,
     reset,
     resetAll,
     mastery,
+    withProgressText,
+    isDue,
     getQuestionId,
     getQuestionStats,
     isWordStudied,
@@ -565,8 +630,8 @@ const ProgressManager = (() => {
     getOverallStatsByMode,
     getAccuracy,
     getAnswered,
-    setTotalQuestions,
-    getTotalQuestions,
+    setQuestions,
+    getDueCount,
     getContextProgressPercent,
     getRecentHistory,
   };

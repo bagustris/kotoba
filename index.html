@@ -100,6 +100,16 @@
       <p class="about-app">ことば — Kotoba <span class="about-version" id="about-version">v2026-12-30.5</span></p>
       <a class="about-link" href="https://github.com/bagustris/kotoba" target="_blank" rel="noopener noreferrer">貢献・問題報告<span>Contribute / report an issue on GitHub</span></a>
     </div>
+
+    <div class="settings-row settings-row-column">
+      <span class="settings-row-label">バックアップ<span>Backup</span></span>
+      <div class="settings-buttons">
+        <button id="btn-backup-save" type="button" class="settings-install-btn">保存<span>Save</span></button>
+        <button id="btn-backup-restore" type="button" class="settings-install-btn">読み込む<span>Restore</span></button>
+      </div>
+      <input id="backup-file" type="file" accept=".json,application/json" hidden>
+      <p id="settings-backup-hint" class="settings-install-hint hidden" role="status" aria-live="polite"></p>
+    </div>
   </div>
 </div>
 
@@ -189,9 +199,11 @@
 
 </main>
 
-<script src="js/vendor/lunr.js"></script>
+<script src="js/japanese-text.js"></script>
+<script src="js/examples.js"></script>
 <script src="js/search.js"></script>
 <script src="js/search-ui.js"></script>
+<script src="js/backup.js"></script>
 <script src="js/settings.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/pitch-accent.js"></script>

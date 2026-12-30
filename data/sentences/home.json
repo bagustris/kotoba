@@ -471,12 +471,12 @@
     "note": "verbatim"
   },
   {
-    "sentence": "短冊に願い事を書いて、笹につけます。",
+    "sentence": "部屋の電気をつけます。",
     "target": "つけます",
     "reading": "つけます",
-    "fullReading": "たんざくにねがいごとをかいて、ささにつけます。",
+    "fullReading": "へやのでんきをつけます。",
     "meaning": "Turn on",
-    "translation": "Write your wish on a tanzaku and attach it to the bamboo.",
+    "translation": "I turn on the light in the room.",
     "context": "home"
   },
   {
@@ -569,15 +569,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "何かおつまみない？",
+    "sentence": "つまみを右に回してください。",
     "target": "つまみ",
     "reading": "つまみ",
-    "fullReading": "なにかおつまみない？",
+    "fullReading": "つまみをみぎにまわしてください。",
     "meaning": "Knob",
-    "translation": "Do we have anything I can snack on?",
-    "context": "home",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "Please turn the knob to the right.",
+    "context": "home"
   },
   {
     "sentence": "ゴミ置き場はどこですか？",
@@ -633,12 +631,12 @@
     "context": "home"
   },
   {
-    "sentence": "お正月には、新しいお米でお餅をつきます。",
+    "sentence": "ドアを開けると、電気がつきます。",
     "target": "つきます",
     "reading": "つきます",
-    "fullReading": "おしょうがつには、あたらしいおこめでおもちをつきます。",
+    "fullReading": "ドアをあけると、でんきがつきます。",
     "meaning": "[a light] Come on",
-    "translation": "For New Year, we pound rice cakes using new rice.",
+    "translation": "When you open the door, the light comes on.",
     "context": "home"
   },
   {
@@ -689,15 +687,13 @@
     "note": "verbatim"
   },
   {
-    "sentence": "ちょっとしたことで直ぐに落ち込んでしまいます。",
+    "sentence": "食器を棚にしまいます。",
     "target": "しまいます",
     "reading": "しまいます",
-    "fullReading": "ちょっとしたことですぐにおちこんでしまいます。",
+    "fullReading": "しょっきをたなにしまいます。",
     "meaning": "Put things in their proper place",
-    "translation": "I get depressed by the slightest things.",
-    "context": "home",
-    "source": "jed",
-    "note": "verbatim"
+    "translation": "I put the dishes away in the cupboard.",
+    "context": "home"
   },
   {
     "sentence": "花瓶は粉々に砕けた。",
@@ -911,11 +907,9 @@
     "context": "home"
   },
   {
-    "sentence": "無洗米でもつい研いでしまう。",
-    "fullReading": "むせんまいでもついといでしまう。",
-    "translation": "Even if it's pre-washed rice, I still end up washing it out of habit.",
-    "source": "jed",
-    "note": "verbatim",
+    "sentence": "冬の服を箱にしまう。",
+    "fullReading": "ふゆのふくをはこにしまう。",
+    "translation": "I put my winter clothes away in a box.",
     "target": "しまう",
     "reading": "しまう",
     "meaning": "put away",

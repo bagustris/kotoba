@@ -53,7 +53,7 @@ Vocabulary acquisition, distilled to three steps:
 The home and おわり screens ask for at least 10 new words a day, with a
 **勉強する (Study now)** button. A word counts the first time you ever answer it
 in a Word-only Reading or Meaning round. Each round asks due reviews first,
-then words you haven't studied.
+then words you haven't studied; the goal line says how many reviews are due.
 
 ### Modes
 
@@ -87,12 +87,13 @@ target.
 
 ### Search
 
-A search box on the home screen ([lunr.js](https://github.com/bagustris/lunr.js),
-vendored under `js/vendor/lunr.js`) indexes every word across all contexts —
-type a word/reading/meaning, or scope by origin with `tag:minna-no-nihongo`
-/ `tag:dekiru-nihongo` (prefix match, so `tag:minna` also works), or by
-frequency with `tag:5000` (in Wiktionary's 5000 most frequent Japanese
-words). Tags are
+A search box on the home screen covers every word in all contexts. Type a
+word in kanji or any kana, its dictionary form (食べる finds 食べます) or its
+meaning; every word you type must match, and exact matches come first. Tap a
+result to hear it and see an example sentence. Scope by origin with
+`tag:minna-no-nihongo` / `tag:dekiru-nihongo` (prefix match, so `tag:minna`
+also works), or by frequency with `tag:5000` (in Wiktionary's 5000 most
+frequent Japanese words); `-tag:minna` leaves those words out. Tags are
 independent of `context`: a word's context is where it lives for quiz
 purposes, its tags record which source book/list it came from, so it stays
 findable by origin even when merged into a differently-themed context.
@@ -119,6 +120,12 @@ findable by origin even when merged into a differently-themed context.
   word scope only (not shown before answering, or in Fill-in-the-blank/
   sentence scope, so it can't hint at the reading answer early). Only words
   with pitch data (see `data/pitch-accent.json`, ~1,200 of ~4,800) show one.
+
+### Backup
+
+Progress lives only in this browser. **バックアップ (Backup)** in Settings saves
+progress and settings to a file and restores them from it, on this device or
+another one. Restoring replaces what is there, after asking.
 
 ### Worked example
 
@@ -237,7 +244,12 @@ tool, not a product, and GitHub Pages is free static hosting:
 index.html              Screens: mode picker, context picker, quiz, summary
 style.css                Layout and theming
 js/app.js                Screen navigation, quiz flow
-js/progress.js           ProgressManager — localStorage read/write (only module that touches it)
+js/progress.js           ProgressManager — the learner's record in localStorage
+js/settings.js           SettingsManager — preferences in localStorage
+js/backup.js             Saving both to a file, and restoring them
+js/search.js             Word search (js/search-ui.js draws it)
+js/examples.js           Finds a word's example sentences
+js/japanese-text.js      Kana folding, furigana and verb forms
 js/learning/             Spaced-repetition scheduling, question/distractor/Study now selection
 data/contexts.json       Context list + display metadata (restaurant, hospital, ...)
 data/words/<context>.json     Word entries for one context

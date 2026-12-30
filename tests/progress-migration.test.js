@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { loadApp, readJSON } = require('./helpers');
+const { loadApp, readJSON, progressTexts } = require('./helpers');
 
 const DAY = 24 * 60 * 60 * 1000;
 const T0 = Date.UTC(2026, 11, 1);
@@ -49,34 +49,19 @@ test('the respelled sentence keeps its progress', () => {
   assert.deepEqual(questions, { 'fb:calendar-time:今日は、お客さんがたくさん来ました。': s });
 });
 
-// What a mode stores progress under in one context, as app.js builds it: see
-// loadItemList() and withProgressText() there.
-const textsByMode = new Map();
-function progressTexts(id, mode) {
-  const key = `${mode}:${id}`;
-  if (textsByMode.has(key)) return textsByMode.get(key);
-  const isDrilled = (text) => !mode.startsWith('reading-') || /[一-龯]/.test(text);
-  const texts = new Set();
-  if (mode.endsWith('-word')) {
-    readJSON(`data/words/${id}.json`).filter((w) => isDrilled(w.word)).forEach((w) => texts.add(w.word));
-  } else {
-    readJSON(`data/sentences/${id}.json`).filter((s) => isDrilled(s.target))
-      .forEach((s) => texts.add(texts.has(s.sentence) ? `${s.sentence}|${s.target}` : s.sentence));
-  }
-  textsByMode.set(key, texts);
-  return texts;
-}
-
-const MODES = ['reading-word', 'meaning-word', 'reading-sentence', 'meaning-sentence', 'fillblank'];
-
-test('every respelling leads from a dropped entry to one that exists', () => {
-  const { PROGRESS_RESPELLINGS } = loadApp();
-  for (const [oldContext, oldText, context, text, modes] of PROGRESS_RESPELLINGS) {
-    for (const mode of modes ?? MODES) {
-      assert.ok(!progressTexts(oldContext, mode).has(oldText), `${oldText} is still in ${oldContext} (${mode})`);
-    }
-    const isKept = (mode) => progressTexts(context, mode).has(text);
-    assert.ok(modes ? modes.every(isKept) : MODES.some(isKept), `${text} is not in ${context}`);
+test('every respelling leads from a dropped question to one that exists', () => {
+  const app = loadApp();
+  const asked = new Map();
+  const has = (context, mode, text) => {
+    if (!asked.has(context)) asked.set(context, progressTexts(app, context));
+    return asked.get(context)[mode].includes(text);
+  };
+  for (const [oldContext, oldText, context, text, modes] of app.PROGRESS_RESPELLINGS) {
+    const all = ['reading-word', 'meaning-word', 'reading-sentence', 'meaning-sentence', 'fillblank'];
+    const moved = [...(modes ?? all)];
+    for (const mode of moved) assert.ok(!has(oldContext, mode, oldText), `${oldText} is still in ${oldContext} (${mode})`);
+    const found = moved.filter((mode) => has(context, mode, text));
+    assert.ok(modes ? found.length === moved.length : found.length > 0, `${text} is not in ${context}`);
   }
 });
 
