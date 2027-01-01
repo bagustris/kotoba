@@ -292,3 +292,21 @@ chunked approach:
 
 Static site, relative paths only — same as kanji-drill: push to a repo,
 enable GitHub Pages for the branch/root, no build step.
+
+## License
+
+The MIT License in [LICENSE](LICENSE) covers kotoba's **code**: the HTML, CSS
+and JavaScript of the app, and the files in `tools/`, `tests/` and `.github/`.
+
+It does **not** cover:
+
+- **`data/`.** The words, sentences, readings, meanings and pitch accents come
+  from the sources listed under [Data sources](#data-sources), and each keeps
+  its own terms. Some require share-alike (Wiktionary, JMdict and Kanjium, CC
+  BY-SA), some attribution (Tatoeba sentences, CC BY 2.0 FR), some allow
+  non-commercial use only (IRODORI), and the word lists taken from published
+  textbooks come with no open license. No license to any of `data/` is granted
+  here.
+- **`js/vendor/lunr.js`** ([lunr](https://lunrjs.com) 2.3.9), Copyright (C) 2020
+  Oliver Nightingale, MIT License
+  ([js/vendor/lunr.LICENSE](js/vendor/lunr.LICENSE)).
