@@ -308,4 +308,5 @@ It does **not** cover:
   textbooks come with no open license. No license to any of `data/` is granted
   here.
 - **`js/vendor/lunr.js`** ([lunr](https://lunrjs.com) 2.3.9), Copyright (C) 2020
-  Oliver Nightingale, MIT License.
+  Oliver Nightingale, MIT License
+  ([js/vendor/lunr.LICENSE](js/vendor/lunr.LICENSE)).
