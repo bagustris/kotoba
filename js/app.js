@@ -1220,7 +1220,8 @@ function initSettingsPanel() {
     // disabled) — toggling the setting on before answering must not reveal
     // the example sentence early and give away the answer.
     const answered = state.screen === 'quiz' && el.quizOptions.children[0] && el.quizOptions.children[0].disabled;
-    if (answered) renderExamples(state.questions[state.index]);
+    // A wrong answer keeps its example, whatever the setting.
+    if (answered) renderExamples(state.questions[state.index], !!el.quizOptions.querySelector('.incorrect'));
   });
 
   el.settingRoundSizeButtons.forEach((btn) => {
