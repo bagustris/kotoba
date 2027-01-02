@@ -12,16 +12,17 @@ const SettingsManager = (() => {
   // reveal furigana over the target word. Off means no ruby anywhere (spoken
   // readings via playAudio are unaffected). Furigana is only ever shown over
   // the target word, never the whole sentence — the audio carries that.
-  // autoNext defaults to true: after answering, the quiz advances after a short
-  // timed pause. Turning it off makes it wait for a manual continue
-  // (tap / → / Enter) so there's unlimited time to read the revealed
-  // answer/furigana. playAudio defaults to false (spoken readings off); turning
-  // it on speaks the word's reading. It stays a real boolean here (audioEnabled()
-  // in app.js still treats a legacy `null` from earlier versions as "never
-  // chosen"). showExamples defaults to true: for Word-only scope in Reading and
-  // Meaning mode, reveals an existing example sentence (from data/sentences/)
-  // that uses the word, once the question is answered (see renderExamples in
-  // app.js). pitchAccent defaults to false (opt-in): draws a pitch-accent
+  // autoNext defaults to true: after a right answer, the quiz advances after a
+  // short timed pause. Turning it off makes it wait for a manual continue
+  // (tap / → / Enter), as a wrong answer always does, so there's unlimited time
+  // to read the revealed answer/furigana. playAudio defaults to false (spoken
+  // readings off); turning it on speaks the word's reading. It stays a real
+  // boolean here (audioEnabled() in app.js still treats a legacy `null` from
+  // earlier versions as "never chosen"). showExamples defaults to true: for
+  // Word-only scope in Reading and Meaning mode, reveals an existing example
+  // sentence (from data/sentences/) that uses the word, once the question is
+  // answered (see renderExamples in app.js); a wrong answer shows it even when
+  // this is off. pitchAccent defaults to false (opt-in): draws a pitch-accent
   // line under the target word once the answer is revealed, word scope only
   // (see renderPitchAccent in app.js) — off by default since not every word
   // has pitch data and it's a more advanced signal than most learners want

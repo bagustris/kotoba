@@ -898,13 +898,17 @@ html, body {
 
 /* The explicit manual-continue control shown after answering when automatic
    advance is off. */
+/* Sticky: on a small phone the examples would push it off the screen. */
 .quiz-continue {
-  background: none;
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  background: var(--card-bg);
   border: 0;
   display: block;
-  padding: 0;
+  padding: 0.6rem 0 calc(0.6rem + env(safe-area-inset-bottom, 0px));
   width: 100%;
-  margin: 1rem 0 0;
+  margin: 0.4rem 0 0;
   text-align: center;
   font-size: 1rem;
   font-weight: bold;
