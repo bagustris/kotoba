@@ -104,6 +104,13 @@ findable by origin even when merged into a differently-themed context.
   the answer (with furigana over the target word) and moves on after a short
   timed pause. Turn the setting **off** to advance manually instead (tap/click,
   or → / Enter / Space).
+- **Relearning a miss** — a wrong answer waits for つづける, even with auto-advance
+  on, and shows the word's example sentence. The question returns three questions
+  later, or at the end of the round, until you answer it right. Repeats are practice
+  only: they change neither your progress nor the round's score.
+- **Try again (もう一回)** — after a round, asks the same questions once more, in a
+  new order. A word you already got right isn't counted twice in your progress. For
+  new words, use 勉強する (Study now) or pick a context again.
 - **Furigana (ふりがな)** — reading annotations over kanji (the meaning-mode
   hint and the post-answer reveal) are **on by default**; turn the setting off
   for a plain-kanji drill. Furigana is only ever shown over the target word —

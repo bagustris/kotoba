@@ -86,6 +86,9 @@ right position, and add its path to `sw.js`'s `CORE_ASSETS`.
    **`js/learning/review/ReviewScheduler.js`** for the next due interval
    (SM-2-derived: correct multiplies the interval, wrong resets it, a slow
    correct answer gets a much smaller bump — see the file's own comments).
+   `handleAnswer` also puts a missed question back into the round (`isRetry`); those
+   repeats are practice only and never reach `recordAnswer` or the score. In a Try again
+   round (`state.isRepeat`) a right answer is recorded only if the question is due.
 6. **`js/progress.js`** (`ProgressManager`) is the *only* module that reads
    or writes the learner's record in `localStorage`, under a single key
    (`kotoba-progress`). It keeps the parsed record in memory, so every write must

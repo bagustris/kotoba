@@ -10,6 +10,20 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
+## [Unreleased]
+
+### Added
+- A missed question comes back three questions later in the same round, until you
+  answer it right, as in kanji-drill. Repeats are practice only: they change neither
+  your progress nor the round's score.
+
+### Changed
+- A wrong answer waits for つづける, even with 自動で次へ on, and shows the word's
+  example sentence even when examples are switched off. The button stays in view at
+  the bottom of a small screen.
+- もう一回 (Try again) asks the same questions as the round you just finished, in a new
+  order, instead of picking new ones. Words you already got right aren't counted twice.
+
 ## [2027-01-02.1]
 
 ### Added

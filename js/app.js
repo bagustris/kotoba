@@ -13,8 +13,10 @@ const state = {
   scope: 'word', // 'word' | 'sentence' — irrelevant (always 'sentence') for fillblank
   context: null,
   itemList: [],
-  picks: [], // the round's items, in order
-  questions: [], // the ones shown so far, as built by buildQuestion
+  picks: [], // the round's items, in order; a missed one is in again (see handleAnswer)
+  questions: [], // what buildQuestion made of each pick, empty until it's shown
+  round: null, // the { mode, scope, context } those belong to
+  isRepeat: false, // もう一回: the questions of the round before (see repeatRound)
   index: 0,
   score: 0,
   missed: [],
@@ -334,12 +336,10 @@ el.scopeButtons.forEach((btn) => btn.addEventListener('click', () => selectScope
 el.btnQuit.addEventListener('click', () => showScreen('home'));
 el.btnHome.addEventListener('click', () => showScreen('home'));
 el.btnHomeTitle.addEventListener('click', () => showScreen('home'));
-// Loads the items again: a Study now that is still loading, or that failed, has
-// already changed the mode and context, and the old items don't belong to those.
-el.btnRetry.addEventListener('click', () => startSession());
+el.btnRetry.addEventListener('click', () => repeatRound());
 
-// The only way to advance past a revealed answer when autoNext is off —
-// tapping elsewhere on the page (including the word/sentence, see below) no
+// The only way to advance past a wrong answer, or any answer when autoNext is
+// off — tapping elsewhere on the page (including the word/sentence, see below) no
 // longer advances. A single listener that only acts while armContinue() has
 // set awaitingContinue, so nothing to add/remove per question.
 el.quizContinue.addEventListener('click', () => {
@@ -348,8 +348,8 @@ el.quizContinue.addEventListener('click', () => {
 
 // Tapping the word/sentence while awaiting a manual continue replays the
 // revealed reading instead of advancing (see replayReading/armContinue) — a
-// no-op before answering or while autoNext is on (awaitingContinue is only
-// ever true during the manual-continue wait).
+// no-op before answering or while a right answer moves on by itself
+// (awaitingContinue is only ever true during the manual-continue wait).
 el.quizWord.addEventListener('click', () => {
   if (awaitingContinue) replayReading();
 });
@@ -451,7 +451,7 @@ function renderDailyGoal() {
   el.dailyGoalText.textContent = text;
   el.summaryGoal.textContent = text;
   el.btnStudyNow.textContent = met ? 'もっと勉強する Study more' : '勉強する Study now';
-  // Retry stays in one context, which can run out of new words.
+  // Retry asks the same questions again, so new words need this button.
   el.btnSummaryStudy.classList.toggle('hidden', met);
 }
 
@@ -554,7 +554,7 @@ function clearAdvanceTimer() {
 }
 
 // True between an answer being graded and the next question appearing, when
-// autoNext is off (the default) — the learner advances manually by tapping
+// it was wrong or autoNext is off — the learner advances manually by tapping
 // つづける or a key (Enter/Space/→). See armContinue(). While true, tapping
 // the word/sentence itself replays the revealed reading instead of advancing
 // (see the quizWord click listener below) — advancing is つづける's job alone.
@@ -647,16 +647,15 @@ function replayReading() {
   if (q) playReading(readingToSpeak(q));
 }
 
-// How long the reveal stays on screen before auto-advancing, scaled to how much
-// there is to read: a short word needs less time than a long compound word or a
-// full sentence. `text` is the reading being shown/spoken; a wrong answer gets a
-// larger base (the reveal matters more), and the result is clamped so nothing is
-// instant or interminable. With audio on this is only the floor — the actual
-// advance also waits for the utterance to finish (see handleAnswer).
-function advanceDelayMs(text, isCorrect) {
-  const len = (text || '').length;
-  const ms = (isCorrect ? 650 : 1300) + len * 120;
-  return Math.min(isCorrect ? 6000 : 8000, Math.max(isCorrect ? 700 : 1500, ms));
+// How long a right answer stays on screen before auto-advancing, scaled to how
+// much there is to read: a short word needs less time than a long compound word
+// or a full sentence. `text` is the reading being shown/spoken, and the result is
+// clamped so nothing is instant or interminable. With audio on this is only the
+// floor — the actual advance also waits for the utterance to finish (see
+// handleAnswer).
+function advanceDelayMs(text) {
+  const ms = 650 + (text || '').length * 120;
+  return Math.min(6000, Math.max(700, ms));
 }
 
 // Auto-advance's floor while the example-sentence panel is on screen (see
@@ -667,18 +666,19 @@ const EXAMPLES_READ_MS = 5000;
 // Whether q's example sentence(s) will actually be shown on the answer
 // reveal — Word-only scope, Reading or Meaning mode (sentence scope already
 // shows its own sentence as the question), q carries example data, and the
-// setting is on. Shared by renderExamples and handleAnswer's auto-advance delay.
-function hasVisibleExamples(q) {
+// setting is on. `force` shows them even when it's off (after a wrong answer).
+// Shared by renderExamples and handleAnswer's auto-advance delay.
+function hasVisibleExamples(q, force = false) {
   return state.scope === 'word' && (state.mode === 'reading' || state.mode === 'meaning')
-    && Array.isArray(q.examples) && q.examples.length > 0 && SettingsManager.get('showExamples');
+    && Array.isArray(q.examples) && q.examples.length > 0 && (force || SettingsManager.get('showExamples'));
 }
 
 // Renders the answer-reveal example-sentence panel: existing sentences from
 // data/sentences/ whose target matches this word (see ExampleFinder). A
 // no-op — hiding the panel — when there's nothing to show, so words with no
 // matching sentence simply show nothing.
-function renderExamples(q) {
-  if (!hasVisibleExamples(q)) {
+function renderExamples(q, force = false) {
+  if (!hasVisibleExamples(q, force)) {
     el.quizExamples.innerHTML = '';
     el.quizExamples.classList.add('hidden');
     return;
@@ -717,15 +717,31 @@ function renderExamples(q) {
 }
 
 function startRound() {
-  clearAdvanceTimer();
   const configuredSize = SettingsManager.get('roundSize');
   const roundSize = configuredSize === 'all' ? state.itemList.length : configuredSize;
   const count = Math.min(roundSize, state.itemList.length);
-  const pMode = progressModeKey();
-  // Only picked here: choosing the wrong options for a whole context at once
+  playRound(pickQuestions(state.itemList, progressModeKey(), state.context, count));
+}
+
+// もう一回: the same questions as the round just finished, in a new order.
+function repeatRound() {
+  // A Study now that is still loading, or that failed, has already changed these.
+  const { mode, scope, context } = state.round;
+  selectMode(mode);
+  selectScope(scope);
+  state.context = context;
+  el.loadError.classList.add('hidden');
+  playRound(shuffle(state.picks.filter((pick, i) => !state.questions[i].isRetry)), true);
+}
+
+function playRound(picks, isRepeat = false) {
+  clearAdvanceTimer();
+  state.round = { mode: state.mode, scope: state.scope, context: state.context };
+  state.isRepeat = isRepeat;
+  // Only picked so far: choosing the wrong options for a whole context at once
   // would freeze the page, so renderQuestion builds each question when it's due.
-  state.picks = pickQuestions(state.itemList, pMode, state.context, count);
-  state.questions = [];
+  state.picks = picks;
+  state.questions = new Array(picks.length);
   state.index = 0;
   state.score = 0;
   state.missed = [];
@@ -855,11 +871,26 @@ function handleAnswer(selected, btnEl) {
 
   // Word-only Reading/Meaning questions reveal an example sentence that uses
   // this word, reinforcing it in context (see hasVisibleExamples/renderExamples).
-  renderExamples(q);
+  renderExamples(q, !isCorrect);
 
-  ProgressManager.recordAnswer(progressModeKey(), state.context, q.progressText, isCorrect, selected, latencyMs);
-  if (isCorrect) { state.score++; state.correctItems.push(q); }
-  else state.missed.push(q);
+  // Misses are relearned as in kanji-drill. A repeat within the round is practice
+  // only: a right answer seconds after seeing it says little, and must not clear
+  // the lapse.
+  if (!q.isRetry) {
+    // Right again in もう一回, minutes after being right: recording that would
+    // only stretch the interval. A miss, or a word that was missed, still counts.
+    const id = ProgressManager.getQuestionId(progressModeKey(), state.context, q.progressText);
+    const alreadyCounted = state.isRepeat && isCorrect && ProgressManager.getQuestionStats(id).dueAt > Date.now();
+    if (!alreadyCounted) ProgressManager.recordAnswer(progressModeKey(), state.context, q.progressText, isCorrect, selected, latencyMs);
+    if (isCorrect) { state.score++; state.correctItems.push(q); }
+    else state.missed.push(q);
+  }
+  // Ask a miss again three questions later (or at the end), until it is right.
+  if (!isCorrect) {
+    const at = state.index + 4;
+    state.picks.splice(at, 0, state.picks[state.index]);
+    state.questions.splice(at, 0, { ...q, options: shuffle(q.options), isRetry: true });
+  }
 
   ProgressView.renderAll();
 
@@ -869,12 +900,13 @@ function handleAnswer(selected, btnEl) {
   const spokenText = readingToSpeak(q);
 
   clearAdvanceTimer();
-  if (SettingsManager.get('autoNext')) {
+  // A miss always waits for the learner, even with autoNext on.
+  if (SettingsManager.get('autoNext') && isCorrect) {
     // Length-adaptive pause so longer words/sentences get more reading time,
     // floored to EXAMPLES_READ_MS when the example-sentence panel is also on
     // screen, since that needs its own reading time the length formula doesn't
     // know about.
-    const delay = Math.max(advanceDelayMs(spokenText, isCorrect), hasVisibleExamples(q) ? EXAMPLES_READ_MS : 0);
+    const delay = Math.max(advanceDelayMs(spokenText), hasVisibleExamples(q) ? EXAMPLES_READ_MS : 0);
     const willSpeak = audioEnabled() && AudioPlayer.isSupported() && !!spokenText;
     if (willSpeak) {
       // With audio on, don't cut the spoken sentence off: advance only once
@@ -945,7 +977,10 @@ function summaryRow(q) {
 function showSummary() {
   showScreen('summary');
   renderDailyGoal();
-  el.summaryScore.innerHTML = `${state.score} / ${state.picks.length} 正解<span>Correct</span>`;
+  const asked = state.questions.filter((q) => !q.isRetry).length;
+  const label = document.createElement('span');
+  label.textContent = 'Correct';
+  el.summaryScore.replaceChildren(`${state.score} / ${asked} 正解`, label);
 
   el.summaryMissed.innerHTML = '';
   if (state.missed.length > 0) {
@@ -1187,7 +1222,8 @@ function initSettingsPanel() {
     // disabled) — toggling the setting on before answering must not reveal
     // the example sentence early and give away the answer.
     const answered = state.screen === 'quiz' && el.quizOptions.children[0] && el.quizOptions.children[0].disabled;
-    if (answered) renderExamples(state.questions[state.index]);
+    // A wrong answer keeps its example, whatever the setting.
+    if (answered) renderExamples(state.questions[state.index], !!el.quizOptions.querySelector('.incorrect'));
   });
 
   el.settingRoundSizeButtons.forEach((btn) => {
@@ -1324,7 +1360,7 @@ document.addEventListener('keydown', (e) => {
   // Typing in the search box is not a shortcut.
   if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
 
-  // While a revealed answer waits for a manual continue (autoNext off),
+  // While a revealed answer waits for a manual continue (see armContinue()),
   // →/Enter/Space move on and 0 still quits; other keys are swallowed (the
   // options are already disabled). Checked before arrow-nav so → advances.
   if (state.screen === 'quiz' && awaitingContinue) {
