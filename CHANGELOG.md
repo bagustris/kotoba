@@ -10,7 +10,7 @@ The version shown in the app's Settings → About panel is read from the latest
 entry below (see `loadAppVersion()` in `js/app.js`), so this file is the single
 source of truth for the app version.
 
-## [Unreleased]
+## [2027-01-02.2]
 
 ### Added
 - A missed question comes back three questions later in the same round, until you
