@@ -978,7 +978,9 @@ function showSummary() {
   showScreen('summary');
   renderDailyGoal();
   const asked = state.questions.filter((q) => !q.isRetry).length;
-  el.summaryScore.innerHTML = `${state.score} / ${asked} 正解<span>Correct</span>`;
+  const label = document.createElement('span');
+  label.textContent = 'Correct';
+  el.summaryScore.replaceChildren(`${state.score} / ${asked} 正解`, label);
 
   el.summaryMissed.innerHTML = '';
   if (state.missed.length > 0) {
